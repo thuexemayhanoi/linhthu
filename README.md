@@ -45,6 +45,6 @@ Tài liệu nên đọc:
 Tách từ repo `thuexemayhanoi/video-youtube` ngày 25/12/2026:
 - Bộ tài sản lấy từ nhánh `claude/loving-hamilton-c45ulk`, commit `b8f3d35`.
 - Lịch sử commit cũ vẫn nằm ở repo đó.
-- Nhạc đã tạo đang để ở GitHub Release `linh-thu-nhac-v1` của repo `video-youtube`. `music/lay_nhac.py` tải nhạc từ đó.
+- 40 đoạn nhạc O01–O40 (ACE-Step 1.5) nằm trong `channels/linh-thu-thuy-mac/music/audio/`. `music/lay_nhac.py` lấy nhạc ở đây trước; chỉ khi thiếu file mới tải từ GitHub Release `linh-thu-nhac-v1` của repo cũ.
 
 Code và mã của Lemo-Opuscar theo giấy phép MIT. Font theo giấy phép SIL OFL.
