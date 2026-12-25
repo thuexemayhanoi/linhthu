@@ -6,7 +6,7 @@ Repo này chỉ dựng phim dài. Phần short (bộ dựng 2D, rig, storyboard,
 - 557/557 tài sản đã QA (`DANH_MUC_TAI_SAN_557.xlsx`, ảnh ở `qa/assets/`, mã ở `cine3d/opus3d/engine/kit/linhthu/`).
 - Master Matrix: 55 phim, thời lượng 12–40 phút, tổng 985 phút (`MASTER_MATRIX_55_PHIM.xlsx`).
   - 26 phim 12–15 phút, 20 phim 16–20 phút, 7 phim 21–30 phút, 2 phim 40 phút (DT-039 Bạch Xà, DT-041 Ngưu Ma Vương).
-- Nhạc O01–O40 trong `music/audio/`; giọng (`voices/`), tiếng động (`sfx/`).
+- Nhạc O01–O40 trong `music/audio/`; tiếng động (`sfx/`); 30 giọng (`voices/`), giọng kể là Ngọc Linh (xem `AGENTS.md`).
 - Chưa dựng phim nào. Cả 55 phim đang ở trạng thái "Chờ làm".
 
 ## Việc tiếp theo

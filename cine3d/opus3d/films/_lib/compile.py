@@ -61,7 +61,7 @@ for n, raw in enumerate(src, 1):
 # ————— lời + thời lượng —————
 L = [x for x in items if x[0] == 'line']; segs = []; dur = {}
 for i, (_, n, who, mods, text) in enumerate(L):
-    v = meta.get('narrator', 'Thiện Minh') if who == 'N' else cast[who]['voice']
+    v = meta.get('narrator', 'Ngọc Linh') if who == 'N' else cast[who]['voice']
     if not v: die(n, f'vai {who} chưa có giọng')
     segs.append({'text': re.sub(r'\s+', ' ', text), 'voice': v})
     f = f'{D}/voice/l{i:03d}.wav'

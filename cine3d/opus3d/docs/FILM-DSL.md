@@ -15,7 +15,7 @@ Kết quả nằm ở prerelease `c3-<phim>` (mã hoá). Mở bằng `cloud/fetc
 ## Đầu file
 ```
 title: Dòng 1|Dòng 2      kicker: Cổ tích Việt Nam · Hoạt hình 3D      slug: …      seed: 123
-narrator: Thiện Minh      west: 1 (bối cảnh, y phục phương Tây)         spread: 1.35 (giãn chỗ đứng khi có thú lớn)
+narrator: Ngọc Linh      west: 1 (bối cảnh, y phục phương Tây)         spread: 1.35 (giãn chỗ đứng khi có thú lớn)
 cast:
 id | loại | giọng VieNeu | Tên,tên khác | robe=#hex hat=none o.s=1.2
 ```
