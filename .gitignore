@@ -1,0 +1,9 @@
+output/
+cache/
+__pycache__/
+*.pyc
+.env
+node_modules/
+
+# Kịch bản và bản dựng phim không commit (repo công khai, gửi cho runner bằng gói mã hoá)
+cine3d/films/
