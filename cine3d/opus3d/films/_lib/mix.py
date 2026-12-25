@@ -156,7 +156,7 @@ ev(.25, 'gong' if F['seed'] % 2 else 'trongmo', .5)
 KEU = dict(zip([f'D{i:02d}' for i in range(1, 56)], 'P036 P047 P060 P060 P032 P031 P038 P031 P038 P049 P041 P049 P047 P063 P047 P047 P048 P048 P047 P038 P045 P034 P047 P031 P059 P052 P048 P059 P032 P032 P041 P057 P064 P033 P031 P033 P032 P033 P050 P037 P041 P080 P034 P049 P050 P056 P032 P065 P048 P036 P052 P032 P054 P047 P064'.split()))   # linh thú → tiếng kêu gần nhất
 for q in F.get('sfx', []):   # sfx P..*mức trong kịch bản
     p, at, gg = q['id'], q['at'], q.get('gain', .6); r = TIENG.get(p) or sys.exit(f"✗ tiếng động lạ {p}")
-    if r.get('vong') and (r['nhom'] == 'Thiên nhiên' or p in ('P142', 'P143', 'P144')): d = max(2.0, min(q.get('dai') or 1e9, F['scenes'][q['scene']]['t1'] + .5 - at)); vong(p, d, -34 + 20 * np.log10(max(gg, .02) / .6), at, 0, .6)     # gió, mưa, nền: kéo tới hết cảnh
+    if r.get('vong') and (r['nhom'] == 'Thiên nhiên' or p in ('P142', 'P143', 'P144')): d = max(2.0, min(q.get('dai') or 1e9, F['scenes'][q['scene']]['t1'] + .5 - at)); vong(p, d, -37 + 20 * np.log10(max(gg, .02) / .6), at, 0, .6)     # gió, mưa, nền: kéo tới hết cảnh
     else: ev(at, 'P:' + p, gg)
 for cid, tr in F['tracks'].items():
     c = F['cast'][cid]; an = c['animal']; lt = c.get('lt'); big = c['type'] in ('trau', 'bo', 'voi', 'ngua', 'bachma', 'ho', 'sutu', 'gau', 'rong'); lastcry = -99

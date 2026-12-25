@@ -39,10 +39,9 @@ def thitham(x, k):
     e = env(x); s = ff(x.astype('f4'), 'treble=g=-4:f=3500'); n = min(len(x), len(h), len(s)); e = e[:n]; h, s = h[:n], s[:n]; return np.pad(h / a(h) * k + s / a(s) * (1 - k), (0, len(x) - n)).astype('f4') * a(x[:n])
 def tham_vang(x, e0, v):
     """đuôi vang: vang [giây, mức] và vongxa (0..1: vọng lại ba lần như gọi qua thung lũng)"""
-    r = np.random.default_rng(11)
-    if v.get('vongxa'):
-        k = v['vongxa']; s = ff(x.astype('f4'), 'highpass=f=350,lowpass=f=2600'); y = np.concatenate([x, np.zeros(int(1.3 * SR))]); [y.__setitem__(slice(int(d * SR), int(d * SR) + len(s)), y[int(d * SR):int(d * SR) + len(s)] + s * k * g) for d, g in ((.34, .42), (.71, .22), (1.12, .11))]; x = y
-    if v.get('vang'): s, w = v['vang']; m = int(s * SR); ir = np.random.default_rng(7).standard_normal(m) * np.exp(-6.9 * np.arange(m) / m); ir = ff(ir.astype('f4'), 'lowpass=f=4200,highpass=f=180'); from numpy.fft import rfft, irfft; N = 1 << (len(x) + len(ir)).bit_length(); y = irfft(rfft(x, N) * rfft(ir, N), N)[:len(x) + len(ir)]; y *= e0 / (env(y).max() + 1e-9); x = np.concatenate([x, np.zeros(len(ir))]) * (1 - w * .4) + y * w
+    xa = v.get('vongxa'); hut = lambda m: 1 - .72 * np.clip(np.pad(env(x), (0, m))[:len(x) + m] / (e0 * .55 + 1e-9), 0, 1)      # kiểu "vọng": tiếng vang nép xuống lúc đang nói, nổi lên ở chỗ ngắt và cuối câu → vang xa mà vẫn rõ lời
+    if xa: s = ff(x.astype('f4'), 'highpass=f=350,lowpass=f=2600'); m = int(1.3 * SR); h = hut(m); y = np.zeros(len(x) + m); [y.__setitem__(slice(int(d * SR), int(d * SR) + len(s)), y[int(d * SR):int(d * SR) + len(s)] + s * xa * g) for d, g in ((.34, .5), (.71, .28), (1.12, .15))]; x = np.concatenate([x, np.zeros(m)]) + y * h
+    if v.get('vang'): s, w = v['vang']; m = int(s * SR); ir = np.random.default_rng(7).standard_normal(m) * np.exp(-6.9 * np.arange(m) / m); ir = ff(ir.astype('f4'), 'lowpass=f=4200,highpass=f=180'); from numpy.fft import rfft, irfft; N = 1 << (len(x) + len(ir)).bit_length(); y = irfft(rfft(x, N) * rfft(ir, N), N)[:len(x) + len(ir)]; y *= e0 / (env(y).max() + 1e-9); h = hut(len(ir)) if xa else 1; x = np.concatenate([x, np.zeros(len(ir))]) * (1 - w * .4) + y * w * h
     return x
 def chuan(x): x = np.nan_to_num(x); e = env(x); L = np.sqrt(np.mean(x[e > e.max() * .1] ** 2)); x = x * (10 ** (-20 / 20) / L); p = np.abs(x).max(); return (np.tanh(x / p * 1.05) * .89 if p > .89 else x).astype('f4')
 def xuly(x, v): x = kho(x, v); return chuan(tham_vang(x, env(x).max(), v))
@@ -70,7 +69,7 @@ def nhe(v, k):
     for a in ('cao', 'ong'):
         if a in w: w[a] = g(w[a])
     for a in THEM:
-        if a in w: w[a] = w[a] * k
+        if a in w: w[a] = w[a] * (max(k, .4) if a == 'vongxa' else k)      # câu "vọng" lúc nào cũng còn tiếng vọng nhẹ
     if w.get('chong'): w['chong'] = [[p, d, m if i == 0 else m * k] for i, (p, d, m) in enumerate(w['chong'])] if k else None
     if w.get('vang'): w['vang'] = [w['vang'][0] * (.5 + .5 * k), w['vang'][1] * k] if k else None
     return w

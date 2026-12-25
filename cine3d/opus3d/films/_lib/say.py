@@ -6,7 +6,7 @@ Biến môi trường: LUONG số luồng · SAY_PHUT dừng gọn sau bấy nhi
 Ra: voice/lNNN.wav (+ voice/duoi/lNNN.wav: đuôi vang), parts.json, moi.json (khẩu hình đo trên tiếng chưa vang), takes.json, bao_cao.json"""
 import sys, os, glob, json, re, hashlib, shutil, subprocess, time, unicodedata, resource
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); from direct import kenh, LA_N
-KENH = kenh(); D = json.load(open('direct.json')); S = json.load(open('segs.json'))['segments']; LUONG = int(os.environ.get('LUONG', 0)); BASE = float(os.environ.get('SPEED', .95)); SR = 48000; PB = 5
+KENH = kenh(); D = json.load(open('direct.json')); S = json.load(open('segs.json'))['segments']; LUONG = int(os.environ.get('LUONG', 0)); BASE = float(os.environ.get('SPEED', .95)); SR = 48000; PB = 6
 SO = json.load(open(f'{KENH}/voices/voice_bible.json'))['giong'] if KENH else {}
 def split(t):
     p = re.split(r'(?<=[.!?…])\s+', t.strip()); out = []
@@ -16,8 +16,8 @@ def split(t):
     return out
 thieu = sorted({s['voice'] for s in S if LA_N.match(s['voice']) and s['voice'] not in SO})
 if thieu: sys.exit(f'✗ giọng {", ".join(thieu)} không có trong voice_bible.json' + ('' if KENH else ' (không thấy channels/linh-thu-thuy-mac: đặt LINHTHU=<thư mục đó>)'))
-if '--uoc' in sys.argv:   # đo trên 4 nhân rảnh: đọc ≈ 1,1 giây máy cho 1 giây tiếng ở 2 luồng; nghe lại ≈ 1,5 giây mỗi đoạn; xử lý ≈ 0,15
-    P_ = [len(split(s['text'])) for s in S]; tu = sum(len(s['text'].split()) for s in S); T = sum(len(s['text'].split()) / 3.1 * D[f'l{i:03d}']['takes'] for i, s in enumerate(S)); giay = T * 1.1 + sum(P_) * 1.5 + tu / 3.1 * .15
+if '--uoc' in sys.argv:   # đo trên 4 nhân rảnh: đọc ≈ 1,1 giây máy cho 1 giây tiếng ở 2 luồng; nghe lại ≈ 0,8 giây mỗi đoạn người kể, 6 giây mỗi đoạn của vai (kể cả thử lại); xử lý ≈ 0,15
+    P_ = [len(split(s['text'])) for s in S]; tu = sum(len(s['text'].split()) for s in S); T = sum(len(s['text'].split()) / 3.1 * D[f'l{i:03d}']['takes'] for i, s in enumerate(S)); giay = T * 1.1 + sum(p * (.8 if s['voice'] in ('N01', 'Ngọc Linh') else 6) for p, s in zip(P_, S)) + tu / 3.1 * .15
     print(json.dumps({'cau': len(S), 'doan': sum(P_), 'tu': tu, 'tieng_phut': round(tu / 3.1 / 60, 1), 'may_phut_2_luong': round(giay / 60, 1)}, ensure_ascii=False)); sys.exit()
 V = os.environ.get('VTTS') or next(iter([p for p in [os.path.join(KENH or '/', '../../vendor/vieneu-tts/scripts')] if os.path.isdir(p)] + sorted(glob.glob('/root/.claude/skills/synced/*/vieneu-tts/scripts'))), ''); V = os.path.dirname(V) if V.endswith('.py') else V; sys.path.insert(0, V)
 import numpy as np, soundfile as sf, vieneu_tts as vt, pyworld as pw
@@ -117,8 +117,8 @@ class Doan:
                 if k < 1 and i not in goc: goc[i] = cer(c[2], s.say); lan += 1                 # giọng gốc chưa xử lý nghe ra sao
                 g_ = goc.get(i); r = s.lam(c, k); e = cer(s.tieng(r), s.say); lan += 1
                 KQ.append((c, e, k, r, g_))
-                if e <= s.lim: return s.nhan(*KQ[-1])
-                if lan >= 12: return chot()
+                if e <= s.lim + min(.1, .02 * lan): return s.nhan(*KQ[-1])                    # càng thử lâu càng bớt khắt khe: câu ngắn Whisper hay nghe nhầm cả giọng gốc
+                if lan >= 8: return chot()
             if them == 3: return chot()
             them += 1; w = synth(s.tag if them < 2 else s.say, s.nen, 9100 + 977 * them + s.goc, .8); c = [*feat(w), w, 9 + them]; s.C.append(c); C = [c]
 def khoa(i): s = S[i]; return hashlib.sha1(json.dumps([PB, s['text'], s['voice'], {k: a for k, a in SO.get(s['voice'], {}).items() if k not in ('do', 'gan_nhat', 'mau', 'ten', 'asr', 'do_ro')}, {k: a for k, a in D[f'l{i:03d}'].items() if k not in ('gain', 'gap')}, BASE], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:18]
