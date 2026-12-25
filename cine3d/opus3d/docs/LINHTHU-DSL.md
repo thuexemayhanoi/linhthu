@@ -57,3 +57,15 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 - `fx M03`: tia sét đánh ở giây 0,5 · 6,1 · 12,7 · 17,3 kể từ lúc gọi; tiếng sấm đặt bằng `sfx` ngay dưới dòng `fx` là khớp tia đầu. `M15` dưới 3 giây thì mực phủ kín khung (chuyển cảnh), dài hơn thì chỉ loang một phần. `M08 M09` cần cảnh có nước.
 - Người ghép cưỡi thú: `@ nga on=long`, máy tự cho ngồi. `->R1 chay`: chạy tới chỗ.
 - Ảnh bìa `thumb=1`: chỉ giữ nhân vật lớn nhất của cảnh `@intro`, tên phim nằm phía con vật nhìn. Vì vậy cảnh `@intro` phải có linh thú chính của phim.
+
+### Máy quay và diễn xuất tự động (thêm 25/12, kịch bản không phải sửa)
+- **Mặt người nói luôn thấy được**: ở khung `ms mcu cu ots low mat`, máy chọn phía thấy mặt; người nhìn ra sau chỉ xoay tới 3/4. Muốn quay lưng thật thì ghi `>away`. `yaw=` vẫn được giữ nguyên, thường không cần ghi.
+- **Lời dẫn nhắc tới linh thú đang có mặt** (tên vai, tên tài sản, hoặc "con thú, linh thú…" khi chỉ có một con) thì khung hình tự chọn con vật. Dòng `!` luôn được ưu tiên hơn.
+- **`@intro` có linh thú**: khung tên phim chỉ quay linh thú, tối đa hai con.
+- `! full|ms|…` quên ghi vai: máy lấy người đang nói, rồi con thú được nhắc, rồi mọi người có mặt. `! ins vai`: cận món đang cầm, không cầm gì thì cận bàn tay.
+- Đạo cụ đặt bằng `p` che thân hoặc nằm đúng chỗ phụ đề sẽ được cất khỏi riêng khung hình đó.
+- Chỗ đứng rơi xuống vực, lên vách hay dốc đứng thì tự dời về chỗ đất bằng gần nhất. `boi` chỉ có tác dụng nơi có nước; trên cạn người ghép sẽ đứng. Người ở nước sâu nổi tới ngang hông.
+- `sit` không có ghế (`p`, `on=`): máy tự đặt đôn gỗ trong nhà, hòn đá ngoài trời.
+- Tóc: có `G` thì dùng kiểu tóc của `G`, `H` chỉ còn cho gương mặt.
+- Nền sau lưng nhân vật tự tối đi (`DAM` trong `linhthu.js`), chân khung tối nhẹ cho dễ đọc phụ đề.
+- `check.mjs <phim> [cảnh đầu-cảnh cuối]`: thêm lỗi `quay lưng N°`, cuối bảng có tổng theo loại.

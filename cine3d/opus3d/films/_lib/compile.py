@@ -232,6 +232,9 @@ for it in items:
             m = re.fullmatch(r'(\w+)@([\w.,-]+?)(?:\*([\d.]+))?(?:\^([\d.]+))?(?:/(-?\d+))?', x)
             if not m: die(n, f'đạo cụ: {x}')
             (ma_(m[1], 'L', n, 'đạo cụ') if re.fullmatch(r'[A-Z]\d+', m[1]) else m[1] in PROPS) or die(n, 'đạo cụ lạ ' + m[1]); p = posxz(m[2], n) or die(n, x); openprop.append({'scene': si, 'name': m[1], 'x': p[0], 'z': p[1], 's': float(m[3] or 1), 'y': float(m[4] or 0), 'ry': float(m[5] or 0) * math.pi / 180, 't0': fr(t0)})
+            if LTF and m[1] in CT:   # đạo cụ to như chuông, xe, thuyền mà đứng ngang hoặc trước vai thì che mặt
+                c_ = CT[m[1]]['co']; r_ = max(c_['cao'], c_['rong']) * float(m[3] or 1); lui = .35 * r_ + .8
+                if r_ > 1.9 and p[1] > -lui and abs(p[0]) < 3.5 + r_ / 2: print(f"cảnh báo: dòng {n}: {m[1]} {CT[m[1]]['ten']} cao/rộng {r_:.1f} m dễ che vai, nên lùi z ≤ {-lui:.1f}", file=sys.stderr)
     elif k == 'crowd':
         t0 = scenes[si]['t0'] if t - scenes[si]['t0'] < .75 else t
         if opencrowd: opencrowd['t1'] = fr(t0); crowds.append(opencrowd); opencrowd = None
@@ -325,8 +328,23 @@ def add(scn, a, b, typ, subj=(), **kw):
         if shots and shots[-1]['scene'] == scn: shots[-1]['t1'] = fr(b)
         return
     shots.append({'scene': scn, 't0': fr(a), 't1': fr(b), 'type': typ, 'subj': list(subj), **kw}); lasttype, lastsub = typ, tuple(subj)
+# Linh Thú: lời dẫn nhắc con thú nào đang có mặt thì khung tự chọn dành cho con đó. Khớp có dấu để "hồ" không dính "họ", "hộ".
+LOAI = {'hồ': 'cáo', 'cáo': 'cáo', 'long': 'rồng', 'rồng': 'rồng', 'xà': 'rắn', 'rắn': 'rắn', 'hổ': 'hổ', 'vũ': 'rùa', 'rùa': 'rùa', 'tước': 'chim', 'chim': 'chim', 'phượng': 'chim', 'ô': 'quạ', 'thố': 'thỏ', 'hạc': 'hạc', 'kình': 'cá voi', 'mã': 'ngựa', 'nghê': 'nghê', 'lân': 'kỳ lân', 'ngưu': 'trâu'}
+def ten_thu(cid):
+    c = cast[cid]; L = [x.lower() for x in c['names']]; t = re.sub(r'\s*\(.*', '', (CT.get(c.get('lt') or '') or {}).get('ten', '')).lower() if LTF else ''
+    if t: L.append(t)
+    for x in list(L):
+        for w in x.split():
+            if w in LOAI and w != 'long' or w == 'long' and x == t: L.append(LOAI[w])
+    return set(L)
+def la_thu(cid): return bool(LTF and cast[cid].get('lt') and cast[cid].get('animal'))
+def nhac_thu(txt, pres):
+    T = unicodedata.normalize('NFC', (txt or '').lower()); thu = [c for c in pres if la_thu(c)]
+    r = [c for c in thu if any(re.search(r'(?<!\w)' + re.escape(unicodedata.normalize('NFC', n)) + r'(?!\w)', T) for n in ten_thu(c))]
+    return r or (thu if len(thu) == 1 and re.search(r'(?<!\w)(linh thú|con thú|con vật|thú lạ|thần thú|quái thú)(?!\w)', T) else [])
 for i, sc in enumerate(scenes):
     bs = [b for b in beats if b['scene'] == i]; T0, T1 = sc['t0'], sc['t1']; est_n = 0
+    if sc['intro'] and any(la_thu(c) for c in on(i, T0, T1)): add(i, T0, T1, 'group', [c for c in on(i, T0, T1) if la_thu(c)][:2], move='push', intro=True, az=0); continue
     if sc['intro']: add(i, T0, T1, *(('group', on(i, T0, T1)) if on(i, T0, T1) else ('est', [])), move='push', intro=True, az=0); continue
     if not bs: add(i, T0, T1, 'est', move='push'); continue
     spoke = 0; listeners = None
@@ -336,6 +354,9 @@ for i, sc in enumerate(scenes):
             sh = b['shot']; typ = sh[0]; sb = [x for x in sh[1:] if '=' not in x and x not in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]; kv = {x.split('=')[0]: float(x.split('=')[1]) for x in sh[1:] if '=' in x}; mvv = [x for x in sh[1:] if x in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]
             if typ not in SHOT: die(0, f'khung lạ {typ}')
             if typ == 'ots' and len(sb) > 1: kv['over'] = sb[1]; sb = sb[:1]
+            if LTF and not sb and pres and typ not in ('est', 'ins'):   # khung người mà quên ghi ai: lấy người nói, con thú được nhắc, rồi mọi người có mặt
+                sb = [w] if w in pres else nhac_thu(b['text'], pres)[:1] or pres[:3]
+                if len(sb) > 1 and typ in ('full', 'ms', 'mcu', 'cu'): typ = 'two' if len(sb) == 2 else 'group'
             add(i, a, e, typ, sb, move=mvv[0] if mvv else 'push', dir=dr, **kv); continue
         first = j == 0; people = pres
         named = [c for c in pres if any(re.search(r'(?<!\w)' + re.escape(strip(nm)) + r'(?!\w)', strip(b['text'])) for nm in cast[c]['names'])] if b['text'] else []
@@ -345,10 +366,12 @@ for i, sc in enumerate(scenes):
             add(i, a, a + le, 'est', move=['push', 'crane', 'pan'][i % 3], az=[0, 8, -8][(i + est_n) % 3], dir=dr); est_n += 1; a += le; D_ = e - a
             if D_ < .35: continue
         if w == 'N' or w is None:
+            cre = nhac_thu(b['text'], pres); named = cre + [c for c in named if c not in cre]
             foc = named or mv or ([lastsub[0]] if lastsub and lastsub[0] in pres else pres[:1]); parts = 1 if D_ < 6.2 else 2 if D_ < 11.5 else 3; step = D_ / parts
             for q in range(parts):
-                aa, bb = a + q * step, a + (q + 1) * step; mva = moving(i, aa, bb); stay = [c for c in pres if not leaving(i, c, aa)]; mvq = [m for m in mva if m in foc] or mva; mvq = [m for m in mvq if not leaving(i, m, aa) or not stay or (q == 0 and m in named and not [x for x in named if x in stay])]; foc = [x for x in foc if x in stay] or stay or foc; r = (cz + q) % 4; f1 = foc[q % len(foc)]
+                aa, bb = a + q * step, a + (q + 1) * step; mva = moving(i, aa, bb); stay = [c for c in pres if not leaving(i, c, aa)]; mvq = [m for m in mva if m in foc] or mva; mvq = [m for m in mvq if not leaving(i, m, aa) or not stay or (q == 0 and m in named and not [x for x in named if x in stay])]; foc = [x for x in foc if x in stay] or stay or foc; r = (cz + q) % 4; f1 = foc[q % len(foc)]; thu1 = bool(cre) and f1 in cre
                 if mvq: add(i, aa, bb, 'full' if lasttype != 'full' or q else 'track', mvq[:2], az=AZ2[(cz + q) % 5], move='', dir=dr)
+                elif thu1: add(i, aa, bb, [x for x in ('full', 'ms', 'mcu') if x != lasttype][(cz + q) % 2], [f1], az=AZ1[(cz + q) % 8], move=['push', 'orbit', 'pull'][(q + cz) % 3], dir=dr)
                 elif len(stay or pres) == 1: typ = [x for x in ['ms', 'full', 'mcu', 'est'] if x != lasttype][(r) % 3]; add(i, aa, bb, typ, [f1] if typ != 'est' else [], az=AZ1[(cz + q) % 8] if typ != 'est' else dr * 9, move=['push', 'orbit', 'pull'][q % 3] if typ != 'est' else 'push', dir=dr)
                 elif len(foc) >= 2 and lasttype != 'two' and r % 2 == 0: add(i, aa, bb, 'two', foc[:3], az=AZ2[(cz + q) % 5], move='push', dir=dr)
                 else:
