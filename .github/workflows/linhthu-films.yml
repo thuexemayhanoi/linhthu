@@ -1,0 +1,44 @@
+name: Linh Thú · dựng phim theo lô
+
+# Đẩy cine3d-queue/<lô>.json + <lô>.bundle.enc (tạo bằng cine3d/opus3d/cloud/dong_goi.sh) lên nhánh claude/** là chạy. Cách dùng: docs/CI.md
+# Kịch bản và phim luôn ở dạng mã hoá (secret CINE3D_RUN_KEY); log chỉ có trạng thái. Phần đã dựng xong được dùng lại khi chạy lại.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["cine3d-queue/*.json"]
+permissions:
+  contents: write   # đưa bản dựng đã mã hoá lên prerelease
+  actions: write    # đọc và dọn gói trung gian
+jobs:
+  ke-hoach:
+    if: github.repository == 'thuexemayhanoi/linhthu'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs: { phim: "${{ steps.kh.outputs.phim }}", song: "${{ steps.kh.outputs.song }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: kh
+        name: Kiểm khoá, đọc hàng đợi
+        env: { CINE3D_RUN_KEY: "${{ secrets.CINE3D_RUN_KEY }}", BEFORE: "${{ github.event.before }}" }
+        run: bash cine3d/opus3d/cloud/may.sh ke-hoach
+  phim:
+    needs: ke-hoach
+    if: needs.ke-hoach.outputs.phim != '[]' && needs.ke-hoach.outputs.phim != ''
+    name: ${{ matrix.p.id }}
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ fromJSON(needs.ke-hoach.outputs.song) }}
+      matrix: { p: "${{ fromJSON(needs.ke-hoach.outputs.phim) }}" }
+    concurrency: { group: "lt-phim-${{ matrix.p.id }}", cancel-in-progress: false }
+    uses: ./.github/workflows/linhthu-phim.yml
+    with:
+      id: ${{ matrix.p.id }}
+      h: ${{ matrix.p.h }}
+      goi: ${{ matrix.p.goi }}
+      khung: ${{ matrix.p.khung }}
+      size: ${{ matrix.p.size }}
+      q: ${{ matrix.p.q }}
+      thu: ${{ matrix.p.thu }}
+      lam_lai: ${{ matrix.p.lam_lai }}
+    secrets: { CINE3D_RUN_KEY: "${{ secrets.CINE3D_RUN_KEY }}" }

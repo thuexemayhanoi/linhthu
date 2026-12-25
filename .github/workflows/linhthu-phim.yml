@@ -1,0 +1,144 @@
+name: Linh Thú · một phim
+
+# Gọi từ linhthu-films.yml: tiếng → dựng hình chia phần → ghép, kiểm, mã hoá, đưa lên prerelease lt-<mã phim>. Các bước nằm trong cine3d/opus3d/cloud/may.sh
+on:
+  workflow_call:
+    inputs:
+      id: { type: string, required: true }
+      h: { type: string, required: true }
+      goi: { type: string, default: "" }
+      khung: { type: number, default: 8000 }
+      size: { type: string, default: 1920x1080 }
+      q: { type: string, default: final }
+      thu: { type: boolean, default: false }
+      lam_lai: { type: boolean, default: false }
+    secrets:
+      CINE3D_RUN_KEY: { required: false }
+env:
+  LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  ID: ${{ inputs.id }}
+  H: ${{ inputs.h }}
+  GOI: ${{ inputs.goi }}
+  KHUNG: ${{ inputs.khung }}
+  SIZE: ${{ inputs.size }}
+  Q: ${{ inputs.q }}
+  LAM_LAI: ${{ inputs.lam_lai }}
+jobs:
+  tieng:
+    name: tiếng
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    outputs:
+      da_co: ${{ steps.do.outputs.da_co }}
+      am: ${{ steps.lam.outputs.am || steps.do.outputs.am }}
+      so_phan: ${{ steps.lam.outputs.so_phan || steps.do.outputs.so_phan }}
+      phan: ${{ steps.lam.outputs.phan || steps.do.outputs.phan }}
+    env: { VIEC: tieng }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mở gói
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}" }
+        run: bash cine3d/opus3d/cloud/may.sh mo
+      - id: do
+        name: Đã có sẵn chưa
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}", LT_KIEM_TRUOC: "1" }
+        run: bash cine3d/opus3d/cloud/may.sh tieng
+      - uses: actions/cache@v4
+        if: steps.do.outputs.can_cai == 'true'
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.vieneu-tts
+            ~/.cache/lt-deb
+          key: lt-tieng-${{ env.LEMO_REF }}-${{ hashFiles('vendor/vieneu-tts/scripts/install.sh', 'vendor/vieneu-tts/scripts/requirements.lock', 'vendor/vieneu-tts/scripts/fetch_models.py') }}-v1
+      - name: Cài giọng đọc
+        if: steps.do.outputs.can_cai == 'true'
+        timeout-minutes: 60
+        run: bash cine3d/opus3d/cloud/may.sh cai tieng
+      - id: lam
+        name: Đọc giọng, trộn tiếng
+        if: steps.do.outputs.can_cai == 'true'
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh tieng
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "lt-${{ inputs.id }}-${{ inputs.h }}-dan", path: "${{ runner.temp }}/ra/lt-${{ inputs.id }}-${{ inputs.h }}-dan.enc", compression-level: 0, retention-days: 14, overwrite: true, if-no-files-found: error }
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "lt-${{ inputs.id }}-${{ inputs.h }}-tieng", path: "${{ runner.temp }}/ra/lt-${{ inputs.id }}-${{ inputs.h }}-tieng.enc", compression-level: 0, retention-days: 14, overwrite: true, if-no-files-found: error }
+      - name: Niêm nhật ký lỗi
+        if: failure()
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh log
+  dung:
+    name: dựng ${{ matrix.phan }}
+    needs: tieng
+    if: needs.tieng.outputs.da_co != 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy: { fail-fast: false, max-parallel: 4, matrix: { phan: "${{ fromJSON(needs.tieng.outputs.phan) }}" } }
+    env: { VIEC: "dung${{ matrix.phan }}", PHAN: "${{ matrix.phan }}", SO_PHAN: "${{ needs.tieng.outputs.so_phan }}", AM: "${{ needs.tieng.outputs.am }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: do
+        name: Đã có sẵn chưa
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}", LT_KIEM_TRUOC: "1" }
+        run: bash cine3d/opus3d/cloud/may.sh dung
+      - name: Mở gói
+        if: steps.do.outputs.can_cai == 'true'
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}" }
+        run: bash cine3d/opus3d/cloud/may.sh mo
+      - uses: actions/setup-node@v4
+        if: steps.do.outputs.can_cai == 'true'
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        if: steps.do.outputs.can_cai == 'true'
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.cache/ms-playwright
+            ~/.cache/lt-cc0
+            ~/.cache/lt-deb
+          key: lt-dung-${{ env.LEMO_REF }}-${{ hashFiles('cine3d/opus3d/assets/manifest.json') }}-v1
+      - name: Cài máy dựng hình
+        if: steps.do.outputs.can_cai == 'true'
+        timeout-minutes: 50
+        run: bash cine3d/opus3d/cloud/may.sh cai dung
+      - id: lam
+        name: Dựng hình
+        if: steps.do.outputs.can_cai == 'true'
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh dung
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "${{ steps.lam.outputs.ten }}", path: "${{ runner.temp }}/ra/${{ steps.lam.outputs.ten }}.enc", compression-level: 0, retention-days: 14, overwrite: true, if-no-files-found: error }
+      - name: Hết giờ, còn dở (bấm Re-run failed jobs để làm tiếp)
+        if: steps.lam.outputs.do_dang == 'true'
+        run: exit 1
+      - name: Niêm nhật ký lỗi
+        if: failure()
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh log
+  ghep:
+    name: ghép
+    needs: [tieng, dung]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env: { VIEC: ghep, SO_PHAN: "${{ needs.tieng.outputs.so_phan }}", AM: "${{ needs.tieng.outputs.am }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mở gói
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}" }
+        run: bash cine3d/opus3d/cloud/may.sh mo
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/lt-deb, key: lt-ghep-deb-v1 }
+      - name: Cài ffmpeg
+        timeout-minutes: 30
+        run: bash cine3d/opus3d/cloud/may.sh cai ghep
+      - name: Ghép, kiểm, mã hoá, phát hành
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh ghep
+      - name: Niêm nhật ký lỗi
+        if: failure()
+        env: { CINE3D_RUN_KEY: "${{ inputs.thu && 'khoa-thu-cong-khai-chi-cho-phim-mau' || secrets.CINE3D_RUN_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/may.sh log

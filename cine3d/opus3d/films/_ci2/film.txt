@@ -1,0 +1,45 @@
+title: Thử|Linh Thú
+slug: ci2-thu
+ma: CI-002
+mindur: 0
+dai: 0.4-2
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+seed: 7
+cast:
+cao   | lt:D01         | N18 | cáo trắng            | v.speed=.95
+long  | lt:D13         | N12 | rồng                 | v.vang=.4
+lao   | ng:F04/G01/H04 | N04 | lão tiều             | v.tone=-1
+nga   | ng:F32/G02/H06 | N06 | cô gái
+// Phim thử máy: lời bịa, không phải truyện của kênh
+== @intro | lt:I03+J05 | night | O01
+@ cao C xoeduoi ; lao R2
+# Hồi thử
+## Cáo và lão tiều
+== Trước đền | lt:I03+J05 | night | O01
+@ cao L1 >lao ; lao R3 ->R1 >cao hold=L68
+p L07@-1.9,-.9
+sfx P001*.5
+N: Đêm thử máy, một con cáo ngồi trước đền.
+CAO xoeduoi: Lão đốt đuốc đi đâu đấy?
+fx M16@cao
+LAO so run: Tôi thử ánh sáng thôi.
+! thap cao
+CAO gam vong: Sáng quá, tôi chói mắt.
+## Rồng bên sông
+== Bên sông | lt:I06 | storm | O12
+@ long C >nga ; nga R2 >long
+fx M03 M02
+sfx P031*.8
+N: Bên sông, con rồng ngẩng đầu trong mưa.
+NGA thitham: Ngài to quá, máy quay có vừa không?
+LONG gam: Lùi lại ba bước là vừa.
+fx -
+## Trong nhà
+== Thư phòng | lt:K01 | night | O02
+@ lao L1 >nga ; nga R1 ngoi >lao hold=L21
+N: Hai người về nhà ghi lại buổi thử.
+LAO vui: Cháu chép xong chưa?
+NGA cuoi: Dạ xong rồi, đèn vẫn sáng.
