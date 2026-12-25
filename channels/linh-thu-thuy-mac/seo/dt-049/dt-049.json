@@ -1,0 +1,88 @@
+{
+ "id": "DT-049",
+ "film": "Con cá khổng lồ dưới phố cổ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Truyện cá khổng lồ dưới lòng đất, ngay dưới phố cổ",
+ "title_alternatives": [
+  "Kình mực ngủ dưới phố và người thợ sửa đường",
+  "Trời khô nhiều tháng, ô cửa dưới đất vẫn soi bóng nước"
+ ],
+ "description": "Truyện cá khổng lồ dưới lòng đất mở ra từ những ô cửa ngầm vẫn phản chiếu mặt nước, dù trời đã khô nhiều tháng.\nPhim kể về người thợ sửa đường tìm thấy một con cá ngủ dưới phố và phải tính chuyện mở lối cho nó.\n\nTrời khô đã nhiều tháng, vậy mà những ô cửa dưới lòng đất đều ánh lên mặt nước. Một người thợ sửa đường lần xuống và tìm thấy Kình mực, con cá khổng lồ đang ngủ ngay dưới phố cổ. Nhịp thở của nó có thể làm cả thành phố rung lên. Liệu có kịp mở cho nó một lối thoát?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Kình mực, khu phố cổ với những ô cửa ngầm và người thợ sửa đường đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KinhMuc #CaKhongLo #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện cá khổng lồ dưới lòng đất",
+ "secondary_keywords": [
+  "kình mực",
+  "truyện cá khổng lồ",
+  "con cá dưới phố cổ",
+  "truyện phố cổ kỳ ảo",
+  "truyện thợ sửa đường"
+ ],
+ "long_tail_keywords": [
+  "truyện con cá khổng lồ ngủ dưới phố",
+  "truyện con cá khổng lồ dưới thành phố",
+  "truyện kỳ ảo về cá khổng lồ",
+  "phim hoạt hình 3D về cá khổng lồ",
+  "truyện sinh vật khổng lồ dưới lòng đất"
+ ],
+ "tags": [
+  "truyện cá khổng lồ dưới lòng đất",
+  "kình mực",
+  "truyện cá khổng lồ",
+  "con cá khổng lồ",
+  "cá khổng lồ dưới phố cổ",
+  "sinh vật dưới lòng đất",
+  "sinh vật khổng lồ",
+  "truyện phố cổ",
+  "truyện kỳ ảo",
+  "truyện kỳ ảo nguyên bản",
+  "hoạt hình 3d đen trắng",
+  "phim hoạt hình kỳ ảo",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#KinhMuc",
+  "#CaKhongLo",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "phố đang thở",
+ "thumbnail_text_options": [
+  "phố đang thở",
+  "nước ở đâu ra?",
+  "dưới chân là gì?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ngang-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-054",
+   "film": "Con rồng nằm dưới cồn cát biết thở"
+  },
+  {
+   "id": "DT-051",
+   "film": "Hòn đảo chỉ nổi khi không người gọi tên"
+  }
+ ],
+ "pinned_comment": "Nếu biết dưới nền nhà mình có một con cá khổng lồ đang ngủ, bạn sẽ dọn đi hay ở lại tìm lối cho nó? Mình đọc bình luận của bạn nhé.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-049.mp4",
+  "subtitles": "dt-049.srt",
+  "thumbnail": "dt-049.jpg"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "DT-040",
+ "film": "Họa Bì và bức tranh biết thở trong đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Họa Bì Liêu Trai: bức hình nghiêng về phía cửa",
+ "title_alternatives": [
+  "Thư sinh họ Vương và cô gái gặp trên đường: Họa Bì",
+  "Dấu hiệu đầu tiên bị bỏ qua trong truyện Họa Bì"
+ ],
+ "description": "Trong bản kể Họa Bì Liêu Trai này, bức hình nghiêng về phía cửa khi người chủ quay lưng.\nPhim kể về chàng thư sinh đưa một cô gái lạ về nhà, rồi dần ngờ vực những gì mình đang thấy.\n\nChàng thư sinh họ Vương gặp một cô gái trên đường và đưa nàng về nhà. Trong phòng có một bức hình, và nó không nằm yên như chàng tưởng. Dấu hiệu đầu tiên rất nhỏ, đủ nhỏ để người ta tự nhủ là nhìn nhầm. Chàng sẽ tin vào mắt mình, hay tin vào điều mình muốn tin?\n\nSách cổ và dân gian ghi gì: Truyện Họa Bì nằm trong Liêu Trai Chí Dị của Bồ Tùng Linh. Sách kể chàng thư sinh họ Vương ở Thái Nguyên đưa một cô gái gặp trên đường về nhà, rồi chứng kiến một chuyện quỷ dị.\n\nPhần kênh sáng tác: Bức hình biết nghiêng về phía cửa là chi tiết kênh thêm vào. Cách dựng và góc nhìn nhấn vào nỗi ngờ vực cũng là của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai Chí Dị, truyện Họa Bì.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoaBi #LieuTraiChiDi #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "họa bì liêu trai",
+ "secondary_keywords": [
+  "họa bì liêu trai chí dị",
+  "hoạ bì liêu trai",
+  "畫皮",
+  "bồ tùng linh",
+  "truyện ma liêu trai",
+  "thư sinh họ vương"
+ ],
+ "long_tail_keywords": [
+  "liêu trai chí dị hoạ bì",
+  "phim liêu trai họa bì",
+  "họa bì liêu trai chí dị bồ tùng linh",
+  "truyện họa bì kể về chuyện gì",
+  "họa bì liêu trai hoạt hình 3d"
+ ],
+ "tags": [
+  "họa bì liêu trai",
+  "họa bì",
+  "hoạ bì",
+  "họa bì liêu trai chí dị",
+  "hoạ bì liêu trai",
+  "liêu trai chí dị",
+  "liêu trai chí dị hoạ bì",
+  "phim liêu trai họa bì",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "畫皮",
+  "truyện ma trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoaBi",
+  "#LieuTraiChiDi",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai trong phòng?",
+ "thumbnail_text_options": [
+  "đừng quay lưng",
+  "ai trong phòng?",
+  "tranh vừa thở?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 25,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-039",
+   "film": "Bạch Xà và chiếc ô trong mưa Tây Hồ"
+  },
+  {
+   "id": "DT-042",
+   "film": "Bạch Cốt Tinh và ba người khách trên đường núi"
+  }
+ ],
+ "pinned_comment": "Nếu thấy bức hình trong phòng lệch đi so với lúc nãy, bạn sẽ lại gần xem hay bước ra khỏi phòng? Mình chắc là đứng im một lúc lâu.",
+ "sources": [
+  "Liêu Trai Chí Dị, truyện Họa Bì"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-040.mp4",
+  "subtitles": "dt-040.srt",
+  "thumbnail": "dt-040.jpg"
+ }
+}

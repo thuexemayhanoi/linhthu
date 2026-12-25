@@ -1,0 +1,90 @@
+{
+ "id": "DT-017",
+ "film": "Bồ Lao và tiếng chuông vọng qua biển đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Bồ Lao, linh thú trên quai chuông và tiếng kêu trong bão",
+ "title_alternatives": [
+  "Vì sao quai chuông cổ có hình Bồ Lao, đứa con thích kêu của rồng?",
+  "Chùa kéo chuông một lần, ngoài khơi có tiếng đáp: chuyện Bồ Lao"
+ ],
+ "description": "Bồ Lao là con thú thích kêu, và đêm nay có thứ gì ngoài khơi vừa đáp lại tiếng chuông chùa.\nPhim kể về một người đúc chuông nghe tiếng kêu lạ trong bão, xen với lời sách cổ về hình thú trên quai chuông.\n\nNgôi chùa ven biển kéo chuông một lần. Tiếng ngân chưa dứt, ngoài khơi đã có tiếng đáp lại. Một người đúc chuông nghe thấy nó giữa cơn bão. Thứ gì đang gọi, và nó gọi ai?\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Bồ Lao thích kêu, hình thú trên quai chuông là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Người đúc chuông, ngôi chùa ven biển và tiếng đáp trong đêm bão là giai thoại do kênh dựng nên, không phải chuyện chép trong sách cổ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BoLao #QuaiChuong #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "bồ lao",
+ "secondary_keywords": [
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "linh thú trên quai chuông",
+  "rồng trên chuông chùa",
+  "con rồng thích kêu",
+  "蒲牢"
+ ],
+ "long_tail_keywords": [
+  "bồ lao là con gì",
+  "bồ lao trên quai chuông",
+  "hình thú trên quai chuông là con gì",
+  "chín con của rồng gồm những con nào",
+  "bồ lao con của rồng thích kêu"
+ ],
+ "tags": [
+  "bồ lao",
+  "bồ lao là con gì",
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "linh thú quai chuông",
+  "rồng trên chuông chùa",
+  "chuông chùa cổ",
+  "người đúc chuông",
+  "truyền thuyết về rồng",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BoLao",
+  "#QuaiChuong",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai vừa đáp lại?",
+ "thumbnail_text_options": [
+  "ai vừa đáp lại?",
+  "ngoài khơi có gì?",
+  "chỉ kéo một lần"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ngang-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-018",
+   "film": "Tù Ngưu và khúc đàn giữa nhà hoang"
+  },
+  {
+   "id": "DT-022",
+   "film": "Nhai Tí và hình rồng trên chuôi kiếm cổ"
+  }
+ ],
+ "pinned_comment": "Bạn đã bao giờ nhìn kỹ hình thú trên quai một quả chuông chùa chưa? Nếu có, kể mình nghe bạn thấy nó ở đâu và trông thế nào.",
+ "sources": [
+  "Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử)"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-017.mp4",
+  "subtitles": "dt-017.srt",
+  "thumbnail": "dt-017.jpg"
+ }
+}

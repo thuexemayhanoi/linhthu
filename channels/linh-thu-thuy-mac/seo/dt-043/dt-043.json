@@ -1,0 +1,90 @@
+{
+ "id": "DT-043",
+ "film": "Hoàng Bào Quái và lá thư từ hang sâu",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Hoàng Bào Quái và lá thư bí mật sau mười ba năm",
+ "title_alternatives": [
+  "Công chúa Bách Hoa Tu gửi thư từ hang Hoàng Bào Quái",
+  "Động Ba Nguyệt giữ ai? Chuyện Hoàng Bào Quái trong Tây Du Ký"
+ ],
+ "description": "Từ hang sâu của Hoàng Bào Quái, một lá thư lặng lẽ tìm đường về cung điện.\nPhim kể chuyện công chúa Bách Hoa Tu nhờ Đường Tăng mang tin về cho vua cha sau nhiều năm mất dấu.\n\nNước Bảo Tượng mất một nàng công chúa đã nhiều năm. Rồi một lá thư từ động Ba Nguyệt về tới tay vua cha. Lá thư đi qua rừng, và sau gốc cây có bóng áo vàng hiện lên. Kẻ giữ nàng trong hang là ai, và hắn sẽ làm gì khi tin đã lọt ra ngoài?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 28 đến 31 kể công chúa Bách Hoa Tu nước Bảo Tượng bị Hoàng Bào Quái giữ ở động Ba Nguyệt suốt mười ba năm. Nàng nhờ Đường Tăng mang thư về cho vua cha.\n\nPhần kênh sáng tác: Cách kể câu chuyện theo đường đi của lá thư là lựa chọn của kênh. Cảnh thư lướt qua rừng và bóng áo vàng sau gốc cây cũng là chi tiết dựng thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoangBaoQuai #BachHoaTu #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "hoàng bào quái",
+ "secondary_keywords": [
+  "công chúa bách hoa tu",
+  "nước bảo tượng",
+  "động ba nguyệt",
+  "yêu quái áo vàng",
+  "黃袍怪"
+ ],
+ "long_tail_keywords": [
+  "hoàng bào quái tây du ký",
+  "hoàng bào quái là ai",
+  "hoàng bào quái và công chúa bách hoa tu",
+  "công chúa nước bảo tượng trong tây du ký",
+  "đường tăng đưa thư cho vua bảo tượng"
+ ],
+ "tags": [
+  "hoàng bào quái",
+  "hoàng bào quái tây du ký",
+  "hoàng bào quái là ai",
+  "bách hoa tu",
+  "công chúa bách hoa tu",
+  "nước bảo tượng",
+  "động ba nguyệt",
+  "đường tăng",
+  "tây du ký",
+  "yêu quái tây du ký",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoangBaoQuai",
+  "#BachHoaTu",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "bóng áo vàng",
+ "thumbnail_text_options": [
+  "nàng còn sống?",
+  "ai sau gốc cây?",
+  "bóng áo vàng"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-042",
+   "film": "Bạch Cốt Tinh và ba người khách trên đường núi"
+  },
+  {
+   "id": "DT-041",
+   "film": "Ngưu Ma Vương và con đường qua núi lửa"
+  }
+ ],
+ "pinned_comment": "Nếu chỉ được viết một câu gửi về nhà sau mười ba năm, bạn sẽ viết gì? Mình đọc từng câu của các bạn ở đây.",
+ "sources": [
+  "Tây Du Ký"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-043.mp4",
+  "subtitles": "dt-043.srt",
+  "thumbnail": "dt-043.jpg"
+ }
+}

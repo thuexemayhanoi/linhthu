@@ -1,0 +1,91 @@
+{
+ "id": "DT-016",
+ "film": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Kính Hà Long Vương và lệnh mưa bị làm sai giờ",
+ "title_alternatives": [
+  "Long Vương sông Kính và ván cược với thầy bói Viên Thủ Thành",
+  "Tờ lệnh trời đã chốt, vì sao Kính Hà Long Vương bắt mây đến muộn?"
+ ],
+ "description": "Giờ mưa đã ghi trên lệnh trời, Kính Hà Long Vương vẫn bắt mây đến muộn.\nPhim kể lại ván cược về một cơn mưa, từ lúc Long Vương còn do dự đến khi giọt nước đầu tiên rơi xuống.\n\nMột thầy bói nói trước giờ mưa và lượng mưa. Long Vương sông Kính không tin, đem chuyện ấy ra đánh cuộc. Rồi lệnh trời đến tay ông, giờ giấc đã chốt. Giữa thể diện và mệnh lệnh, ông sẽ trả giá thế nào cho một cơn mưa sai?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 9–10 kể Long Vương sông Kính đánh cuộc với thầy bói Viên Thủ Thành về giờ và lượng mưa. Sau đó ông làm sai lệnh trời.\n\nPhần kênh sáng tác: Phim giữ cốt truyện cũ. Cách dựng, góc nhìn đặt vào những phút Long Vương cân nhắc trước cơn mưa và các chi tiết hình ảnh thêm vào là phần sáng tác của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KinhHaLongVuong #VienThuThanh #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "kính hà long vương",
+ "secondary_keywords": [
+  "kinh hà long vương",
+  "long vương sông kính",
+  "viên thủ thành",
+  "tây du ký hồi 9",
+  "long vương làm mưa",
+  "涇河龍王"
+ ],
+ "long_tail_keywords": [
+  "tây du ký kính hà long vương",
+  "kính hà long vương là ai",
+  "kính hà long vương đánh cược với viên thủ thành",
+  "kính hà long vương làm sai lệnh trời",
+  "long vương sông kính trong tây du ký"
+ ],
+ "tags": [
+  "kính hà long vương",
+  "kinh hà long vương",
+  "tây du ký kính hà long vương",
+  "long vương sông kính",
+  "viên thủ thành",
+  "tây du ký hồi 9",
+  "tây du ký hồi 10",
+  "long vương làm mưa",
+  "thần thoại trung hoa",
+  "truyện rồng",
+  "chuyển thể tích cổ",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#KinhHaLongVuong",
+  "#VienThuThanh",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai dám cãi trời?",
+ "thumbnail_text_options": [
+  "ai dám cãi trời?",
+  "mây chưa được đến",
+  "mực đang nhòe"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-015",
+   "film": "Đông Hải Long Vương và cánh cửa chìm dưới biển"
+  },
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  }
+ ],
+ "pinned_comment": "Theo bạn, Long Vương làm sai giờ mưa vì sĩ diện hay vì nghĩ sẽ không ai để ý? Kể mình nghe bạn nghiêng về bên nào nhé.",
+ "sources": [
+  "Tây Du Ký"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-016.mp4",
+  "subtitles": "dt-016.srt",
+  "thumbnail": "dt-016.jpg"
+ }
+}

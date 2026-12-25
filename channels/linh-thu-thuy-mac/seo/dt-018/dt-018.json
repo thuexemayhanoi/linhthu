@@ -1,0 +1,91 @@
+{
+ "id": "DT-018",
+ "film": "Tù Ngưu và khúc đàn giữa nhà hoang",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Tù Ngưu và cây đàn bỏ hoang tự ngân ba nốt mỗi đêm",
+ "title_alternatives": [
+  "Tù Ngưu là con gì mà được khắc trên đầu cây hồ cầm?",
+  "Khúc nhạc dở dang trong căn nhà trống và đứa con mê nhạc của rồng"
+ ],
+ "description": "Sách cổ chép Tù Ngưu thích âm nhạc, còn trong căn nhà hoang này, một cây đàn vẫn phát ba nốt mỗi đêm.\nPhim theo chân một nhạc công tìm cách viết nốt giai điệu cũ để hiểu vì sao cây đàn chưa chịu im.\n\nCây đàn bị bỏ lại trong nhà hoang. Đêm nào nó cũng phát đúng ba nốt rồi im. Một nhạc công tìm đến, lần theo giai điệu dang dở ấy. Khi khúc nhạc trọn vẹn, điều gì sẽ lên tiếng?\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Tù Ngưu thích âm nhạc, hình thú khắc trên đầu cây hồ cầm là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Căn nhà hoang, người nhạc công và giai điệu ba nốt là phần kênh sáng tác, dựa trên nét thích âm nhạc của Tù Ngưu.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TuNguu #HoCam #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "tù ngưu",
+ "secondary_keywords": [
+  "con rồng thích âm nhạc",
+  "rồng khắc trên đầu đàn",
+  "linh thú trên hồ cầm",
+  "chín người con của rồng",
+  "long sinh cửu tử tù ngưu",
+  "囚牛"
+ ],
+ "long_tail_keywords": [
+  "tù ngưu là con gì",
+  "tù ngưu con của rồng thích âm nhạc",
+  "hình rồng trên đầu đàn là con gì",
+  "tù ngưu trong chín con của rồng",
+  "truyện cây đàn trong nhà hoang"
+ ],
+ "tags": [
+  "tù ngưu",
+  "tù ngưu là con gì",
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "rồng thích âm nhạc",
+  "rồng khắc trên đầu đàn",
+  "hồ cầm",
+  "cây đàn cổ",
+  "truyện nhà hoang",
+  "truyền thuyết về rồng",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TuNguu",
+  "#HoCam",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng chạm dây",
+ "thumbnail_text_options": [
+  "ai đang gảy?",
+  "đừng chạm dây",
+  "nhà không người"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-017",
+   "film": "Bồ Lao và tiếng chuông vọng qua biển đêm"
+  },
+  {
+   "id": "DT-022",
+   "film": "Nhai Tí và hình rồng trên chuôi kiếm cổ"
+  }
+ ],
+ "pinned_comment": "Nếu nghe một cây đàn không người gảy phát đúng ba nốt mỗi đêm, bạn sẽ chơi tiếp nốt thứ tư hay lặng lẽ khép cửa? Mình muốn biết lựa chọn của bạn.",
+ "sources": [
+  "Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử)"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-018.mp4",
+  "subtitles": "dt-018.srt",
+  "thumbnail": "dt-018.jpg"
+ }
+}

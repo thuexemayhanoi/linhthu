@@ -1,0 +1,91 @@
+{
+ "id": "DT-022",
+ "film": "Nhai Tí và hình rồng trên chuôi kiếm cổ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Nhai Tí và vết khắc đổi hướng mỗi lần thắp đèn",
+ "title_alternatives": [
+  "Vì sao chuôi đao cổ có hình miệng rồng nuốt lưỡi?",
+  "Nhai Tí, đứa con thích giết chóc của rồng"
+ ],
+ "description": "Cứ mỗi lần thắp đèn, hình Nhai Tí khắc trên chuôi kiếm lại quay về một hướng khác.\nPhim kể về một thợ khắc phải chọn người được giữ thanh kiếm, bên cạnh tích cũ về đứa con hiếu sát của rồng.\n\nTrong kho tối, người gác nhận ra vết khắc trên chuôi kiếm không còn nằm như cũ. Đèn thắp lên lần nữa, nó lại đổi hướng. Người thợ khắc phải quyết định ai xứng đáng giữ thanh kiếm này. Nhưng chọn người cầm một vật mang hình Nhai Tí thì dựa vào điều gì?\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Nhai Tí thích giết chóc, và hình miệng rồng nuốt lưỡi trên chuôi đao là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Người gác kho, người thợ khắc và thanh kiếm có vết khắc đổi hướng là do kênh sáng tác, dựng từ hình tượng Nhai Tí trên vũ khí.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NhaiTi #LongSinhCuuTu #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "nhai tí",
+ "secondary_keywords": [
+  "睚眥",
+  "nhai tí long tử",
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "hình rồng trên chuôi kiếm",
+  "rồng trang trí vũ khí cổ"
+ ],
+ "long_tail_keywords": [
+  "nhai tí là con gì",
+  "nhai tí là con thứ mấy của rồng",
+  "chín con của rồng gồm những con nào",
+  "con của rồng khắc trên chuôi kiếm",
+  "ý nghĩa hình nhai tí trên đao kiếm"
+ ],
+ "tags": [
+  "nhai tí",
+  "nhai tí là con gì",
+  "nhai ti",
+  "睚眥",
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "con của rồng",
+  "rồng trên chuôi kiếm",
+  "kiếm cổ",
+  "rồng trung hoa",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NhaiTi",
+  "#LongSinhCuuTu",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "rồng nuốt lưỡi đao",
+ "thumbnail_text_options": [
+  "nó vừa quay đầu",
+  "ai giữ thanh kiếm?",
+  "rồng nuốt lưỡi đao"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-017",
+   "film": "Bồ Lao và tiếng chuông vọng qua biển đêm"
+  },
+  {
+   "id": "DT-018",
+   "film": "Tù Ngưu và khúc đàn giữa nhà hoang"
+  }
+ ],
+ "pinned_comment": "Nếu là người thợ khắc, bạn sẽ trao thanh kiếm cho người giỏi võ nhất hay người ít muốn dùng nó nhất? Mình muốn nghe bạn chọn ai và vì sao.",
+ "sources": [
+  "Lý Đông Dương, Hoài Lộc Đường tập (Ký long sinh cửu tử)"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-022.mp4",
+  "subtitles": "dt-022.srt",
+  "thumbnail": "dt-022.jpg"
+ }
+}

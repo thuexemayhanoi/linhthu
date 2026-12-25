@@ -1,0 +1,90 @@
+{
+ "id": "DT-015",
+ "film": "Đông Hải Long Vương và cánh cửa chìm dưới biển",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Đông Hải Long Vương: bậc đá lộ ra khi triều rút",
+ "title_alternatives": [
+  "Long cung Đông Hải qua mắt một người lính canh",
+  "Ngao Quảng và vị khách xuống biển tìm binh khí"
+ ],
+ "description": "Triều rút, một hàng bậc đá hiện ra, dẫn xuống nơi ở của Đông Hải Long Vương.\nPhim kể lại một cuộc viếng thăm long cung trong Tây Du Ký, qua mắt người lính canh cổng.\n\nThủy triều rút xa hơn mọi ngày, để lộ một hàng bậc đá đi thẳng xuống biển. Dưới đó, một người lính canh đứng trước cổng long cung khi có khách tìm đến. Người gác cổng thấy gì ở vị khách ấy mà kẻ ngồi trong điện chưa thấy?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 3 kể Tôn Ngộ Không xuống long cung Đông Hải của Long Vương Ngao Quảng để tìm binh khí.\n\nPhần kênh sáng tác: Góc nhìn của người lính canh, hàng bậc đá lộ ra khi triều rút và cách dựng long cung là phần sáng tác của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongHaiLongVuong #LongCungDongHai #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "đông hải long vương",
+ "secondary_keywords": [
+  "long vương ngao quảng",
+  "đông hải long cung",
+  "long cung tây du ký",
+  "tôn ngộ không xuống long cung",
+  "vua rồng biển đông",
+  "lính canh long cung"
+ ],
+ "long_tail_keywords": [
+  "đông hải long vương ngao quảng",
+  "đông hải long vương là ai",
+  "đông hải long vương trong tây du ký",
+  "tôn ngộ không xuống long cung tìm binh khí",
+  "phim đông hải long cung"
+ ],
+ "tags": [
+  "đông hải long vương",
+  "đông hải long vương ngao quảng",
+  "long vương ngao quảng",
+  "đông hải long cung",
+  "phim đông hải long cung",
+  "long cung tây du ký",
+  "tôn ngộ không xuống long cung",
+  "tây du ký hồi 3",
+  "vua rồng",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DongHaiLongVuong",
+  "#LongCungDongHai",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "biển có cửa",
+ "thumbnail_text_options": [
+  "ai mở lối này?",
+  "đừng bước xuống",
+  "biển có cửa"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-016",
+   "film": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông"
+  },
+  {
+   "id": "DT-017",
+   "film": "Bồ Lao và tiếng chuông vọng qua biển đêm"
+  }
+ ],
+ "pinned_comment": "Nếu là người lính canh cổng long cung, bạn sẽ hỏi vị khách lạ câu gì trước khi cho vào? Viết cho mình xem nhé.",
+ "sources": [
+  "Tây Du Ký"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-015.mp4",
+  "subtitles": "dt-015.srt",
+  "thumbnail": "dt-015.jpg"
+ }
+}

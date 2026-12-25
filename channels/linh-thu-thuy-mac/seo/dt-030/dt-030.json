@@ -1,0 +1,91 @@
+{
+ "id": "DT-030",
+ "film": "Tỳ Hưu, con thú đá ngoài cổng kho",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Tỳ Hưu: qua một đêm, cặp thú đá cùng quay mặt",
+ "title_alternatives": [
+  "Ai đã mang cặp thú đá đến đặt ngoài cổng kho?",
+  "Từ mãnh thú trong Sử Ký đến linh vật giữ của: Tỳ Hưu"
+ ],
+ "description": "Sáng ra, cặp tỳ hưu đá ngoài cổng kho đã quay mặt, cùng nhìn về một góc.\nPhim theo chân người trông kho lần tìm lý do cặp tượng được mang đến nơi này.\n\nCặp thú đá vẫn đứng ngoài cổng kho như mọi ngày. Nhưng qua một đêm, cả hai đã quay mặt về cùng một góc. Người trông kho bắt đầu hỏi xem ai mang chúng đến, và để làm gì. Chúng đang canh của cải, hay đang nhìn một thứ khác?\n\nSách cổ và dân gian ghi gì: Sử Ký, Ngũ Đế bản kỷ nhắc tên tỳ hưu trong số mãnh thú gắn với chuyện Hoàng Đế ra trận. Việc coi tỳ hưu là linh vật giữ của là quan niệm dân gian đời sau. Tên gọi và tạo hình của con thú này có nhiều dị bản.\n\nPhần kênh sáng tác: Người trông kho, cặp tượng quay mặt và lai lịch của chúng trong phim là phần kênh sáng tác, không lấy từ Sử Ký.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Hình tượng Tỳ Hưu trong tư liệu Worcester Art Museum.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TyHuu #LinhVatGiuCua #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "tỳ hưu",
+ "secondary_keywords": [
+  "tì hưu",
+  "貔貅",
+  "tượng tỳ hưu đá",
+  "thần thú tỳ hưu",
+  "linh vật giữ của",
+  "tỳ hưu trong sử ký"
+ ],
+ "long_tail_keywords": [
+  "tỳ hưu là con gì",
+  "tỳ hưu có nguồn gốc từ đâu",
+  "vì sao tỳ hưu là linh vật giữ của",
+  "truyền thuyết về con tỳ hưu",
+  "tỳ hưu trong thần thoại trung hoa"
+ ],
+ "tags": [
+  "tỳ hưu",
+  "tỳ hưu là con gì",
+  "tì hưu",
+  "貔貅",
+  "thần thú tỳ hưu",
+  "tượng tỳ hưu đá",
+  "linh vật giữ của",
+  "nguồn gốc tỳ hưu",
+  "truyền thuyết tỳ hưu",
+  "tỳ hưu trong sử ký",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TyHuu",
+  "#LinhVatGiuCua",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "chúng nhìn gì?",
+ "thumbnail_text_options": [
+  "ai xoay tượng?",
+  "chúng nhìn gì?",
+  "đừng mở kho"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-031",
+   "film": "Giải Trãi và phiên xử dưới điện tối"
+  },
+  {
+   "id": "DT-027",
+   "film": "Kỳ Lân và dấu chân trên thềm đá"
+  }
+ ],
+ "pinned_comment": "Nếu là người trông kho và thấy cặp tượng đổi hướng, bạn sẽ đến xem góc kho ấy ngay hay chờ thêm một đêm? Nói mình nghe nhé.",
+ "sources": [
+  "Hình tượng Tỳ Hưu trong tư liệu Worcester Art Museum"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-030.mp4",
+  "subtitles": "dt-030.srt",
+  "thumbnail": "dt-030.jpg"
+ }
+}

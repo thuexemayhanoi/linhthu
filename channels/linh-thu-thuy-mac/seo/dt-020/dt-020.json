@@ -1,0 +1,90 @@
+{
+ "id": "DT-020",
+ "film": "Long Mã và đồ hình nổi lên giữa bến sông",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Long Mã hiện lên giữa màn sương, trên lưng mang dấu lạ",
+ "title_alternatives": [
+  "Hà đồ trên lưng Long Mã: truyền thuyết từ sông Hoàng Hà",
+  "Người chép sử gặp Long Mã bên bến sông mờ sương"
+ ],
+ "description": "Long Mã bước ra khỏi màn sương, trên lưng hiện những dấu mà người chép sử không đọc nổi.\nPhim kể cuộc gặp bên bến sông giữa người chép sử và con vật lạ, xen với các dị bản về Long Mã và Hà đồ.\n\nBến sông sớm mù sương. Một con vật bước ra, nước còn đọng trên bờm, lưng đầy những dấu khó đọc. Người chép sử cầm bút mà chưa biết phải ghi thế nào. Đó là chữ, là hình, hay là điều gì khác?\n\nSách cổ và dân gian ghi gì: Truyền thuyết kể Long Mã từ sông Hoàng Hà hiện lên, trên lưng mang đồ hình gọi là Hà đồ, thường gắn với Phục Hy. Chuyện này có nhiều dị bản.\n\nPhần kênh sáng tác: Người chép sử và cuộc gặp bên bến sông là hư cấu của kênh. Lời dẫn trong phim tách riêng phần này với các dị bản truyền thuyết.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyền thuyết Long Mã và Hà đồ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LongMa #HaDo #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "long mã",
+ "secondary_keywords": [
+  "long mã phụ hà đồ",
+  "hà đồ",
+  "phục hy và hà đồ",
+  "truyền thuyết sông hoàng hà",
+  "linh thú mang hà đồ",
+  "龍馬"
+ ],
+ "long_tail_keywords": [
+  "long mã là con gì",
+  "long mã phụ hà đồ là gì",
+  "sự tích long mã và hà đồ",
+  "long mã trên sông hoàng hà",
+  "phục hy và long mã"
+ ],
+ "tags": [
+  "long mã",
+  "long mã là con gì",
+  "long mã phụ hà đồ",
+  "hà đồ",
+  "phục hy",
+  "sông hoàng hà",
+  "sự tích long mã",
+  "truyền thuyết long mã",
+  "linh thú trung hoa",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LongMa",
+  "#HaDo",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó từ sông lên",
+ "thumbnail_text_options": [
+  "ai đọc được?",
+  "nó từ sông lên",
+  "đừng vội chép"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-014",
+   "film": "Cá chép vượt Long Môn, cú nhảy cuối cùng"
+  },
+  {
+   "id": "DT-029",
+   "film": "Bạch Trạch và cuốn sách gọi tên yêu quái"
+  }
+ ],
+ "pinned_comment": "Nếu là người chép sử hôm ấy, bạn sẽ vẽ lại y nguyên những dấu trên lưng Long Mã hay ghi theo cách mình hiểu? Mình tò mò câu trả lời của bạn.",
+ "sources": [
+  "Truyền thuyết Long Mã và Hà đồ"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-020.mp4",
+  "subtitles": "dt-020.srt",
+  "thumbnail": "dt-020.jpg"
+ }
+}

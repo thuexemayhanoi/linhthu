@@ -1,0 +1,91 @@
+{
+ "id": "DT-019",
+ "film": "Ly Long và viên ngọc dưới cằm rồng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Ly Long và viên ngọc dưới vực sâu chín tầng",
+ "title_alternatives": [
+  "Người thợ lặn lấy ngọc dưới cằm rồng khi Ly Long còn ngủ",
+  "Ngụ ngôn Trang Tử về con rồng giữ viên ngọc nghìn vàng"
+ ],
+ "description": "Ly Long còn ngủ dưới đáy vực khi bàn tay người thợ lặn khép lại quanh viên ngọc.\nPhim dựng từ một ngụ ngôn của Trang Tử, kể về người lấy được ngọc quý và lựa chọn chờ anh sau lần lặn đầu.\n\nDưới vực sâu có một viên ngọc, và có thứ đang nằm giữ nó. Người thợ lặn chạm được vào ngọc đúng lúc kẻ canh giữ còn ngủ. Lên tới bờ, anh vẫn nhìn xuống mặt nước. Đã may một lần, liệu có nên lặn thêm lần nữa?\n\nSách cổ và dân gian ghi gì: Trang Tử, thiên Liệt Ngự Khấu, ghi rằng viên ngọc nghìn vàng nằm dưới cằm con ly long ở vực sâu chín tầng. Người lấy được ngọc là nhờ gặp lúc rồng ngủ.\n\nPhần kênh sáng tác: Phần đời người thợ lặn sau lần lặn đầu, những đắn đo và lựa chọn của anh là do kênh sáng tác thêm từ ngụ ngôn.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Trang Tử, thiên Liệt Ngự Khấu.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LyLong #NguNgonTrangTu #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "ly long",
+ "secondary_keywords": [
+  "ngọc dưới cằm rồng",
+  "rồng giữ ngọc",
+  "ngụ ngôn trang tử",
+  "thiên liệt ngự khấu",
+  "rồng dưới vực sâu",
+  "驪龍"
+ ],
+ "long_tail_keywords": [
+  "ly long là con gì",
+  "ly long trong trang tử",
+  "viên ngọc dưới cằm rồng là gì",
+  "truyện thợ lặn lấy ngọc của rồng",
+  "ngụ ngôn trang tử về con rồng và viên ngọc"
+ ],
+ "tags": [
+  "ly long",
+  "ly long là con gì",
+  "ngọc dưới cằm rồng",
+  "rồng giữ ngọc",
+  "ngụ ngôn trang tử",
+  "trang tử",
+  "liệt ngự khấu",
+  "truyện thợ lặn",
+  "rồng dưới vực sâu",
+  "truyền thuyết về rồng",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LyLong",
+  "#NguNgonTrangTu",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó còn đang ngủ",
+ "thumbnail_text_options": [
+  "nó còn đang ngủ",
+  "lặn thêm lần nữa?",
+  "đừng đánh thức"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-012",
+   "film": "Giao Long dưới giếng khóa, đêm mực nước dâng"
+  },
+  {
+   "id": "DT-015",
+   "film": "Đông Hải Long Vương và cánh cửa chìm dưới biển"
+  }
+ ],
+ "pinned_comment": "Nếu đã lấy được một viên ngọc nhờ may mắn, bạn có lặn xuống lần thứ hai không? Nói mình nghe vì sao nhé.",
+ "sources": [
+  "Trang Tử, thiên Liệt Ngự Khấu"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-019.mp4",
+  "subtitles": "dt-019.srt",
+  "thumbnail": "dt-019.jpg"
+ }
+}

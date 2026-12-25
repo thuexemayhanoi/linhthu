@@ -1,0 +1,91 @@
+{
+ "id": "DT-003",
+ "film": "Tinh Vệ và những hòn đá ném xuống biển",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Tinh Vệ lấp biển: mỗi ngày một hòn đá, vẫn một vịnh biển",
+ "title_alternatives": [
+  "Con chim nhỏ mang đá ra Đông Hải mỗi ngày",
+  "Chim Tinh Vệ trong Sơn Hải Kinh: mỏ trắng, chân đỏ"
+ ],
+ "description": "Chuyện Tinh Vệ lấp biển bắt đầu bằng một con chim nhỏ, một hòn đá và đúng một vịnh biển mỗi ngày.\nPhim theo từng chuyến bay của Tinh Vệ, lần về chuyện cũ ở Đông Hải và lời thề giữa một con chim với biển.\n\nNgày nào cũng vậy, một con chim nhỏ bay về đúng một vịnh biển và thả xuống một hòn đá. Sóng khép lại, mặt nước không đổi. Hôm sau nó lại đến. Điều gì khiến một con chim không chịu thôi trước cả một vùng biển?\n\nSách cổ và dân gian ghi gì: Bắc Sơn Kinh ghi núi Phát Cưu có loài chim hình như quạ, đầu có hoa văn, mỏ trắng, chân đỏ, tên là Tinh Vệ. Chim vốn là con gái Viêm Đế tên Nữ Oa, ra chơi Đông Hải rồi chết đuối, hóa chim tha gỗ đá Tây Sơn lấp biển. Nữ Oa này khác với Nữ Oa vá trời.\n\nPhần kênh sáng tác: Nhịp của từng chuyến bay, lời thề với biển và cảnh ở vịnh là cách kênh dựng thêm. Sách cổ chỉ cho cái khung, cảm xúc của Tinh Vệ trong phim là phần kênh hình dung.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TinhVeLapBien #ChimTinhVe #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "tinh vệ lấp biển",
+ "secondary_keywords": [
+  "chim tinh vệ",
+  "nàng tinh vệ",
+  "tinh vệ điền hải",
+  "con gái viêm đế",
+  "núi phát cưu",
+  "精衛"
+ ],
+ "long_tail_keywords": [
+  "sự tích chim tinh vệ lấp biển",
+  "tinh vệ là con gì",
+  "tinh vệ trong sơn hải kinh",
+  "nàng tinh vệ con gái viêm đế",
+  "vì sao chim tinh vệ lấp biển"
+ ],
+ "tags": [
+  "tinh vệ lấp biển",
+  "chim tinh vệ",
+  "nàng tinh vệ",
+  "nàng tinh vệ lấp biển",
+  "tinh vệ điền hải",
+  "sự tích tinh vệ",
+  "con gái viêm đế",
+  "núi phát cưu",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TinhVeLapBien",
+  "#ChimTinhVe",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nhỏ mà không lùi",
+ "thumbnail_text_options": [
+  "bao giờ mới đầy?",
+  "vẫn quay lại",
+  "nhỏ mà không lùi"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ngang-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-004",
+   "film": "Tất Phương, bóng chim một chân bên trời đỏ"
+  },
+  {
+   "id": "DT-010",
+   "film": "Toan Dữ và đàn chim đến trước nỗi sợ"
+  }
+ ],
+ "pinned_comment": "Theo bạn, Tinh Vệ tha đá ra biển vì giận, vì nhớ, hay vì một điều khác? Viết cho mình một câu nhé.",
+ "sources": [
+  "Sơn Hải Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-003.mp4",
+  "subtitles": "dt-003.srt",
+  "thumbnail": "dt-003.jpg"
+ }
+}

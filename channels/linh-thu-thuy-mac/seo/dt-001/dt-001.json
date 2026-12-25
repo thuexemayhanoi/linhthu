@@ -1,0 +1,91 @@
+{
+ "id": "DT-001",
+ "film": "Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Cửu Vĩ Hồ: tiếng trẻ khóc giữa dấu chân cáo trên tuyết",
+ "title_alternatives": [
+  "Cáo chín đuôi núi Thanh Khâu trong Sơn Hải Kinh",
+  "Đừng lần theo tiếng khóc trên núi Thanh Khâu"
+ ],
+ "description": "Tuyết còn nguyên dấu chân cáo, tiếng trẻ khóc vọng xuống từ vách núi, và chuyện Cửu Vĩ Hồ bắt đầu từ đó.\nPhim theo chân một người đi núi lần theo tiếng khóc, rồi mở lại đoạn Nam Sơn Kinh tả loài thú ở Thanh Khâu.\n\nMột người đi núi nghe tiếng trẻ khóc giữa vùng tuyết vắng. Quanh đó không có nhà, chỉ có dấu chân cáo. Người ấy đi tiếp, và càng lên cao, tiếng khóc càng gần. Ai đang chờ ở cuối lối mòn Thanh Khâu?\n\nSách cổ và dân gian ghi gì: Nam Sơn Kinh ghi núi Thanh Khâu có loài thú hình như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh, ăn thịt người. Sách còn ghi ai ăn thịt nó thì không bị mê hoặc.\n\nPhần kênh sáng tác: Người đi núi, cuộc gặp trên tuyết và diễn biến trong phim là phần kênh sáng tác. Cách dựng hình Cửu Vĩ Hồ cũng là hình dung của kênh từ mấy dòng mô tả cổ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Nam Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CuuViHo #ThanhKhau #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "cửu vĩ hồ",
+ "secondary_keywords": [
+  "cáo chín đuôi",
+  "hồ ly chín đuôi",
+  "cửu vĩ hồ ly",
+  "núi thanh khâu",
+  "nam sơn kinh",
+  "九尾狐"
+ ],
+ "long_tail_keywords": [
+  "cửu vĩ hồ là con gì",
+  "cửu vĩ hồ trong sơn hải kinh",
+  "truyền thuyết cáo chín đuôi trung quốc",
+  "cửu vĩ hồ ở núi thanh khâu",
+  "sự tích hồ ly chín đuôi"
+ ],
+ "tags": [
+  "cửu vĩ hồ",
+  "cửu vĩ hồ ly",
+  "cáo chín đuôi",
+  "hồ ly chín đuôi",
+  "núi thanh khâu",
+  "nam sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "cửu vĩ hồ là con gì",
+  "truyền thuyết cáo chín đuôi",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#CuuViHo",
+  "#ThanhKhau",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "con nhà ai?",
+ "thumbnail_text_options": [
+  "con nhà ai?",
+  "đừng lại gần",
+  "quay xuống ngay"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  },
+  {
+   "id": "DT-008",
+   "film": "Tranh và tiếng đá va trong núi Chương Nga"
+  }
+ ],
+ "pinned_comment": "Nếu đi núi một mình mà nghe tiếng trẻ khóc giữa tuyết, bạn sẽ lần theo hay quay xuống? Kể mình nghe lý do nhé.",
+ "sources": [
+  "Sơn Hải Kinh, Nam Sơn Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-001.mp4",
+  "subtitles": "dt-001.srt",
+  "thumbnail": "dt-001.jpg"
+ }
+}

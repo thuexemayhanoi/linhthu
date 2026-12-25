@@ -1,0 +1,90 @@
+{
+ "id": "DT-042",
+ "film": "Bạch Cốt Tinh và ba người khách trên đường núi",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Bạch Cốt Tinh và dấu chân giống nhau của ba người lạ",
+ "title_alternatives": [
+  "Ngộ Không cảnh báo, Đường Tăng không tin: Bạch Cốt Tinh",
+  "Thiếu nữ, bà lão, ông lão và Bạch Cốt Tinh trong Tây Du Ký"
+ ],
+ "description": "Ba người khách, một kiểu dấu chân, và cái tên Bạch Cốt Tinh lẩn trong sương núi.\nPhim kể ba cuộc gặp trên đường vắng, nơi Ngộ Không và Đường Tăng nhìn cùng một người mà thấy hai điều khác nhau.\n\nĐường núi vắng, vậy mà lần lượt có ba người đi tới. Ngộ Không lên tiếng cảnh báo, còn Đường Tăng chỉ thấy những người đáng thương. Mỗi cuộc gặp lại làm thầy trò xa nhau thêm một chút. Khi mắt mỗi người thấy một khác, biết tin vào ai?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 27 kể một yêu tinh xương trắng ba lần biến hình để lừa thầy trò Đường Tăng. Ba hình dạng ấy là thiếu nữ, bà lão và ông lão.\n\nPhần kênh sáng tác: Chi tiết ba người để lại cùng một dấu chân và những hình ảnh nét phấn trắng là do kênh thêm vào. Góc nhìn và nhịp dựng của ba cuộc gặp cũng là phần sáng tác của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachCotTinh #TayDuKy #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "bạch cốt tinh",
+ "secondary_keywords": [
+  "bạch cốt phu nhân",
+  "yêu tinh xương trắng",
+  "tây du ký hồi 27",
+  "yêu quái tây du ký",
+  "白骨精"
+ ],
+ "long_tail_keywords": [
+  "bạch cốt tinh và tôn ngộ không",
+  "bạch cốt tinh ba lần biến hình",
+  "bạch cốt tinh trong tây du ký",
+  "bạch cốt tinh là yêu quái gì",
+  "bạch cốt tinh lừa đường tăng"
+ ],
+ "tags": [
+  "bạch cốt tinh",
+  "bạch cốt tinh và tôn ngộ không",
+  "bạch cốt tinh tây du ký",
+  "bạch cốt tinh ba lần biến hình",
+  "bạch cốt phu nhân",
+  "yêu tinh xương trắng",
+  "tôn ngộ không",
+  "đường tăng",
+  "tây du ký",
+  "yêu quái tây du ký",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BachCotTinh",
+  "#TayDuKy",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "tin ai bây giờ?",
+ "thumbnail_text_options": [
+  "tin ai bây giờ?",
+  "nhìn xuống đất",
+  "ai đang đến?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-043",
+   "film": "Hoàng Bào Quái và lá thư từ hang sâu"
+  },
+  {
+   "id": "DT-041",
+   "film": "Ngưu Ma Vương và con đường qua núi lửa"
+  }
+ ],
+ "pinned_comment": "Đứng giữa đường núi hôm ấy, bạn sẽ nghe lời Ngộ Không hay tin vào mắt Đường Tăng? Mình muốn biết bạn chọn bên nào và vì sao.",
+ "sources": [
+  "Tây Du Ký"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-042.mp4",
+  "subtitles": "dt-042.srt",
+  "thumbnail": "dt-042.jpg"
+ }
+}

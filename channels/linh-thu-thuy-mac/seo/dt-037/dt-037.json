@@ -1,0 +1,91 @@
+{
+ "id": "DT-037",
+ "film": "Hỗn Độn và ngôi làng quên mất lối ra",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Hung thú Hỗn Độn và cổng làng dẫn về chỗ cũ",
+ "title_alternatives": [
+  "Ngôi làng không ai nhớ đường ra: chuyện Hỗn Độn",
+  "Hỗn Độn trong Tứ hung và Hỗn Độn không có bảy khiếu"
+ ],
+ "description": "Trong chuyện hung thú Hỗn Độn này, cổng làng vẫn đứng đó, nhưng bước qua là về đúng chỗ cũ.\nPhim kể về một ngôi làng mất dần phương hướng, đặt cạnh hai hình tượng Hỗn Độn trong sách cổ.\n\nCổng làng không khóa, cũng không ai canh. Vậy mà người nào bước qua cũng thấy mình đứng lại chỗ vừa rời đi. Khi cả làng không còn chắc đâu là lối ra, họ biết tin vào điều gì?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18 xếp Hỗn Độn vào Tứ hung. Trang Tử lại có ngụ ngôn về một Hỗn Độn không có bảy khiếu. Hai nguồn nói về hai hình tượng khác nhau dù trùng tên.\n\nPhần kênh sáng tác: Ngôi làng, chiếc cổng và chuyện người dân mất phương hướng là hư cấu của kênh, không có trong hai nguồn trên.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tả Truyện, Văn Công năm thứ 18.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HonDon #HungThuThuongCo #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "hung thú hỗn độn",
+ "secondary_keywords": [
+  "hỗn độn tứ hung",
+  "tứ đại hung thú hỗn độn",
+  "thần thú hỗn độn",
+  "hung thú thượng cổ",
+  "渾敦",
+  "hỗn độn trang tử"
+ ],
+ "long_tail_keywords": [
+  "hỗn độn là con gì",
+  "hung thú hỗn độn trong thần thoại trung hoa",
+  "hỗn độn không có bảy khiếu là gì",
+  "ngụ ngôn hỗn độn của trang tử",
+  "hỗn độn trong tứ đại hung thú"
+ ],
+ "tags": [
+  "hung thú hỗn độn",
+  "hỗn độn",
+  "hỗn độn là con gì",
+  "thần thú hỗn độn",
+  "tứ đại hung thú hỗn độn",
+  "tứ hung",
+  "hung thú thượng cổ",
+  "hỗn độn trang tử",
+  "渾敦",
+  "thần thoại trung hoa",
+  "truyện kỳ ảo",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HonDon",
+  "#HungThuThuongCo",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "lối ra đâu rồi?",
+ "thumbnail_text_options": [
+  "lối ra đâu rồi?",
+  "ai còn nhớ đường?",
+  "đừng bước tiếp"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 16,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-036",
+   "film": "Đào Ngột và cánh rừng không chịu lùi"
+  },
+  {
+   "id": "DT-034",
+   "film": "Thao Thiết, chiếc đỉnh càng đầy càng đói"
+  }
+ ],
+ "pinned_comment": "Nếu bước qua cổng làng mà vẫn thấy mình ở chỗ cũ, bạn sẽ thử cách gì đầu tiên? Mình muốn đọc cách của từng người.",
+ "sources": [
+  "Tả Truyện, Văn Công năm thứ 18"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-037.mp4",
+  "subtitles": "dt-037.srt",
+  "thumbnail": "dt-037.jpg"
+ }
+}

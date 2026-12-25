@@ -1,0 +1,91 @@
+{
+ "id": "DT-023",
+ "film": "Thanh Long, bóng rồng trấn cửa Đông",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Thanh Long Tứ Tượng: vì sao cửa Đông vẽ hình rồng?",
+ "title_alternatives": [
+  "Bảy chòm sao phương Đông và bóng rồng Thanh Long",
+  "Người xem sao đi tìm con rồng trên cổng thành"
+ ],
+ "description": "Thanh Long Tứ Tượng giữ phương Đông, và đêm nay những vì sao trên cổng thành đang nối thành một sống lưng rồng.\nPhim theo chân một người xem sao đi tìm lý do cửa Đông được vẽ hình rồng.\n\nCửa Đông đóng kín. Phía trên cổng, từng vì sao nối vào nhau, cong dần như sống lưng một con rồng. Một người xem sao ngước nhìn rồi tự hỏi vì sao người xưa lại vẽ rồng ở đúng cánh cửa này. Câu trả lời nằm trên tường thành, hay ở trên trời?\n\nSách cổ và dân gian ghi gì: Thanh Long là linh vật phương Đông trong Tứ tượng. Hình tượng này gắn với bảy chòm sao phương Đông trong nhị thập bát tú và với mùa xuân.\n\nPhần kênh sáng tác: Người xem sao, cửa Đông đóng kín và chuyện đi tìm nguồn gốc bức vẽ rồng là phần kênh sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThanhLong #ThanhLongTuTuong #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "thanh long tứ tượng",
+ "secondary_keywords": [
+  "青龍",
+  "thanh long phương đông",
+  "rồng xanh phương đông",
+  "tứ tượng",
+  "nhị thập bát tú",
+  "bảy chòm sao phương đông"
+ ],
+ "long_tail_keywords": [
+  "thanh long là con gì",
+  "thanh long trong tứ tượng là gì",
+  "thanh long tượng trưng cho mùa nào",
+  "vì sao thanh long ở phương đông",
+  "thanh long và nhị thập bát tú"
+ ],
+ "tags": [
+  "thanh long tứ tượng",
+  "thanh long",
+  "thanh long là con gì",
+  "青龍",
+  "thanh long phương đông",
+  "rồng xanh",
+  "tứ tượng",
+  "nhị thập bát tú",
+  "chòm sao phương đông",
+  "linh vật trung hoa",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ThanhLong",
+  "#ThanhLongTuTuong",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nhìn lên trời",
+ "thumbnail_text_options": [
+  "nhìn lên trời",
+  "cổng đóng vì ai?",
+  "sao xếp thành hình"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-024",
+   "film": "Bạch Hổ và bốn vết vuốt ở cổng Tây"
+  },
+  {
+   "id": "DT-026",
+   "film": "Huyền Vũ, rùa rắn dưới hồ phương Bắc"
+  }
+ ],
+ "pinned_comment": "Khi nhìn trời đêm, bạn từng thấy những vì sao xếp thành hình con vật nào chưa? Kể cho mình nghe bạn thấy nó ở đâu nhé.",
+ "sources": [
+  "Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-023.mp4",
+  "subtitles": "dt-023.srt",
+  "thumbnail": "dt-023.jpg"
+ }
+}

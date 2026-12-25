@@ -1,0 +1,90 @@
+{
+ "id": "DT-014",
+ "film": "Cá chép vượt Long Môn, cú nhảy cuối cùng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Cá chép vượt Long Môn: con cá bơi ngược về tiếng thác",
+ "title_alternatives": [
+  "Ba chặng nước lớn trước cửa Long Môn",
+  "Cả đàn bị đẩy lùi, một con cá chép vẫn bơi tiếp"
+ ],
+ "description": "Chuyện cá chép vượt Long Môn ở đây bắt đầu khi cả đàn đã bị đẩy lùi, chỉ một con còn bơi ngược.\nPhim theo sát con cá ấy qua ba chặng nước lớn, mỗi chặng một gần tiếng thác hơn.\n\nNước đổ trắng xóa, cả đàn cá bị đẩy lùi về phía hạ nguồn. Một con cá chép quay đầu, bơi ngược về phía tiếng thác. Trước mặt nó là ba chặng nước lớn. Điều gì giữ nó lại giữa dòng khi cả đàn đã buông?\n\nSách cổ và dân gian ghi gì: Truyền thuyết Long Môn kể rằng cá chép bơi ngược dòng, con nào vượt được Long Môn thì hóa rồng.\n\nPhần kênh sáng tác: Con cá chép trong phim và ba chặng nước nó phải qua là cách dựng của kênh. Truyền thuyết chỉ là điểm tựa cho câu chuyện này.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyền thuyết cá chép vượt Long Môn.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CaChepVuotLongMon #CaChepHoaRong #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "cá chép vượt long môn",
+ "secondary_keywords": [
+  "cá chép hóa rồng",
+  "cá chép vượt vũ môn",
+  "lý ngư vượt long môn",
+  "ngư dược long môn",
+  "truyền thuyết long môn",
+  "cá chép vượt thác"
+ ],
+ "long_tail_keywords": [
+  "cá chép vượt long môn hóa rồng",
+  "cá chép vượt vũ môn hóa rồng",
+  "sự tích cá chép vượt long môn",
+  "cá chép vượt long môn nghĩa là gì",
+  "vì sao cá chép hóa rồng"
+ ],
+ "tags": [
+  "cá chép vượt long môn",
+  "cá chép hóa rồng",
+  "cá chép vượt vũ môn",
+  "cá chép vượt long môn hóa rồng",
+  "cá chép vượt vũ môn hóa rồng",
+  "cá chép vượt thác",
+  "sự tích cá chép hóa rồng",
+  "truyền thuyết long môn",
+  "ngư dược long môn",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#CaChepVuotLongMon",
+  "#CaChepHoaRong",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "chỉ còn một con",
+ "thumbnail_text_options": [
+  "cả đàn đã lùi",
+  "chỉ còn một con",
+  "sao chưa quay về?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  },
+  {
+   "id": "DT-020",
+   "film": "Long Mã và đồ hình nổi lên giữa bến sông"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ, ai là người đầu tiên kể cho bạn nghe chuyện cá chép hóa rồng? Mình tò mò mỗi nhà kể khác nhau ra sao.",
+ "sources": [
+  "Truyền thuyết cá chép vượt Long Môn"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-014.mp4",
+  "subtitles": "dt-014.srt",
+  "thumbnail": "dt-014.jpg"
+ }
+}

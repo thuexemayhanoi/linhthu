@@ -1,0 +1,90 @@
+{
+ "id": "DT-012",
+ "film": "Giao Long dưới giếng khóa, đêm mực nước dâng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Giao Long dưới giếng khóa: tiếng móng cào trong đêm",
+ "title_alternatives": [
+  "Người gác giếng và thứ đang cựa mình dưới mực nước",
+  "Giao Long là con gì? Chuyện kể bên một miệng giếng cổ"
+ ],
+ "description": "Giếng đã khóa, vậy mà đêm nay có tiếng móng cào vọng lên, và người ta nhắc tới giao long.\nPhim kể về hình tượng giao long trong thư tịch cổ, rồi về một người gác giếng giữa đêm nước dâng.\n\nMột người gác giếng nghe tiếng móng cào từ phía dưới mực nước. Trên thành giếng có một dấu mực cũ, và nước đang dâng dần. Thứ gì nằm dưới đó, và vì sao chiếc giếng phải khóa?\n\nSách cổ và dân gian ghi gì: Trong thư tịch cổ, giao long là một loại rồng gắn với nước sâu. Cách tả hình dáng khác nhau tùy sách.\n\nPhần kênh sáng tác: Chiếc giếng khóa, người gác giếng và câu chuyện trong đêm nước dâng đều do kênh sáng tác. Sách cổ không ghi giai thoại này.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Hình tượng rồng trong tư liệu Bảo tàng Quốc gia Kyoto.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#GiaoLong #GiengCo #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "giao long",
+ "secondary_keywords": [
+  "giao long truyền thuyết",
+  "rồng nước sâu",
+  "thủy quái dưới giếng",
+  "rồng trong thư tịch cổ",
+  "truyện giếng cổ"
+ ],
+ "long_tail_keywords": [
+  "giao long là con gì",
+  "giao long có thật không",
+  "giao long trong thần thoại trung hoa",
+  "giao long có phải là rồng không",
+  "truyện giao long dưới giếng"
+ ],
+ "tags": [
+  "giao long",
+  "giao long là con gì",
+  "giao long có thật không",
+  "giao long truyền thuyết",
+  "truyện giao long",
+  "rồng nước sâu",
+  "thủy quái",
+  "thủy quái dưới giếng",
+  "truyện giếng cổ",
+  "rồng trung hoa",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#GiaoLong",
+  "#GiengCo",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng nhìn xuống",
+ "thumbnail_text_options": [
+  "đừng nhìn xuống",
+  "nước đang dâng",
+  "có gì ở đáy?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-021",
+   "film": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài"
+  },
+  {
+   "id": "DT-019",
+   "film": "Ly Long và viên ngọc dưới cằm rồng"
+  }
+ ],
+ "pinned_comment": "Quê bạn có cái giếng cổ nào mà người lớn dặn trẻ con đừng lại gần không? Mình muốn nghe lời dặn ấy.",
+ "sources": [
+  "Hình tượng rồng trong tư liệu Bảo tàng Quốc gia Kyoto"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-012.mp4",
+  "subtitles": "dt-012.srt",
+  "thumbnail": "dt-012.jpg"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "DT-055",
+ "film": "Trang sách cuối cùng tự viết lúc nửa đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Truyện trang sách tự viết: dòng mực bò ngược lúc nửa đêm",
+ "title_alternatives": [
+  "Người chép sử đóng sổ, mực vẫn bò qua gáy sách",
+  "Con thú trong mực và bí mật của người chép sử"
+ ],
+ "description": "Truyện trang sách tự viết mở ra lúc nửa đêm, khi một dòng mực bò ngược qua gáy cuốn sổ đã đóng.\nPhim kể về người chép sử đứng giữa câu chuyện của dân làng và một sinh vật ẩn trong mực.\n\nNgười chép sử đóng sổ, tưởng việc đã xong. Đúng nửa đêm, một dòng mực bò ngược qua gáy sách. Trong mực có một con thú, và nó liên quan tới những điều người làng không còn nhắc tới. Nên chép lại tất cả, hay giữ im lặng để bảo vệ nó?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Người chép sử, ngôi làng, cuốn sổ và con thú trong mực đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrangSachTuViet #NguoiChepSu #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện trang sách tự viết",
+ "secondary_keywords": [
+  "cuốn sách tự viết",
+  "thú mực",
+  "người chép sử",
+  "cuốn sổ bí ẩn",
+  "dòng mực biết đi"
+ ],
+ "long_tail_keywords": [
+  "truyện cuốn sách tự viết lúc nửa đêm",
+  "truyện người chép sử và cuốn sổ lạ",
+  "truyện con thú sống trong mực",
+  "phim hoạt hình về cuốn sách bí ẩn",
+  "truyện kỳ ảo về cuốn sách cổ"
+ ],
+ "tags": [
+  "truyện trang sách tự viết",
+  "cuốn sách tự viết",
+  "trang sách cuối cùng",
+  "thú mực",
+  "người chép sử",
+  "cuốn sổ bí ẩn",
+  "dòng mực biết đi",
+  "truyện cuốn sách bí ẩn",
+  "truyện nửa đêm",
+  "truyện kỳ ảo",
+  "truyện linh thú",
+  "phim hoạt hình 3d",
+  "hoạt hình đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TrangSachTuViet",
+  "#NguoiChepSu",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "sổ đã đóng rồi",
+ "thumbnail_text_options": [
+  "ai cầm bút?",
+  "sổ đã đóng rồi",
+  "đừng lật lại"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-045",
+   "film": "Đêm mực trên bản đồ chảy ngược dòng"
+  },
+  {
+   "id": "DT-050",
+   "film": "Tiệm đèn đổi một ký ức lấy một đêm"
+  }
+ ],
+ "pinned_comment": "Nếu cuốn sổ của bạn tự viết thêm một dòng lúc nửa đêm, bạn sẽ đọc ngay hay đợi trời sáng? Nói cho mình biết nhé.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-055.mp4",
+  "subtitles": "dt-055.srt",
+  "thumbnail": "dt-055.jpg"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "DT-028",
+ "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Chim Phượng Hoàng và buổi lễ bỗng im tiếng nhạc",
+ "title_alternatives": [
+  "Tiếng chim lạ trên mái cung, qua mắt người giữ trống",
+  "Phượng Hoàng trong Nam Sơn Kinh: năm sắc, tự ca tự múa"
+ ],
+ "description": "Sách cổ ghi thấy chim phượng hoàng thì thiên hạ yên ổn, vậy sao cả buổi lễ trong cung lại lặng đi?\nPhim kể một biến cố cung đình qua mắt người giữ trống, bắt đầu từ tiếng chim lạ trên mái điện.\n\nGiữa buổi lễ trong cung, dàn nhạc đột nhiên ngừng lại. Từ trên mái điện vọng xuống một tiếng chim không ai quen. Người giữ trống đứng giữa khoảng lặng ấy và bắt đầu để ý những điều quanh mình. Tiếng hót kia báo yên ổn, hay báo một cuộc đổi thay?\n\nSách cổ và dân gian ghi gì: Nam Sơn Kinh ghi núi Đan Huyệt có loài chim hình như gà, năm sắc có hoa văn, tên là phượng hoàng. Chim tự ca tự múa, thấy nó thì thiên hạ yên ổn.\n\nPhần kênh sáng tác: Buổi lễ, người giữ trống và biến cố trong cung là phần kênh sáng tác. Sách cổ chỉ cho phim hình dáng loài chim và ý nghĩa điềm lành.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Hình tượng phượng hoàng trong tư liệu The Met.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#PhuongHoang #NamSonKinh #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "chim phượng hoàng",
+ "secondary_keywords": [
+  "phượng hoàng",
+  "鳳凰",
+  "chim phượng",
+  "thần điểu phượng hoàng",
+  "phượng hoàng trung hoa",
+  "núi đan huyệt"
+ ],
+ "long_tail_keywords": [
+  "chim phượng hoàng là con gì",
+  "phượng hoàng trong sơn hải kinh",
+  "chim phượng hoàng trong thần thoại trung hoa",
+  "chim phượng hoàng tượng trưng cho điều gì",
+  "truyền thuyết chim phượng hoàng"
+ ],
+ "tags": [
+  "chim phượng hoàng",
+  "phượng hoàng",
+  "chim phượng",
+  "鳳凰",
+  "phượng hoàng trung hoa",
+  "truyền thuyết chim phượng hoàng",
+  "phượng hoàng trong sơn hải kinh",
+  "nam sơn kinh",
+  "núi đan huyệt",
+  "thần điểu",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#PhuongHoang",
+  "#NamSonKinh",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai đang hót?",
+ "thumbnail_text_options": [
+  "ai đang hót?",
+  "trên mái có gì?",
+  "đừng gõ trống"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ngang-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-027",
+   "film": "Kỳ Lân và dấu chân trên thềm đá"
+  },
+  {
+   "id": "DT-025",
+   "film": "Chu Tước, cánh chim đỏ trước cửa Nam"
+  }
+ ],
+ "pinned_comment": "Nếu bạn là người giữ trống lúc cả dàn nhạc ngừng lại, bạn sẽ đánh tiếp hay buông dùi lắng nghe? Mình muốn biết lựa chọn của bạn.",
+ "sources": [
+  "Hình tượng phượng hoàng trong tư liệu The Met"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-028.mp4",
+  "subtitles": "dt-028.srt",
+  "thumbnail": "dt-028.jpg"
+ }
+}

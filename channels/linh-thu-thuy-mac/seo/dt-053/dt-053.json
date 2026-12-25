@@ -1,0 +1,88 @@
+{
+ "id": "DT-053",
+ "film": "Đàn chim bay theo ngọn lửa cuối cùng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Truyện chim mang lửa qua cửa Bắc tòa thành tắt đèn",
+ "title_alternatives": [
+  "Người đưa thư theo đàn chim chở lửa để cứu bếp chung",
+  "Thành núi mất hết ánh đèn, một con chim tha tia lửa bay qua"
+ ],
+ "description": "Truyện chim mang lửa mở ra ở một thành núi không còn ngọn đèn nào, chỉ có một tia sáng vụt qua cửa Bắc.\nPhim kể về một người đưa thư đi theo đàn chim, mong giữ lại bếp chung cho cả thị trấn.\n\nThành núi tối hẳn, bếp chung của thị trấn không còn lửa. Một con chim tha tia lửa bay qua cửa Bắc, và một người đưa thư đi theo nó. Lửa thì ít, người chờ thì nhiều. Tia lửa đầu tiên nên trao cho ai?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Thành núi, người đưa thư, bếp chung và đàn chim chở lửa đều do kênh Chuyện Linh Thú sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChimMangLua #NgonLuaCuoiCung #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện chim mang lửa",
+ "secondary_keywords": [
+  "chim chở lửa",
+  "chim tha lửa",
+  "đàn chim lửa",
+  "ngọn lửa cuối cùng",
+  "truyện người đưa thư"
+ ],
+ "long_tail_keywords": [
+  "truyện con chim tha lửa về làng",
+  "phim hoạt hình về chim lửa",
+  "truyện thành phố mất hết ánh đèn",
+  "truyện người đưa thư đi theo đàn chim",
+  "truyện kỳ ảo về ngọn lửa cuối cùng"
+ ],
+ "tags": [
+  "truyện chim mang lửa",
+  "chim chở lửa",
+  "chim tha lửa",
+  "đàn chim lửa",
+  "chim lửa",
+  "ngọn lửa cuối cùng",
+  "truyện người đưa thư",
+  "truyện về chim",
+  "truyện kỳ ảo",
+  "truyện linh thú",
+  "phim hoạt hình 3d",
+  "hoạt hình đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ChimMangLua",
+  "#NgonLuaCuoiCung",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "còn một tia thôi",
+ "thumbnail_text_options": [
+  "bếp đã nguội",
+  "đừng để tắt",
+  "còn một tia thôi"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-046",
+   "film": "Con hạc mang tiếng người qua đèo"
+  },
+  {
+   "id": "DT-050",
+   "film": "Tiệm đèn đổi một ký ức lấy một đêm"
+  }
+ ],
+ "pinned_comment": "Nếu cả thị trấn chỉ còn một tia lửa, bạn sẽ mang nó tới nhà ai trước? Viết cho mình biết vì sao nhé.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-053.mp4",
+  "subtitles": "dt-053.srt",
+  "thumbnail": "dt-053.jpg"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "DT-009",
+ "film": "Bác, con ngựa một sừng mà hổ cũng phải tránh",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Thú Bác Sơn Hải Kinh: vì sao dấu chân hổ quay đầu?",
+ "title_alternatives": [
+  "Con ngựa trắng một sừng ăn cả hổ báo trên núi Trung Khúc",
+  "Người thợ săn và tiếng trống lạ phía cuối đèo"
+ ],
+ "description": "Dấu chân hổ bỗng quay đầu trước một lối hẹp, còn thú Bác Sơn Hải Kinh thì được ghi là loài ăn cả hổ báo.\nPhim kể về loài thú một sừng tên Bác và một thợ săn lần theo dấu chân, tiếng động trên con đường qua đèo.\n\nMột thợ săn đang theo dấu hổ thì thấy dấu chân đột ngột quay đầu trước lối đi hẹp. Không có vết giằng co, chỉ có con đường dẫn tiếp lên đèo. Thứ gì ở phía trước đủ sức khiến hổ phải tránh, và người thợ săn có nên đi tiếp?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Trung Khúc có loài thú hình như ngựa, thân trắng đuôi đen, một sừng, răng và vuốt hổ. Tiếng nó như tiếng trống, ăn cả hổ báo, tên là Bác (駮).\n\nPhần kênh sáng tác: Người thợ săn, dấu chân hổ quay đầu và cuộc lần theo con thú qua đèo là phần kênh sáng tác. Sách chỉ tả hình dáng, tiếng kêu và tập tính của Bác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThuBac #NguaMotSung #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "thú bác sơn hải kinh",
+ "secondary_keywords": [
+  "dị thú bác",
+  "駮",
+  "núi trung khúc",
+  "ngựa một sừng",
+  "thú ăn hổ báo",
+  "ngựa trắng đuôi đen vuốt hổ"
+ ],
+ "long_tail_keywords": [
+  "con bác trong sơn hải kinh là con gì",
+  "con thú ăn cả hổ báo trong sơn hải kinh",
+  "ngựa một sừng trong sơn hải kinh",
+  "dị thú hình ngựa có răng và vuốt hổ",
+  "dị thú núi trung khúc là con gì"
+ ],
+ "tags": [
+  "thú bác sơn hải kinh",
+  "dị thú bác",
+  "con bác sơn hải kinh",
+  "駮",
+  "ngựa một sừng",
+  "núi trung khúc",
+  "thú ăn hổ báo",
+  "tây sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ThuBac",
+  "#NguaMotSung",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó ăn cả báo",
+ "thumbnail_text_options": [
+  "thứ gì ở đèo?",
+  "nó ăn cả báo",
+  "đừng vào lối này"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-008",
+   "film": "Tranh và tiếng đá va trong núi Chương Nga"
+  },
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  }
+ ],
+ "pinned_comment": "Là người thợ săn, thấy dấu chân hổ quay đầu trước lối hẹp, bạn sẽ đi tiếp hay quay về theo con hổ? Nói mình nghe lựa chọn của bạn.",
+ "sources": [
+  "Sơn Hải Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-009.mp4",
+  "subtitles": "dt-009.srt",
+  "thumbnail": "dt-009.jpg"
+ }
+}

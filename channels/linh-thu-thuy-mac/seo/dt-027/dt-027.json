@@ -1,0 +1,91 @@
+{
+ "id": "DT-027",
+ "film": "Kỳ Lân và dấu chân trên thềm đá",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Kỳ Lân và dấu chân trước cửa nhà người chép sử",
+ "title_alternatives": [
+  "Điềm lạ trước bình minh: người chép sử nên ghi gì?",
+  "Tả Truyện chép chuyện bắt được lân, còn ai chép dấu chân này?"
+ ],
+ "description": "Nếu kỳ lân để lại dấu chân trên thềm nhà bạn trước bình minh, bạn sẽ ghi lại điều gì?\nPhim kể về một người chép sử phải quyết định viết ra sao về điềm lạ xuất hiện ngay trước cửa nhà mình.\n\nTrời chưa sáng, trên thềm đá nhà người chép sử đã có những dấu chân lạ. Người đời gọi kỳ lân là điềm lành, nhưng một dòng sử không thể viết vội. Ghi thế nào cho đúng với điều mình thấy, khi mới chỉ có dấu chân để lại?\n\nSách cổ và dân gian ghi gì: Trong văn hóa Trung Hoa, kỳ lân là thú báo điềm lành. Tả Truyện, Ai Công năm thứ 14 chép chuyện đi săn phía tây bắt được lân.\n\nPhần kênh sáng tác: Người chép sử trong phim, dấu chân trên thềm đá và nỗi phân vân trước trang giấy là phần kênh sáng tác. Đây không phải chuyện được chép trong Tả Truyện.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Hình tượng kỳ lân trong tư liệu The Met.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KyLan #DiemLanh #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "kỳ lân",
+ "secondary_keywords": [
+  "麒麟",
+  "con lân",
+  "thần thú kỳ lân",
+  "linh vật kỳ lân",
+  "kỳ lân trung hoa",
+  "thú báo điềm lành"
+ ],
+ "long_tail_keywords": [
+  "kỳ lân là con gì",
+  "kỳ lân tượng trưng cho điều gì",
+  "kỳ lân trong thần thoại trung hoa",
+  "vì sao kỳ lân là điềm lành",
+  "chuyện bắt được lân trong tả truyện"
+ ],
+ "tags": [
+  "kỳ lân",
+  "kỳ lân là con gì",
+  "thần thú kỳ lân",
+  "linh vật kỳ lân",
+  "kỳ lân trung hoa",
+  "con lân",
+  "麒麟",
+  "thú báo điềm lành",
+  "tả truyện",
+  "truyền thuyết kỳ lân",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#KyLan",
+  "#DiemLanh",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ghi hay giấu?",
+ "thumbnail_text_options": [
+  "ai vừa ghé qua?",
+  "ghi hay giấu?",
+  "đừng xóa vết này"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-028",
+   "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều"
+  },
+  {
+   "id": "DT-029",
+   "film": "Bạch Trạch và cuốn sách gọi tên yêu quái"
+  }
+ ],
+ "pinned_comment": "Nếu là người chép sử, bạn sẽ ghi dấu chân ấy là điềm lành, hay chỉ tả đúng những gì mình thấy? Viết thử cho mình một câu nhé.",
+ "sources": [
+  "Hình tượng kỳ lân trong tư liệu The Met"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-027.mp4",
+  "subtitles": "dt-027.srt",
+  "thumbnail": "dt-027.jpg"
+ }
+}

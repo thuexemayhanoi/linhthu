@@ -1,0 +1,91 @@
+{
+ "id": "DT-029",
+ "film": "Bạch Trạch và cuốn sách gọi tên yêu quái",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Bạch Trạch và cái tên tự hiện trên trang sách trắng",
+ "title_alternatives": [
+  "Người vẽ quái thú và cuốn sách gọi tên yêu quái",
+  "Con thú biết nói trong truyền thuyết Hoàng Đế đi tuần"
+ ],
+ "description": "Truyền thuyết kể Bạch Trạch rõ chuyện quỷ thần, còn trong phim, một cái tên tự hiện lên trang sách trắng.\nPhim kể về một người vẽ quái thú và cuốn sách cổ được truyền lại, nơi yêu quái có thể được gọi bằng tên.\n\nMột người chuyên vẽ quái thú mở cuốn sách trắng, không nét mực, không hình vẽ. Rồi một cái tên tự hiện ra trên trang. Ngoài kia, dân trong vùng đang sợ một điều họ chưa biết gọi là gì. Cái tên trên giấy có liên quan gì đến nỗi sợ ấy?\n\nSách cổ và dân gian ghi gì: Truyền thuyết kể Hoàng Đế đi tuần phương Đông thì gặp Bạch Trạch, con thú biết nói và rõ chuyện quỷ thần trong thiên hạ. Hoàng Đế cho vẽ lại thành đồ hình, gọi là Bạch Trạch đồ.\n\nPhần kênh sáng tác: Người vẽ quái thú, cuốn sách trắng tự hiện chữ và chuyện truyền sách là phần kênh sáng tác. Kênh lấy ý từ truyền thuyết về Bạch Trạch đồ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyền thuyết Bạch Trạch và Hoàng Đế.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachTrach #BachTrachDo #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "bạch trạch",
+ "secondary_keywords": [
+  "bạch trạch thần thú",
+  "白澤",
+  "bạch trạch đồ",
+  "thần thú biết nói",
+  "hoàng đế gặp bạch trạch",
+  "sách gọi tên yêu quái"
+ ],
+ "long_tail_keywords": [
+  "bạch trạch là con gì",
+  "bạch trạch đồ là gì",
+  "truyền thuyết hoàng đế gặp bạch trạch",
+  "bạch trạch trong thần thoại trung hoa",
+  "con thú biết nói rõ chuyện quỷ thần"
+ ],
+ "tags": [
+  "bạch trạch",
+  "bạch trạch thần thú",
+  "bạch trạch là con gì",
+  "bạch trạch đồ",
+  "白澤",
+  "thần thú biết nói",
+  "hoàng đế gặp bạch trạch",
+  "sách gọi tên yêu quái",
+  "yêu quái trung hoa",
+  "thần thú trung hoa",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BachTrach",
+  "#BachTrachDo",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó tên là gì?",
+ "thumbnail_text_options": [
+  "ai viết chữ này?",
+  "đừng đọc to",
+  "nó tên là gì?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-027",
+   "film": "Kỳ Lân và dấu chân trên thềm đá"
+  },
+  {
+   "id": "DT-055",
+   "film": "Trang sách cuối cùng tự viết lúc nửa đêm"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ bạn từng sợ một thứ mà không biết gọi tên là gì chưa? Nếu được đặt tên cho nó, bạn sẽ gọi là gì, kể mình nghe với.",
+ "sources": [
+  "Truyền thuyết Bạch Trạch và Hoàng Đế"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-029.mp4",
+  "subtitles": "dt-029.srt",
+  "thumbnail": "dt-029.jpg"
+ }
+}

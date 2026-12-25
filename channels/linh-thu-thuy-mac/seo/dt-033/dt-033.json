@@ -1,0 +1,92 @@
+{
+ "id": "DT-033",
+ "film": "Ngọc Thố và tiếng chày vọng từ cung trăng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Ngọc Thố và nhịp chày vọng lên từ đáy giếng",
+ "title_alternatives": [
+  "Thỏ ngọc giã thuốc gì trên cung trăng?",
+  "Đêm trăng tròn, người làm thuốc nghe tiếng chày lạ"
+ ],
+ "description": "Mỗi lần trăng tròn, giếng nhà người làm thuốc lại vọng nhịp chày, như Ngọc Thố đang giã thuốc.\nPhim đi theo tiếng chày từ sân nhà lên cung trăng, qua những cách kể khác nhau về thỏ ngọc.\n\nMột người làm thuốc sống cạnh chiếc giếng cũ. Cứ đêm trăng tròn, từ lòng giếng lại vọng lên nhịp chày đều đặn. Ai đang giã thuốc, và tiếng chày ấy muốn gọi ai?\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể trên cung trăng có thỏ ngọc giã thuốc, thường đi cùng chuyện Hằng Nga. Câu chuyện này có nhiều cách kể.\n\nPhần kênh sáng tác: Người làm thuốc, chiếc giếng và nhịp chày đêm trăng tròn là phần kênh sáng tác. Kênh dùng âm thanh để nối câu chuyện này với tích thỏ ngọc.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Hình tượng Ngọc Thố trong tư liệu Hong Kong Space Museum.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NgocTho #ThoNgocCungTrang #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "ngọc thố",
+ "secondary_keywords": [
+  "thỏ ngọc",
+  "玉兔",
+  "thỏ mặt trăng",
+  "thỏ ngọc cung trăng",
+  "hằng nga và thỏ ngọc",
+  "thỏ giã thuốc"
+ ],
+ "long_tail_keywords": [
+  "ngọc thố là con gì",
+  "sự tích thỏ ngọc trên cung trăng",
+  "thỏ ngọc giã thuốc trên cung trăng",
+  "vì sao trên mặt trăng có con thỏ",
+  "truyện hằng nga và thỏ ngọc"
+ ],
+ "tags": [
+  "ngọc thố",
+  "thỏ ngọc",
+  "玉兔",
+  "ngọc thố là con gì",
+  "thỏ mặt trăng",
+  "thỏ ngọc cung trăng",
+  "thỏ giã thuốc",
+  "hằng nga và thỏ ngọc",
+  "sự tích thỏ ngọc",
+  "truyền thuyết mặt trăng",
+  "thần thoại trung hoa",
+  "truyện đêm trăng",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NgocTho",
+  "#ThoNgocCungTrang",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai giã thuốc?",
+ "thumbnail_text_options": [
+  "ai giã thuốc?",
+  "đêm trăng tròn",
+  "tiếng gì thế?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-032",
+   "film": "Tam Túc Ô, con quạ ba chân trong mặt trời"
+  },
+  {
+   "id": "DT-028",
+   "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều"
+  }
+ ],
+ "pinned_comment": "Ở nhà bạn, ông bà kể trên cung trăng có những ai? Viết cho mình bản kể mà bạn nhớ nhất nhé.",
+ "sources": [
+  "Hình tượng Ngọc Thố trong tư liệu Hong Kong Space Museum"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-033.mp4",
+  "subtitles": "dt-033.srt",
+  "thumbnail": "dt-033.jpg"
+ }
+}

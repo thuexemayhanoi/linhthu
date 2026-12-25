@@ -1,0 +1,88 @@
+{
+ "id": "DT-047",
+ "film": "Con hổ chỉ đi trong bóng đèn tắt",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Truyện con hổ trong bóng tối và ngọn đèn thứ bảy",
+ "title_alternatives": [
+  "Hổ đèn chỉ hiện ở nơi ngọn lửa vừa tắt",
+  "Hai anh em giữ đèn và con hổ ngoài xóm núi"
+ ],
+ "description": "Truyện con hổ trong bóng tối bắt đầu từ một phép đếm lạ: cả xóm thấy sáu bóng đèn, con hổ hiện ở nơi vừa tắt ngọn thứ bảy.\nPhim kể về hai anh em giữ đèn cho xóm núi và con hổ chỉ bước đi ở những chỗ ánh sáng vừa mất.\n\nXóm núi đếm đi đếm lại vẫn chỉ có sáu bóng đèn. Vậy mà con hổ luôn hiện ra ở nơi ngọn thứ bảy vừa tắt. Hai anh em nhận việc giữ đèn phải nhìn thẳng vào khoảng tối mà cả xóm đều sợ. Con hổ ấy đến đây để làm gì?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hổ đèn, xóm núi, hai anh em và ngọn đèn thứ bảy đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoDen #TruyenConHo #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện con hổ trong bóng tối",
+ "secondary_keywords": [
+  "hổ đèn",
+  "truyện con hổ",
+  "truyện con cọp",
+  "truyện hai anh em giữ đèn",
+  "truyện kỳ ảo về hổ"
+ ],
+ "long_tail_keywords": [
+  "nghe truyện con hổ",
+  "truyện con hổ hiện ra khi đèn tắt",
+  "truyện kỳ ảo về con hổ ở xóm núi",
+  "phim hoạt hình 3D về con hổ",
+  "truyện hai anh em và con hổ"
+ ],
+ "tags": [
+  "truyện con hổ trong bóng tối",
+  "hổ đèn",
+  "truyện con hổ",
+  "nghe truyện con hổ",
+  "truyện con cọp",
+  "truyện hai anh em",
+  "truyện xóm núi",
+  "truyện ngọn đèn",
+  "truyện kỳ ảo",
+  "truyện kỳ ảo nguyên bản",
+  "hoạt hình 3d đen trắng",
+  "phim hoạt hình con hổ",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoDen",
+  "#TruyenConHo",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai tắt đèn?",
+ "thumbnail_text_options": [
+  "ai tắt đèn?",
+  "sáu hay bảy?",
+  "nó đứng ở đâu?"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 16,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-052",
+   "film": "Bóng thú trong ngôi đền đổi hướng"
+  },
+  {
+   "id": "DT-050",
+   "film": "Tiệm đèn đổi một ký ức lấy một đêm"
+  }
+ ],
+ "pinned_comment": "Nếu được giao giữ đèn cho cả xóm, bạn có dám bước tới chỗ ngọn đèn vừa tắt không? Mình muốn nghe câu trả lời của bạn.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-047.mp4",
+  "subtitles": "dt-047.srt",
+  "thumbnail": "dt-047.jpg"
+ }
+}

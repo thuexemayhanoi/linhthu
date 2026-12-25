@@ -1,0 +1,92 @@
+{
+ "id": "DT-039",
+ "film": "Bạch Xà và chiếc ô trong mưa Tây Hồ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Bạch Xà truyện: người trả ô khô áo giữa mưa Tây Hồ",
+ "title_alternatives": [
+  "Bạch nương tử và chiếc ô mượn trong mưa Tây Hồ",
+  "Chàng Hứa cho mượn ô, nhiều ngày sau ô mới trở về"
+ ],
+ "description": "Bạch Xà truyện mở ra từ một chiếc ô trả muộn, người cầm ô vẫn khô áo giữa mưa.\nPhim kể cuộc gặp của Bạch nương tử và chàng Hứa ở Tây Hồ, cùng điều bí mật đi theo chiếc ô.\n\nMưa xuống Tây Hồ, một chiếc ô được cho mượn. Nhiều ngày sau ô quay về, người cầm ô đứng giữa mưa mà áo không ướt. Chàng Hứa đã thấy điều lạ ấy, nhưng lòng thì đã nghiêng. Khi thương một người còn giấu mình một chuyện, nên hỏi hay nên im lặng?\n\nSách cổ và dân gian ghi gì: Cảnh Thế Thông Ngôn quyển 28 của Phùng Mộng Long kể chuyện Bạch nương tử và chàng Hứa Tuyên gặp nhau trong mưa ở Tây Hồ, có chi tiết mượn ô. Các bản đời sau gọi chàng là Hứa Tiên.\n\nPhần kênh sáng tác: Cách dựng và góc nhìn xoay quanh chiếc ô là của kênh. Chi tiết người trả ô vẫn khô áo giữa mưa là phần kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Cảnh Thế Thông Ngôn, quyển 28.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachXaTruyen #BachNuongTu #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "bạch xà truyện",
+ "secondary_keywords": [
+  "bạch nương tử",
+  "hứa tiên",
+  "hứa tuyên",
+  "白蛇",
+  "cảnh thế thông ngôn",
+  "sự tích bạch xà"
+ ],
+ "long_tail_keywords": [
+  "bạch xà truyện kể về chuyện gì",
+  "bạch nương tử và hứa tiên gặp nhau ở tây hồ",
+  "bạch xà truyện hoạt hình 3d",
+  "bạch xà truyện trong cảnh thế thông ngôn",
+  "hứa tuyên và hứa tiên có phải một người"
+ ],
+ "tags": [
+  "bạch xà truyện",
+  "bạch xà",
+  "bạch nương tử",
+  "hứa tiên",
+  "hứa tuyên",
+  "bạch xà hứa tiên",
+  "sự tích bạch xà",
+  "mưa tây hồ",
+  "cảnh thế thông ngôn",
+  "phùng mộng long",
+  "白蛇",
+  "truyện cổ trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BachXaTruyen",
+  "#BachNuongTu",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nàng là ai?",
+ "thumbnail_text_options": [
+  "nàng là ai?",
+  "cơn mưa hẹn trước",
+  "đừng hỏi tên nàng"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 40,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-040",
+   "film": "Họa Bì và bức tranh biết thở trong đêm"
+  },
+  {
+   "id": "DT-042",
+   "film": "Bạch Cốt Tinh và ba người khách trên đường núi"
+  }
+ ],
+ "pinned_comment": "Nếu người trả ô đứng giữa mưa mà áo vẫn khô, bạn sẽ hỏi thẳng hay giữ trong lòng? Mình vẫn phân vân giữa hai cách.",
+ "sources": [
+  "Cảnh Thế Thông Ngôn, quyển 28"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-039.mp4",
+  "subtitles": "dt-039.srt",
+  "thumbnail": "dt-039.jpg"
+ }
+}

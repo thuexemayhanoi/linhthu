@@ -1,0 +1,91 @@
+{
+ "id": "DT-036",
+ "film": "Đào Ngột và cánh rừng không chịu lùi",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Đào Ngột và dấu chân quay về cùng một gốc cây",
+ "title_alternatives": [
+  "Kẻ không thể dạy bảo trong Tứ hung: chuyện Đào Ngột",
+  "Đoàn săn đi suốt đêm trong khu rừng của Đào Ngột"
+ ],
+ "description": "Đoàn săn lần theo Đào Ngột suốt đêm, nhưng dấu chân lớn lại quay về đúng gốc cây cũ.\nPhim kể một cuộc lần dấu trong rừng sâu, nơi con thú thuộc nhóm Tứ hung không chịu nhường bước.\n\nMột đoàn săn theo dấu chân lớn vào rừng giữa đêm. Họ đi mãi, rồi gặp lại chính gốc cây đã bỏ sau lưng. Con thú đang chạy trốn, hay đang giữ họ ở lại? Và ai sẽ là người chịu dừng bước trước?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18 xếp Đào Ngột vào Tứ hung, tả là kẻ không thể dạy bảo. Thần Dị Kinh tả con thú hình như hổ lông dài, mặt người, chân hổ, răng nanh lợn, đuôi rất dài.\n\nPhần kênh sáng tác: Đoàn săn, khu rừng và cuộc lần dấu trong đêm là sáng tác của kênh. Tạo hình Đào Ngột trên phim cũng là cách dựng riêng của bản kể này.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tả Truyện, Văn Công năm thứ 18.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoNgot #TuHung #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "đào ngột",
+ "secondary_keywords": [
+  "hung thú đào ngột",
+  "đào ngột tứ hung",
+  "檮杌",
+  "tứ đại hung thú",
+  "thần dị kinh",
+  "quái thú thần thoại trung hoa"
+ ],
+ "long_tail_keywords": [
+  "đào ngột là con gì",
+  "đào ngột trong thần thoại trung hoa",
+  "đào ngột trong tứ đại hung thú",
+  "hình dáng đào ngột trong thần dị kinh",
+  "truyền thuyết về hung thú đào ngột"
+ ],
+ "tags": [
+  "đào ngột",
+  "hung thú đào ngột",
+  "đào ngột là con gì",
+  "đào ngột tứ hung",
+  "tứ hung",
+  "tứ đại hung thú",
+  "hung thú thượng cổ",
+  "thần dị kinh",
+  "檮杌",
+  "thần thoại trung hoa",
+  "quái thú trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DaoNgot",
+  "#TuHung",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai đang săn ai?",
+ "thumbnail_text_options": [
+  "ai đang săn ai?",
+  "đừng lần theo",
+  "vẫn chưa ra khỏi"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-037",
+   "film": "Hỗn Độn và ngôi làng quên mất lối ra"
+  },
+  {
+   "id": "DT-035",
+   "film": "Cùng Kỳ và lời khen dành cho kẻ nói dối"
+  }
+ ],
+ "pinned_comment": "Nếu đi suốt đêm mà lại gặp đúng gốc cây cũ, bạn sẽ đi tiếp hay ngồi lại chờ trời sáng? Kể cho mình nghe lý do nhé.",
+ "sources": [
+  "Tả Truyện, Văn Công năm thứ 18"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-036.mp4",
+  "subtitles": "dt-036.srt",
+  "thumbnail": "dt-036.jpg"
+ }
+}

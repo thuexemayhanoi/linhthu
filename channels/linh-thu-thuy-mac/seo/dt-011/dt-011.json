@@ -1,0 +1,90 @@
+{
+ "id": "DT-011",
+ "film": "Quỳ, bóng thú một chân trong cơn giông biển",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Quỳ Ngưu: dấu chân lạ dưới vách đá đêm giông",
+ "title_alternatives": [
+  "Con thú một chân đi cùng mưa gió trong Sơn Hải Kinh",
+  "Quỳ và chiếc trống da vang xa năm trăm dặm"
+ ],
+ "description": "Sét lóe ba lần, và lần nào dưới vách đá cũng có thêm một dấu chân của Quỳ Ngưu.\nPhim lần theo loài thú một chân trong Sơn Hải Kinh, dọc một bờ biển đang vào cơn giông.\n\nĐêm giông, sóng đập vào chân vách đá. Mỗi lần sét lóe, trên cát lại hiện một dấu chân mới, và chỉ một mà thôi. Con vật nào để lại dấu ấy, và vì sao tiếng của nó nghe như sấm?\n\nSách cổ và dân gian ghi gì: Đại Hoang Đông Kinh ghi núi Lưu Ba giữa Đông Hải có loài thú hình như bò, thân xanh, không sừng, một chân, tên là Quỳ. Nó ra vào nước ắt có mưa gió, tiếng như sấm. Hoàng Đế lấy da nó làm trống, tiếng vang năm trăm dặm.\n\nPhần kênh sáng tác: Chuyến đi ven biển, vách đá và những dấu chân hiện ra theo tia sét là phần kênh sáng tác. Hình dáng Quỳ trong phim được dựng dựa trên lời tả của sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#QuyNguu #ThuMotChan #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "quỳ ngưu",
+ "secondary_keywords": [
+  "quỳ sơn hải kinh",
+  "thú một chân",
+  "trống da quỳ",
+  "núi lưu ba",
+  "dị thú đông hải",
+  "đại hoang đông kinh"
+ ],
+ "long_tail_keywords": [
+  "quỳ ngưu là con gì",
+  "quỳ ngưu trong sơn hải kinh",
+  "con thú một chân trong sơn hải kinh",
+  "hoàng đế lấy da quỳ làm trống",
+  "dị thú có tiếng kêu như sấm"
+ ],
+ "tags": [
+  "quỳ ngưu",
+  "quỳ sơn hải kinh",
+  "quỳ ngưu là con gì",
+  "thú một chân",
+  "trống da quỳ",
+  "núi lưu ba",
+  "đại hoang đông kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#QuyNguu",
+  "#ThuMotChan",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai gõ trống?",
+ "thumbnail_text_options": [
+  "sét lóe ba lần",
+  "ai gõ trống?",
+  "đừng ra biển"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-004",
+   "film": "Tất Phương, bóng chim một chân bên trời đỏ"
+  },
+  {
+   "id": "DT-003",
+   "film": "Tinh Vệ và những hòn đá ném xuống biển"
+  }
+ ],
+ "pinned_comment": "Nếu đi biển đêm mà thấy trên cát chỉ có dấu của một bàn chân, bạn sẽ lần theo hay quay về? Kể mình nghe nhé.",
+ "sources": [
+  "Sơn Hải Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-011.mp4",
+  "subtitles": "dt-011.srt",
+  "thumbnail": "dt-011.jpg"
+ }
+}

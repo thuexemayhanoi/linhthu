@@ -1,0 +1,91 @@
+{
+ "id": "DT-021",
+ "film": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Vô Chi Kỳ: thứ gì kéo căng dây neo dưới sông Hoài?",
+ "title_alternatives": [
+  "Vô Chi Kỳ, thủy thần có sức hơn chín con voi",
+  "Đại Vũ trị thủy và thủy thần hình vượn Vô Chi Kỳ"
+ ],
+ "description": "Có phải Vô Chi Kỳ đang ở dưới sông Hoài, khi dây neo trên bờ bỗng căng lên như bị kéo từ đáy?\nPhim lần theo từng biến động của dòng sông để tìm dấu thủy quái trong tích Đại Vũ trị thủy.\n\nGiữa đợt nước xoáy, sợi dây neo trên bờ căng dần. Mặt sông không cho thấy gì, chỉ có dòng chảy đổi khác. Người trên bờ phải đọc từng dấu nước để đoán xem thứ gì đang nằm dưới đó. Đấy là cơn giận của dòng sông, hay của một kẻ sống trong lòng nó?\n\nSách cổ và dân gian ghi gì: Thái Bình Quảng Ký quyển 467, mục Lý Thang, ghi Vô Chi Kỳ là thủy thần sông Hoài và sông Qua. Nó có hình như vượn, mũi tẹt trán cao, mình xanh đầu trắng, mắt vàng răng trắng, sức hơn chín con voi. Tích này gắn với chuyện Đại Vũ trị thủy.\n\nPhần kênh sáng tác: Cảnh sợi dây neo, cách lần theo dấu thủy quái qua dòng nước và góc nhìn của người trên bờ là phần kênh dựng thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Thái Bình Quảng Ký, quyển 467.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#VoChiKy #DaiVuTriThuy #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "vô chi kỳ",
+ "secondary_keywords": [
+  "無支祁",
+  "thủy thần sông hoài",
+  "thủy quái sông hoài",
+  "đại vũ trị thủy",
+  "thái bình quảng ký",
+  "thủy quái trung hoa"
+ ],
+ "long_tail_keywords": [
+  "vô chi kỳ là con gì",
+  "vô chi kỳ là ai",
+  "vô chi kỳ và đại vũ trị thủy",
+  "vô chi kỳ trong thái bình quảng ký",
+  "truyền thuyết thủy quái sông hoài"
+ ],
+ "tags": [
+  "vô chi kỳ",
+  "vô chi kỳ là con gì",
+  "vo chi ky",
+  "無支祁",
+  "thủy thần sông hoài",
+  "thủy quái sông hoài",
+  "đại vũ trị thủy",
+  "thái bình quảng ký",
+  "thủy quái trung hoa",
+  "thần thoại trung hoa",
+  "truyền thuyết trung hoa",
+  "phim hoạt hình 3d",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#VoChiKy",
+  "#DaiVuTriThuy",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "mắt vàng đáy sâu",
+ "thumbnail_text_options": [
+  "ai ở đáy nước?",
+  "mắt vàng đáy sâu",
+  "đừng xuống nước"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 22,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-012",
+   "film": "Giao Long dưới giếng khóa, đêm mực nước dâng"
+  },
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  }
+ ],
+ "pinned_comment": "Nếu đứng trên bờ và thấy dây neo tự căng lên, bạn sẽ giữ dây hay chặt dây? Kể mình nghe lý do của bạn nhé.",
+ "sources": [
+  "Thái Bình Quảng Ký, quyển 467"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-021.mp4",
+  "subtitles": "dt-021.srt",
+  "thumbnail": "dt-021.jpg"
+ }
+}

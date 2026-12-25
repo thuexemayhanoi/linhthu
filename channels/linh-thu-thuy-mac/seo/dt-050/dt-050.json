@@ -1,0 +1,88 @@
+{
+ "id": "DT-050",
+ "film": "Tiệm đèn đổi một ký ức lấy một đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Truyện tiệm đèn ký ức: đổi một ngọn, quên một người",
+ "title_alternatives": [
+  "Cáo giữ ký ức và viên thư lại đi tìm người thân",
+  "Chọn một ngọn đèn, bạn sẽ quên mất ai?"
+ ],
+ "description": "Truyện tiệm đèn ký ức kể về một nơi khách được chọn một ngọn đèn, đổi lại họ quên mất một người.\nPhim theo chân một thư lại muốn tìm lại người thân, rồi mắc kẹt giữa những ký ức được cáo lưu trong lồng đèn.\n\nTiệm đèn này không bán không cho ai. Khách chọn một ngọn, và một người biến mất khỏi trí nhớ của họ. Một thư lại tìm đến vì muốn gặp lại người thân, rồi lạc giữa những ký ức nằm trong lồng đèn. Giữa bao nhiêu đoạn đời của người khác, ông có nhận ra điều mình đang tìm?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Tiệm đèn, viên thư lại, Cáo giữ ký ức và luật đổi đèn lấy ký ức đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TiemDenKyUc #CaoGiuKyUc #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện tiệm đèn ký ức",
+ "secondary_keywords": [
+  "cáo giữ ký ức",
+  "tiệm đèn kỳ lạ",
+  "truyện con cáo",
+  "truyện lồng đèn",
+  "truyện đổi ký ức"
+ ],
+ "long_tail_keywords": [
+  "truyện tiệm đèn đổi ký ức",
+  "truyện con cáo giữ ký ức",
+  "truyện kỳ ảo về lồng đèn",
+  "truyện người bán đèn bí ẩn",
+  "phim hoạt hình 3D về con cáo"
+ ],
+ "tags": [
+  "truyện tiệm đèn ký ức",
+  "cáo giữ ký ức",
+  "tiệm đèn",
+  "truyện tiệm đèn",
+  "truyện con cáo",
+  "truyện lồng đèn",
+  "truyện đổi ký ức",
+  "người bán đèn",
+  "truyện kỳ ảo",
+  "truyện kỳ ảo nguyên bản",
+  "hoạt hình 3d đen trắng",
+  "phim hoạt hình kỳ ảo",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TiemDenKyUc",
+  "#CaoGiuKyUc",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "giá của ánh sáng",
+ "thumbnail_text_options": [
+  "còn nhớ ai không?",
+  "giá của ánh sáng",
+  "đừng chọn vội"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-dem-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-048",
+   "film": "Phiên chợ bán những chiếc mặt nạ tự nói"
+  },
+  {
+   "id": "DT-055",
+   "film": "Trang sách cuối cùng tự viết lúc nửa đêm"
+  }
+ ],
+ "pinned_comment": "Nếu bước vào tiệm đèn này, kỷ niệm nào bạn nhất định không đem ra đổi? Kể cho mình nghe một chút nhé.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-050.mp4",
+  "subtitles": "dt-050.srt",
+  "thumbnail": "dt-050.jpg"
+ }
+}

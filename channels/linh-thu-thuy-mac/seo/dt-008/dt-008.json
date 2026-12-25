@@ -1,0 +1,91 @@
+{
+ "id": "DT-008",
+ "film": "Tranh và tiếng đá va trong núi Chương Nga",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Dị thú Tranh Sơn Hải Kinh: tiếng đá va ở khe núi không người",
+ "title_alternatives": [
+  "Con thú năm đuôi một sừng trên núi Chương Nga",
+  "Đi tìm tinh thể, gặp tiếng đá va đều như nhịp bước"
+ ],
+ "description": "Khe núi không người, đá vẫn va đều như nhịp bước: dị thú Tranh Sơn Hải Kinh có tiếng kêu đúng như thế.\nPhim kể về loài thú tên Tranh và một người đi tìm tinh thể, phải chọn giữa quay lại và lần theo tiếng kêu trong núi.\n\nMột người vào núi tìm tinh thể và nghe tiếng đá va nhau, đều như có ai đang bước. Quanh khe núi không một bóng người. Quay lại thì về tay không, còn đi tiếp thì phải lần theo một âm thanh chưa rõ phát ra từ đâu.\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Chương Nga có loài thú hình như báo đỏ, năm đuôi, một sừng. Tiếng kêu của nó như đá va nhau, tên là Tranh (猙).\n\nPhần kênh sáng tác: Người đi tìm tinh thể và lựa chọn trong khe núi là phần kênh sáng tác. Hình dáng, tiếng kêu và nơi ở của Tranh dựa theo sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DiThuTranh #ChuongNga #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "dị thú tranh sơn hải kinh",
+ "secondary_keywords": [
+  "thú tranh",
+  "猙",
+  "núi chương nga",
+  "dị thú năm đuôi một sừng",
+  "báo đỏ năm đuôi",
+  "truyền thuyết sơn hải kinh"
+ ],
+ "long_tail_keywords": [
+  "con tranh trong sơn hải kinh là con gì",
+  "dị thú năm đuôi một sừng tên gì",
+  "dị thú núi chương nga trong sơn hải kinh",
+  "con thú kêu như tiếng đá va nhau",
+  "con thú hình báo đỏ trong sơn hải kinh"
+ ],
+ "tags": [
+  "dị thú tranh sơn hải kinh",
+  "thú tranh",
+  "con tranh sơn hải kinh",
+  "猙",
+  "núi chương nga",
+  "dị thú năm đuôi",
+  "dị thú một sừng",
+  "tây sơn kinh",
+  "dị thú sơn hải kinh",
+  "truyền thuyết sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DiThuTranh",
+  "#ChuongNga",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "năm cái đuôi",
+ "thumbnail_text_options": [
+  "ai đang bước?",
+  "năm cái đuôi",
+  "quay lại đi"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ngang-giay-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-009",
+   "film": "Bác, con ngựa một sừng mà hổ cũng phải tránh"
+  },
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  }
+ ],
+ "pinned_comment": "Nghe tiếng đá va đều như nhịp bước trong khe núi vắng, bạn đoán đó là gì đầu tiên? Viết cho mình biết nhé.",
+ "sources": [
+  "Sơn Hải Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-008.mp4",
+  "subtitles": "dt-008.srt",
+  "thumbnail": "dt-008.jpg"
+ }
+}

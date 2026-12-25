@@ -1,0 +1,91 @@
+{
+ "id": "DT-006",
+ "film": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Lục Ngô và chín cái bóng phủ qua cổng núi Côn Lôn",
+ "title_alternatives": [
+  "Vị thần mặt người, vuốt hổ cai quản gò Côn Lôn",
+  "Ba chặng leo lên Côn Lôn, nơi thần Lục Ngô trông giữ"
+ ],
+ "description": "Chín cái bóng phủ qua cổng núi, người giữ cổng vẫn đứng im, và cái tên Lục Ngô gắn với chính ngọn núi này.\nPhim kể về Lục Ngô trong Sơn Hải Kinh và một chuyến leo Côn Lôn qua ba chặng đường, dẫn tới cánh cổng có người canh.\n\nĐường lên Côn Lôn có ba chặng, cuối đường là một cánh cổng. Người giữ cổng đứng im, trong khi chín cái bóng lặng lẽ phủ qua bậc đá. Kẻ leo núi phải tự hỏi mình đang đứng trước ai, và cần điều gì để được bước qua.\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi gò Côn Lôn là đô thành dưới hạ giới của Thiên Đế, do thần Lục Ngô cai quản. Vị thần ấy có thân hổ chín đuôi, mặt người và vuốt hổ.\n\nPhần kênh sáng tác: Chuyến leo núi ba chặng, người giữ cổng đứng im và thử thách trước cổng là phần kênh sáng tác. Sách chỉ tả hình dáng và chức phận của Lục Ngô.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LucNgo #ConLon #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "lục ngô",
+ "secondary_keywords": [
+  "thần lục ngô",
+  "陸吾",
+  "núi côn lôn",
+  "thần cai quản côn lôn",
+  "tây sơn kinh",
+  "thần thân hổ chín đuôi"
+ ],
+ "long_tail_keywords": [
+  "lục ngô là con gì",
+  "lục ngô trong sơn hải kinh",
+  "thần lục ngô cai quản núi côn lôn",
+  "thần mặt người thân hổ chín đuôi là ai",
+  "núi côn lôn trong sơn hải kinh"
+ ],
+ "tags": [
+  "lục ngô",
+  "thần lục ngô",
+  "lục ngô sơn hải kinh",
+  "lục ngô là con gì",
+  "陸吾",
+  "núi côn lôn",
+  "côn lôn sơn hải kinh",
+  "tây sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LucNgo",
+  "#ConLon",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai đứng đó?",
+ "thumbnail_text_options": [
+  "ai đứng đó?",
+  "đừng bước tiếp",
+  "còn một chặng"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 16,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-001",
+   "film": "Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu"
+  },
+  {
+   "id": "DT-005",
+   "film": "Đế Giang, sinh vật vô diện trong hang biết hát"
+  }
+ ],
+ "pinned_comment": "Nếu leo tới cổng núi và thấy người giữ cổng đứng im không nói gì, bạn sẽ lên tiếng trước hay đứng chờ? Kể mình nghe lý do nhé.",
+ "sources": [
+  "Sơn Hải Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-006.mp4",
+  "subtitles": "dt-006.srt",
+  "thumbnail": "dt-006.jpg"
+ }
+}

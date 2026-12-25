@@ -1,0 +1,92 @@
+{
+ "id": "DT-038",
+ "film": "Niên Thú, tiếng gầm đêm cuối năm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Niên Thú và ngọn đèn đỏ phải sáng tới bình minh",
+ "title_alternatives": [
+  "Con Niên đến đêm cuối năm, cả làng thức giữ cổng",
+  "Vì sao người giữ cổng sợ đèn tắt? Truyện Niên Thú ngày Tết"
+ ],
+ "description": "Đêm cuối năm, Niên Thú có thể tới, và người giữ cổng được dặn không để đèn đỏ tắt.\nPhim kể lại truyện dân gian ngày Tết qua một đêm canh cổng, khi cả làng cùng chờ trời sáng.\n\nĐêm cuối năm, người giữ cổng nhận một lời dặn: đèn đỏ phải sáng tới bình minh. Ngoài kia tối đặc, rồi có tiếng gầm vọng lại. Đêm còn dài, liệu ngọn đèn và những người sau cánh cổng có trụ được tới sáng?\n\nSách cổ và dân gian ghi gì: Truyện dân gian Tết kể con Niên đến vào đêm cuối năm, sợ màu đỏ, ánh lửa và tiếng nổ. Đây là truyện kể dân gian, không phải ghi chép trong kinh sách cổ.\n\nPhần kênh sáng tác: Người giữ cổng, ngôi làng và diễn biến của đêm canh là phần kênh dựng thêm trên nền truyện dân gian.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian Niên Thú.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NienThu #SuTichNgayTet #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "niên thú",
+ "secondary_keywords": [
+  "con niên",
+  "sự tích niên thú",
+  "quái thú niên",
+  "年獸",
+  "truyện dân gian tết",
+  "truyền thuyết đêm giao thừa"
+ ],
+ "long_tail_keywords": [
+  "niên thú là con gì",
+  "niên thú là gì",
+  "sự tích con niên ngày tết",
+  "vì sao niên thú sợ màu đỏ",
+  "niên thú xuất hiện vào đêm nào"
+ ],
+ "tags": [
+  "niên thú",
+  "con niên",
+  "niên thú là con gì",
+  "niên thú là gì",
+  "sự tích niên thú",
+  "sự tích con niên",
+  "truyền thuyết niên thú",
+  "truyện dân gian tết",
+  "sự tích ngày tết",
+  "đêm giao thừa",
+  "年獸",
+  "truyền thuyết trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NienThu",
+  "#SuTichNgayTet",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng mở cổng",
+ "thumbnail_text_options": [
+  "ai gác đêm nay?",
+  "đừng mở cổng",
+  "nó sắp đến"
+ ],
+ "thumb_nguon": "tam",
+ "thumb_bo_cuc": "ben-do-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-037",
+   "film": "Hỗn Độn và ngôi làng quên mất lối ra"
+  },
+  {
+   "id": "DT-034",
+   "film": "Thao Thiết, chiếc đỉnh càng đầy càng đói"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ, bạn được người lớn dặn kiêng điều gì trong đêm giao thừa? Kể cho mình nghe với nhé.",
+ "sources": [
+  "Truyện dân gian Niên Thú"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-038.mp4",
+  "subtitles": "dt-038.srt",
+  "thumbnail": "dt-038.jpg"
+ }
+}
