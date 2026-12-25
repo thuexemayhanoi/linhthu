@@ -1,18 +1,19 @@
-# CHECKPOINT · Linh Thú Thủy Mặc · 30 short thủy mặc có thoại (2026-12-15)
+# CHECKPOINT · Chuyện Linh Thú · 55 phim dài 3D đen trắng
 
-## Đã nghiệm thu
-1. 31 rig thủy mặc có bộ phận `jaw` (30 linh thú + người đi núi) do Opus 5.5 vẽ: `rigs/ink-talk/`. Hàm đi theo đầu, mở theo đường bao âm lượng từng câu.
-2. 30 storyboard có thoại (`storyboards-talk/`): 9–11 câu/clip, người kể + linh thú + người đi núi; người kể nói rõ phần nào là kênh sáng tác.
-3. Giọng VieNeu-TTS v3 Turbo (Apache-2.0, offline): người kể "Thiền Tâm Đức", người đi núi "Xuân Vĩnh" (cố định cả series), linh thú chọn 1 trong 7 giọng theo tính cách (`ytstudio/talk.py: CREATURE_VOICES`).
-4. Biểu cảm: gật theo nhịp nói, ngẩng khi hỏi, hất khi kêu, nghiêng đầu khi nghe. Phông thủy mặc, tuyết/sương/mưa, nhạc gảy + gió tự tổng hợp, phụ đề màu theo người nói.
-5. Dựng: GitHub Actions `talk-render.yml` (song song nhiều máy, ~3,5 phút/clip) + máy cloud. QA 30/30 PASS: 52,2–54,5 s, 1080×1920 BT.709, −14,2…−14,8 LUFS, đỉnh ≤ −1,1 dBFS, phụ đề đủ câu, không khung đen (`ledger/QA_THUY_MAC_THOAI_30.csv`).
-6. SEO YouTube do Opus viết (`seo/`), metadata.json mỗi clip: title có từ khóa linh thú, nhãn nội dung AI, privacy private.
-7. Chi phí Claude API thực tế: 14,11 USD (`ledger/COST_THUY_MAC_THOAI.json`; 0,68 USD là ước tính cho 7 storyboard bị ngắt không lưu usage).
+Repo này chỉ dựng phim dài. Phần short (bộ dựng 2D, rig, storyboard, SEO của 30 short đã đăng) còn nguyên ở repo `thuexemayhanoi/video-youtube`.
 
-## Giới hạn đã biết
-- Khẩu hình mở/khép theo âm lượng, chưa theo âm vị. Rig cắt khớp nên chuyển động hơi cứng.
-- 14/30 linh thú dùng giọng "Thái Sơn".
+## Hiện trạng (25/12/2026)
+- 557/557 tài sản đã QA (`DANH_MUC_TAI_SAN_557.xlsx`, ảnh ở `qa/assets/`, mã ở `cine3d/opus3d/engine/kit/linhthu/`).
+- Master Matrix: 55 phim, thời lượng 12–40 phút, tổng 985 phút (`MASTER_MATRIX_55_PHIM.xlsx`).
+  - 26 phim 12–15 phút, 20 phim 16–20 phút, 7 phim 21–30 phút, 2 phim 40 phút (DT-039 Bạch Xà, DT-041 Ngưu Ma Vương).
+- Nhạc O01–O40 trong `music/audio/`; giọng (`voices/`), tiếng động (`sfx/`).
+- Chưa dựng phim nào. Cả 55 phim đang ở trạng thái "Chờ làm".
 
-## Phiên sau
-- Phim dài: dùng lại `rigs/ink-talk/`, `ytstudio/talk.py`; chỉ vẽ rig mới cho linh thú mới.
-- Dựng: `gh workflow` talk-render với `keys` nhóm cách nhau bằng `|`; không dựng trên máy cloud 4 vCPU (27 phút/clip khi 3 luồng).
+## Việc tiếp theo
+1. Thêm secret `CINE3D_RUN_KEY` cho repo.
+2. Dựng phim thử DT-001 Cửu Vĩ Hồ (18 phút): cảnh đinh 30–45 giây để duyệt hình trước, rồi bản đủ.
+3. Pilot 5 phim (DT-001, DT-012, DT-027, DT-034, DT-045), rồi 5 lô mỗi lô 10 phim.
+
+## Quy tắc
+- Kịch bản phim không commit (repo công khai); gửi cho máy dựng bằng gói mã hoá (`cine3d/opus3d/cloud/`).
+- Mỗi phim xong: ghi Trạng thái, QA, link, phút render, chi phí API vào Master Matrix.

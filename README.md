@@ -2,8 +2,7 @@
 
 Kênh YouTube [@chuyenlinhthu](https://youtube.com/@chuyenlinhthu): thần thoại Trung Hoa kể bằng tiếng Việt, gồm rồng, phượng hoàng, kỳ lân, Cửu Vĩ Hồ và các dị thú trong Sơn Hải Kinh.
 
-- **Phim dài:** 55 phim, hoạt hình 3D đen trắng, khung 16:9 1920×1080, 24 fps, mỗi phim 12–40 phút.
-- **Short:** khung dọc 9:16, phong cách thủy mặc, cắt từ cảnh đinh của mỗi phim.
+Repo này chỉ dựng **55 phim dài**: hoạt hình 3D đen trắng, khung 16:9 1920×1080, 24 fps, mỗi phim 12–40 phút, tổng 985 phút. Short không làm ở repo này.
 
 Repo này công khai, nên GitHub Actions dựng phim miễn phí. Không commit kịch bản phim, khoá hay token. Kịch bản được gửi cho máy dựng dưới dạng gói mã hoá.
 
@@ -11,14 +10,13 @@ Repo này công khai, nên GitHub Actions dựng phim miễn phí. Không commit
 
 | Thư mục | Nội dung |
 |---|---|
-| `channels/linh-thu-thuy-mac/` | Master Matrix 55 phim (`MASTER_MATRIX_55_PHIM.xlsx`), sổ 557 tài sản (`DANH_MUC_TAI_SAN_557.xlsx`), kế hoạch, rig thủy mặc, storyboard, SEO, giọng, nhạc, tiếng động, sổ chi phí |
+| `channels/linh-thu-thuy-mac/` | Master Matrix 55 phim (`MASTER_MATRIX_55_PHIM.xlsx`), sổ 557 tài sản (`DANH_MUC_TAI_SAN_557.xlsx`), kế hoạch, giọng, nhạc, tiếng động, sổ chi phí |
 | `cine3d/opus3d/` | Bộ dựng phim 3D (three.js, chạy bằng Chromium không giao diện), gồm 557 tài sản Linh Thú trong `engine/kit/linhthu/` |
 | `cine3d/music/` | Công cụ tạo nhạc nền |
 | `qa/assets/` | Ảnh QA của từng tài sản: 3 góc ở bản đen trắng, linh thú có thêm bản thủy mặc |
-| `ytstudio/` | Bộ dựng short thủy mặc 2D có thoại (lô 30 short đầu) |
-| `vendor/vieneu-tts/` | Bộ cài giọng Việt VieNeu, chạy offline |
+| `vendor/vieneu-tts/` | Bộ cài giọng Việt VieNeu, chạy offline (máy dựng trên GitHub cài giọng từ đây) |
 | `production-kit/` | Bộ cài ACE-Step để tạo nhạc |
-| `.github/workflows/` | `cine3d-opus3d` (dựng phim), `linhthu-smoke` (chạy thử tài sản), `linhthu-music` (nhạc), `talk-render` (short thủy mặc) |
+| `.github/workflows/` | `cine3d-opus3d` (dựng phim), `linhthu-smoke` (chạy thử tài sản), `linhthu-music` (nhạc) |
 
 ## Bắt đầu
 

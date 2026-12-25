@@ -1,7 +1,7 @@
 # Kế hoạch tài sản · 55 phim dài Linh Thú (3D đen trắng)
 
 Nguồn: `MASTER_MATRIX_55_PHIM.xlsx` (55 tập DT-001…DT-055) + bộ dựng 3D `cine3d/opus3d` (nhánh `cine3d-film-dsl`).
-Phong cách: phim dài 3D đen trắng (`grade=silver-bw`), 16:9 1920×1080, 24 fps, 12–40 phút. Short: look `inkwash`, góc máy dọc 9:16 cắt từ cảnh đinh.
+Phong cách: phim dài 3D đen trắng (`grade=silver-bw`), 16:9 1920×1080, 24 fps, 12–40 phút.
 Nguyên tắc: mỗi phim một linh thú chính riêng, dàn vai người mới, tổ hợp bối cảnh mới; chỉ dùng lại engine và các khối dựng (thân, trang phục, mảnh kiến trúc).
 
 ## 1. Linh thú chính: 55 con, 6 dạng thân
@@ -66,8 +66,8 @@ Thư viện cần có:
 
 ## 6. Khối lượng dựng và chi phí ước tính
 
-- Thời lượng: theo Matrix hiện là 828 phút. Nếu đổi sang 12–40 phút (trung bình khoảng 22 phút) thì khoảng 1.200 phút, tức khoảng 1,7 triệu khung hình.
-- Tốc độ đo được: 0,23–0,36 giây mỗi khung trên runner không GPU. Tổng khoảng 110–170 giờ runner, chạy 20 runner song song, miễn phí vì repo công khai.
+- Thời lượng: Matrix chốt 985 phút (12–40 phút mỗi phim, cập nhật 25/12), khoảng 1,42 triệu khung hình.
+- Tốc độ đo được: 0,23–0,36 giây mỗi khung trên runner không GPU. Tổng khoảng 90–140 giờ runner, chạy 20 runner song song, miễn phí vì repo công khai.
 - Chi phí Claude API (Opus 5.5), ước tính, sẽ chốt lại sau phim thử:
 
 | Hạng mục | Ước tính (USD) |
