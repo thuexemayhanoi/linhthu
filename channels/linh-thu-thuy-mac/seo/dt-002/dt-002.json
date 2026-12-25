@@ -4,12 +4,12 @@
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
  "status": "cho-phim",
- "title": "Chúc Long: con mắt mở ra trên ngọn núi không có bình minh",
+ "title": "Chúc Long: ngọn núi nhắm mắt và đêm dài quá bảy nén hương",
  "title_alternatives": [
   "Vị thần nhắm mắt thì trời tối trong Sơn Hải Kinh",
   "Đoàn lữ hành chờ sáng dưới núi của Chúc Long"
  ],
- "description": "Đoàn lữ hành chờ mãi không thấy bình minh, cho đến khi một con mắt mở ra trên sườn núi của Chúc Long.\nPhim đi vào vùng núi nơi ngày đêm đổi nhịp khác thường, rồi đặt cạnh nhau hai đoạn cổ văn tả hai vị thần rất giống nhau.\n\nMột đoàn lữ hành dừng dưới chân núi, đợi trời sáng để đi tiếp. Trời không sáng. Trên sườn đá tối, có thứ gì đó chậm rãi mở ra. Ở nơi này, điều gì quyết định lúc nào là ngày, lúc nào là đêm?\n\nSách cổ và dân gian ghi gì: Đại Hoang Bắc Kinh trong Sơn Hải Kinh ghi ở núi Chương Vĩ có vị thần mặt người mình rắn, màu đỏ, nhắm mắt thì trời tối, mở mắt thì trời sáng, gọi là Chúc Long. Hải Ngoại Bắc Kinh chép một vị rất giống ở Chung Sơn, tên Chúc Âm.\n\nPhần kênh sáng tác: Đoàn lữ hành và đêm chờ sáng dưới chân núi là phần kênh sáng tác. Hình ảnh con mắt trong vách đá là cách kênh dựng lại lời tả trong sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChucLong #ChucAm #SonHaiKinh #ChuyenLinhThu",
+ "description": "Bảy nén hương đã tàn mà trời vẫn tối, đoàn xe muối kẹt lại dưới vách núi của Chúc Long.\nPhim đi vào vùng núi nơi ngày đêm đổi nhịp khác thường, rồi đặt cạnh nhau hai đoạn cổ văn tả hai vị thần rất giống nhau.\n\nMột đoàn xe muối dừng dưới vách đá, đợi trời sáng để qua đèo. Cậu bé giữ hương đếm đủ bảy nén, phía đông vẫn tối đen. Trên vách, một vệt sáng mảnh hé ra rồi tắt. Ở nơi này, điều gì quyết định lúc nào là ngày, lúc nào là đêm?\n\nSách cổ và dân gian ghi gì: Đại Hoang Bắc Kinh trong Sơn Hải Kinh ghi ở núi Chương Vĩ có vị thần mặt người mình rắn, màu đỏ, nhắm mắt thì trời tối, mở mắt thì trời sáng, gọi là Chúc Long. Hải Ngoại Bắc Kinh chép một vị rất giống ở Chung Sơn, tên Chúc Âm.\n\nPhần kênh sáng tác: Đoàn xe muối, bà chủ đoàn, người dẫn đường, cậu bé giữ hương và đêm chờ sáng bên đống lửa là phần kênh sáng tác. Khuôn mặt khổng lồ nhắm mắt trong vách đá là cách kênh dựng lại lời tả trong sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Đại Hoang Bắc Kinh; Sơn Hải Kinh, Hải Ngoại Bắc Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChucLong #ChucAm #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "chúc long",
  "secondary_keywords": [
   "chúc âm",
@@ -77,7 +77,8 @@
  ],
  "pinned_comment": "Nếu trời mãi không sáng, bạn sẽ ngồi yên chờ hay cầm đèn đi tiếp qua núi? Mình muốn nghe lựa chọn của bạn.",
  "sources": [
-  "Sơn Hải Kinh"
+  "Sơn Hải Kinh, Đại Hoang Bắc Kinh",
+  "Sơn Hải Kinh, Hải Ngoại Bắc Kinh"
  ],
  "original_story": false,
  "ai_voice": true,

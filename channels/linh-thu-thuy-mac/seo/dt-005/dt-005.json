@@ -9,7 +9,7 @@
   "Vị thần sáu chân bốn cánh trong Sơn Hải Kinh",
   "Người vẽ bản đồ lần theo tiếng hát trong hang tối"
  ],
- "description": "Điệu hát vọng ra từ khe núi, nhưng Đế Giang, kẻ đang ở trong đó, lại chẳng có mặt mũi.\nPhim kể cuộc gặp trong hang qua mắt một người vẽ bản đồ, nơi âm thanh dẫn đường thay cho ánh sáng.\n\nMột người vẽ bản đồ nghe tiếng hát vọng ra từ khe núi. Lần vào hang, người ấy gặp một sinh vật không mắt, không miệng. Tiếng hát vẫn vang quanh vách đá. Làm sao vẽ được một nơi chỉ có thể nghe, và điệu hát ấy muốn dẫn người ta đi đâu?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi ở Thiên Sơn có vị thần hình như túi vàng, đỏ như lửa, sáu chân bốn cánh, không có mặt mũi, biết ca múa, gọi là Đế Giang.\n\nPhần kênh sáng tác: Người vẽ bản đồ, hang đá và cuộc gặp trong phim là phần kênh sáng tác. Điệu hát và cách âm thanh dẫn đường cũng do kênh dựng, gợi từ chi tiết Đế Giang biết ca múa.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DeGiang #ThanKhongMat #SonHaiKinh #ChuyenLinhThu",
+ "description": "Điệu hát vọng ra từ khe núi, nhưng Đế Giang, kẻ đang ở trong đó, lại chẳng có mặt mũi.\nMột thợ vẽ bản đồ và cô gái đánh trống vào hang giữa đêm, khi đoàn gánh muối chờ đường đi trước lúc gà gáy.\n\nKhe núi cất tiếng hát, đoàn phu gánh muối sợ hãi dừng lại ngoài cửa hang. Thợ vẽ Khuê chỉ còn một đêm để giao tấm bản đồ đường xuyên núi. Anh vào hang cùng Bồng, cô gái đánh trống, rồi gặp một khối tròn to lớn không có mặt. Vì sao Đế Giang lại nhún chân theo tiếng trống, và tấm bản đồ có kịp xong trước khi trời sáng?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi ở Thiên Sơn có vị thần hình như túi vàng, đỏ như lửa, sáu chân bốn cánh, không có mặt mũi, biết ca múa, gọi là Đế Giang.\n\nPhần kênh sáng tác: Thợ vẽ Khuê, cô Bồng đánh trống, lão Đấu, Cai Trạch cùng đoàn gánh muối đều là nhân vật kênh sáng tác. Hang muối, tấm bản đồ phải giao trước lúc gà gáy và cuộc gặp Đế Giang trong đêm cũng do kênh dựng thêm, gợi từ chi tiết vị thần biết ca múa.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DeGiang #ThanKhongMat #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "đế giang",
  "secondary_keywords": [
   "thần đế giang",
@@ -47,9 +47,9 @@
   "#SonHaiKinh",
   "#ChuyenLinhThu"
  ],
- "thumbnail_text": "đừng hát theo",
+ "thumbnail_text": "không có mặt",
  "thumbnail_text_options": [
-  "nó nhìn bằng gì?",
+  "không có mặt",
   "đừng hát theo",
   "ai dẫn đường?"
  ],
@@ -75,9 +75,9 @@
    "film": "Hỗn Độn và ngôi làng quên mất lối ra"
   }
  ],
- "pinned_comment": "Nếu phải vẽ Đế Giang mà chỉ được nghe tiếng hát, bạn sẽ vẽ nét đầu tiên là gì? Kể cho mình ở dưới nhé.",
+ "pinned_comment": "Nếu soi đèn đi quanh một khối tròn trong hang mà phía nào cũng chỉ thấy lưng, bạn sẽ bỏ chạy hay đứng lại? Kể cho mình ở dưới nhé.",
  "sources": [
-  "Sơn Hải Kinh"
+  "Sơn Hải Kinh, Tây Sơn Kinh"
  ],
  "original_story": false,
  "ai_voice": true,

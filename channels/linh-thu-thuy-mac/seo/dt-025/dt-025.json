@@ -6,10 +6,10 @@
  "status": "cho-phim",
  "title": "Chu Tước và cánh chim đỏ hiện ra khi đèn tắt",
  "title_alternatives": [
-  "Chu Tước có phải là phượng hoàng không?",
-  "Người gác thành kể chuyện chim đỏ trên trời Nam"
+  "Chu Tước trên mái cửa Nam ngoảnh đầu về đâu?",
+  "Cụ gác đèn kể chuyện Chu Tước, mỗi lần một khác"
  ],
- "description": "Ngọn đèn cuối phố vừa tắt, trên nền trời phía Nam hiện ra một cánh chim đỏ mà người xưa gọi là Chu Tước.\nPhim kể một đêm đi tìm chim, lần theo lời người gác thành và những hoa văn trên ngói.\n\nĐèn cuối phố tắt, bầu trời phía Nam lại có một vệt đỏ mang hình cánh chim. Người gác thành kể điều mình biết, còn mái ngói giữ những hoa văn cũ. Mỗi dấu vết chỉ cho thấy một phần của con chim. Đêm ấy, người ta đã thấy Chu Tước hay một loài chim khác?\n\nSách cổ và dân gian ghi gì: Chu Tước là linh vật phương Nam trong Tứ tượng, gắn với bảy chòm sao phương Nam trong nhị thập bát tú và mùa hạ. Chu Tước và phượng hoàng là hai hình tượng khác nhau, tuy đời sau hay bị lẫn.\n\nPhần kênh sáng tác: Đêm tìm chim, lời kể của người gác thành và manh mối trên mái ngói là phần kênh sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuTuoc #ChuTuocTuTuong #ThanThu #ChuyenLinhThu",
+ "description": "Chín con Chu Tước nằm trên mái cửa Nam, riêng con ở giữa đã mất đầu, không ai chắc nó từng nhìn về đâu.\nCô thợ ngói Diễm phải khắc lại trước canh tư, nên tìm tới cụ gác đèn hay khoe từng thấy chim.\n\nCanh hai, đèn cuối phố vụt tắt, một cánh chim sáng lướt qua viên ngói cô Diễm đang khắc. Cô cần biết đầu chim quay về hướng nào, nếu không kịp trước canh tư, cả hàng ngói cha để lại sẽ bị dỡ. Cụ Bấc gác đèn nhận là đã thấy chim nhiều lần, nhưng mỗi lần kể lại một khác. Cô ôm viên ngói còn ẩm, theo cụ và bé Cúc đi qua từng mái nhà trong đêm.\n\nSách cổ và dân gian ghi gì: Chu Tước là linh vật phương Nam trong Tứ tượng, gắn với bảy chòm sao phương Nam trong nhị thập bát tú và mùa hạ. Chu Tước và phượng hoàng là hai hình tượng khác nhau, tuy đời sau hay bị lẫn.\n\nPhần kênh sáng tác: Cô thợ ngói Diễm, cụ Bấc gác đèn, bé Cúc, ông Lệ, con phố cửa Nam và viên ngói vỡ đầu chim đều do kênh sáng tác. Chuyện đi tìm hướng nhìn của chim trong một đêm cũng là phần kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Bảo tàng Thượng Hải, tư liệu về bốn linh vật giữ bốn phương.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuTuoc #ChuTuocTuTuong #ThanThu #ChuyenLinhThu",
  "primary_keyword": "chu tước",
  "secondary_keywords": [
   "朱雀",
@@ -47,9 +47,9 @@
   "#ThanThu",
   "#ChuyenLinhThu"
  ],
- "thumbnail_text": "không phải phượng",
+ "thumbnail_text": "chim nhìn về đâu",
  "thumbnail_text_options": [
-  "không phải phượng",
+  "chim nhìn về đâu",
   "nhìn về phía nam",
   "ai thấy nó bay?"
  ],
@@ -75,9 +75,9 @@
    "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều"
   }
  ],
- "pinned_comment": "Trước khi xem phim, bạn có từng nghĩ Chu Tước và phượng hoàng là một không? Kể mình nghe bạn biết tới Chu Tước lần đầu từ đâu nhé.",
+ "pinned_comment": "Nếu là cô Diễm, bạn sẽ khắc đầu chim ngoảnh sang trái, sang phải hay ngửa lên trời? Kể mình nghe vì sao bạn chọn hướng ấy nhé.",
  "sources": [
-  "Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ"
+  "Bảo tàng Thượng Hải, tư liệu về bốn linh vật giữ bốn phương"
  ],
  "original_story": false,
  "ai_voice": true,

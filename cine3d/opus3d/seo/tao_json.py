@@ -83,9 +83,13 @@ def viet(ids):
             json.dump(C, open(CHU, 'w'), ensure_ascii=False, indent=1)
         ids = list(hong); sua = '\n\nLần trước sai các điểm sau, hãy sửa: ' + json.dumps({F[i]['id']: e for i, e in hong.items()}, ensure_ascii=False)
         if hong: print('sửa', hong)
+def nguon(i, x):
+    """tên nguồn phim nêu: lấy theo kịch bản (doi_chieu.py) nếu có, không thì theo Master Matrix"""
+    if 'nguon' in x: return x['nguon']
+    return [] if F[i]['nguon'] == 'OR' else [NHAN_NGUON[F[i]['nguon']]]
 def mo_ta(i, x, chuong=CHUONG, het=None):
     f = F[i]; co = 'Sách cổ và dân gian ghi gì' if f['su_that'] else 'Nguồn truyện'
-    return f"{x['mo_dau'][0]}\n{x['mo_dau'][1]}\n\n{x['tom_tat']}\n\n{co}: {x['co_van']}\n\nPhần kênh sáng tác: {x['hu_cau']}\n\nChương:\n{chuong}\n\nNguồn: {NHAN_NGUON[f['nguon']]}.\nKênh {TEN_KENH}, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n{' '.join(the(i, x))}"
+    return f"{x['mo_dau'][0]}\n{x['mo_dau'][1]}\n\n{x['tom_tat']}\n\n{co}: {x['co_van']}\n\nPhần kênh sáng tác: {x['hu_cau']}\n\nChương:\n{chuong}\n\nNguồn: {'; '.join(nguon(i, x)) or NHAN_NGUON['OR']}.\nKênh {TEN_KENH}, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n{' '.join(the(i, x))}"
 def the(i, x): return list({h.lower(): h for h in x['hashtags'][:2] + [MUC[F[i]['mua']], '#ChuyenLinhThu']}.values())
 def lap():
     C = json.load(open(CHU))
@@ -95,7 +99,7 @@ def lap():
         T = list(dict.fromkeys([f['tu_khoa']] + [t.lower().strip() for t in x['tags']] + ['chuyện linh thú']))
         while len(', '.join(T)) > 480: T.pop(-2)
         j = dict(id=f['id'], film=f['ten'], channel=TEN_KENH, owner='Thu Hà', status='cho-phim', title=x['title'], title_alternatives=x['title_alternatives'], description=mo_ta(i, x), primary_keyword=f['tu_khoa'], secondary_keywords=x['secondary_keywords'], long_tail_keywords=x['long_tail_keywords'], tags=T, hashtags=the(i, x), thumbnail_text=cu.get('thumbnail_text') or x['thumbnail_text'][0], thumbnail_text_options=x['thumbnail_text'], thumb_nguon=cu.get('thumb_nguon'), thumb_bo_cuc=cu.get('thumb_bo_cuc'),
-            category={'id': 1, 'name': 'Phim và hoạt hình'}, language='vi', caption_language='vi', target_minutes=f['phut'], duration_seconds=None, chapters=[], playlist=f['mua'], end_screen=[{'id': e, 'film': F[int(e[3:])]['ten']} for e in x['end_screen'][:2]], pinned_comment=x['pinned_comment'], sources=[] if f['nguon'] == 'OR' else [NHAN_NGUON[f['nguon']]], original_story=f['nguon'] == 'OR', ai_voice=True, made_for_kids=False, privacy='private', files={'video': f'{k}.mp4', 'subtitles': f'{k}.srt', 'thumbnail': f'{k}.jpg'})
+            category={'id': 1, 'name': 'Phim và hoạt hình'}, language='vi', caption_language='vi', target_minutes=f['phut'], duration_seconds=None, chapters=[], playlist=f['mua'], end_screen=[{'id': e, 'film': F[int(e[3:])]['ten']} for e in x['end_screen'][:2]], pinned_comment=x['pinned_comment'], sources=nguon(i, x), original_story=f['nguon'] == 'OR', ai_voice=True, made_for_kids=False, privacy='private', files={'video': f'{k}.mp4', 'subtitles': f'{k}.srt', 'thumbnail': f'{k}.jpg'})
         json.dump(j, open(p, 'w'), ensure_ascii=False, indent=1)
     print(len(C), 'JSON')
 if __name__ == '__main__':
