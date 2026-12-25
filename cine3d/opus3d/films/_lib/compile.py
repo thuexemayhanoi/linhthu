@@ -301,12 +301,14 @@ for it in items:
 end = fr(max(t, pend_end) + .9); end_scene(end); scenes[si]['t1'] = end; outd = 6.0
 for sc in scenes: sc['t1'] = fr(sc['t1'])
 # ra khỏi sân khấu thì thôi có mặt
+def ra_(k):   # đích đến nằm ngoài sân khấu; chỗ đứng L1…R4 bị giãn rộng ở cảnh có thú lớn thì vẫn là trong
+    x = abs(k['x']); g = float(meta.get('spread', 1)) * scenes[k['scene']].get('spread', 1); return x > 5.2 and not any(abs(v[0]) < 4 and abs(x - abs(v[0]) * g) < .01 for v in SLOT.values())
 for cid, tr in tracks.items():
     out = []; gone = None
     for k in tr:
         if gone is not None and k['scene'] == gone[0] and abs(k.get('x', 0) - gone[1]) < .01 and k.get('x0') is None and not k.get('on'): continue
         gone = None
-        if k.get('mv') and abs(k['x']) > 5.2 and not k.get('on'): k['t1'] = fr(min(k['t1'], k['t0'] + k['mv'] + .05)); gone = (k['scene'], k['x'])
+        if k.get('mv') and ra_(k) and not k.get('on'): k['t1'] = fr(min(k['t1'], k['t0'] + k['mv'] + .05)); gone = (k['scene'], k['x'])
         out.append(k)
     tracks[cid] = out
 # ————— đạo diễn tự động: cắt cảnh —————
@@ -316,7 +318,7 @@ def xs(cid, scn, tt):
     for k in tracks[cid]:
         if k['scene'] == scn and k['t0'] - .01 <= tt < k['t1'] + .01: return k
 def moving(scn, a, b): return [cid for cid, tr in tracks.items() for k in tr if k['scene'] == scn and k.get('mv') and k['t0'] < b and k['t0'] + k['mv'] > a]
-def leaving(scn, cid, tt): return any(k['scene'] == scn and k.get('mv') and k['t0'] <= tt + .1 and abs(k['x']) > 5.2 for k in tracks[cid])
+def leaving(scn, cid, tt): return any(k['scene'] == scn and k.get('mv') and k['t0'] <= tt + .1 and ra_(k) for k in tracks[cid])
 AZ1 = [16, -14, 24, -22, 10, -9, 30, -28]; AZ2 = [0, 10, -10, 18, -17]; cz = 0; lasttype = ''; lastsub = None
 def add(scn, a, b, typ, subj=(), **kw):
     global lasttype, lastsub
@@ -404,7 +406,7 @@ new = []
 for s in shots:
     if s.get('intro') or not s['subj'] or s['type'] == 'ins': new.append(s); continue
     a, b, i = s['t0'], s['t1'], s['scene']; van = max(left_at(c, i, a, b) for c in s['subj'] if c in tracks)
-    if ((scenes[i].get('lt') or {}).get('K') or scenes[i]['set'].split()[0] in ('nha', 'nhagiau', 'cung', 'chuatrong', 'phongtay', 'lop', 'bep')) and any(k['scene'] == i and k.get('mv') and k['t0'] < b and k['t1'] > a and abs(k['x']) > 5.2 for c in s['subj'] for k in tracks[c]): s.update(type='est', subj=[], move='push', az=(-1 if (tracks[s['subj'][0]] or [{}])[-1].get('x', 0) > 0 else 1) * 8); new.append(s); continue
+    if ((scenes[i].get('lt') or {}).get('K') or scenes[i]['set'].split()[0] in ('nha', 'nhagiau', 'cung', 'chuatrong', 'phongtay', 'lop', 'bep')) and any(k['scene'] == i and k.get('mv') and k['t0'] < b and k['t1'] > a and ra_(k) for c in s['subj'] for k in tracks[c]): s.update(type='est', subj=[], move='push', az=(-1 if (tracks[s['subj'][0]] or [{}])[-1].get('x', 0) > 0 else 1) * 8); new.append(s); continue
     if van >= b - .35: new.append(s); continue
     stay = [c for c in on(i, max(a, van), b) if c not in s['subj'] and left_at(c, i, a, b) >= b - .1 and not leaving(i, c, van)]
     rest = {'scene': i, 't0': fr(van), 't1': b, 'type': 'ms' if len(stay) == 1 else 'group' if stay else 'est', 'subj': stay[:4], 'move': 'push', 'dir': 1, 'az': 10 if stay else 8}
