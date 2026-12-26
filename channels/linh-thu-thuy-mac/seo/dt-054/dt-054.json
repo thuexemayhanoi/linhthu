@@ -3,13 +3,13 @@
  "film": "Con rồng nằm dưới cồn cát biết thở",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện rồng cát sa mạc: cồn cát phồng theo nhịp thở",
  "title_alternatives": [
   "Con rồng nằm dưới cát và đoàn người giữa miền khô",
   "Đoàn đi xa nín thở, cồn cát cũng lặng theo?"
  ],
- "description": "Truyện rồng cát sa mạc bắt đầu khi đoàn người nhận ra cồn cát đang phồng lên đúng theo nhịp thở của họ.\nPhim kể về một đoàn buôn lạc đường, gần cạn nước, với một con rồng nằm ngay dưới lớp cát sau lưng.\n\nĐoàn mười một người đi lạc giữa miền khô, chỉ còn một túi nước. Cồn cát sau lưng họ phồng lên xẹp xuống đúng theo hơi thở của cả đoàn, và trong cát có một con mắt. Ông Lữ dẫn đường bắt mọi người im lặng, cô Huyền ôm cây đàn lại nghĩ khác. Thứ nằm dưới cồn cát đang rình họ, hay đang lắng nghe?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Con rồng cát, sa mạc có cồn cát biết thở, ông Lữ, cô Huyền và cả đoàn buôn đều do kênh Chuyện Linh Thú nghĩ ra, từ tạo hình đến cốt truyện.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#RongCat #RongSaMac #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện rồng cát sa mạc bắt đầu khi đoàn người nhận ra cồn cát đang phồng lên đúng theo nhịp thở của họ.\nPhim kể về một đoàn buôn lạc đường, gần cạn nước, với một con rồng nằm ngay dưới lớp cát sau lưng.\n\nĐoàn mười một người đi lạc giữa miền khô, chỉ còn một túi nước. Cồn cát sau lưng họ phồng lên xẹp xuống đúng theo hơi thở của cả đoàn, và trong cát có một con mắt. Ông Lữ dẫn đường bắt mọi người im lặng, cô Huyền ôm cây đàn lại nghĩ khác. Thứ nằm dưới cồn cát đang rình họ, hay đang lắng nghe?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Con rồng cát, sa mạc có cồn cát biết thở, ông Lữ, cô Huyền và cả đoàn buôn đều do kênh Chuyện Linh Thú nghĩ ra, từ tạo hình đến cốt truyện.\n\nChương:\n0:00 Nín thở\n1:16 Luật im lặng\n2:23 Cồn cát tách đôi\n6:09 Tiếng chuông lạc\n9:05 Người biết bài hát\n10:33 Giếng cổ\n13:32 Câu thứ tư\n16:53 Giá một bát nước\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#RongCat #RongSaMac #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện rồng cát sa mạc",
  "secondary_keywords": [
   "rồng cát",
@@ -52,8 +52,8 @@
   "đừng dừng chân",
   "nước ở đâu?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 19,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1095.42,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nín thở"
+  },
+  {
+   "start": 76,
+   "time": "1:16",
+   "title": "Luật im lặng"
+  },
+  {
+   "start": 143,
+   "time": "2:23",
+   "title": "Cồn cát tách đôi"
+  },
+  {
+   "start": 369,
+   "time": "6:09",
+   "title": "Tiếng chuông lạc"
+  },
+  {
+   "start": 545,
+   "time": "9:05",
+   "title": "Người biết bài hát"
+  },
+  {
+   "start": 633,
+   "time": "10:33",
+   "title": "Giếng cổ"
+  },
+  {
+   "start": 812,
+   "time": "13:32",
+   "title": "Câu thứ tư"
+  },
+  {
+   "start": 1013,
+   "time": "16:53",
+   "title": "Giá một bát nước"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
