@@ -3,13 +3,13 @@
  "film": "Tinh Vệ và những hòn đá ném xuống biển",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Tinh Vệ lấp biển: mỗi ngày một hòn đá, vẫn một vịnh biển",
  "title_alternatives": [
   "Con chim nhỏ mang đá ra Đông Hải mỗi ngày",
   "Chim Tinh Vệ trong Sơn Hải Kinh: mỏ trắng, chân đỏ"
  ],
- "description": "Chuyện Tinh Vệ lấp biển bắt đầu bằng một con chim nhỏ, một hòn đá và đúng một vịnh biển mỗi ngày.\nNhưng ở bến có ông Lão Vạn cứ chờ đá rơi là ngụp xuống vớt, còn cô Sen thì gặng hỏi mãi mà ông chỉ nói lảng.\n\nNgày nào cũng vậy, một con chim nhỏ bay về đúng một vịnh biển và thả xuống một hòn đá. Sóng khép lại, mặt nước không đổi. Hôm sau nó lại đến. Điều gì khiến một con chim không chịu thôi trước cả một vùng biển?\n\nSách cổ và dân gian ghi gì: Bắc Sơn Kinh ghi núi Phát Cưu có loài chim hình như quạ, đầu có hoa văn, mỏ trắng, chân đỏ, tên là Tinh Vệ. Chim vốn là con gái Viêm Đế tên Nữ Oa, ra chơi Đông Hải rồi chết đuối, hóa chim tha gỗ đá Tây Sơn lấp biển. Nữ Oa này khác với Nữ Oa vá trời.\n\nPhần kênh sáng tác: Làng chài bên vịnh, Lão Vạn ngày ngày ngụp vớt đá, cô Sen hay gặng hỏi và người cho Nữ Oa mượn thuyền đều do kênh sáng tác. Sách cổ chỉ kể đến chỗ chim tha gỗ đá lấp biển, những chuyện sau đó ở bến là phần kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Bắc Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TinhVeLapBien #ChimTinhVe #SonHaiKinh #ChuyenLinhThu",
+ "description": "Chuyện Tinh Vệ lấp biển bắt đầu bằng một con chim nhỏ, một hòn đá và đúng một vịnh biển mỗi ngày.\nNhưng ở bến có ông Lão Vạn cứ chờ đá rơi là ngụp xuống vớt, còn cô Sen thì gặng hỏi mãi mà ông chỉ nói lảng.\n\nNgày nào cũng vậy, một con chim nhỏ bay về đúng một vịnh biển và thả xuống một hòn đá. Sóng khép lại, mặt nước không đổi. Hôm sau nó lại đến. Điều gì khiến một con chim không chịu thôi trước cả một vùng biển?\n\nSách cổ và dân gian ghi gì: Bắc Sơn Kinh ghi núi Phát Cưu có loài chim hình như quạ, đầu có hoa văn, mỏ trắng, chân đỏ, tên là Tinh Vệ. Chim vốn là con gái Viêm Đế tên Nữ Oa, ra chơi Đông Hải rồi chết đuối, hóa chim tha gỗ đá Tây Sơn lấp biển. Nữ Oa này khác với Nữ Oa vá trời.\n\nPhần kênh sáng tác: Làng chài bên vịnh, Lão Vạn ngày ngày ngụp vớt đá, cô Sen hay gặng hỏi và người cho Nữ Oa mượn thuyền đều do kênh sáng tác. Sách cổ chỉ kể đến chỗ chim tha gỗ đá lấp biển, những chuyện sau đó ở bến là phần kênh kể thêm.\n\nChương:\n0:00 Hòn đá sứt\n1:36 Chuyện trong sách\n3:34 Người cõng đá\n7:35 Đếm lại\n10:12 Trước rạng sáng\n12:48 Phía núi Tây\n\nNguồn: Sơn Hải Kinh, Bắc Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TinhVeLapBien #ChimTinhVe #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "tinh vệ lấp biển",
  "secondary_keywords": [
   "chim tinh vệ",
@@ -53,8 +53,8 @@
   "vẫn quay lại",
   "nhỏ mà không lùi"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 897.88,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Hòn đá sứt"
+  },
+  {
+   "start": 96,
+   "time": "1:36",
+   "title": "Chuyện trong sách"
+  },
+  {
+   "start": 214,
+   "time": "3:34",
+   "title": "Người cõng đá"
+  },
+  {
+   "start": 455,
+   "time": "7:35",
+   "title": "Đếm lại"
+  },
+  {
+   "start": 612,
+   "time": "10:12",
+   "title": "Trước rạng sáng"
+  },
+  {
+   "start": 768,
+   "time": "12:48",
+   "title": "Phía núi Tây"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {
