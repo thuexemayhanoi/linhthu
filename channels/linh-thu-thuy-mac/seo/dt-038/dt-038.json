@@ -3,13 +3,13 @@
  "film": "Niên Thú, tiếng gầm đêm cuối năm",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Niên Thú và ngọn đèn đỏ phải sáng tới bình minh",
  "title_alternatives": [
   "Con Niên đến đêm cuối năm, cả làng thức giữ cổng",
   "Vì sao người giữ cổng sợ đèn tắt? Truyện Niên Thú ngày Tết"
  ],
- "description": "Đêm cuối năm, Niên Thú có thể tới, và người giữ cổng được dặn không để đèn đỏ tắt.\nPhim kể về ông Lịch và bé Xuân đi gom dầu, gom đèn cho cả làng khi hòm pháo đã ngấm nước.\n\nĐầu canh hai đêm ba mươi, băng ngoài hồ kêu từng tiếng đều như bước chân. Hòm pháo của làng ướt sũng, dầu trong đèn sắp cạn, mà nhà nào cũng cài then giữ phần mình. Ông Lịch gõ từng cánh cửa, chỉ mong đủ hai mươi bốn ngọn đèn đỏ trước canh ba. Vòng đèn ấy có khép kín kịp không?\n\nSách cổ và dân gian ghi gì: Truyện dân gian Tết kể con Niên đến vào đêm cuối năm, sợ màu đỏ, ánh lửa và tiếng nổ. Đây là truyện kể dân gian, không phải ghi chép trong kinh sách cổ.\n\nPhần kênh sáng tác: Ông Lịch, bé Xuân, bà Nhung, anh Tạo bán pháo, ngôi làng bên hồ băng và vòng hai mươi bốn ngọn đèn là phần kênh dựng thêm trên nền truyện dân gian.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian Niên Thú.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NienThu #SuTichNgayTet #YeuQuai #ChuyenLinhThu",
+ "description": "Đêm cuối năm, Niên Thú có thể tới, và người giữ cổng được dặn không để đèn đỏ tắt.\nPhim kể về ông Lịch và bé Xuân đi gom dầu, gom đèn cho cả làng khi hòm pháo đã ngấm nước.\n\nĐầu canh hai đêm ba mươi, băng ngoài hồ kêu từng tiếng đều như bước chân. Hòm pháo của làng ướt sũng, dầu trong đèn sắp cạn, mà nhà nào cũng cài then giữ phần mình. Ông Lịch gõ từng cánh cửa, chỉ mong đủ hai mươi bốn ngọn đèn đỏ trước canh ba. Vòng đèn ấy có khép kín kịp không?\n\nSách cổ và dân gian ghi gì: Truyện dân gian Tết kể con Niên đến vào đêm cuối năm, sợ màu đỏ, ánh lửa và tiếng nổ. Đây là truyện kể dân gian, không phải ghi chép trong kinh sách cổ.\n\nPhần kênh sáng tác: Ông Lịch, bé Xuân, bà Nhung, anh Tạo bán pháo, ngôi làng bên hồ băng và vòng hai mươi bốn ngọn đèn là phần kênh dựng thêm trên nền truyện dân gian.\n\nChương:\n0:00 Đầu canh hai\n2:13 Người bán pháo\n3:46 Dầu ép ba lượt\n5:54 Hai mươi ba ngón tay\n7:21 Ngoài cổng\n9:22 Ô trống\n10:59 Nhà tre\n13:41 Mồng một\n\nNguồn: Truyện dân gian Niên Thú.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NienThu #SuTichNgayTet #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "niên thú",
  "secondary_keywords": [
   "con niên",
@@ -54,8 +54,8 @@
   "đừng mở cổng",
   "nó sắp đến"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 929.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Đầu canh hai"
+  },
+  {
+   "start": 133,
+   "time": "2:13",
+   "title": "Người bán pháo"
+  },
+  {
+   "start": 226,
+   "time": "3:46",
+   "title": "Dầu ép ba lượt"
+  },
+  {
+   "start": 354,
+   "time": "5:54",
+   "title": "Hai mươi ba ngón tay"
+  },
+  {
+   "start": 441,
+   "time": "7:21",
+   "title": "Ngoài cổng"
+  },
+  {
+   "start": 562,
+   "time": "9:22",
+   "title": "Ô trống"
+  },
+  {
+   "start": 659,
+   "time": "10:59",
+   "title": "Nhà tre"
+  },
+  {
+   "start": 821,
+   "time": "13:41",
+   "title": "Mồng một"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {
