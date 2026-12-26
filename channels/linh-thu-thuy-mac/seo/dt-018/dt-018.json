@@ -3,13 +3,13 @@
  "film": "Tù Ngưu và khúc đàn giữa nhà hoang",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Tù Ngưu và cây đàn bỏ hoang tự ngân ba nốt mỗi đêm",
  "title_alternatives": [
   "Tù Ngưu là con gì mà được khắc trên đầu cây hồ cầm?",
   "Khúc nhạc dở dang trong căn nhà trống và đứa con mê nhạc của rồng"
  ],
- "description": "Sách cổ chép Tù Ngưu thích âm nhạc, còn trong căn nhà hoang này, một cây đàn vẫn phát ba nốt mỗi đêm.\nNữ nhạc công Thiều chỉ có một đêm để tìm lại khúc đàn của cô giáo cũ, trước khi thợ đến dỡ nhà.\n\nCăn nhà cũ của cô Tơ bỏ trống đã lâu, nhưng đêm nào trong nhà cũng vang lên ba nốt đàn. Thiều, người học trò từng bỏ dở lớp, trở về tìm khúc nhạc của cô để kịp kỳ thi trong cung. Chị chỉ được ở lại một đêm, vì sáng ra thợ sẽ đến dỡ nhà. Dưới ánh đèn, hình rồng nhỏ khắc trên đầu đàn bắt đầu cựa mình.\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Tù Ngưu thích âm nhạc, hình thú khắc trên đầu cây hồ cầm là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Nhạc công Thiều, cô Tơ, lái Thuận, bà Vĩ quét lá, căn nhà sắp bị dỡ và ba nốt đàn trong đêm đều do kênh sáng tác. Cảnh Tù Ngưu hóa thành bóng mực bò ra khỏi cây đàn cũng là chi tiết kênh thêm vào, dựa trên nét mê nhạc của linh thú này.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Lý Đông Dương, Ký long sinh cửu tử (Hoài Lộc Đường tập).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TuNguu #HoCam #RongTrungHoa #ChuyenLinhThu",
+ "description": "Sách cổ chép Tù Ngưu thích âm nhạc, còn trong căn nhà hoang này, một cây đàn vẫn phát ba nốt mỗi đêm.\nNữ nhạc công Thiều chỉ có một đêm để tìm lại khúc đàn của cô giáo cũ, trước khi thợ đến dỡ nhà.\n\nCăn nhà cũ của cô Tơ bỏ trống đã lâu, nhưng đêm nào trong nhà cũng vang lên ba nốt đàn. Thiều, người học trò từng bỏ dở lớp, trở về tìm khúc nhạc của cô để kịp kỳ thi trong cung. Chị chỉ được ở lại một đêm, vì sáng ra thợ sẽ đến dỡ nhà. Dưới ánh đèn, hình rồng nhỏ khắc trên đầu đàn bắt đầu cựa mình.\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Tù Ngưu thích âm nhạc, hình thú khắc trên đầu cây hồ cầm là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Nhạc công Thiều, cô Tơ, lái Thuận, bà Vĩ quét lá, căn nhà sắp bị dỡ và ba nốt đàn trong đêm đều do kênh sáng tác. Cảnh Tù Ngưu hóa thành bóng mực bò ra khỏi cây đàn cũng là chi tiết kênh thêm vào, dựa trên nét mê nhạc của linh thú này.\n\nChương:\n0:00 Ba nốt không người\n3:13 Con rồng trên cần đàn\n6:16 Lần ngược\n9:17 Giá một căn nhà\n10:47 Trọn khúc\n\nNguồn: Lý Đông Dương, Ký long sinh cửu tử (Hoài Lộc Đường tập).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TuNguu #HoCam #RongTrungHoa #ChuyenLinhThu",
  "primary_keyword": "tù ngưu",
  "secondary_keywords": [
   "con rồng thích âm nhạc",
@@ -53,8 +53,8 @@
   "đừng chạm dây",
   "nhà không người"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,34 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 734.33,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ba nốt không người"
+  },
+  {
+   "start": 193,
+   "time": "3:13",
+   "title": "Con rồng trên cần đàn"
+  },
+  {
+   "start": 376,
+   "time": "6:16",
+   "title": "Lần ngược"
+  },
+  {
+   "start": 557,
+   "time": "9:17",
+   "title": "Giá một căn nhà"
+  },
+  {
+   "start": 647,
+   "time": "10:47",
+   "title": "Trọn khúc"
+  }
+ ],
  "playlist": "Rồng và thủy quái",
  "end_screen": [
   {
