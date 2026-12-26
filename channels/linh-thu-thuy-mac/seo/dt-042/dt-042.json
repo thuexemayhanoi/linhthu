@@ -3,13 +3,13 @@
  "film": "Bạch Cốt Tinh và ba người khách trên đường núi",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Bạch Cốt Tinh và dấu chân giống nhau của ba người lạ",
  "title_alternatives": [
   "Ngộ Không cảnh báo, Đường Tăng không tin: Bạch Cốt Tinh",
   "Thiếu nữ, bà lão, ông lão và Bạch Cốt Tinh trong Tây Du Ký"
  ],
- "description": "Ba người khách, một kiểu dấu chân, và cái tên Bạch Cốt Tinh lẩn trong sương núi.\nPhim kể ba cuộc gặp trên dốc vắng qua mắt Sa Tăng, người duy nhất nhìn xuống đất và thấy điều không ổn.\n\nSa Tăng vạch phấn quanh gánh để canh đồ ăn, và nét phấn giữ lại dấu chân của một cô gái mang cơm. Tới xế trưa, một bà cụ đi tìm con cũng để lại đúng dấu ấy. Ngộ Không vung gậy, Đường Tăng chỉ thấy người vô tội ngã xuống. Người biết chuyện thì chưa dám mở lời. Bao giờ Sa Tăng mới nói ra điều mình đã thấy?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 27 kể một yêu tinh xương trắng ba lần biến hình để lừa thầy trò Đường Tăng. Ba hình dạng ấy là thiếu nữ, bà lão và ông lão.\n\nPhần kênh sáng tác: Dấu chân khuyết gót, vòng phấn của Sa Tăng, việc anh là người làm chứng và cảnh con yêu tập khóc dưới hang đều do kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, hồi 27.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachCotTinh #TayDuKy #YeuQuai #ChuyenLinhThu",
+ "description": "Ba người khách, một kiểu dấu chân, và cái tên Bạch Cốt Tinh lẩn trong sương núi.\nPhim kể ba cuộc gặp trên dốc vắng qua mắt Sa Tăng, người duy nhất nhìn xuống đất và thấy điều không ổn.\n\nSa Tăng vạch phấn quanh gánh để canh đồ ăn, và nét phấn giữ lại dấu chân của một cô gái mang cơm. Tới xế trưa, một bà cụ đi tìm con cũng để lại đúng dấu ấy. Ngộ Không vung gậy, Đường Tăng chỉ thấy người vô tội ngã xuống. Người biết chuyện thì chưa dám mở lời. Bao giờ Sa Tăng mới nói ra điều mình đã thấy?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 27 kể một yêu tinh xương trắng ba lần biến hình để lừa thầy trò Đường Tăng. Ba hình dạng ấy là thiếu nữ, bà lão và ông lão.\n\nPhần kênh sáng tác: Dấu chân khuyết gót, vòng phấn của Sa Tăng, việc anh là người làm chứng và cảnh con yêu tập khóc dưới hang đều do kênh thêm vào.\n\nChương:\n0:00 Nét phấn cạnh gánh\n4:01 Lần tha thứ nhất\n7:31 Nấm mộ nhẹ\n12:26 Điều thầy không tháo được\n20:08 Ba hình trong một nét\n24:23 Lạy bốn phía\n26:41 Chùa không sư\n\nNguồn: Tây Du Ký, hồi 27.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachCotTinh #TayDuKy #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "bạch cốt tinh",
  "secondary_keywords": [
   "bạch cốt phu nhân",
@@ -52,8 +52,8 @@
   "nhìn xuống đất",
   "ai đang đến?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 30,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1811.71,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nét phấn cạnh gánh"
+  },
+  {
+   "start": 241,
+   "time": "4:01",
+   "title": "Lần tha thứ nhất"
+  },
+  {
+   "start": 451,
+   "time": "7:31",
+   "title": "Nấm mộ nhẹ"
+  },
+  {
+   "start": 746,
+   "time": "12:26",
+   "title": "Điều thầy không tháo được"
+  },
+  {
+   "start": 1208,
+   "time": "20:08",
+   "title": "Ba hình trong một nét"
+  },
+  {
+   "start": 1463,
+   "time": "24:23",
+   "title": "Lạy bốn phía"
+  },
+  {
+   "start": 1601,
+   "time": "26:41",
+   "title": "Chùa không sư"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {
