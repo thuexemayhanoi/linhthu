@@ -3,13 +3,13 @@
  "film": "Hòn đảo chỉ nổi khi không người gọi tên",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện đảo rùa khổng lồ: đọc tên lên là đảo chìm",
  "title_alternatives": [
   "Hòn đảo trên lưng rùa và người chị ba mùa đi tìm em",
   "Đừng đọc to tên hòn đảo này trên bản đồ"
  ],
- "description": "Truyện đảo rùa khổng lồ mở ra bằng một cái tên trên bản đồ: vừa đọc lên, cả hòn đảo chìm xuống.\nPhim kể về chị Triều ba mùa biển đi tìm em trai, trên một hòn đảo chỉ nổi khi không ai gọi tên nó.\n\nRừng tre hiện ra trong sương, ngay trước mũi thuyền. Cậu Khải đọc tên đảo trên bản đồ, và cả hòn đảo tụt xuống nước. Em trai chị Triều đang ở trên đó, còn ba ngày nữa gió mùa đóng biển. Ba người trên thuyền phải lái tới một nơi mà không ai được nói tên. Họ sẽ gọi người ở trên đảo bằng cách nào?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hòn đảo, con rùa chở đảo, chị Triều, ông Bè, cậu Khải và lệ kiêng gọi tên đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoRuaKhongLo #RuaChoDao #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện đảo rùa khổng lồ mở ra bằng một cái tên trên bản đồ: vừa đọc lên, cả hòn đảo chìm xuống.\nPhim kể về chị Triều ba mùa biển đi tìm em trai, trên một hòn đảo chỉ nổi khi không ai gọi tên nó.\n\nRừng tre hiện ra trong sương, ngay trước mũi thuyền. Cậu Khải đọc tên đảo trên bản đồ, và cả hòn đảo tụt xuống nước. Em trai chị Triều đang ở trên đó, còn ba ngày nữa gió mùa đóng biển. Ba người trên thuyền phải lái tới một nơi mà không ai được nói tên. Họ sẽ gọi người ở trên đảo bằng cách nào?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hòn đảo, con rùa chở đảo, chị Triều, ông Bè, cậu Khải và lệ kiêng gọi tên đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n0:00 Rừng tre trong sương\n1:24 Trò kiêng một chữ\n4:07 Cái chỗ có đốt\n5:55 Hai chữ giống nhau\n7:42 Nghe nước\n9:32 Ngấn nước trên tre\n11:46 Rừng tre trượt\n13:55 Chỗ này nước sâu\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoRuaKhongLo #RuaChoDao #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện đảo rùa khổng lồ",
  "secondary_keywords": [
   "rùa khổng lồ",
@@ -52,8 +52,8 @@
   "im lặng mà chèo",
   "biến đâu rồi?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 16,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 970.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Rừng tre trong sương"
+  },
+  {
+   "start": 84,
+   "time": "1:24",
+   "title": "Trò kiêng một chữ"
+  },
+  {
+   "start": 247,
+   "time": "4:07",
+   "title": "Cái chỗ có đốt"
+  },
+  {
+   "start": 355,
+   "time": "5:55",
+   "title": "Hai chữ giống nhau"
+  },
+  {
+   "start": 462,
+   "time": "7:42",
+   "title": "Nghe nước"
+  },
+  {
+   "start": 572,
+   "time": "9:32",
+   "title": "Ngấn nước trên tre"
+  },
+  {
+   "start": 706,
+   "time": "11:46",
+   "title": "Rừng tre trượt"
+  },
+  {
+   "start": 835,
+   "time": "13:55",
+   "title": "Chỗ này nước sâu"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
