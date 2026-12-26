@@ -3,13 +3,13 @@
  "film": "Con cá khổng lồ dưới phố cổ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện cá khổng lồ dưới lòng đất, ngay dưới phố cổ",
  "title_alternatives": [
   "Kình mực ngủ dưới phố và người thợ sửa đường",
   "Trời khô nhiều tháng, ô cửa dưới đất vẫn soi bóng nước"
  ],
- "description": "Truyện cá khổng lồ dưới lòng đất mở ra từ những ô cửa ngầm vẫn phản chiếu mặt nước, dù trời đã khô nhiều tháng.\nPhim kể về bác Sỏi thợ lát đá và cậu con trai nghe thấy tiếng thở dưới nền phố, ngay trước ngày rước kiệu.\n\nPhố hạn đã bảy tháng, giếng không còn giọt nào, thế mà các ô cửa hầm vẫn ánh lên mặt nước. Cu Tí thấy một con mắt chớp trong đó, còn bác Sỏi chỉ lo trám cho kín mặt phố trước giờ rước kiệu. Khoảng cách giữa hai lần rung cứ ngắn dần. Dưới nền nhà của cả phố, thứ gì đang thở?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Kình mực, khu phố có những ô cửa ngầm, bác Sỏi, cu Tí, bà Riêu bán bún và quan phố Thịnh đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KinhMuc #CaKhongLo #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện cá khổng lồ dưới lòng đất mở ra từ những ô cửa ngầm vẫn phản chiếu mặt nước, dù trời đã khô nhiều tháng.\nPhim kể về bác Sỏi thợ lát đá và cậu con trai nghe thấy tiếng thở dưới nền phố, ngay trước ngày rước kiệu.\n\nPhố hạn đã bảy tháng, giếng không còn giọt nào, thế mà các ô cửa hầm vẫn ánh lên mặt nước. Cu Tí thấy một con mắt chớp trong đó, còn bác Sỏi chỉ lo trám cho kín mặt phố trước giờ rước kiệu. Khoảng cách giữa hai lần rung cứ ngắn dần. Dưới nền nhà của cả phố, thứ gì đang thở?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Kình mực, khu phố có những ô cửa ngầm, bác Sỏi, cu Tí, bà Riêu bán bún và quan phố Thịnh đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n0:00 Ô cửa có nước\n3:07 Chiếc chum không ai được xê\n5:02 Dưới đáy giếng\n6:55 Thẳng một hàng\n10:16 Phố dậy sóng\n13:00 Đêm nước lên\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KinhMuc #CaKhongLo #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện cá khổng lồ dưới lòng đất",
  "secondary_keywords": [
   "kình mực",
@@ -52,8 +52,8 @@
   "nước ở đâu ra?",
   "dưới chân là gì?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 887.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ô cửa có nước"
+  },
+  {
+   "start": 187,
+   "time": "3:07",
+   "title": "Chiếc chum không ai được xê"
+  },
+  {
+   "start": 302,
+   "time": "5:02",
+   "title": "Dưới đáy giếng"
+  },
+  {
+   "start": 415,
+   "time": "6:55",
+   "title": "Thẳng một hàng"
+  },
+  {
+   "start": 616,
+   "time": "10:16",
+   "title": "Phố dậy sóng"
+  },
+  {
+   "start": 780,
+   "time": "13:00",
+   "title": "Đêm nước lên"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
