@@ -3,13 +3,13 @@
  "film": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Lục Ngô và chín cái bóng phủ qua cổng núi Côn Lôn",
  "title_alternatives": [
   "Vị thần mặt người, vuốt hổ cai quản gò Côn Lôn",
   "Ba chặng leo lên Côn Lôn, nơi thần Lục Ngô trông giữ"
  ],
- "description": "Chín cái bóng phủ qua cổng núi, người giữ cổng vẫn đứng im, và cái tên Lục Ngô gắn với chính ngọn núi này.\nPhim kể về Lục Ngô trong Sơn Hải Kinh và một chuyến leo Côn Lôn qua ba chặng đường, dẫn tới cánh cổng có người canh.\n\nDưới chân Côn Lôn có một ngôi làng sáu mươi năm không có mùa xuân, nay chỉ còn thúng hạt giống cuối cùng. Ni cô già Diệu An cùng cậu bé Sửu mang chiếc hộp thờ ở chùa lên trả núi, trước khi tuyết lấp kín bậc đá. Lối cũ đã sạt, còn người có bản đồ đường vòng là một khách lạ tên Lộ, cứ hỏi mãi về chiếc hộp. Trên cao, chín cái bóng phủ qua cổng núi.\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi gò Côn Lôn là đô thành dưới hạ giới của Thiên Đế, do thần Lục Ngô cai quản. Vị thần ấy có thân hổ chín đuôi, mặt người và vuốt hổ.\n\nPhần kênh sáng tác: Ni cô Diệu An, cậu bé Sửu, người khách tên Lộ, ngôi làng mất mùa xuân và chiếc hộp đem trả núi đều do kênh sáng tác. Chuyến leo ba chặng và những lời thần hỏi ở cổng cũng là phần kênh kể thêm, sách không ghi.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LucNgo #ConLon #SonHaiKinh #ChuyenLinhThu",
+ "description": "Chín cái bóng phủ qua cổng núi, người giữ cổng vẫn đứng im, và cái tên Lục Ngô gắn với chính ngọn núi này.\nPhim kể về Lục Ngô trong Sơn Hải Kinh và một chuyến leo Côn Lôn qua ba chặng đường, dẫn tới cánh cổng có người canh.\n\nDưới chân Côn Lôn có một ngôi làng sáu mươi năm không có mùa xuân, nay chỉ còn thúng hạt giống cuối cùng. Ni cô già Diệu An cùng cậu bé Sửu mang chiếc hộp thờ ở chùa lên trả núi, trước khi tuyết lấp kín bậc đá. Lối cũ đã sạt, còn người có bản đồ đường vòng là một khách lạ tên Lộ, cứ hỏi mãi về chiếc hộp. Trên cao, chín cái bóng phủ qua cổng núi.\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi gò Côn Lôn là đô thành dưới hạ giới của Thiên Đế, do thần Lục Ngô cai quản. Vị thần ấy có thân hổ chín đuôi, mặt người và vuốt hổ.\n\nPhần kênh sáng tác: Ni cô Diệu An, cậu bé Sửu, người khách tên Lộ, ngôi làng mất mùa xuân và chiếc hộp đem trả núi đều do kênh sáng tác. Chuyến leo ba chặng và những lời thần hỏi ở cổng cũng là phần kênh kể thêm, sách không ghi.\n\nChương:\n0:00 Tiếng chổi im\n3:16 Chặng tuyết\n6:05 Chặng mây\n9:11 Kẻ gác cổng\n12:29 Ngọn đèn\n13:29 Bậc đá\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LucNgo #ConLon #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "lục ngô",
  "secondary_keywords": [
   "thần lục ngô",
@@ -53,8 +53,8 @@
   "đừng bước tiếp",
   "còn một chặng"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 16,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1013.04,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng chổi im"
+  },
+  {
+   "start": 196,
+   "time": "3:16",
+   "title": "Chặng tuyết"
+  },
+  {
+   "start": 365,
+   "time": "6:05",
+   "title": "Chặng mây"
+  },
+  {
+   "start": 551,
+   "time": "9:11",
+   "title": "Kẻ gác cổng"
+  },
+  {
+   "start": 749,
+   "time": "12:29",
+   "title": "Ngọn đèn"
+  },
+  {
+   "start": 809,
+   "time": "13:29",
+   "title": "Bậc đá"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {

@@ -3,13 +3,13 @@
  "film": "Ly Long và viên ngọc dưới cằm rồng",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Ly Long và viên ngọc dưới vực sâu chín tầng",
  "title_alternatives": [
   "Người thợ lặn lấy ngọc dưới cằm rồng khi Ly Long còn ngủ",
   "Ngụ ngôn Trang Tử về con rồng giữ viên ngọc nghìn vàng"
  ],
- "description": "Ly Long còn ngủ dưới đáy vực khi bàn tay người thợ lặn khép lại quanh viên ngọc.\nPhim dựng từ một ngụ ngôn của Trang Tử, kể về người lấy được ngọc quý và lựa chọn chờ anh sau lần lặn đầu.\n\nNhà Ngạn vay tiền thuốc cho mẹ, qua đêm nay chưa trả được thì mất chiếc thuyền bà để lại. Cậu lặn xuống vực sâu, gỡ viên ngọc dưới cằm Ly Long lúc rồng còn ngủ. Về tới bến sậy, cậu chờ một lời khen. Người cha chỉ bảo đập viên ngọc đi, và không chịu nói vì sao.\n\nSách cổ và dân gian ghi gì: Trang Tử, thiên Liệt Ngự Khấu, ghi rằng viên ngọc nghìn vàng nằm dưới cằm con ly long ở vực sâu chín tầng. Người lấy được ngọc là nhờ gặp lúc rồng ngủ.\n\nPhần kênh sáng tác: Ngạn, ông Lau, Út Lác, lái Phan, món nợ tiền thuốc và chiếc thuyền của mẹ là do kênh sáng tác thêm. Lần lặn thứ hai cũng là phần kênh kể tiếp, không có trong sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Trang Tử, thiên Liệt Ngự Khấu.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LyLong #NguNgonTrangTu #RongTrungHoa #ChuyenLinhThu",
+ "description": "Ly Long còn ngủ dưới đáy vực khi bàn tay người thợ lặn khép lại quanh viên ngọc.\nPhim dựng từ một ngụ ngôn của Trang Tử, kể về người lấy được ngọc quý và lựa chọn chờ anh sau lần lặn đầu.\n\nNhà Ngạn vay tiền thuốc cho mẹ, qua đêm nay chưa trả được thì mất chiếc thuyền bà để lại. Cậu lặn xuống vực sâu, gỡ viên ngọc dưới cằm Ly Long lúc rồng còn ngủ. Về tới bến sậy, cậu chờ một lời khen. Người cha chỉ bảo đập viên ngọc đi, và không chịu nói vì sao.\n\nSách cổ và dân gian ghi gì: Trang Tử, thiên Liệt Ngự Khấu, ghi rằng viên ngọc nghìn vàng nằm dưới cằm con ly long ở vực sâu chín tầng. Người lấy được ngọc là nhờ gặp lúc rồng ngủ.\n\nPhần kênh sáng tác: Ngạn, ông Lau, Út Lác, lái Phan, món nợ tiền thuốc và chiếc thuyền của mẹ là do kênh sáng tác thêm. Lần lặn thứ hai cũng là phần kênh kể tiếp, không có trong sách.\n\nChương:\n0:00 Dưới cằm\n1:10 Bến sậy\n4:49 Hộp hai ổ\n7:04 Lối cũ\n10:23 Mặt ngọc\n12:15 Hai nhịp thở\n\nNguồn: Trang Tử, thiên Liệt Ngự Khấu.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LyLong #NguNgonTrangTu #RongTrungHoa #ChuyenLinhThu",
  "primary_keyword": "ly long",
  "secondary_keywords": [
   "ngọc dưới cằm rồng",
@@ -53,8 +53,8 @@
   "lặn thêm lần nữa?",
   "đừng đánh thức"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 895.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Dưới cằm"
+  },
+  {
+   "start": 70,
+   "time": "1:10",
+   "title": "Bến sậy"
+  },
+  {
+   "start": 289,
+   "time": "4:49",
+   "title": "Hộp hai ổ"
+  },
+  {
+   "start": 424,
+   "time": "7:04",
+   "title": "Lối cũ"
+  },
+  {
+   "start": 623,
+   "time": "10:23",
+   "title": "Mặt ngọc"
+  },
+  {
+   "start": 735,
+   "time": "12:15",
+   "title": "Hai nhịp thở"
+  }
+ ],
  "playlist": "Rồng và thủy quái",
  "end_screen": [
   {

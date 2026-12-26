@@ -3,13 +3,13 @@
  "film": "Cửu Đầu Trùng, chín cái bóng trên đầm",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Cửu Đầu Trùng và những cái đầu quay dưới đầm Bích Ba",
  "title_alternatives": [
   "Bảo vật chùa Kim Quang biến mất và bóng cánh Cửu Đầu Trùng",
   "Một bóng cánh, nhiều cái đầu: Cửu Đầu Trùng trong Tây Du Ký"
  ],
- "description": "Mặt đầm chỉ in một bóng cánh, nhưng dưới nước, Cửu Đầu Trùng nhìn về chín hướng.\nPhim kể đêm thầy trò Đường Tăng tìm lại viên xá lợi bị mất, từ ngọn tháp chùa Kim Quang xuống đầm Bích Ba.\n\nTháp chùa Kim Quang tắt sáng từ đêm mất xá lợi, và các sư phải đeo gông vì tội trộm. Trống sáng là quan tới giải sư Tuệ Đăng đi. Ông chỉ có một chiếc bát cặn bùn, hứng từ trận mưa rơi đúng một mái chùa. Tôn Ngộ Không cầm chiếc bát ấy lên tháp, rồi lần ra một mặt đầm phẳng lặng. Làm sao tới gần kẻ có chín cái đầu, không lúc nào quên nhìn sau lưng?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 62 đến 63 kể Cửu Đầu Trùng là phò mã của Vạn Thánh Long Vương ở đầm Bích Ba. Nhân vật này dính vào vụ mất xá lợi Phật trên tháp chùa Kim Quang nước Tế Tái.\n\nPhần kênh sáng tác: Sư Tuệ Đăng với chiếc bát cặn bùn, cách chín cái đầu chia nhau canh và nhiều lời đối đáp trong đêm là phần kênh kể thêm. Hình một bóng cánh trên mặt đầm cũng là cách kênh hình dung nhân vật.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, hồi 62 đến 63.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CuuDauTrung #DamBichBa #YeuQuai #ChuyenLinhThu",
+ "description": "Mặt đầm chỉ in một bóng cánh, nhưng dưới nước, Cửu Đầu Trùng nhìn về chín hướng.\nPhim kể đêm thầy trò Đường Tăng tìm lại viên xá lợi bị mất, từ ngọn tháp chùa Kim Quang xuống đầm Bích Ba.\n\nTháp chùa Kim Quang tắt sáng từ đêm mất xá lợi, và các sư phải đeo gông vì tội trộm. Trống sáng là quan tới giải sư Tuệ Đăng đi. Ông chỉ có một chiếc bát cặn bùn, hứng từ trận mưa rơi đúng một mái chùa. Tôn Ngộ Không cầm chiếc bát ấy lên tháp, rồi lần ra một mặt đầm phẳng lặng. Làm sao tới gần kẻ có chín cái đầu, không lúc nào quên nhìn sau lưng?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 62 đến 63 kể Cửu Đầu Trùng là phò mã của Vạn Thánh Long Vương ở đầm Bích Ba. Nhân vật này dính vào vụ mất xá lợi Phật trên tháp chùa Kim Quang nước Tế Tái.\n\nPhần kênh sáng tác: Sư Tuệ Đăng với chiếc bát cặn bùn, cách chín cái đầu chia nhau canh và nhiều lời đối đáp trong đêm là phần kênh kể thêm. Hình một bóng cánh trên mặt đầm cũng là cách kênh hình dung nhân vật.\n\nChương:\n0:00 Bóng cánh trên đầm\n1:12 Chiếc bát không rửa\n7:26 Kẻ không có sau lưng\n10:38 Nhìn từ đáy lên\n13:58 Phò mã trở về\n17:48 Dưới chân tháp\n\nNguồn: Tây Du Ký, hồi 62 đến 63.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CuuDauTrung #DamBichBa #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "cửu đầu trùng",
  "secondary_keywords": [
   "cửu đầu phò mã",
@@ -54,8 +54,8 @@
   "đừng nhìn xuống",
   "ai lấy bảo vật?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 22,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1326.25,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bóng cánh trên đầm"
+  },
+  {
+   "start": 72,
+   "time": "1:12",
+   "title": "Chiếc bát không rửa"
+  },
+  {
+   "start": 446,
+   "time": "7:26",
+   "title": "Kẻ không có sau lưng"
+  },
+  {
+   "start": 638,
+   "time": "10:38",
+   "title": "Nhìn từ đáy lên"
+  },
+  {
+   "start": 838,
+   "time": "13:58",
+   "title": "Phò mã trở về"
+  },
+  {
+   "start": 1068,
+   "time": "17:48",
+   "title": "Dưới chân tháp"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {

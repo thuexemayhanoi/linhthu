@@ -3,13 +3,13 @@
  "film": "Bác, con ngựa một sừng mà hổ cũng phải tránh",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Thú Bác Sơn Hải Kinh: vì sao dấu chân hổ quay đầu?",
  "title_alternatives": [
   "Con ngựa trắng một sừng ăn cả hổ báo trên núi Trung Khúc",
   "Người thợ săn và tiếng trống lạ phía cuối đèo"
  ],
- "description": "Dấu chân hổ bỗng quay đầu trước một lối hẹp, còn thú Bác Sơn Hải Kinh thì được ghi là loài ăn cả hổ báo.\nPhim kể về loài thú một sừng tên Bác và một thợ săn lần theo dấu chân, tiếng động trên con đường qua đèo.\n\nTrùm săn Lực đã nhận tiền để hạ con hổ bắt trâu nhà Nhím, cậu học trò nhỏ theo anh học đọc dấu. Dấu hổ mới nguyên, vậy mà đến sát lối hẹp lên đèo thì xoay ngược lại. Trời sắp tối, sáng mai cả làng sẽ lùa trâu qua đây. Con hổ giở mẹo lừa người săn, hay trong khe đèo còn thứ gì khác?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Trung Khúc có loài thú hình như ngựa, thân trắng đuôi đen, một sừng, răng và vuốt hổ. Tiếng nó như tiếng trống, ăn cả hổ báo, tên là Bác (駮).\n\nPhần kênh sáng tác: Trùm săn Lực, cậu bé Nhím, lý trưởng Bảng, ngôi làng dưới chân đèo và đêm lần theo dấu con hổ bắt trâu đều do kênh sáng tác. Sách chỉ tả hình dáng, tiếng kêu và món ăn của Bác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThuBac #NguaMotSung #SonHaiKinh #ChuyenLinhThu",
+ "description": "Dấu chân hổ bỗng quay đầu trước một lối hẹp, còn thú Bác Sơn Hải Kinh thì được ghi là loài ăn cả hổ báo.\nPhim kể về loài thú một sừng tên Bác và một thợ săn lần theo dấu chân, tiếng động trên con đường qua đèo.\n\nTrùm săn Lực đã nhận tiền để hạ con hổ bắt trâu nhà Nhím, cậu học trò nhỏ theo anh học đọc dấu. Dấu hổ mới nguyên, vậy mà đến sát lối hẹp lên đèo thì xoay ngược lại. Trời sắp tối, sáng mai cả làng sẽ lùa trâu qua đây. Con hổ giở mẹo lừa người săn, hay trong khe đèo còn thứ gì khác?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Trung Khúc có loài thú hình như ngựa, thân trắng đuôi đen, một sừng, răng và vuốt hổ. Tiếng nó như tiếng trống, ăn cả hổ báo, tên là Bác (駮).\n\nPhần kênh sáng tác: Trùm săn Lực, cậu bé Nhím, lý trưởng Bảng, ngôi làng dưới chân đèo và đêm lần theo dấu con hổ bắt trâu đều do kênh sáng tác. Sách chỉ tả hình dáng, tiếng kêu và món ăn của Bác.\n\nChương:\n0:00 Dấu quay đầu\n1:35 Bài học dưới đuốc\n3:10 Trống trong khe\n4:51 Hai con vật\n6:24 Dấu đè lên dép\n7:41 Sừng trắng\n9:30 Trả tiền\n11:21 Hai ngả\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThuBac #NguaMotSung #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "thú bác sơn hải kinh",
  "secondary_keywords": [
   "dị thú bác",
@@ -53,8 +53,8 @@
   "nó ăn cả báo",
   "đừng vào lối này"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 765.58,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Dấu quay đầu"
+  },
+  {
+   "start": 95,
+   "time": "1:35",
+   "title": "Bài học dưới đuốc"
+  },
+  {
+   "start": 190,
+   "time": "3:10",
+   "title": "Trống trong khe"
+  },
+  {
+   "start": 291,
+   "time": "4:51",
+   "title": "Hai con vật"
+  },
+  {
+   "start": 384,
+   "time": "6:24",
+   "title": "Dấu đè lên dép"
+  },
+  {
+   "start": 461,
+   "time": "7:41",
+   "title": "Sừng trắng"
+  },
+  {
+   "start": 570,
+   "time": "9:30",
+   "title": "Trả tiền"
+  },
+  {
+   "start": 681,
+   "time": "11:21",
+   "title": "Hai ngả"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {

@@ -3,13 +3,13 @@
  "film": "Giải Trãi và phiên xử dưới điện tối",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Giải Trãi và hai nhân chứng nói cùng một câu",
  "title_alternatives": [
   "Con thú một sừng bước vào phiên xử, nó tiến về phía ai?",
   "Vì sao Giải Trãi thành biểu tượng của việc xét xử?"
  ],
- "description": "Hai nhân chứng khai giống nhau từng chữ, và Giải Trãi lặng lẽ bước về phía một người.\nPhim kể một phiên xử dưới điện tối, nơi con thú một sừng được tin là biết ai có tội.\n\nTrong điện tối, phiên xử chỉ dài bằng một cây nến. Hai nhân chứng khai chị Vóc lấy trộm lụa cống, giống nhau tới cả tiếng thở dài. Con thú một sừng rời chỗ, bước về phía chị, rồi dừng lại mà không húc. Chị xin mọi người đi nghe thử tiếng cửa kho trong lời khai. Nến tàn thì án tự thành, sự thật có tới kịp không?\n\nSách cổ và dân gian ghi gì: Tư liệu của Cố Cung tả Giải Trãi là con thú một sừng, phân biệt được đúng sai và húc kẻ gian. Vì thế nó thành biểu tượng của việc xét xử.\n\nPhần kênh sáng tác: Chị Vóc, quan Đoan, thư lại Kỷ, anh Rổ, lái Mưu, vụ mất lụa cống và luật xử theo cây nến là phần kênh sáng tác. Hình ảnh con thú trong phim cũng do kênh dựng.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tư liệu của Cố Cung về Giải Trãi.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#GiaiTrai #ThanThuXuAn #ThanThu #ChuyenLinhThu",
+ "description": "Hai nhân chứng khai giống nhau từng chữ, và Giải Trãi lặng lẽ bước về phía một người.\nPhim kể một phiên xử dưới điện tối, nơi con thú một sừng được tin là biết ai có tội.\n\nTrong điện tối, phiên xử chỉ dài bằng một cây nến. Hai nhân chứng khai chị Vóc lấy trộm lụa cống, giống nhau tới cả tiếng thở dài. Con thú một sừng rời chỗ, bước về phía chị, rồi dừng lại mà không húc. Chị xin mọi người đi nghe thử tiếng cửa kho trong lời khai. Nến tàn thì án tự thành, sự thật có tới kịp không?\n\nSách cổ và dân gian ghi gì: Tư liệu của Cố Cung tả Giải Trãi là con thú một sừng, phân biệt được đúng sai và húc kẻ gian. Vì thế nó thành biểu tượng của việc xét xử.\n\nPhần kênh sáng tác: Chị Vóc, quan Đoan, thư lại Kỷ, anh Rổ, lái Mưu, vụ mất lụa cống và luật xử theo cây nến là phần kênh sáng tác. Hình ảnh con thú trong phim cũng do kênh dựng.\n\nChương:\n0:00 Hai cái miệng\n1:28 Con thú đứng lại\n2:50 Cánh cửa câm\n5:05 Giá một khung cửi\n6:50 Đọc từ cuối lên\n8:39 Ba tiếng kẽo kẹt\n10:11 Bóng trên tường\n12:46 Dưới thềm\n\nNguồn: Tư liệu của Cố Cung về Giải Trãi.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#GiaiTrai #ThanThuXuAn #ThanThu #ChuyenLinhThu",
  "primary_keyword": "giải trãi",
  "secondary_keywords": [
   "giải trĩ",
@@ -51,8 +51,8 @@
   "sừng chỉ về ai?",
   "con thú biết tội"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -60,8 +60,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 864.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Hai cái miệng"
+  },
+  {
+   "start": 88,
+   "time": "1:28",
+   "title": "Con thú đứng lại"
+  },
+  {
+   "start": 170,
+   "time": "2:50",
+   "title": "Cánh cửa câm"
+  },
+  {
+   "start": 305,
+   "time": "5:05",
+   "title": "Giá một khung cửi"
+  },
+  {
+   "start": 410,
+   "time": "6:50",
+   "title": "Đọc từ cuối lên"
+  },
+  {
+   "start": 519,
+   "time": "8:39",
+   "title": "Ba tiếng kẽo kẹt"
+  },
+  {
+   "start": 611,
+   "time": "10:11",
+   "title": "Bóng trên tường"
+  },
+  {
+   "start": 766,
+   "time": "12:46",
+   "title": "Dưới thềm"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {

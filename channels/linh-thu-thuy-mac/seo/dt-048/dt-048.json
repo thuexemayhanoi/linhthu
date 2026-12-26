@@ -3,13 +3,13 @@
  "film": "Phiên chợ bán những chiếc mặt nạ tự nói",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện phiên chợ mặt nạ biết gọi tên người mua",
  "title_alternatives": [
   "Thú đeo mặt nạ và món đồ người con mua cho cha",
   "Chưa tới sạp, mặt nạ gỗ đã nhắc tên bạn"
  ],
- "description": "Truyện phiên chợ mặt nạ kể về những gương mặt gỗ biết nhắc tên người mua trước khi họ bước tới sạp.\nPhim theo chân Hoan, anh lái buôn trẻ mua quà cho cha, và cái giá lạ mà chủ sạp đòi thay cho tiền.\n\nGiữa chợ đêm, một chiếc mặt nạ gỗ bé bằng bàn tay gọi đúng tên Hoan. Anh chỉ định mua quà cho cha, người sắp diễn buổi chót ở sân đền làng. Chủ sạp không lấy tiền, chỉ xin một câu hẹn. Hoan nói xong thì nghe chính giọng mình cất lên từ trên giá. Trời sáng là đoàn buôn đi, còn anh thì chưa đòi lại được tiếng nói.\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Phiên chợ, những chiếc mặt nạ biết nói, Hoan, ông Phường, chị Thơm và Thú đeo mặt nạ đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#PhienChoMatNa #ThuDeoMatNa #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện phiên chợ mặt nạ kể về những gương mặt gỗ biết nhắc tên người mua trước khi họ bước tới sạp.\nPhim theo chân Hoan, anh lái buôn trẻ mua quà cho cha, và cái giá lạ mà chủ sạp đòi thay cho tiền.\n\nGiữa chợ đêm, một chiếc mặt nạ gỗ bé bằng bàn tay gọi đúng tên Hoan. Anh chỉ định mua quà cho cha, người sắp diễn buổi chót ở sân đền làng. Chủ sạp không lấy tiền, chỉ xin một câu hẹn. Hoan nói xong thì nghe chính giọng mình cất lên từ trên giá. Trời sáng là đoàn buôn đi, còn anh thì chưa đòi lại được tiếng nói.\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Phiên chợ, những chiếc mặt nạ biết nói, Hoan, ông Phường, chị Thơm và Thú đeo mặt nạ đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n0:00 Tiếng gọi sau sạp\n2:44 Chiếc đinh thấp\n4:23 Hàng trầu không tiếng cười\n5:38 Ba lần chỉ\n10:03 Mặt cuối cùng\n12:38 Không hứa\n14:22 Buổi diễn chót\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#PhienChoMatNa #ThuDeoMatNa #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện phiên chợ mặt nạ",
  "secondary_keywords": [
   "thú đeo mặt nạ",
@@ -52,8 +52,8 @@
   "ai sau lớp gỗ?",
   "gỗ biết nói"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 17,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1025.83,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng gọi sau sạp"
+  },
+  {
+   "start": 164,
+   "time": "2:44",
+   "title": "Chiếc đinh thấp"
+  },
+  {
+   "start": 263,
+   "time": "4:23",
+   "title": "Hàng trầu không tiếng cười"
+  },
+  {
+   "start": 338,
+   "time": "5:38",
+   "title": "Ba lần chỉ"
+  },
+  {
+   "start": 603,
+   "time": "10:03",
+   "title": "Mặt cuối cùng"
+  },
+  {
+   "start": 758,
+   "time": "12:38",
+   "title": "Không hứa"
+  },
+  {
+   "start": 862,
+   "time": "14:22",
+   "title": "Buổi diễn chót"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {

@@ -3,13 +3,13 @@
  "film": "Tỳ Hưu, con thú đá ngoài cổng kho",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Tỳ Hưu: qua một đêm, cặp thú đá cùng quay mặt",
  "title_alternatives": [
   "Kho mất ba món đồ, cặp thú đá quay lưng ra phố",
   "Tỳ Hưu ở hiệu cầm đồ: linh vật giữ của đang nhìn gì?"
  ],
- "description": "Sáng ra, cặp tỳ hưu đá ngoài cổng kho đã quay mặt, cùng nhìn về một góc.\nTrong kho hiệu cầm đồ thiếu ba món, và bà Quyên giữ chìa chỉ còn một ngày một đêm để tìm lại.\n\nKho của một hiệu cầm đồ mất ba món, trong khi ổ khoá vẫn nguyên. Cũng qua đêm đó, cặp tỳ hưu đá trước cửa đổi hướng, cùng ngó về một bức vách trống. Bà Quyên, người giữ chìa, phải tìm đủ đồ trước sáng hôm sau, nếu không sẽ mất nhà. Tối ấy, bà tự khoá mình trong kho để chờ kẻ trộm.\n\nSách cổ và dân gian ghi gì: Worcester Art Museum giữ một pho Tỳ Hưu trong dáng sải bước. Việc coi tỳ hưu là linh vật giữ của là quan niệm dân gian đời sau. Tên gọi và tạo hình của con thú này có nhiều dị bản.\n\nPhần kênh sáng tác: Hiệu cầm đồ, bà Quyên, chủ Phát, anh thợ đá, chuyện ba món đồ mất và cặp tượng đổi hướng đều do kênh sáng tác. Dáng miệng to, một sừng, thân chắc là lựa chọn tạo hình của phim.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Worcester Art Museum, tượng Tỳ Hưu đang sải bước.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TyHuu #LinhVatGiuCua #ThanThu #ChuyenLinhThu",
+ "description": "Sáng ra, cặp tỳ hưu đá ngoài cổng kho đã quay mặt, cùng nhìn về một góc.\nTrong kho hiệu cầm đồ thiếu ba món, và bà Quyên giữ chìa chỉ còn một ngày một đêm để tìm lại.\n\nKho của một hiệu cầm đồ mất ba món, trong khi ổ khoá vẫn nguyên. Cũng qua đêm đó, cặp tỳ hưu đá trước cửa đổi hướng, cùng ngó về một bức vách trống. Bà Quyên, người giữ chìa, phải tìm đủ đồ trước sáng hôm sau, nếu không sẽ mất nhà. Tối ấy, bà tự khoá mình trong kho để chờ kẻ trộm.\n\nSách cổ và dân gian ghi gì: Worcester Art Museum giữ một pho Tỳ Hưu trong dáng sải bước. Việc coi tỳ hưu là linh vật giữ của là quan niệm dân gian đời sau. Tên gọi và tạo hình của con thú này có nhiều dị bản.\n\nPhần kênh sáng tác: Hiệu cầm đồ, bà Quyên, chủ Phát, anh thợ đá, chuyện ba món đồ mất và cặp tượng đổi hướng đều do kênh sáng tác. Dáng miệng to, một sừng, thân chắc là lựa chọn tạo hình của phim.\n\nChương:\n0:00 Thiếu ba\n1:28 Người đòi đồ\n3:32 Canh ba\n6:53 Góc tây\n8:31 Giá căn nhà\n10:20 Hồi trống\n11:46 Kiểm lại\n\nNguồn: Worcester Art Museum, tượng Tỳ Hưu đang sải bước.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TyHuu #LinhVatGiuCua #ThanThu #ChuyenLinhThu",
  "primary_keyword": "tỳ hưu",
  "secondary_keywords": [
   "tì hưu",
@@ -52,8 +52,8 @@
   "chúng nhìn gì?",
   "đừng mở kho"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 766.67,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Thiếu ba"
+  },
+  {
+   "start": 88,
+   "time": "1:28",
+   "title": "Người đòi đồ"
+  },
+  {
+   "start": 212,
+   "time": "3:32",
+   "title": "Canh ba"
+  },
+  {
+   "start": 413,
+   "time": "6:53",
+   "title": "Góc tây"
+  },
+  {
+   "start": 511,
+   "time": "8:31",
+   "title": "Giá căn nhà"
+  },
+  {
+   "start": 620,
+   "time": "10:20",
+   "title": "Hồi trống"
+  },
+  {
+   "start": 706,
+   "time": "11:46",
+   "title": "Kiểm lại"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {
