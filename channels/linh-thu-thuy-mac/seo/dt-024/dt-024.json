@@ -3,13 +3,13 @@
  "film": "Bạch Hổ và bốn vết vuốt ở cổng Tây",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Bạch Hổ Tứ Tượng và bốn vết vuốt lúc mặt trời lặn",
  "title_alternatives": [
   "Đêm gác cổng Tây, ai để lại bốn vết vuốt trên đá?",
   "Bạch Hổ phương Tây, linh vật của mùa thu"
  ],
- "description": "Bạch Hổ Tứ Tượng giữ phương Tây, và đúng lúc mặt trời lặn, cổng đá phía ấy hiện lên bốn vết vuốt còn mới.\nPhim kể một đêm gác cổng, khi con hổ chỉ để người ta thấy nó qua bóng đổ trên vách.\n\nMặt trời vừa khuất, phiến đá cạnh then cổng Tây đã hằn bốn vết vuốt, mà không ai thấy con vật nào đi qua. Thành thiếu quân, cổng này chỉ còn lính mới Thạch và Cai Hùng canh đến sáng. Đêm xuống, bóng một con hổ lớn hiện trên vách, nằm im không một tiếng gầm. Nó tìm đến cổng này vì điều gì?\n\nSách cổ và dân gian ghi gì: Bạch Hổ là linh vật phương Tây trong Tứ tượng. Hình tượng này gắn với bảy chòm sao phương Tây trong nhị thập bát tú và với mùa thu.\n\nPhần kênh sáng tác: Thạch, Cai Hùng, tòa thành thiếu quân bên sa mạc và đêm gác cổng Tây đều do kênh sáng tác. Bốn vết vuốt trên đá và con hổ hiện qua bóng trên vách cũng là chi tiết kênh thêm vào từ hình tượng Bạch Hổ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachHo #BachHoTuTuong #ThanThu #ChuyenLinhThu",
+ "description": "Bạch Hổ Tứ Tượng giữ phương Tây, và đúng lúc mặt trời lặn, cổng đá phía ấy hiện lên bốn vết vuốt còn mới.\nPhim kể một đêm gác cổng, khi con hổ chỉ để người ta thấy nó qua bóng đổ trên vách.\n\nMặt trời vừa khuất, phiến đá cạnh then cổng Tây đã hằn bốn vết vuốt, mà không ai thấy con vật nào đi qua. Thành thiếu quân, cổng này chỉ còn lính mới Thạch và Cai Hùng canh đến sáng. Đêm xuống, bóng một con hổ lớn hiện trên vách, nằm im không một tiếng gầm. Nó tìm đến cổng này vì điều gì?\n\nSách cổ và dân gian ghi gì: Bạch Hổ là linh vật phương Tây trong Tứ tượng. Hình tượng này gắn với bảy chòm sao phương Tây trong nhị thập bát tú và với mùa thu.\n\nPhần kênh sáng tác: Thạch, Cai Hùng, tòa thành thiếu quân bên sa mạc và đêm gác cổng Tây đều do kênh sáng tác. Bốn vết vuốt trên đá và con hổ hiện qua bóng trên vách cũng là chi tiết kênh thêm vào từ hình tượng Bạch Hổ.\n\nChương:\n0:00 Mùn đá\n3:34 Người gọi cửa\n8:35 Bóng không biết nói dối\n12:57 Sợi dây\n15:59 Điểm danh\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachHo #BachHoTuTuong #ThanThu #ChuyenLinhThu",
  "primary_keyword": "bạch hổ tứ tượng",
  "secondary_keywords": [
   "bạch hổ",
@@ -53,8 +53,8 @@
   "vết này còn mới",
   "đừng quay lưng"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-giay-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,34 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 18,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1037.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Mùn đá"
+  },
+  {
+   "start": 214,
+   "time": "3:34",
+   "title": "Người gọi cửa"
+  },
+  {
+   "start": 515,
+   "time": "8:35",
+   "title": "Bóng không biết nói dối"
+  },
+  {
+   "start": 777,
+   "time": "12:57",
+   "title": "Sợi dây"
+  },
+  {
+   "start": 959,
+   "time": "15:59",
+   "title": "Điểm danh"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {
