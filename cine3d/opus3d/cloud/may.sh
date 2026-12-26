@@ -4,6 +4,7 @@
 #   mo                       dựng thư mục làm việc $LT_W ngoài checkout: bản sao repo + gói đã giải mã đè lên
 #   cai dung|tieng|ghep      cài phần mềm còn thiếu
 #   tieng | dung | ghep      ba bước của một phim ($ID, $H, $PHAN, $SO_PHAN, $AM lấy từ biến môi trường)
+#   va                       dựng phần $PHAN/$SO_PHAN các khúc hình cần vá (linhthu-va.yml) → gói lt-va-$H-<phần>
 #   log                      niêm nhật ký → $LT_RA/log.enc
 # Log công khai: chỉ in trạng thái qua say(). Mọi chi tiết khác vào $LT_LOG, rời máy ở dạng mã hoá.
 set -Eeuo pipefail; umask 077; . "$(dirname "$0")/chung.sh"
@@ -171,8 +172,13 @@ phat_hanh() {
   grep -q HỎNG "$RA/ghi_chu.md" && return 0   # phim hỏng: giữ gói trung gian để ghép lại
   local n i; for n in "lt-$ID-$H-dan" "lt-$ID-$H-tieng" $(for i in $(seq 0 $((SO_PHAN - 1))); do ten_phan "$i"; echo "$(ten_phan "$i")-do"; done); do i=$(co_goi "$n" || true); [ -z "$i" ] || gh api -X DELETE "repos/$LT_REPO/actions/artifacts/$i" >> "$L" 2>&1 || true; done; }   # dọn gói trung gian
 
+va() {   # các khúc vá: cảnh đã dàn sẵn trong gói, không cần tiếng; phiên làm việc tải về rồi ghép vào phim
+  mem; local v; v=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json 2>/dev/null | head -1); [ -z "$v" ] || export LEMO_ANGLE=vulkan VK_ICD_FILENAMES=$v GALLIVM_PERF=no_aos_sampling LP_PERF=no_rast_linear LP_NUM_THREADS=1
+  export SONG; local r=0; python3 "$LT_CLOUD/va_khuc.py" "$K/films" "$TAM/khuc" "$PHAN/$SO_PHAN" > "$TAM/va.txt" 2>> "$L" || r=1; say "$(tail -1 "$TAM/va.txt")"
+  tar -cf - -C "$TAM/khuc" . | niem > "$RA/lt-va-$H-$PHAN.enc"; [ $r = 0 ] || loi "còn khúc hỏng (đã cất các khúc xong)"; }
+
 log() {   # nhật ký chi tiết (có thể chứa lời thoại) → mã hoá, để chung ở prerelease lt-nhat-ky
   [ -d "$LOGD" ] || return 0; co_khoa || return 0; local f="$RA/$ID.${VIEC:-x}.${GITHUB_RUN_ID:-0}-${GITHUB_RUN_ATTEMPT:-1}.log.enc"; tar -czf - -C "$LOGD" . | niem > "$f"
   if [ -n "${LT_KHO:-}" ]; then cp "$f" "$LT_KHO/"; else gh release view lt-nhat-ky -R "$LT_REPO" >/dev/null 2>&1 || gh release create lt-nhat-ky -R "$LT_REPO" --target "$GITHUB_SHA" --prerelease --title "Nhật ký lỗi (mã hoá)" --notes "Nhật ký các bước hỏng, đã mã hoá." >/dev/null 2>&1 || true; thu3 gh release upload lt-nhat-ky "$f" -R "$LT_REPO" --clobber >/dev/null 2>&1 || true; fi; say "đã niêm nhật ký lỗi"; }
 
-case ${1:-} in ke-hoach) ke_hoach;; mo) mo;; cai) cai "$2";; tieng) tieng;; dung) dung;; ghep) ghep;; log) log;; *) sed -n 2,9p "$0"; exit 2;; esac
+case ${1:-} in ke-hoach) ke_hoach;; mo) mo;; cai) cai "$2";; tieng) tieng;; dung) dung;; ghep) ghep;; va) va;; log) log;; *) sed -n 2,9p "$0"; exit 2;; esac
