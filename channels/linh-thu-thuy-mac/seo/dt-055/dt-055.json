@@ -3,13 +3,13 @@
  "film": "Trang sách cuối cùng tự viết lúc nửa đêm",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện trang sách tự viết: dòng mực bò ngược lúc nửa đêm",
  "title_alternatives": [
   "Người chép sử đóng sổ, mực vẫn bò qua gáy sách",
   "Con thú trong mực và bí mật của người chép sử"
  ],
- "description": "Truyện trang sách tự viết mở ra lúc nửa đêm, khi một dòng mực bò ngược qua gáy cuốn sổ đã đóng.\nPhim kể về bà Nghiên giữ kho sổ của huyện, và thứ ghép toàn bằng chữ đang nấp sau kệ sách.\n\nBà Nghiên giữ kho sổ của huyện, vừa thắt chỉ cuốn sổ cuối cùng thì mực bò ngược ra ngoài. Anh Cày làng Bãi đứng bên cạnh chờ, vì sáng mai làng mất ruộng nếu không tìm được một cái tên trong sổ cũ. Mà sổ của làng chỉ còn những nét gạch. Thứ đang thở sau kệ sách biết gì về những cái tên ấy?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Bà Nghiên, anh Cày, làng Bãi, cuốn sổ bị gạch và con thú ghép bằng chữ đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrangSachTuViet #NguoiChepSu #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện trang sách tự viết mở ra lúc nửa đêm, khi một dòng mực bò ngược qua gáy cuốn sổ đã đóng.\nPhim kể về bà Nghiên giữ kho sổ của huyện, và thứ ghép toàn bằng chữ đang nấp sau kệ sách.\n\nBà Nghiên giữ kho sổ của huyện, vừa thắt chỉ cuốn sổ cuối cùng thì mực bò ngược ra ngoài. Anh Cày làng Bãi đứng bên cạnh chờ, vì sáng mai làng mất ruộng nếu không tìm được một cái tên trong sổ cũ. Mà sổ của làng chỉ còn những nét gạch. Thứ đang thở sau kệ sách biết gì về những cái tên ấy?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Bà Nghiên, anh Cày, làng Bãi, cuốn sổ bị gạch và con thú ghép bằng chữ đều là sáng tác của kênh Chuyện Linh Thú.\n\nChương:\n0:00 Nét mực đi ngược\n3:23 Con vật sau kệ\n6:38 Mỗi tên một mảng\n10:02 Trả lại\n14:02 Mực còn ướt\n18:53 Bìa sách\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrangSachTuViet #NguoiChepSu #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện trang sách tự viết",
  "secondary_keywords": [
   "cuốn sách tự viết",
@@ -53,8 +53,8 @@
   "sổ đã đóng rồi",
   "đừng lật lại"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-do-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1223.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nét mực đi ngược"
+  },
+  {
+   "start": 203,
+   "time": "3:23",
+   "title": "Con vật sau kệ"
+  },
+  {
+   "start": 398,
+   "time": "6:38",
+   "title": "Mỗi tên một mảng"
+  },
+  {
+   "start": 602,
+   "time": "10:02",
+   "title": "Trả lại"
+  },
+  {
+   "start": 842,
+   "time": "14:02",
+   "title": "Mực còn ướt"
+  },
+  {
+   "start": 1133,
+   "time": "18:53",
+   "title": "Bìa sách"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
