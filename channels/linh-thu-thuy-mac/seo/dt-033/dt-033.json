@@ -3,13 +3,13 @@
  "film": "Ngọc Thố và tiếng chày vọng từ cung trăng",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Ngọc Thố và nhịp chày vọng lên từ đáy giếng",
  "title_alternatives": [
   "Thỏ ngọc giã thuốc gì trên cung trăng?",
   "Đêm trăng tròn, người làm thuốc nghe tiếng chày lạ"
  ],
- "description": "Mỗi lần trăng tròn, giếng nhà người làm thuốc lại vọng nhịp chày, như Ngọc Thố đang giã thuốc.\nThầy lang Ngải tin đó là một đơn thuốc, nên chép lại từng tiếng, mong chữa được cho vợ.\n\nVợ thầy lang Ngải ốm, thuốc đổi mấy lần mà mạch vẫn yếu dần. Đêm rằm tháng Chín, cái giếng cạn sau nhà bỗng vọng lên nhịp chày đều đặn. Thầy tin đó là đơn thuốc của thỏ ngọc, bèn lấy than vạch lại từng tiếng. Nhưng ai đang giã, và giã thuốc gì?\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể trên cung trăng có thỏ ngọc giã thuốc, thường đi cùng chuyện Hằng Nga. Câu chuyện này có nhiều cách kể.\n\nPhần kênh sáng tác: Thầy lang Ngải, vợ là Duyên, bé Mơ phụ thuốc và cái giếng cạn vọng tiếng chày đêm rằm đều do kênh sáng tác. Chuyện thầy chép nhịp chày thành đơn thuốc cũng là phần kênh dựng thêm quanh tích thỏ ngọc.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tích thỏ ngọc giã thuốc trên cung trăng.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NgocTho #ThoNgocCungTrang #ThanThu #ChuyenLinhThu",
+ "description": "Mỗi lần trăng tròn, giếng nhà người làm thuốc lại vọng nhịp chày, như Ngọc Thố đang giã thuốc.\nThầy lang Ngải tin đó là một đơn thuốc, nên chép lại từng tiếng, mong chữa được cho vợ.\n\nVợ thầy lang Ngải ốm, thuốc đổi mấy lần mà mạch vẫn yếu dần. Đêm rằm tháng Chín, cái giếng cạn sau nhà bỗng vọng lên nhịp chày đều đặn. Thầy tin đó là đơn thuốc của thỏ ngọc, bèn lấy than vạch lại từng tiếng. Nhưng ai đang giã, và giã thuốc gì?\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể trên cung trăng có thỏ ngọc giã thuốc, thường đi cùng chuyện Hằng Nga. Câu chuyện này có nhiều cách kể.\n\nPhần kênh sáng tác: Thầy lang Ngải, vợ là Duyên, bé Mơ phụ thuốc và cái giếng cạn vọng tiếng chày đêm rằm đều do kênh sáng tác. Chuyện thầy chép nhịp chày thành đơn thuốc cũng là phần kênh dựng thêm quanh tích thỏ ngọc.\n\nChương:\n0:00 Trăng tháng Chín\n5:34 Trăng tháng Mười\n7:07 Trăng tháng Chạp\n9:08 Trăng tháng Giêng\n14:45 Ghế cạnh giường\n16:20 Mùa hoa xoan\n\nNguồn: Tích thỏ ngọc giã thuốc trên cung trăng.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NgocTho #ThoNgocCungTrang #ThanThu #ChuyenLinhThu",
  "primary_keyword": "ngọc thố",
  "secondary_keywords": [
   "thỏ ngọc",
@@ -53,8 +53,8 @@
   "đêm trăng tròn",
   "tiếng gì thế?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 18,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1052.04,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Trăng tháng Chín"
+  },
+  {
+   "start": 334,
+   "time": "5:34",
+   "title": "Trăng tháng Mười"
+  },
+  {
+   "start": 427,
+   "time": "7:07",
+   "title": "Trăng tháng Chạp"
+  },
+  {
+   "start": 548,
+   "time": "9:08",
+   "title": "Trăng tháng Giêng"
+  },
+  {
+   "start": 885,
+   "time": "14:45",
+   "title": "Ghế cạnh giường"
+  },
+  {
+   "start": 980,
+   "time": "16:20",
+   "title": "Mùa hoa xoan"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {
