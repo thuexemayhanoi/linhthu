@@ -3,13 +3,13 @@
  "film": "Đông Hải Long Vương và cánh cửa chìm dưới biển",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Đông Hải Long Vương: bậc đá lộ ra khi triều rút",
  "title_alternatives": [
   "Long cung Đông Hải qua mắt một người lính canh",
   "Ngao Quảng và vị khách xuống biển tìm binh khí"
  ],
- "description": "Triều rút, một hàng bậc đá hiện ra, dẫn xuống nơi ở của Đông Hải Long Vương.\nPhim kể lại một cuộc viếng thăm long cung trong Tây Du Ký, qua mắt người lính canh cổng.\n\nĐêm đầu gác một mình, cậu lính tôm Tép Ba thấy nước biển rút mãi, lộ cả hàng bậc đá trước cửa long cung. Cửa chưa kịp khép, một vị khách chân trần đã đứng ở phía trong. Ngay trong đêm, cậu phải khai lại mọi chuyện để long cung làm tờ tâu dâng lên trời. Nhưng lời cậu kể không giống những gì đã viết sẵn trên giấy.\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 3 kể Tôn Ngộ Không xuống long cung Đông Hải của Long Vương Ngao Quảng để tìm binh khí.\n\nPhần kênh sáng tác: Cậu lính tôm Tép Ba, hàng bậc đá lộ ra khi nước rút, cánh cửa biển không khép được và tờ khai trong đêm là phần kênh sáng tác thêm. Cách dựng long cung và góc nhìn từ người gác cửa cũng là của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, hồi 3.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongHaiLongVuong #LongCungDongHai #RongTrungHoa #ChuyenLinhThu",
+ "description": "Triều rút, một hàng bậc đá hiện ra, dẫn xuống nơi ở của Đông Hải Long Vương.\nPhim kể lại một cuộc viếng thăm long cung trong Tây Du Ký, qua mắt người lính canh cổng.\n\nĐêm đầu gác một mình, cậu lính tôm Tép Ba thấy nước biển rút mãi, lộ cả hàng bậc đá trước cửa long cung. Cửa chưa kịp khép, một vị khách chân trần đã đứng ở phía trong. Ngay trong đêm, cậu phải khai lại mọi chuyện để long cung làm tờ tâu dâng lên trời. Nhưng lời cậu kể không giống những gì đã viết sẵn trên giấy.\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 3 kể Tôn Ngộ Không xuống long cung Đông Hải của Long Vương Ngao Quảng để tìm binh khí.\n\nPhần kênh sáng tác: Cậu lính tôm Tép Ba, hàng bậc đá lộ ra khi nước rút, cánh cửa biển không khép được và tờ khai trong đêm là phần kênh sáng tác thêm. Cách dựng long cung và góc nhìn từ người gác cửa cũng là của kênh.\n\nChương:\n0:00 Ca gác đầu tiên\n4:07 Mái sáng dưới đáy\n8:16 Ba lần chê\n12:32 Bảy vạch trên trụ\n16:41 Đủ bộ\n19:27 Tờ tâu\n24:34 Chỗ trống\n\nNguồn: Tây Du Ký, hồi 3.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongHaiLongVuong #LongCungDongHai #RongTrungHoa #ChuyenLinhThu",
  "primary_keyword": "đông hải long vương",
  "secondary_keywords": [
   "long vương ngao quảng",
@@ -52,8 +52,8 @@
   "đừng bước xuống",
   "biển có cửa"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 30,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1730.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ca gác đầu tiên"
+  },
+  {
+   "start": 247,
+   "time": "4:07",
+   "title": "Mái sáng dưới đáy"
+  },
+  {
+   "start": 496,
+   "time": "8:16",
+   "title": "Ba lần chê"
+  },
+  {
+   "start": 752,
+   "time": "12:32",
+   "title": "Bảy vạch trên trụ"
+  },
+  {
+   "start": 1001,
+   "time": "16:41",
+   "title": "Đủ bộ"
+  },
+  {
+   "start": 1167,
+   "time": "19:27",
+   "title": "Tờ tâu"
+  },
+  {
+   "start": 1474,
+   "time": "24:34",
+   "title": "Chỗ trống"
+  }
+ ],
  "playlist": "Rồng và thủy quái",
  "end_screen": [
   {
