@@ -3,13 +3,13 @@
  "film": "Đàn chim bay theo ngọn lửa cuối cùng",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện chim mang lửa qua cửa Bắc tòa thành tắt đèn",
  "title_alternatives": [
   "Phu trạm đuổi theo con chim ngậm lửa giữa đêm tuyết",
   "Thành núi mất hết ánh đèn, một con chim tha tia lửa bay qua"
  ],
- "description": "Truyện chim mang lửa mở ra ở một thành núi không còn ngọn đèn nào, chỉ có một tia sáng vụt qua cửa Bắc.\nPhim kể về phu trạm Dật đuổi theo con chim giữa đêm tuyết, mong đem lửa về trước lúc gà gáy.\n\nBa ngày tuyết ướt, cả thành núi tắt bếp, bếp chung thì khóa từ đầu đông. Phu trạm Dật vừa về tới cổng đã thấy một con chim ngậm lửa bay qua. Anh quay ra đuổi theo, vì con trai anh đang rét và giờ lạnh nhất là lúc gà gáy. Lửa thì ít, người chờ thì nhiều. Nếu mang được về, tia lửa đầu tiên nên trao cho ai?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Thành núi, phu trạm Dật, thằng Hom, bà Than giữ bếp và đàn chim chở lửa đều do kênh Chuyện Linh Thú sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChimMangLua #NgonLuaCuoiCung #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện chim mang lửa mở ra ở một thành núi không còn ngọn đèn nào, chỉ có một tia sáng vụt qua cửa Bắc.\nPhim kể về phu trạm Dật đuổi theo con chim giữa đêm tuyết, mong đem lửa về trước lúc gà gáy.\n\nBa ngày tuyết ướt, cả thành núi tắt bếp, bếp chung thì khóa từ đầu đông. Phu trạm Dật vừa về tới cổng đã thấy một con chim ngậm lửa bay qua. Anh quay ra đuổi theo, vì con trai anh đang rét và giờ lạnh nhất là lúc gà gáy. Lửa thì ít, người chờ thì nhiều. Nếu mang được về, tia lửa đầu tiên nên trao cho ai?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Thành núi, phu trạm Dật, thằng Hom, bà Than giữ bếp và đàn chim chở lửa đều do kênh Chuyện Linh Thú sáng tác.\n\nChương:\n0:00 Đốm sáng cửa Bắc\n2:18 Bếp có khoá\n3:46 Tổ lót tro\n6:37 Ba ngả\n9:21 Đi qua cửa nhà\n11:32 Cuối đường tuyết\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChimMangLua #NgonLuaCuoiCung #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện chim mang lửa",
  "secondary_keywords": [
   "chim chở lửa",
@@ -52,8 +52,8 @@
   "đừng để tắt",
   "còn một tia thôi"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 877.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Đốm sáng cửa Bắc"
+  },
+  {
+   "start": 138,
+   "time": "2:18",
+   "title": "Bếp có khoá"
+  },
+  {
+   "start": 226,
+   "time": "3:46",
+   "title": "Tổ lót tro"
+  },
+  {
+   "start": 397,
+   "time": "6:37",
+   "title": "Ba ngả"
+  },
+  {
+   "start": 561,
+   "time": "9:21",
+   "title": "Đi qua cửa nhà"
+  },
+  {
+   "start": 692,
+   "time": "11:32",
+   "title": "Cuối đường tuyết"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
