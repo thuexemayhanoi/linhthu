@@ -3,13 +3,13 @@
  "film": "Tiệm đèn đổi một ký ức lấy một đêm",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện tiệm đèn ký ức: đổi một ngọn, quên một người",
  "title_alternatives": [
   "Cáo giữ ký ức và viên thư lại đi tìm người thân",
   "Chọn một ngọn đèn, bạn sẽ quên mất ai?"
  ],
- "description": "Truyện tiệm đèn ký ức kể về nơi khách được sống lại một đêm cũ, đổi lấy việc quên hẳn một người còn sống.\nPhim theo chân thư lại Ngôn đi tìm một bàn tay ấm mà anh không nhớ là của ai, rồi lạc vào trong một ngọn đèn.\n\nỞ tiệm đèn này, muốn gặp lại một đêm đã qua, khách phải trả bằng trí nhớ về một người. Thư lại Ngôn gõ cửa lúc tiệm sắp đóng, vì tin có người thân của mình bị giữ trong đó. Cuốn sổ của anh thiếu mất bảy trang, đúng những trang cần nhất. Bên trong lồng đèn là những đoạn đời của người khác, và anh chỉ có tới lúc gà gáy ba lượt.\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Tiệm đèn, thư lại Ngôn, chị Hậu bán nước, Cáo giữ ký ức và luật đổi đèn lấy ký ức đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TiemDenKyUc #CaoGiuKyUc #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện tiệm đèn ký ức kể về nơi khách được sống lại một đêm cũ, đổi lấy việc quên hẳn một người còn sống.\nPhim theo chân thư lại Ngôn đi tìm một bàn tay ấm mà anh không nhớ là của ai, rồi lạc vào trong một ngọn đèn.\n\nỞ tiệm đèn này, muốn gặp lại một đêm đã qua, khách phải trả bằng trí nhớ về một người. Thư lại Ngôn gõ cửa lúc tiệm sắp đóng, vì tin có người thân của mình bị giữ trong đó. Cuốn sổ của anh thiếu mất bảy trang, đúng những trang cần nhất. Bên trong lồng đèn là những đoạn đời của người khác, và anh chỉ có tới lúc gà gáy ba lượt.\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Tiệm đèn, thư lại Ngôn, chị Hậu bán nước, Cáo giữ ký ức và luật đổi đèn lấy ký ức đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n0:00 Khách cuối\n4:44 Trong giấy\n8:58 Bảy chữ ký\n14:07 Đường về\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TiemDenKyUc #CaoGiuKyUc #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện tiệm đèn ký ức",
  "secondary_keywords": [
   "cáo giữ ký ức",
@@ -52,8 +52,8 @@
   "giá của ánh sáng",
   "đừng chọn vội"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,29 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 18,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1038.25,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Khách cuối"
+  },
+  {
+   "start": 284,
+   "time": "4:44",
+   "title": "Trong giấy"
+  },
+  {
+   "start": 538,
+   "time": "8:58",
+   "title": "Bảy chữ ký"
+  },
+  {
+   "start": 847,
+   "time": "14:07",
+   "title": "Đường về"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {
