@@ -3,13 +3,13 @@
  "film": "Con hạc mang tiếng người qua đèo",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Truyện con hạc gọi tên người mất tích trong đêm sương",
  "title_alternatives": [
   "Hạc sương và lá thư cuối cùng của trạm đèo",
   "Cô đưa thư lần theo tiếng hạc qua những mốc đường cũ"
  ],
- "description": "Truyện con hạc gọi tên người mở ra trên một con đèo, nơi đêm sương nào cũng vang lên đúng một cái tên không ai nhận.\nPhim kể về cô Mây đưa thư, đi theo tiếng hạc để trả lá thư cuối cùng trước khi trạm đèo đóng cửa.\n\nTrạm đèo sẽ đóng cửa lúc gà gáy, và lá thư nào chưa ai nhận thì phải đốt. Còn đúng một lá, mực nhòe hết, chỉ sót chữ Hạ. Ngoài sương, con hạc cũng đang gọi cái tên ấy bằng giọng một người đàn bà. Cô Mây cầm đèn đi theo nó qua từng mốc đường. Hạ là ai, và ai đang gọi?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hạc sương, trạm đèo, cô Mây, bà Nhân, ông Tư Mốc và lá thư nhòe chữ đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HacSuong #TruyenConHac #TruyenKyAo #ChuyenLinhThu",
+ "description": "Truyện con hạc gọi tên người mở ra trên một con đèo, nơi đêm sương nào cũng vang lên đúng một cái tên không ai nhận.\nPhim kể về cô Mây đưa thư, đi theo tiếng hạc để trả lá thư cuối cùng trước khi trạm đèo đóng cửa.\n\nTrạm đèo sẽ đóng cửa lúc gà gáy, và lá thư nào chưa ai nhận thì phải đốt. Còn đúng một lá, mực nhòe hết, chỉ sót chữ Hạ. Ngoài sương, con hạc cũng đang gọi cái tên ấy bằng giọng một người đàn bà. Cô Mây cầm đèn đi theo nó qua từng mốc đường. Hạ là ai, và ai đang gọi?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hạc sương, trạm đèo, cô Mây, bà Nhân, ông Tư Mốc và lá thư nhòe chữ đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n0:00 Lá thư cuối\n2:11 Người không tên Mốc\n4:32 Người đợi bên cầu\n6:46 Im để nghe\n7:34 Hai chiếc lục lạc\n9:45 Một tiếng dạ\n11:13 Hai cái tên\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HacSuong #TruyenConHac #TruyenKyAo #ChuyenLinhThu",
  "primary_keyword": "truyện con hạc gọi tên người",
  "secondary_keywords": [
   "hạc sương",
@@ -51,8 +51,8 @@
   "lá thư còn lại",
   "thư này gửi ai?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -60,8 +60,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 792.62,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Lá thư cuối"
+  },
+  {
+   "start": 131,
+   "time": "2:11",
+   "title": "Người không tên Mốc"
+  },
+  {
+   "start": 272,
+   "time": "4:32",
+   "title": "Người đợi bên cầu"
+  },
+  {
+   "start": 406,
+   "time": "6:46",
+   "title": "Im để nghe"
+  },
+  {
+   "start": 454,
+   "time": "7:34",
+   "title": "Hai chiếc lục lạc"
+  },
+  {
+   "start": 585,
+   "time": "9:45",
+   "title": "Một tiếng dạ"
+  },
+  {
+   "start": 673,
+   "time": "11:13",
+   "title": "Hai cái tên"
+  }
+ ],
  "playlist": "Truyện kỳ ảo nguyên bản",
  "end_screen": [
   {

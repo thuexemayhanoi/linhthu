@@ -3,13 +3,13 @@
  "film": "Long Mã và đồ hình nổi lên giữa bến sông",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Long Mã hiện lên giữa màn sương, trên lưng mang dấu lạ",
  "title_alternatives": [
   "Những dấu lạ trên lưng Long Mã và tờ giấy ghi nợ",
   "Con vật đầu rồng mình ngựa hiện lên giữa bến sông"
  ],
- "description": "Long Mã bước ra khỏi màn sương, trên lưng hiện những dấu mà người chép sử không đọc nổi.\nSử quan Lục vội mượn tờ giấy ghi nợ để chép lại, rồi một thầy đồ đem tờ giấy ấy ra giảng cho cả chợ bến nghe.\n\nSớm mù sương, một con vật cao lớn đứng bên bến sông, lưng có những dấu tròn xếp thành hàng. Quyển sổ của sử quan Lục vừa rơi xuống nước, anh đành xin bà hàng nước một tờ giấy ghi nợ để chép. Thầy đồ Hoàn đem tờ giấy ra giảng giữa chợ, ai nghe cũng gật gù. Chỉ có lão lái đò bảo đồ hình ấy không khớp với khúc sông này.\n\nSách cổ và dân gian ghi gì: Sách xưa có nhắc Long Mã, con vật đầu rồng mình ngựa, trên lưng mang một đồ hình. Truyền thuyết thường gắn nó với sông Hoàng Hà và có nhiều dị bản.\n\nPhần kênh sáng tác: Sử quan Lục, thầy đồ Hoàn, bà Ngần, lão lái đò Sào, bến sông và chuyện chép đồ hình lên tờ giấy ghi nợ đều do kênh sáng tác. Cách đọc các dấu trên lưng Long Mã trong phim cũng là hư cấu, không lấy từ sách cổ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyền thuyết Long Mã và đồ hình.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LongMa #SongHoangHa #RongTrungHoa #ChuyenLinhThu",
+ "description": "Long Mã bước ra khỏi màn sương, trên lưng hiện những dấu mà người chép sử không đọc nổi.\nSử quan Lục vội mượn tờ giấy ghi nợ để chép lại, rồi một thầy đồ đem tờ giấy ấy ra giảng cho cả chợ bến nghe.\n\nSớm mù sương, một con vật cao lớn đứng bên bến sông, lưng có những dấu tròn xếp thành hàng. Quyển sổ của sử quan Lục vừa rơi xuống nước, anh đành xin bà hàng nước một tờ giấy ghi nợ để chép. Thầy đồ Hoàn đem tờ giấy ra giảng giữa chợ, ai nghe cũng gật gù. Chỉ có lão lái đò bảo đồ hình ấy không khớp với khúc sông này.\n\nSách cổ và dân gian ghi gì: Sách xưa có nhắc Long Mã, con vật đầu rồng mình ngựa, trên lưng mang một đồ hình. Truyền thuyết thường gắn nó với sông Hoàng Hà và có nhiều dị bản.\n\nPhần kênh sáng tác: Sử quan Lục, thầy đồ Hoàn, bà Ngần, lão lái đò Sào, bến sông và chuyện chép đồ hình lên tờ giấy ghi nợ đều do kênh sáng tác. Cách đọc các dấu trên lưng Long Mã trong phim cũng là hư cấu, không lấy từ sách cổ.\n\nChương:\n0:00 Tờ giấy mượn\n3:51 Người không ai hỏi\n7:12 Hàng cuối cùng\n10:20 Trước mặt cả chợ\n\nNguồn: Truyền thuyết Long Mã và đồ hình.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LongMa #SongHoangHa #RongTrungHoa #ChuyenLinhThu",
  "primary_keyword": "long mã",
  "secondary_keywords": [
   "long mã phụ hà đồ",
@@ -50,8 +50,8 @@
   "nó từ sông lên",
   "đừng vội chép"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -59,8 +59,29 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 918.79,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tờ giấy mượn"
+  },
+  {
+   "start": 231,
+   "time": "3:51",
+   "title": "Người không ai hỏi"
+  },
+  {
+   "start": 432,
+   "time": "7:12",
+   "title": "Hàng cuối cùng"
+  },
+  {
+   "start": 620,
+   "time": "10:20",
+   "title": "Trước mặt cả chợ"
+  }
+ ],
  "playlist": "Rồng và thủy quái",
  "end_screen": [
   {

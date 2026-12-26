@@ -3,13 +3,13 @@
  "film": "Đế Giang, sinh vật vô diện trong hang biết hát",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Đế Giang: điệu hát trong khe núi và kẻ không có mặt",
  "title_alternatives": [
   "Vị thần sáu chân bốn cánh trong Sơn Hải Kinh",
   "Người vẽ bản đồ lần theo tiếng hát trong hang tối"
  ],
- "description": "Điệu hát vọng ra từ khe núi, nhưng Đế Giang, kẻ đang ở trong đó, lại chẳng có mặt mũi.\nMột thợ vẽ bản đồ và cô gái đánh trống vào hang giữa đêm, khi đoàn gánh muối chờ đường đi trước lúc gà gáy.\n\nKhe núi cất tiếng hát, đoàn phu gánh muối sợ hãi dừng lại ngoài cửa hang. Thợ vẽ Khuê chỉ còn một đêm để giao tấm bản đồ đường xuyên núi. Anh vào hang cùng Bồng, cô gái đánh trống, rồi gặp một khối tròn to lớn không có mặt. Vì sao Đế Giang lại nhún chân theo tiếng trống, và tấm bản đồ có kịp xong trước khi trời sáng?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi ở Thiên Sơn có vị thần hình như túi vàng, đỏ như lửa, sáu chân bốn cánh, không có mặt mũi, biết ca múa, gọi là Đế Giang.\n\nPhần kênh sáng tác: Thợ vẽ Khuê, cô Bồng đánh trống, lão Đấu, Cai Trạch cùng đoàn gánh muối đều là nhân vật kênh sáng tác. Hang muối, tấm bản đồ phải giao trước lúc gà gáy và cuộc gặp Đế Giang trong đêm cũng do kênh dựng thêm, gợi từ chi tiết vị thần biết ca múa.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DeGiang #ThanKhongMat #SonHaiKinh #ChuyenLinhThu",
+ "description": "Điệu hát vọng ra từ khe núi, nhưng Đế Giang, kẻ đang ở trong đó, lại chẳng có mặt mũi.\nMột thợ vẽ bản đồ và cô gái đánh trống vào hang giữa đêm, khi đoàn gánh muối chờ đường đi trước lúc gà gáy.\n\nKhe núi cất tiếng hát, đoàn phu gánh muối sợ hãi dừng lại ngoài cửa hang. Thợ vẽ Khuê chỉ còn một đêm để giao tấm bản đồ đường xuyên núi. Anh vào hang cùng Bồng, cô gái đánh trống, rồi gặp một khối tròn to lớn không có mặt. Vì sao Đế Giang lại nhún chân theo tiếng trống, và tấm bản đồ có kịp xong trước khi trời sáng?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi ở Thiên Sơn có vị thần hình như túi vàng, đỏ như lửa, sáu chân bốn cánh, không có mặt mũi, biết ca múa, gọi là Đế Giang.\n\nPhần kênh sáng tác: Thợ vẽ Khuê, cô Bồng đánh trống, lão Đấu, Cai Trạch cùng đoàn gánh muối đều là nhân vật kênh sáng tác. Hang muối, tấm bản đồ phải giao trước lúc gà gáy và cuộc gặp Đế Giang trong đêm cũng do kênh dựng thêm, gợi từ chi tiết vị thần biết ca múa.\n\nChương:\n0:00 Điệu hát trong khe\n1:32 Kẻ không mặt\n2:48 Bốn cánh theo trống\n4:12 Hình của tiếng\n6:00 Nét chồng nét\n8:24 Gà gáy\n10:37 Gánh muối biết hát\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DeGiang #ThanKhongMat #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "đế giang",
  "secondary_keywords": [
   "thần đế giang",
@@ -53,8 +53,8 @@
   "đừng hát theo",
   "ai dẫn đường?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 749.21,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Điệu hát trong khe"
+  },
+  {
+   "start": 92,
+   "time": "1:32",
+   "title": "Kẻ không mặt"
+  },
+  {
+   "start": 168,
+   "time": "2:48",
+   "title": "Bốn cánh theo trống"
+  },
+  {
+   "start": 252,
+   "time": "4:12",
+   "title": "Hình của tiếng"
+  },
+  {
+   "start": 360,
+   "time": "6:00",
+   "title": "Nét chồng nét"
+  },
+  {
+   "start": 504,
+   "time": "8:24",
+   "title": "Gà gáy"
+  },
+  {
+   "start": 637,
+   "time": "10:37",
+   "title": "Gánh muối biết hát"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {

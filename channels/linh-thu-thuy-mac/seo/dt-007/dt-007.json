@@ -3,13 +3,13 @@
  "film": "Lộc Thục, con thú có giọng người hát",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Lộc Thục: giọng hát quen thuộc vọng ra từ rừng sâu",
  "title_alternatives": [
   "Hai người nghe một tiếng hát, mỗi người đi một hướng",
   "Con thú đầu trắng, đuôi đỏ, vằn hổ trên núi Nữu Dương"
  ],
- "description": "Người đốn củi nghe một giọng hát quen trong đám cây, còn sách cổ thì tả Lộc Thục có tiếng kêu như người hát.\nPhim kể về Lộc Thục trong Sơn Hải Kinh và hai người cùng nghe một tiếng hát nhưng lần theo hai hướng khác nhau.\n\nĐang đốn củi giữa rừng, Chắt nghe có giọng đàn bà hát đúng bài ru của nhà mình, liền bỏ cả gánh củi để chạy theo. Cùng lúc ấy ở bìa làng, cô thợ săn Miên bị chủ nợ ra điều kiện: muốn xóa nợ thì phải mang về tấm da của con thú đang hát. Người chạy về phía đông, người ôm cung chờ ở cây cầu đá phía tây. Đêm nay trăng lên khỏi đèo, con thú sẽ sang núi bên.\n\nSách cổ và dân gian ghi gì: Nam Sơn Kinh ghi núi Nữu Dương có loài thú hình như ngựa, đầu trắng, vằn như hổ, đuôi đỏ. Tiếng kêu của nó như tiếng người hát. Sách còn chép ai đeo nó bên mình thì đông con nhiều cháu.\n\nPhần kênh sáng tác: Anh đốn củi Chắt, cô thợ săn Miên, bà chủ nợ Phú Diệp, bài ru, cây cầu đá và món nợ đòi trả bằng da thú đều do kênh sáng tác. Riêng hình dáng và tiếng kêu của Lộc Thục là dựa theo sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Nam Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LocThuc #NamSonKinh #SonHaiKinh #ChuyenLinhThu",
+ "description": "Người đốn củi nghe một giọng hát quen trong đám cây, còn sách cổ thì tả Lộc Thục có tiếng kêu như người hát.\nPhim kể về Lộc Thục trong Sơn Hải Kinh và hai người cùng nghe một tiếng hát nhưng lần theo hai hướng khác nhau.\n\nĐang đốn củi giữa rừng, Chắt nghe có giọng đàn bà hát đúng bài ru của nhà mình, liền bỏ cả gánh củi để chạy theo. Cùng lúc ấy ở bìa làng, cô thợ săn Miên bị chủ nợ ra điều kiện: muốn xóa nợ thì phải mang về tấm da của con thú đang hát. Người chạy về phía đông, người ôm cung chờ ở cây cầu đá phía tây. Đêm nay trăng lên khỏi đèo, con thú sẽ sang núi bên.\n\nSách cổ và dân gian ghi gì: Nam Sơn Kinh ghi núi Nữu Dương có loài thú hình như ngựa, đầu trắng, vằn như hổ, đuôi đỏ. Tiếng kêu của nó như tiếng người hát. Sách còn chép ai đeo nó bên mình thì đông con nhiều cháu.\n\nPhần kênh sáng tác: Anh đốn củi Chắt, cô thợ săn Miên, bà chủ nợ Phú Diệp, bài ru, cây cầu đá và món nợ đòi trả bằng da thú đều do kênh sáng tác. Riêng hình dáng và tiếng kêu của Lộc Thục là dựa theo sách.\n\nChương:\n0:00 Nửa câu ru\n1:08 Tấm da\n3:24 Hai ngả\n5:39 Trên cầu\n6:51 Quãng ngừng\n8:55 Ba năm\n10:49 Bìa rừng\n\nNguồn: Sơn Hải Kinh, Nam Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LocThuc #NamSonKinh #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "lộc thục",
  "secondary_keywords": [
   "thú lộc thục",
@@ -53,8 +53,8 @@
   "đừng đi theo",
   "hai lối rẽ"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 725.0,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nửa câu ru"
+  },
+  {
+   "start": 68,
+   "time": "1:08",
+   "title": "Tấm da"
+  },
+  {
+   "start": 204,
+   "time": "3:24",
+   "title": "Hai ngả"
+  },
+  {
+   "start": 339,
+   "time": "5:39",
+   "title": "Trên cầu"
+  },
+  {
+   "start": 411,
+   "time": "6:51",
+   "title": "Quãng ngừng"
+  },
+  {
+   "start": 535,
+   "time": "8:55",
+   "title": "Ba năm"
+  },
+  {
+   "start": 649,
+   "time": "10:49",
+   "title": "Bìa rừng"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {

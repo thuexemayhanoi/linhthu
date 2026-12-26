@@ -3,13 +3,13 @@
  "film": "Toan Dữ và đàn chim đến trước nỗi sợ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Toan Dữ: một tiếng chim kêu, ba người nghe ra ba tin dữ",
  "title_alternatives": [
   "Loài chim hình rắn, bốn cánh, sáu mắt trên Cảnh Sơn",
   "Đêm anh mõ làng đi tìm người đồn tin dữ đầu tiên"
  ],
- "description": "Sách cổ ghi hễ thấy Toan Dữ thì trong ấp có chuyện kinh sợ, và đêm nay tiếng kêu ấy lướt qua mái một ngôi làng.\nNgười nghe ra cháy kho, người nghe ra vỡ đê, người nghe ra giặc, còn cuốn sổ của anh mõ vẫn trống một dòng.\n\nMột tiếng chim kêu trong đêm, ba người trong làng hô lên ba tin dữ: cháy kho, vỡ đê, giặc tới. Trưởng làng Hội đòi phá cây cầu đá khi trống nửa đêm nổi lên, trong lúc bên kia sông có bốn mươi mốt người chạy lụt đang tìm đường sang. Muốn giữ cầu, mõ Tam phải tìm cho ra người đồn tin đầu tiên. Anh cầm sổ đi gõ cửa từng nhà, và nhà nào cũng có điều không muốn nhắc tới.\n\nSách cổ và dân gian ghi gì: Bắc Sơn Kinh ghi Cảnh Sơn có loài chim hình như rắn, bốn cánh, sáu mắt, ba chân, tên là Toan Dữ, tự kêu tên mình. Thấy nó thì trong ấp có chuyện kinh sợ.\n\nPhần kênh sáng tác: Ngôi làng, cây cầu đá, mõ Tam, bà Hến, thầy Cát, trưởng làng Hội, bé Nụ và đêm ba tin dữ là phần kênh sáng tác. Hình dáng loài chim và điềm báo dựa theo sách.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Sơn Hải Kinh, Bắc Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ToanDu #ChimBaoDiem #SonHaiKinh #ChuyenLinhThu",
+ "description": "Sách cổ ghi hễ thấy Toan Dữ thì trong ấp có chuyện kinh sợ, và đêm nay tiếng kêu ấy lướt qua mái một ngôi làng.\nNgười nghe ra cháy kho, người nghe ra vỡ đê, người nghe ra giặc, còn cuốn sổ của anh mõ vẫn trống một dòng.\n\nMột tiếng chim kêu trong đêm, ba người trong làng hô lên ba tin dữ: cháy kho, vỡ đê, giặc tới. Trưởng làng Hội đòi phá cây cầu đá khi trống nửa đêm nổi lên, trong lúc bên kia sông có bốn mươi mốt người chạy lụt đang tìm đường sang. Muốn giữ cầu, mõ Tam phải tìm cho ra người đồn tin đầu tiên. Anh cầm sổ đi gõ cửa từng nhà, và nhà nào cũng có điều không muốn nhắc tới.\n\nSách cổ và dân gian ghi gì: Bắc Sơn Kinh ghi Cảnh Sơn có loài chim hình như rắn, bốn cánh, sáu mắt, ba chân, tên là Toan Dữ, tự kêu tên mình. Thấy nó thì trong ấp có chuyện kinh sợ.\n\nPhần kênh sáng tác: Ngôi làng, cây cầu đá, mõ Tam, bà Hến, thầy Cát, trưởng làng Hội, bé Nụ và đêm ba tin dữ là phần kênh sáng tác. Hình dáng loài chim và điềm báo dựa theo sách.\n\nChương:\n0:00 Bốn dòng trong sổ\n1:43 Đứa bé bên kia cầu\n3:11 Người nghe đầu tiên\n6:27 Dòng còn trống\n7:50 Vòng trăng\n10:29 Cửa mở\n\nNguồn: Sơn Hải Kinh, Bắc Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ToanDu #ChimBaoDiem #SonHaiKinh #ChuyenLinhThu",
  "primary_keyword": "toan dữ",
  "secondary_keywords": [
   "chim toan dữ",
@@ -54,8 +54,8 @@
   "sáu con mắt",
   "điềm gì đây?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-giay-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 719.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bốn dòng trong sổ"
+  },
+  {
+   "start": 103,
+   "time": "1:43",
+   "title": "Đứa bé bên kia cầu"
+  },
+  {
+   "start": 191,
+   "time": "3:11",
+   "title": "Người nghe đầu tiên"
+  },
+  {
+   "start": 387,
+   "time": "6:27",
+   "title": "Dòng còn trống"
+  },
+  {
+   "start": 470,
+   "time": "7:50",
+   "title": "Vòng trăng"
+  },
+  {
+   "start": 629,
+   "time": "10:29",
+   "title": "Cửa mở"
+  }
+ ],
  "playlist": "Dị thú Sơn Hải Kinh",
  "end_screen": [
   {

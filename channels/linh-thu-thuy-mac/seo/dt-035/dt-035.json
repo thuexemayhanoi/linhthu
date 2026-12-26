@@ -3,13 +3,13 @@
  "film": "Cùng Kỳ và lời khen dành cho kẻ nói dối",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Cùng Kỳ bay xuống làng, cứu đúng kẻ vừa vu oan",
  "title_alternatives": [
   "Hung thú có cánh đứng về phía kẻ nói dối",
   "Vì sao Cùng Kỳ tặng quà cho kẻ gian ác?"
  ],
- "description": "Cùng Kỳ dang cánh xuống sân đền, và người nó cứu lại vừa vu oan cho một bà già trong làng.\nPhim kể về một ngôi làng nơi kẻ nói dối được thưởng quà, còn người bị đổ tội thì chẳng ai hỏi lấy một câu.\n\nKho thóc của làng cháy, Tường đứng giữa sân đền đổ tội cho bà Lam. Mái hiên sập xuống, Cùng Kỳ mình hổ có cánh lao tới kéo gã ra, và gã vin ngay vào đó để nói mình đúng. Phiên xử hẹn sau ba ngày, dân làng chỉ biết cúi mặt. Khi con thú bắt đầu tặng quà cho kẻ khéo miệng, ai còn dám nói thật?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18, xếp Cùng Kỳ vào Tứ hung và tả một con người bỏ chữ tín, chuộng lời gian. Sách Thần Dị Kinh mới tả nó là con thú hình hổ, có cánh, ăn thịt người ngay thẳng và săn thú đem biếu kẻ ác.\n\nPhần kênh sáng tác: Ngôi làng dưới chân đèo, gã Tường, bà Lam, cụ Khánh, bé Nếp, vụ cháy kho thóc và những món quà trong căn nhà hoang đều do kênh sáng tác. Kênh chọn dị bản Cùng Kỳ mình hổ có cánh, chuộng kẻ gian, rồi dựng câu chuyện quanh nó.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tả Truyện, Văn Công năm thứ 18; Thần Dị Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CungKy #HungThuCungKy #YeuQuai #ChuyenLinhThu",
+ "description": "Cùng Kỳ dang cánh xuống sân đền, và người nó cứu lại vừa vu oan cho một bà già trong làng.\nPhim kể về một ngôi làng nơi kẻ nói dối được thưởng quà, còn người bị đổ tội thì chẳng ai hỏi lấy một câu.\n\nKho thóc của làng cháy, Tường đứng giữa sân đền đổ tội cho bà Lam. Mái hiên sập xuống, Cùng Kỳ mình hổ có cánh lao tới kéo gã ra, và gã vin ngay vào đó để nói mình đúng. Phiên xử hẹn sau ba ngày, dân làng chỉ biết cúi mặt. Khi con thú bắt đầu tặng quà cho kẻ khéo miệng, ai còn dám nói thật?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18, xếp Cùng Kỳ vào Tứ hung và tả một con người bỏ chữ tín, chuộng lời gian. Sách Thần Dị Kinh mới tả nó là con thú hình hổ, có cánh, ăn thịt người ngay thẳng và săn thú đem biếu kẻ ác.\n\nPhần kênh sáng tác: Ngôi làng dưới chân đèo, gã Tường, bà Lam, cụ Khánh, bé Nếp, vụ cháy kho thóc và những món quà trong căn nhà hoang đều do kênh sáng tác. Kênh chọn dị bản Cùng Kỳ mình hổ có cánh, chuộng kẻ gian, rồi dựng câu chuyện quanh nó.\n\nChương:\n0:00 Người được cứu\n2:33 Quà của kẻ khéo miệng\n5:19 Người không ai hỏi\n7:07 Lời dối cuối\n10:05 Khoảng sáng còn lại\n12:44 Thúng thóc mỗi sáng\n\nNguồn: Tả Truyện, Văn Công năm thứ 18; Thần Dị Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CungKy #HungThuCungKy #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "cùng kỳ",
  "secondary_keywords": [
   "窮奇",
@@ -54,8 +54,8 @@
   "ai dám nói thật?",
   "nó chọn ai?"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ngang-giay-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 864.33,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Người được cứu"
+  },
+  {
+   "start": 153,
+   "time": "2:33",
+   "title": "Quà của kẻ khéo miệng"
+  },
+  {
+   "start": 319,
+   "time": "5:19",
+   "title": "Người không ai hỏi"
+  },
+  {
+   "start": 427,
+   "time": "7:07",
+   "title": "Lời dối cuối"
+  },
+  {
+   "start": 605,
+   "time": "10:05",
+   "title": "Khoảng sáng còn lại"
+  },
+  {
+   "start": 764,
+   "time": "12:44",
+   "title": "Thúng thóc mỗi sáng"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {
