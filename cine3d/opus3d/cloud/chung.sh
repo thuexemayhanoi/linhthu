@@ -5,7 +5,10 @@ LT_HANG=${LT_HANG:-$LT_GOC/cine3d-queue}          # hàng đợi: <lô>.json + <
 LT_KHOA=${CINE3D_KEY_FILE:-$HOME/.cine3d/run.key}
 
 # Khoá: trên máy GitHub lấy từ biến CINE3D_RUN_KEY (secret), ở phiên làm việc đọc từ file. Không in ra, không đưa vào tham số lệnh.
-khoa() { if [ -n "${CINE3D_RUN_KEY:-}" ]; then printf '%s' "$CINE3D_RUN_KEY" | tr -d '\r\n '; elif [ -s "$LT_KHOA" ]; then tr -d '\r\n ' < "$LT_KHOA"; else echo "không thấy khoá (biến CINE3D_RUN_KEY hoặc file $LT_KHOA)" >&2; return 3; fi; }
+# Dán thừa chữ (tên biến, dấu ngoặc, cách dòng, chữ hoa) thì vẫn lấy đúng chuỗi 64 ký tự hex; không có chuỗi ấy thì dùng nguyên giá trị
+loc_khoa() { local v h; v=$(printf '%s' "$1" | tr -d '\r\n\t '); h=$(printf '%s' "$v" | LC_ALL=C grep -aoE '[0-9a-fA-F]{64}' | head -1 | tr A-F a-f || true); printf '%s' "${h:-$v}"; }
+dang_khoa() { [[ $(khoa) =~ ^[0-9a-f]{64}$ ]] && echo "đúng dạng 64 ký tự nhưng là một khoá khác" || echo "không đúng dạng 64 ký tự 0-9 a-f, có thể dán thiếu hoặc dán nhầm nội dung"; }
+khoa() { if [ -n "${CINE3D_RUN_KEY:-}" ]; then loc_khoa "$CINE3D_RUN_KEY"; elif [ -s "$LT_KHOA" ]; then tr -d '\r\n ' < "$LT_KHOA"; else echo "không thấy khoá (biến CINE3D_RUN_KEY hoặc file $LT_KHOA)" >&2; return 3; fi; }
 co_khoa() { local k; k=$(khoa) || return 3; [ ${#k} -ge 16 ] || { echo "khoá quá ngắn (cần từ 16 ký tự)" >&2; return 3; }; }
 # AES-256-CBC, PBKDF2 200.000 vòng; đọc stdin, ghi stdout
 niem()    { local k; k=$(khoa) || return 3; LT_K=$k openssl enc    -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass env:LT_K; }

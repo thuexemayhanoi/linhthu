@@ -45,7 +45,7 @@ ke_hoach() {
     co_khoa || { echo "::error title=Khoá sai::Secret CINE3D_RUN_KEY quá ngắn"; exit 3; }
     for f in $ds; do python3 -c "import json,sys;sys.exit(json.load(open(sys.argv[1])).get('thu') is True)" "$f" || continue
       local g; g=$(python3 -c "import json,re,sys;g=json.load(open(sys.argv[1]))['goi'];assert re.fullmatch(r'[A-Za-z0-9_-]+\.bundle\.enc',g);print(g)" "$f")
-      mo_niem < "$LT_HANG/$g" | tar -tzf - > "$TAM/ds_$(basename "$f").txt" 2>/dev/null || { echo "::error title=Khoá không khớp::Secret CINE3D_RUN_KEY không mở được $g: secret khác với khoá đã dùng để gói lô này."; exit 4; }; done
+      mo_niem < "$LT_HANG/$g" | tar -tzf - > "$TAM/ds_$(basename "$f").txt" 2>/dev/null || { echo "::error title=Khoá không khớp::Secret CINE3D_RUN_KEY không mở được $g: giá trị đang lưu $(dang_khoa); khác với khoá đã dùng để gói lô này."; exit 4; }; done
     say "khoá mở được gói"; fi
   DS=$ds TAM=$TAM python3 - <<'P' > "$TAM/kh.txt" || { echo "::error title=Hàng đợi::file cine3d-queue sai định dạng"; exit 2; }
 import json, os, re
