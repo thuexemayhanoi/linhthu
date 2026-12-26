@@ -3,13 +3,13 @@
  "film": "Thanh Long, bóng rồng trấn cửa Đông",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Thanh Long Tứ Tượng: vì sao cửa Đông vẽ hình rồng?",
  "title_alternatives": [
   "Bảy chòm sao phương Đông và bóng rồng Thanh Long",
   "Người xem sao đi tìm con rồng trên cổng thành"
  ],
- "description": "Thanh Long Tứ Tượng giữ phương Đông, và đêm nay những vì sao trên cổng thành đang nối thành một sống lưng rồng.\nPhim theo chân một người xem sao đi tìm lý do cửa Đông được vẽ hình rồng.\n\nCửa Đông bị niêm đã ba đêm, vậy mà bên ngoài vẫn có người gõ. Trên nóc cổng, các vì sao xếp thành hình rồng, và người trong thành đồn đó là điềm có giặc. Cô Yên, người xem sao, không tin lời đồn ấy. Cô chỉ có đến lúc trống sáng để tìm ra vì sao người xưa lại vẽ rồng ở nơi này.\n\nSách cổ và dân gian ghi gì: Thanh Long là linh vật phương Đông trong Tứ tượng. Hình tượng này gắn với bảy chòm sao phương Đông trong nhị thập bát tú và với mùa xuân.\n\nPhần kênh sáng tác: Người xem sao, cửa Đông đóng kín và chuyện đi tìm nguồn gốc bức vẽ rồng là phần kênh sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThanhLong #ThanhLongTuTuong #ThanThu #ChuyenLinhThu",
+ "description": "Thanh Long Tứ Tượng giữ phương Đông, và đêm nay những vì sao trên cổng thành đang nối thành một sống lưng rồng.\nPhim theo chân một người xem sao đi tìm lý do cửa Đông được vẽ hình rồng.\n\nCửa Đông bị niêm đã ba đêm, vậy mà bên ngoài vẫn có người gõ. Trên nóc cổng, các vì sao xếp thành hình rồng, và người trong thành đồn đó là điềm có giặc. Cô Yên, người xem sao, không tin lời đồn ấy. Cô chỉ có đến lúc trống sáng để tìm ra vì sao người xưa lại vẽ rồng ở nơi này.\n\nSách cổ và dân gian ghi gì: Thanh Long là linh vật phương Đông trong Tứ tượng. Hình tượng này gắn với bảy chòm sao phương Đông trong nhị thập bát tú và với mùa xuân.\n\nPhần kênh sáng tác: Người xem sao, cửa Đông đóng kín và chuyện đi tìm nguồn gốc bức vẽ rồng là phần kênh sáng tác.\n\nChương:\n0:00 Cửa niêm\n3:53 Dưới lớp vôi\n8:34 Trong kho\n11:18 Thúng trấu\n14:13 Trời xanh dần\n15:59 Bữa cơm dưới đất\n\nNguồn: Tứ tượng: Thanh Long, Bạch Hổ, Chu Tước, Huyền Vũ.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThanhLong #ThanhLongTuTuong #ThanThu #ChuyenLinhThu",
  "primary_keyword": "thanh long tứ tượng",
  "secondary_keywords": [
   "青龍",
@@ -53,8 +53,8 @@
   "cổng đóng vì ai?",
   "sao xếp thành hình"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -62,8 +62,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 18,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1095.75,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cửa niêm"
+  },
+  {
+   "start": 233,
+   "time": "3:53",
+   "title": "Dưới lớp vôi"
+  },
+  {
+   "start": 514,
+   "time": "8:34",
+   "title": "Trong kho"
+  },
+  {
+   "start": 678,
+   "time": "11:18",
+   "title": "Thúng trấu"
+  },
+  {
+   "start": 853,
+   "time": "14:13",
+   "title": "Trời xanh dần"
+  },
+  {
+   "start": 959,
+   "time": "15:59",
+   "title": "Bữa cơm dưới đất"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {
