@@ -3,13 +3,13 @@
  "film": "Kỳ Lân và dấu chân trên thềm đá",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Kỳ Lân và dấu chân trước cửa nhà người chép sử",
  "title_alternatives": [
   "Điềm lạ trước bình minh: người chép sử nên ghi gì?",
   "Bốn dấu guốc trên thềm có phải của Kỳ Lân?"
  ],
- "description": "Nếu kỳ lân để lại dấu chân trên thềm nhà bạn trước bình minh, bạn sẽ ghi lại điều gì?\nPhim kể về ông Thuật chép sử, người chỉ còn tới hồi trống sáng để viết xong trang cuối cuốn sử của năm.\n\nCanh tư, trên thềm nhà ông Thuật có bốn dấu guốc ướt bùn, đi lên mà không đi xuống. Nội giám Dụ tới chúc mừng ngay trong đêm, xin ông ghi đúng một dòng: kỳ lân đã giáng. Ông Thuật chỉ thấy dấu, chưa thấy con thú nào. Dòng chữ ấy khô mực thì trai làng Bến phải đi phu giữa mùa gặt. Trang giấy nên viết gì?\n\nSách cổ và dân gian ghi gì: Kỳ lân được xem là thú báo điềm lành, có một sừng, thân mang vảy và chân guốc, bước đi không làm gãy cỏ. Bảo tàng The Met còn giữ một chiếc chặn giấy tạo hình Kỳ Lân.\n\nPhần kênh sáng tác: Ông Thuật, cô Giáng, nội giám Dụ, bác Cỏ làm vườn, bốn dấu bùn trên thềm và làng Bến là phần kênh sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: The Met, chiếc chặn giấy hình Kỳ Lân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KyLan #DiemLanh #ThanThu #ChuyenLinhThu",
+ "description": "Nếu kỳ lân để lại dấu chân trên thềm nhà bạn trước bình minh, bạn sẽ ghi lại điều gì?\nPhim kể về ông Thuật chép sử, người chỉ còn tới hồi trống sáng để viết xong trang cuối cuốn sử của năm.\n\nCanh tư, trên thềm nhà ông Thuật có bốn dấu guốc ướt bùn, đi lên mà không đi xuống. Nội giám Dụ tới chúc mừng ngay trong đêm, xin ông ghi đúng một dòng: kỳ lân đã giáng. Ông Thuật chỉ thấy dấu, chưa thấy con thú nào. Dòng chữ ấy khô mực thì trai làng Bến phải đi phu giữa mùa gặt. Trang giấy nên viết gì?\n\nSách cổ và dân gian ghi gì: Kỳ lân được xem là thú báo điềm lành, có một sừng, thân mang vảy và chân guốc, bước đi không làm gãy cỏ. Bảo tàng The Met còn giữ một chiếc chặn giấy tạo hình Kỳ Lân.\n\nPhần kênh sáng tác: Ông Thuật, cô Giáng, nội giám Dụ, bác Cỏ làm vườn, bốn dấu bùn trên thềm và làng Bến là phần kênh sáng tác.\n\nChương:\n0:00 Bùn trên thềm\n4:44 Người nhớ từng bụi cỏ\n10:16 Tờ giấy cuối\n12:50 Cái hộp\n14:54 Hồi trống sáng\n17:26 Ngoài trang sử\n\nNguồn: The Met, chiếc chặn giấy hình Kỳ Lân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KyLan #DiemLanh #ThanThu #ChuyenLinhThu",
  "primary_keyword": "kỳ lân",
  "secondary_keywords": [
   "麒麟",
@@ -52,8 +52,8 @@
   "ghi hay giấu?",
   "đừng xóa vết này"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -61,8 +61,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 18,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1141.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bùn trên thềm"
+  },
+  {
+   "start": 284,
+   "time": "4:44",
+   "title": "Người nhớ từng bụi cỏ"
+  },
+  {
+   "start": 616,
+   "time": "10:16",
+   "title": "Tờ giấy cuối"
+  },
+  {
+   "start": 770,
+   "time": "12:50",
+   "title": "Cái hộp"
+  },
+  {
+   "start": 894,
+   "time": "14:54",
+   "title": "Hồi trống sáng"
+  },
+  {
+   "start": 1046,
+   "time": "17:26",
+   "title": "Ngoài trang sử"
+  }
+ ],
  "playlist": "Thần thú và linh vật",
  "end_screen": [
   {
