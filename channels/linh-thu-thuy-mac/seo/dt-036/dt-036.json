@@ -3,13 +3,13 @@
  "film": "Đào Ngột và cánh rừng không chịu lùi",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Đào Ngột và dấu chân quay về cùng một gốc cây",
  "title_alternatives": [
   "Kẻ không thể dạy bảo trong Tứ hung: chuyện Đào Ngột",
   "Đoàn săn đi suốt đêm trong khu rừng của Đào Ngột"
  ],
- "description": "Đoàn săn lần theo Đào Ngột suốt đêm, nhưng dấu chân lớn lại quay về đúng gốc cây cũ.\nPhim kể một cuộc lần dấu trong rừng sâu, nơi con thú thuộc nhóm Tứ hung không chịu nhường bước.\n\nTừ chập tối, bà trùm Vược cùng ba người trong đoàn săn lần theo một dấu chân lớn giữa rừng. Họ đi mãi, rồi gặp lại chính gốc cây đã bỏ sau lưng. Con thú đang chạy trốn, hay đang giữ họ ở lại?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18, xếp Đào Ngột vào Tứ hung, tả là kẻ không thể dạy bảo. Dáng thú mình hổ lông dài, mặt người, răng nanh lợn, đuôi rất dài là theo sách Thần Dị Kinh.\n\nPhần kênh sáng tác: Bà Vược, ba người đi cùng, khu rừng và cuộc săn trong đêm là phần kênh sáng tác. Hình dáng Đào Ngột mượn từ sách cổ, còn chuyện dấu chân vòng về gốc cây buộc dây là chi tiết phim thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tả Truyện, Văn Công năm thứ 18; Thần Dị Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoNgot #TuHung #YeuQuai #ChuyenLinhThu",
+ "description": "Đoàn săn lần theo Đào Ngột suốt đêm, nhưng dấu chân lớn lại quay về đúng gốc cây cũ.\nPhim kể một cuộc lần dấu trong rừng sâu, nơi con thú thuộc nhóm Tứ hung không chịu nhường bước.\n\nTừ chập tối, bà trùm Vược cùng ba người trong đoàn săn lần theo một dấu chân lớn giữa rừng. Họ đi mãi, rồi gặp lại chính gốc cây đã bỏ sau lưng. Con thú đang chạy trốn, hay đang giữ họ ở lại?\n\nSách cổ và dân gian ghi gì: Tả Truyện, Văn Công năm thứ 18, xếp Đào Ngột vào Tứ hung, tả là kẻ không thể dạy bảo. Dáng thú mình hổ lông dài, mặt người, răng nanh lợn, đuôi rất dài là theo sách Thần Dị Kinh.\n\nPhần kênh sáng tác: Bà Vược, ba người đi cùng, khu rừng và cuộc săn trong đêm là phần kênh sáng tác. Hình dáng Đào Ngột mượn từ sách cổ, còn chuyện dấu chân vòng về gốc cây buộc dây là chi tiết phim thêm vào.\n\nChương:\n0:00 Nút thắt cũ\n1:40 Phần cơm để dành\n4:07 Bốn trăm bước\n7:21 Vệt tròn trên vách\n9:09 Hai chục bước\n11:41 Tiếng ấy\n\nNguồn: Tả Truyện, Văn Công năm thứ 18; Thần Dị Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoNgot #TuHung #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "đào ngột",
  "secondary_keywords": [
   "hung thú đào ngột",
@@ -54,8 +54,8 @@
   "đừng lần theo",
   "vẫn chưa ra khỏi"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-trai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 15,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 889.54,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nút thắt cũ"
+  },
+  {
+   "start": 100,
+   "time": "1:40",
+   "title": "Phần cơm để dành"
+  },
+  {
+   "start": 247,
+   "time": "4:07",
+   "title": "Bốn trăm bước"
+  },
+  {
+   "start": 441,
+   "time": "7:21",
+   "title": "Vệt tròn trên vách"
+  },
+  {
+   "start": 549,
+   "time": "9:09",
+   "title": "Hai chục bước"
+  },
+  {
+   "start": 701,
+   "time": "11:41",
+   "title": "Tiếng ấy"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {
