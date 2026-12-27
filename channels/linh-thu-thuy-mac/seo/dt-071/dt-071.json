@@ -3,13 +3,13 @@
  "film": "Bạch Thu Luyện, nàng cá sống bằng thơ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Bạch Thu Luyện: nàng cá sống được nhờ nghe đọc thơ",
  "title_alternatives": [
   "Nàng cá chết nửa câu thơ, chuyện hồ Động Đình",
   "Có người đứng nghe thơ ở chỗ chỉ có nước"
  ],
- "description": "Bạch Thu Luyện là cô gái đứng nghe thơ bên mạn thuyền, mà thuyền thì đang đậu giữa hồ.\nAnh học trò ho một cái, quên mất câu sau. Ngoài kia chỉ còn một vòng nước đang loang.\n\nBà cụ chèo thuyền tới tận nơi hỏi chồng cho con gái, vì cô ốm, và chỉ có thơ mới chữa được. Ông bố nhà buôn không chịu. Đêm ấy nước rút, cát dưới đáy hồ đùn lên ôm lấy chiếc thuyền, nhanh tới mức chưa ai từng thấy.\n\nSách cổ và dân gian ghi gì: Cô gái khỏi bệnh nhờ thơ, bà mẹ tự đi hỏi chồng cho con, chiếc thuyền mắc cạn và vò nước hồ đều có trong Liêu Trai chí dị. Mẹ cô trong sách là bạch kí, nhiều người cho là loài cá heo trắng sông Dương Tử.\n\nPhần kênh sáng tác: Chuyện câu thơ rơi xuống nước chỉ còn một nửa là kênh nghĩ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachThuLuyen #LieuTrai #ChuyenLinhThu",
+ "description": "Bạch Thu Luyện là cô gái đứng nghe thơ bên mạn thuyền, mà thuyền thì đang đậu giữa hồ.\nAnh học trò ho một cái, quên mất câu sau. Ngoài kia chỉ còn một vòng nước đang loang.\n\nBà cụ chèo thuyền tới tận nơi hỏi chồng cho con gái, vì cô ốm, và chỉ có thơ mới chữa được. Ông bố nhà buôn không chịu. Đêm ấy nước rút, cát dưới đáy hồ đùn lên ôm lấy chiếc thuyền, nhanh tới mức chưa ai từng thấy.\n\nSách cổ và dân gian ghi gì: Cô gái khỏi bệnh nhờ thơ, bà mẹ tự đi hỏi chồng cho con, chiếc thuyền mắc cạn và vò nước hồ đều có trong Liêu Trai chí dị. Mẹ cô trong sách là bạch kí, nhiều người cho là loài cá heo trắng sông Dương Tử.\n\nPhần kênh sáng tác: Chuyện câu thơ rơi xuống nước chỉ còn một nửa là kênh nghĩ thêm.\n\nChương:\n0:00 Nửa câu thơ\n1:14 Bà cụ đi hỏi chồng cho con\n2:26 Cát mọc dưới đáy hồ\n3:07 Đọc ba lượt thì khỏi\n4:09 Từ dưới nước nghe lên\n6:25 Ông cha đi buôn\n7:57 Chấm một giọt\n9:14 Con cá biết khóc\n10:43 Nói thật\n11:25 Một chữ\n14:18 Cái vò cạn\n15:58 Phá băng\n16:41 Nửa câu còn lại\n17:57 Đọc xuống nước\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachThuLuyen #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "bạch thu luyện",
  "secondary_keywords": [
   "nàng cá liêu trai",
@@ -47,8 +47,8 @@
   "ai đứng nghe?",
   "thuốc là thơ"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,79 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1169.33,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nửa câu thơ"
+  },
+  {
+   "start": 74,
+   "time": "1:14",
+   "title": "Bà cụ đi hỏi chồng cho con"
+  },
+  {
+   "start": 146,
+   "time": "2:26",
+   "title": "Cát mọc dưới đáy hồ"
+  },
+  {
+   "start": 187,
+   "time": "3:07",
+   "title": "Đọc ba lượt thì khỏi"
+  },
+  {
+   "start": 249,
+   "time": "4:09",
+   "title": "Từ dưới nước nghe lên"
+  },
+  {
+   "start": 385,
+   "time": "6:25",
+   "title": "Ông cha đi buôn"
+  },
+  {
+   "start": 477,
+   "time": "7:57",
+   "title": "Chấm một giọt"
+  },
+  {
+   "start": 554,
+   "time": "9:14",
+   "title": "Con cá biết khóc"
+  },
+  {
+   "start": 643,
+   "time": "10:43",
+   "title": "Nói thật"
+  },
+  {
+   "start": 685,
+   "time": "11:25",
+   "title": "Một chữ"
+  },
+  {
+   "start": 858,
+   "time": "14:18",
+   "title": "Cái vò cạn"
+  },
+  {
+   "start": 958,
+   "time": "15:58",
+   "title": "Phá băng"
+  },
+  {
+   "start": 1001,
+   "time": "16:41",
+   "title": "Nửa câu còn lại"
+  },
+  {
+   "start": 1077,
+   "time": "17:57",
+   "title": "Đọc xuống nước"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
