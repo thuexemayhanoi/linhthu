@@ -451,3 +451,205 @@ Tổng: **557 món, chia 16 nhóm (A–P)**. Tạo hình đều theo thiết k�
 - P066–P090 Người (25): bước chân trên tuyết, đá, gỗ, nước, cát; tiếng vải; hơi thở; đám đông; trẻ khóc; tiếng cười
 - P091–P125 Đồ vật (35): chuông, trống, kiếm, xích, cửa gỗ, cửa đá, giấy, đàn, nến, giếng, đá va, cối chày, đồng hồ nước
 - P126–P150 Thần kỳ và nhấn cảnh (25): tiếng ngân, tiếng sáng lên, biến hình, mực loang, tiếng vọng, chuyển cảnh, tiếng nhấn
+
+## Bổ sung cho 37 phim mới (172)
+
+Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 món theo kế hoạch và 23 món thêm lúc dựng. Sổ chi tiết: `DANH_MUC_TAI_SAN_37_PHIM.xlsx`.
+
+**Dạng thân (1)**
+- B7 Dạng thân chân đốt (rết, nhện, bọ cạp, dế, ong)
+
+**Linh thú chính (29)**
+- D56 Chuột
+- D57 Trâu
+- D58 Hổ
+- D59 Mèo
+- D60 Rắn có bốn chân
+- D61 Ngựa có cánh
+- D62 Dê thần
+- D63 Khỉ
+- D64 Gà Trống (có sừng và không sừng)
+- D65 Chó
+- D66 Lợn
+- D67 Rết
+- D68 Ếch
+- D69 Hươu xạ
+- D70 Quạ thường
+- D71 Dế chọi
+- D72 Ong xanh
+- D73 Cá tinh Bạch Thu Luyện
+- D74 Dạ Xoa
+- D75 Nhện tinh
+- D76 Đế Thính
+- D77 Kim Sí Đại Bàng
+- D78 Thanh Sư
+- D79 Bạch Tượng
+- D80 Bọ cạp tinh
+- D81 Thanh Ngưu
+- D82 Kim Mao Hống
+- D83 Chuột tinh lông vàng
+- D84 Chồn vàng
+
+**Thần thoại phụ (25)**
+- E22 Hắc Vô Thường
+- E23 Bạch Vô Thường
+- E24 Phán Quan
+- E25 Diêm Vương (10 biến thể)
+- E26 Mạnh Bà
+- E27 Ngưu Đầu
+- E28 Mã Diện
+- E29 Quỷ sai
+- E30 Nhiếp Tiểu Thiến
+- E31 Dân nước La Sát
+- E32 Lục Nhĩ Mỹ Hầu
+- E33 Hồng Hài Nhi
+- E34 Quan Âm
+- E35 Phật Như Lai
+- E36 Thái Thượng Lão Quân
+- E37 Bộ Bồ Tát (Linh Cát, Văn Thù, Phổ Hiền)
+- E38 Mão Nhật Tinh Quan
+- E39 Lý Thiên Vương
+- E40 Na Tra
+- E41 Bách Nhãn Ma Quân
+- E42 Thiên Bồng Nguyên Soái
+- E43 Yến Xích Hà
+- E44 Tỳ Lam Bà
+- E45 Long nữ
+- E46 Thái Bạch Kim Tinh
+
+**Trang phục (6)**
+- F36 Áo vong hồn
+- F37 Quan phục âm phủ
+- F38 Áo choàng lông quạ
+- F39 Triều phục nước La Sát
+- F40 Áo kiếm khách
+- F41 Giáp thiên binh
+
+**Tóc và mũ (2)**
+- G16 Mũ cao Vô Thường
+- G17 Mũ thần tướng
+
+**Địa hình (6)**
+- I16 Ruộng lúa
+- I17 Đường Hoàng Tuyền
+- I18 Sông Vong Xuyên
+- I19 Núi chó dữ
+- I20 Hồ Động Đình
+- I21 Sông Ngân
+
+**Kiến trúc (8)**
+- J13 Thiên đình, Nam Thiên Môn
+- J14 Quỷ Môn Quan
+- J15 Cầu Nại Hà
+- J16 Thập điện (10 biến thể)
+- J17 Chùa hoang Lan Nhược
+- J18 Thành và chợ biển La Sát
+- J19 Linh Sơn
+- J20 Sân đình làng Việt ngày Tết
+
+**Nội thất (4)**
+- K16 Quán canh Mạnh Bà
+- K17 Động Bàn Tơ
+- K18 Cung Đâu Suất và lò bát quái
+- K19 Động Sư Đà
+
+**Đạo cụ (31)**
+- L94 Bó lúa ngũ cốc
+- L95 Bè gỗ qua sông
+- L96 Sổ sinh tử
+- L97 Bút phán quan
+- L98 Lệnh bài câu hồn
+- L99 Nồi canh lớn
+- L100 Cơm nắm
+- L101 Đài gương soi tội
+- L102 Lồng dế
+- L103 Chậu chọi dế
+- L104 Hũ hài cốt
+- L105 Hộp kiếm
+- L106 Vòng Kim Cang
+- L107 Ba chuông Tử Kim Linh
+- L108 Hỏa Tiêm Thương
+- L109 Phong Hỏa Luân
+- L110 Bảo tháp Lý Thiên Vương
+- L111 Bài vị thờ
+- L112 Lưới thợ săn yểm bùa
+- L113 Bình âm dương nhị khí
+- L114 Kim thêu phá phép
+- L115 Giày thêu
+- L116 Năm vòng kim cô
+- L117 Trượng Phi Long
+- L118 Bình cam lộ cành liễu
+- L119 Bát vàng úp yêu
+- L120 Cày gỗ
+- L121 Mâm cỗ mười món
+- L122 Cân công tội
+- L123 Cây nêu ngày Tết
+- L124 Bảng vàng 12 con giáp
+
+**Hiệu ứng (18)**
+- M21 Hồn người trong suốt
+- M22 Hoa bỉ ngạn nở
+- M23 Lửa ma lập lòe
+- M24 Đi xuyên tường
+- M25 Tơ nhện phủ
+- M26 Ánh sáng nghìn mắt
+- M27 Cưỡi mây, bay trên mây lành
+- M28 Phóng to, thu nhỏ thân hình
+- M29 Phân thân, tạo thân giả
+- M30 Pháp bảo bay và hút đồ vật
+- M31 Bùa chú và trận pháp phát sáng
+- M32 Chưởng lực và kiếm khí
+- M33 Hồn phách, nguyên khí rời thân và nhập thân
+- M34 Gió yêu cuốn người
+- M35 Vòng luân hồi
+- M36 Nước rẽ đôi
+- M37 Tiếng gáy thành sóng sáng
+- M38 Lúa trổ bông, mưa sáng
+
+**Giọng (8)**
+- N31 Giọng thú nhỏ lanh lợi
+- N32 Giọng thú lớn chậm rãi
+- N33 Diêm Vương
+- N34 Phán Quan
+- N35 Mạnh Bà
+- N36 Hồng Hài Nhi
+- N37 Quan Âm
+- N38 Lão Quân
+
+**Nhạc (10)**
+- O41 Sáng mùng một (Nhạc Tết dân gian 1)
+- O42 Trống hội làng (Nhạc Tết dân gian 2)
+- O43 Bếp bánh chưng (Nhạc Tết dân gian 3)
+- O44 Xuân gõ cửa (Nhạc Tết dân gian 4)
+- O45 Qua Quỷ Môn Quan (Nhạc cõi âm 1)
+- O46 Cầu Nại Hà (Nhạc cõi âm 2)
+- O47 Mười điện phán xét (Nhạc cõi âm 3)
+- O48 Bát canh quên (Nhạc cõi âm 4)
+- O49 Người trong tranh (Nhạc tình buồn Liêu Trai 1)
+- O50 Gà gáy thì xa (Nhạc tình buồn Liêu Trai 2)
+
+**Tiếng động (24)**
+- P151 Tiếng chuột kêu
+- P152 Tiếng mèo kêu
+- P153 Tiếng gà gáy
+- P154 Tiếng chó sủa
+- P155 Tiếng lợn kêu
+- P156 Tiếng dê kêu
+- P157 Tiếng khỉ kêu
+- P158 Tiếng ếch kêu
+- P159 Tiếng trống hội Tết
+- P160 Tiếng nước xiết và bơi qua sông
+- P161 Tiếng gọi hồn xa
+- P162 Tiếng nước sông Vong Xuyên
+- P163 Tiếng nồi canh sôi
+- P164 Tiếng cổng âm phủ mở
+- P165 Tiếng đóng dấu phán quyết
+- P166 Tiếng dế gáy
+- P167 Tiếng dế đấu
+- P168 Tiếng ong vo ve
+- P169 Tiếng quạ kêu
+- P170 Tiếng nhện bò, tơ căng
+- P171 Tiếng voi rống
+- P172 Tiếng đại bàng thét
+- P173 Tiếng sư tử gầm
+- P174 Tiếng chuông Tử Kim Linh

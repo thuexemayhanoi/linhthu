@@ -7,8 +7,8 @@ const TEN = {}; for (const m of fs.readFileSync(path.join(CH, 'DANH_MUC_TAI_SAN_
 const NUOC = 'D49 E05 D14'.split(' '), TRONGNUOC = /thủy binh|cá/i;
 // động tác chung → động tác có thật của từng con (rồng không có 'dung' thì đứng bằng 'ngoc'); không có trong danh sách thì compile.py báo lỗi
 const THAY = { dung: 'dung ngoc dau boi xuong quy cuon mot noi', di: 'di buoc bo truon boi motbay bay', chay: 'chay lao phi bay di bo boi', ngoi: 'ngoi cuon dau dung boi quy', nam: 'nam cuon ngu thut ngoi dau', ngu: 'ngu cuonngu cuon thut nam dau', gam: 'gam gao gaothet keu hamieng ngang goi mamoi', rinh: 'rinh khom cui bo cuon', bay: 'bay baycao motbay', boi: 'boi luon bay', cui: 'cui khom', an: 'an cui' };
-const ds = x => x.split(' ').map(n => 'L' + n), CAY = ds('37 38 40 41 42 43 44 58 60 61'), CAM = ds('03 07 08 09 10 11 14 15 16 21 22 23 24 29 30 33 34 35 36 39 46 48 49 51 52 53 54 56 57 64 68 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89');
-const CANH = { I01: ['snow'], I05: ['has water'], I06: ['has water'], I07: ['has water', 'waterfall'], I08: ['ice', 'night'], I09: ['has water', 'night'], I10: ['desert'], I11: ['lava'], I13: ['underwater'], I14: ['clouds'], I15: ['moon', 'night'], J06: ['underwater'], J10: ['has water'], J11: ['has water'], K09: ['cave', 'has water'], K11: ['open sky', 'night'], K15: ['boat cabin'] };
+const ds = x => x.split(' ').map(n => 'L' + n), CAY = ds('37 38 40 41 42 43 44 58 60 61 108 117'), CAM = ds('03 07 08 09 10 11 14 15 16 21 22 23 24 29 30 33 34 35 36 39 46 48 49 51 52 53 54 56 57 64 68 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 94 96 97 98 100 101 102 105 106 107 108 110 111 113 114 115 116 117 118 119');
+const CANH = { I01: ['snow'], I05: ['has water'], I06: ['has water'], I07: ['has water', 'waterfall'], I08: ['ice', 'night'], I09: ['has water', 'night'], I10: ['desert'], I11: ['lava'], I13: ['underwater'], I14: ['clouds'], I15: ['moon', 'night'], J06: ['underwater'], J10: ['has water'], J11: ['has water'], K09: ['cave', 'has water'], K11: ['open sky', 'night'], K15: ['boat cabin'], I16: ['has water'], I17: ['night'], I18: ['has water', 'night'], I19: ['night'], I20: ['has water', 'night'], I21: ['clouds', 'night'], J13: ['clouds'], J15: ['has water', 'night'], J18: ['has water'], J19: ['clouds'], K17: ['cave'], K19: ['cave'] };
 const { openDemo, closeServer } = await import(pathToFileURL(process.env.LIB + '/core/render/page.mjs'));
 const { page, browser } = await openDemo(path.join(OP, 'films/_modelsheet'), { w: 320, h: 180, q: 'qa=1', warnings: false }); page.setDefaultTimeout(600000);
 const C = { ...cu }, ids = Object.keys(IX).filter(k => /^[D-M]/.test(k) && (!chi.length || chi.some(c => k.startsWith(c)))); let loi = 0;
@@ -31,7 +31,7 @@ for (const id of ids) {
   if (g === 'L') G.push(...(CAY.includes(id) ? ['can hold', 'pole'] : CAM.includes(id) ? ['can hold'] : ['set down']));
   o.ghi = G; if (r.loi) console.log('LỖI', id, r.loi); C[id] = o;
 }
-for (let i = 1; i <= 30; i++) { const k = 'N' + String(i).padStart(2, '0'); if (TEN[k]) C[k] = { id: k, ten: TEN[k], ghi: k === 'N01' ? ['narrator only'] : [] }; }
+for (let i = 1; i <= 38; i++) { const k = 'N' + String(i).padStart(2, '0'); if (TEN[k]) C[k] = { id: k, ten: TEN[k], ghi: k === 'N01' ? ['narrator only'] : [] }; }
 await browser.close(); closeServer();
 // nhạc, tiếng động: lấy từ file thật để không khai mã không có tiếng
 for (const x of JSON.parse(fs.readFileSync(path.join(CH, 'music/cues.json')))) if (/^O\d\d$/.test(x.name)) C[x.name] = { id: x.name, ten: x.title, nhom: x.mood, ghi: [] };

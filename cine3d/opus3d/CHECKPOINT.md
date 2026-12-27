@@ -100,3 +100,4 @@ Sổ: `channels/linh-thu-thuy-mac/DANH_MUC_TAI_SAN_557.xlsx`. Mã nguồn: `engi
 - 2026-12-23 · Đợt 9: 556/557 đạt (A01, A12, A13 đạt; lượt chạy lại 51441102763 còn chờ máy). Còn O05 (chờ lượt nhạc 51446884545: tải bằng lay_nhac.py, xem 'hang' ≤ 8 rồi chấm). Trang tổng: tools/trang_tong.py → qa/contact_557.jpg và trang xem/nghe.
 - 2026-12-23 · XONG 557/557. O05 tạo lại đạt (run 51446884545); chạy thử GitHub đạt trọn (run 51441102763). Việc còn lại: người nghe duyệt N, O, P.
 - 2026-12-25 · Chủ kênh duyệt bộ 557 tài sản, gồm cả N, O, P. Sẵn sàng dùng dựng phim.
+- 2026-12-27 · Đợt 10, tài sản cho 37 phim mới (DT-056 tới DT-092): 149 món theo kế hoạch + 23 món thêm. 162/172 QA đạt (ngưỡng 7/10): B7, D56–D84, E22–E46, F36–F41, G16–G17, I16–I21, J13–J20, K16–K19, L94–L124, M21–M38, N31–N38, P151–P174. Nhạc O41–O50 chờ GitHub tạo (music/jobs/o-tet-4.json). Sổ: DANH_MUC_TAI_SAN_37_PHIM.xlsx; catalog 684 mã. Giọng, tiếng động chưa có tai người nghe duyệt.
