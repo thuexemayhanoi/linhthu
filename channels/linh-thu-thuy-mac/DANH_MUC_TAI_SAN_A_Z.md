@@ -559,6 +559,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - K19 Động Sư Đà
 - K20 Trong bụng yêu quái
 - K21 Lòng đê, hầm đất hẹp
+- K22 Vách chiếu bóng
 
 **Đạo cụ (33)**
 - L94 Bó lúa ngũ cốc

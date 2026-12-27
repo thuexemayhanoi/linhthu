@@ -121,7 +121,7 @@ N: Một đêm thôi. Mà đêm thì cứ dài mãi ra.
 @ bach C lo dung hold=L29
 sfx P114*.6
 ! full bach
-N: Trên cổng trời, Thái Bạch giở sổ ra định ghi việc của ngày mai. Trang ấy trắng tinh. Lật thêm trang nữa, cũng trắng.
+N: Trên cổng trời, Thái Bạch giở sổ ra, định ghi trước mấy việc của ngày mai. Trang ấy trắng tinh. Ông cụ lật thêm trang nữa, cũng trắng nốt.
 ! mcu bach
 BACH: Lạ thật. Ngày mai đi đâu mất rồi?
 ~ 1
@@ -193,8 +193,7 @@ N: Đôi sừng nặng quá, cứ kéo cái đầu gục xuống. Ngày xưa cò
 ~ 1.2
 ! two chau ga
 CHAU: Thôi, gà ạ. Cháu đợi cũng được.
-@ chau ->L3 buon
-@ chau buon nam
+@ chau L1 buon nam
 ! full chau
 N: Nó trải cái áo của mẹ ra bậc cửa, rồi nằm co lại trên ấy.
 ~ 2
@@ -327,24 +326,28 @@ QUA so het: Đây! Dậy đây! Tôi dậy rồi đây!
 @ qua lo mo
 QUA: Khổ quá, tôi có cầm cái sừng nào của ông đâu!
 ~ 1
-== Mặt trời bật khỏi biển | lt:I05 | dawn | O50 | 7
-@ ga R1 nghiem dau ts=sung:0,mao:0 ; ong L3 vui dung ; chau L2 vui haitay
+== Chân trời phía đông | lt:I20 | dawn | O50 | 1
+@ ga XL nghiem dau ts=sung:0,mao:0
 fx M39
-sfx P130 P085*.6
+sfx P130 P085*.4
 ! est
-N: Mặt trời bật khỏi mặt biển, tóc tai dựng ngược.
-~ 1.4
-@ rong XR vui ngoc y=2.2
+N: Mặt trời bật khỏi mặt nước, tóc tai dựng ngược.
+~ 1.6
+== Mỏm đá trong nắng | lt:I05 | dawn | O50 | 7
+@ rong XC vui ngoc y=1.2
+fx M27@rong
 sfx P047*.8
 ! full rong
 RONG vong: Nghe rồi! Ta cũng dậy đây!
 ~ .8
-@ ga C nghiem dau
+@ -rong
+fx -
+@ ga R1 nghiem dau ; ong R4 vui dung >ga ; chau L1 nghi dung >ga
 ! full ga
 N: Nắng tràn lên mỏm đá. Cả làng nhìn thấy con gà. Cả làng nhìn thấy cái đầu trọc của nó. Chẳng ai nói câu nào.
 ~ 2
-@ me OL vui chay
-@ me ->L4 vui chay >chau
+@ me WL vui chay >chau
+@ me ->L3 vui chay >chau
 @ chau vui dung >me
 ! two me chau
 ME: Tí ơi!
@@ -416,8 +419,8 @@ GA: Nhưng mà ta chưa ăn sáng.
 ! mcu ret
 RET so: Bác ơi? Bác Gà ơi?
 @ ret ->OL so di
-@ ga ->L3 vui chay
-! two ret ga
+@ ga ->L2 vui di
+! est
 ~ .8
 N: Thế là gà vẫn cứ đuổi rết, tới tận bây giờ. Cũng chẳng phải thù hằn gì đâu.
 ~ .8

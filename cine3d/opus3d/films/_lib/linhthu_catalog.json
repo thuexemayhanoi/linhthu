@@ -266,6 +266,7 @@
 "K19": {"id":"K19","ten":"Động Sư Đà","ghi":["indoor","cave"]},
 "K20": {"id":"K20","ten":"Trong bụng yêu quái","ghi":["indoor"]},
 "K21": {"id":"K21","ten":"Lòng đê, hầm đất hẹp","ghi":["indoor"]},
+"K22": {"id":"K22","ten":"Vách chiếu bóng","ghi":["indoor"]},
 "L01": {"id":"L01","ten":"Đỉnh đồng","co":{"cao":1.44,"rong":1.28,"dai":1.28},"bam":[0.51,1.4,0],"ghi":["set down"]},
 "L02": {"id":"L02","ten":"Chuông chùa lớn","co":{"cao":3.65,"rong":3.18,"dai":2.31},"bam":[0,1.05,1.62],"ghi":["set down"]},
 "L03": {"id":"L03","ten":"Chuông nhỏ","co":{"cao":0.35,"rong":0.24,"dai":0.13},"bam":[0,0,0],"ghi":["can hold"]},

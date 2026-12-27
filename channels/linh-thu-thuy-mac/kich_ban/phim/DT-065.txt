@@ -1,0 +1,420 @@
+title: Tuất|Chó kiện Mèo|lên tận Ngọc Hoàng
+slug: dt-065
+ma: DT-065
+phut: 12
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+cho | lt:D65 | N06 | Chó,con chó | v.speed=1.06
+meo | lt:D59 | N13 | Mèo,con mèo | v.speed=.93
+teo | ng:F27/G01/H01 | N12 | cu Tèo,thằng bé | o.s=.68
+hoang | lt:E19 | N05 | Ngọc Hoàng |
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+chuot | lt:D56 | N31 | Chuột,con chuột | o.s=1.6
+== @intro | lt:K06 | night | O42 | 4
+@ cho R1 nghiem ngoi ; meo L1 nghi ngoi
+# Hồi một · Hai cái bát
+## Một cái sạch trơn
+== Sân kho thóc | lt:I16+J01 | night | O18 | 8
+p L52@-.2,.6*1.5 L52@.42,.6*1.5
+@ meo L2 nghi ngoi ; cho OR nghiem di
+sfx P030*.5 P058*.4
+! ins L52
+N: Trước cửa kho thóc có hai cái bát đặt cạnh nhau. Một cái còn nguyên cơm. Một cái sạch trơn, như vừa có ai liếm.
+~ .8
+! full meo
+N: Ngồi ngay bên hai cái bát là một con mèo. Bên mép nó còn dính hai hạt cơm.
+@ cho ->R2 nghiem di >meo
+! two meo cho
+CHO: Báo cáo. Canh ba. Trời lặng gió, kho đủ khóa, có một con cóc đi qua, đã hỏi thăm.
+~ .6
+@ cho ngac dung >meo
+CHO: Ơ. Cơm của ta đâu?
+MEO: Hết rồi.
+CHO: Hết là hết thế nào? Lúc canh một còn đầy bát cơ mà.
+MEO: Hỏi ta làm gì? Ta có phải người giữ bát đâu.
+! mcu cho
+CHO nghi: Mép cô dính cơm.
+~ 1.2
+! cu meo
+MEO: Cơm của ta.
+CHO: Bát của cô vẫn còn nguyên kia mà.
+~ 1
+MEO: Thì ta ăn từ từ.
+~ 1
+! full cho
+N: Đêm nay là đêm thứ bảy. Bảy đêm con chó đi tuần, bảy đêm nó trở về với một cái bát sạch bong. Bụng nó lép kẹp, mà canh nào nó cũng đi đủ.
+! two meo cho
+CHO nghiem: Cô nói lại đi. Ai ăn cơm của ta?
+MEO: Không biết.
+CHO: Mai ta lên trời.
+MEO nghi: Lên làm gì?
+CHO: Đi kiện.
+MEO: Có mỗi bát cơm mà cũng kiện?
+~ .8
+! cu cho
+CHO: Bát cơm thì thôi. Ta kiện cô nói dối.
+~ 1.4
+## Đi chung đường
+== Sân kho thóc buổi sáng | lt:I16+J01 | dawn | O36 | 8
+@ teo C vui dung >cho ; cho R2 nghiem dung >teo ; meo L2 nghi ngoi >teo
+sfx P055*.5
+! full teo
+N: Sáng ra, thằng cu Tèo giữ kho đứng ở cửa. Nhà chẳng còn ai, chỉ có nó với hai con vật.
+! two teo cho
+TEO: Hai đứa đi đâu mà sớm thế?
+CHO: Báo cáo, đi ki —
+! mcu meo
+MEO: Đi chơi.
+~ .8
+! two teo meo
+N: Con mèo vừa giẫm lên chân con chó.
+TEO vui: Đi chơi thì phải mang cơm đi. Đây, Tèo gói cả cho này.
+CHO: Thế còn cậu?
+TEO: Tèo ăn rồi.
+~ .8
+! cu meo
+N: Con mèo nhìn nắm cơm, rồi quay mặt đi chỗ khác.
+~ 1
+== Đường lên trời | lt:I10 | dusk | O21 | 4
+@ cho L2 nghiem di >R4 ; meo R1 nghi di >R4
+@ cho ->L1 nghiem di t=5
+@ meo ->R3 nghi di t=5
+sfx P002*.5
+! full cho
+N: Trời chỉ có một đường lên. Thành ra hai đứa đi kiện nhau mà phải đi chung. Con chó đeo cái bát ở cổ, để làm tang vật.
+@ cho nghiem dung >meo ; meo nghi dung >cho
+! two cho meo
+CHO: Cô đi chậm quá.
+MEO: Ta có vội đâu. Người đi kiện mới phải vội.
+CHO: Đằng nào cô cũng thua. Hay là cô nhận luôn bây giờ, cho đỡ mỏi chân?
+MEO: Đi tiếp đi.
+~ .8
+== Đêm giữa đường | lt:I10 | night | O40 | 4
+@ meo L1 nghi nam ; cho R1 nghiem ngoi >R4
+sfx P030*.4 P034*.4
+! two meo cho
+MEO: Sao ngươi không ngủ?
+CHO: Ta gác.
+MEO nghi: Gác cái gì? Ở đây làm gì có kho.
+CHO: Gác cô chứ gác gì. Nhỡ có con sói nào nó tha mất cô, thì mai ta kiện ai?
+MEO: Nằm xuống mà ngủ đi. Ta có trốn đâu mà sợ.
+CHO: Ta biết cô không trốn. Nhưng ta quen thức rồi.
+~ 1.4
+! cu meo
+N: Con mèo không nói gì nữa. Nó nhìn cái bụng lép kẹp của con chó thêm một lúc lâu, rồi mới nhắm mắt.
+~ 1.2
+# Hồi hai · Trong điện
+## Đứa nào kiện
+== Điện trời | lt:K06 | day | O26 | 4
+@ hoang BC nghiem dung y=.55 >cho ; bach R4 nghi dung >cho ; cho R2 nghiem ngoi >hoang ; meo L2 nghi ngoi
+sfx P112*.7 P084*.3
+! full hoang
+HOANG vong: Đứa nào kiện?
+! two hoang cho
+CHO: Thưa, con ạ. Tuất. Đứng thứ mười một.
+! mcu bach
+BACH: Đơn đâu?
+CHO: Thưa, con không biết chữ. Con mang cái bát.
+~ .6
+! two hoang cho
+HOANG nghi: Chân dài thế kia, sao lại đứng tận mười một?
+CHO: Thưa, chạy tới nửa đường thì con nhớ ra chưa cài then cửa kho. Con quay về xem. Sáu lần.
+! mcu bach
+BACH cuoi be: Bảy lần. Lão có đếm.
+~ .8
+! full cho
+N: Chuyện chó kiện mèo thì dân gian Trung Hoa kể đã lâu. Ngọc Hoàng hỏi mỗi bữa ăn bao nhiêu. Chó thật thà thưa một chậu. Mèo khôn khéo thưa một chén đèn.
+N: Thế là mèo được kiện, còn chó tức quá, từ đó cứ thấy mèo là đuổi. Kể thế thì nhanh.
+! full meo
+N: Nhưng trong điện hôm ấy còn có một bức vách. Chuyện bức vách là của kênh Chuyện Linh Thú.
+~ .8
+! two hoang meo
+HOANG: Mèo. Mỗi bữa ngươi ăn hết bao nhiêu?
+MEO: Một chén đèn.
+HOANG: Còn chó?
+CHO: Thưa, một chậu ạ.
+sfx P084*.8 P085*.3
+~ .8
+HOANG cuoi: Đứa ăn một chậu mà lại đi kiện đứa ăn một chén?
+! mcu cho
+CHO: Thưa, vâng. Con cũng thấy lạ. Người nó bé tí thế kia, một chậu của con thì nó chứa vào đâu?
+~ 1.2
+N: Cả điện thôi cười.
+~ .8
+! two hoang cho
+HOANG: Thế sao tới đêm thứ bảy ngươi mới đi kiện?
+CHO: Thưa, đêm thứ nhất con nghĩ là gió thổi bay mất. Đêm thứ hai con nghĩ là con ăn rồi mà quên.
+CHO: Đêm thứ ba con nghĩ cái bát bị thủng.
+~ .8
+! cu cho
+CHO buon: Tới đêm thứ bảy con mới dám nghĩ là nó.
+~ 1.4
+## Nhân chứng
+== Điện trời, bên cột đá | lt:K06 | day | O36 | 4
+@ hoang BC nghiem dung y=.55 >chuot ; bach R3 nghi dung >chuot ; chuot C lo dung >hoang ; meo L3 nghi ngoi >chuot ; cho R1 nghiem ngoi >chuot
+sfx P151*.7
+! full chuot
+HOANG: Có ai làm chứng không?
+CHUOT: Thưa, có con. Đêm ấy con tình cờ đi ngang qua kho thóc.
+! two bach chuot
+BACH: Canh ba ngươi đi ngang kho thóc làm gì?
+CHUOT lo: Con đi ngắm trăng ạ.
+fx M42@chuot*.5
+sfx P128*.7
+! ms chuot
+~ 1.2
+N: Khói đen phụt ra từ miệng con chuột. Trong điện này là thế. Ai nói dối thì khói bay ra, không giấu được.
+CHUOT so: Khụ. Thưa, con đi ăn trộm thóc ạ.
+fx -
+~ .8
+BACH cuoi: Đấy. Hết khói rồi.
+! two chuot meo
+CHUOT: Nhưng mà con chưa kịp trộm! Con thấy cô Mèo bê cái bát của anh Chó —
+HOANG: Bê đi đâu?
+! cu meo
+~ 1.2
+! mcu chuot
+CHUOT so: Thưa… con quên mất rồi ạ.
+fx M42@chuot*.5
+sfx P128*.7
+~ 1
+fx -
+== Điện trời, trước cái cân | lt:K06 | day | O36 | 4
+p L122@.9,-.9
+@ hoang BC nghiem dung y=.55 >meo ; bach R3 nghi dung >meo ; meo L1 nghi dung >bach ; cho L4 nghiem ngoi >meo
+sfx P107*.4
+! two meo bach
+BACH: Thôi, chẳng cần ai làm chứng. Ăn bảy chậu cơm thì phải nặng lên. Để lão cân thử.
+~ .6
+@ meo nghi ngoi
+! full meo
+N: Con mèo bước lên cân. Cái cân của nhà trời không thèm nhúc nhích.
+BACH ngac: Còn nhẹ hơn hồi lão gặp nó ở bến sông.
+! cu meo
+MEO: Con đang giữ dáng.
+~ .6
+N: Một sợi khói bé tí tẹo bay ra từ lỗ mũi nó.
+~ 1
+## Con ăn đấy
+== Trước án Ngọc Hoàng | lt:K06 | day | O28 | 4
+@ hoang BC nghiem dung y=.55 >meo ; meo L1 nghi ngoi >hoang ; cho R2 nghiem ngoi >meo
+! two hoang meo
+HOANG nghiem: Mèo. Trẫm hỏi một câu thôi. Ngươi có ăn cơm của con chó không?
+! cu meo
+N: Cả điện nhìn vào miệng con mèo. Nó mà chối thì khói sẽ bay ra.
+~ 1.6
+MEO: Có. Con ăn đấy.
+~ .6
+fx M42@meo*.7
+sfx P128 P136*.6
+! full meo
+~ 1.4
+N: Khói đen trào ra khỏi miệng nó.
+! mcu cho
+CHO ngac: Ơ.
+~ 1
+! two hoang meo
+HOANG: Ngươi nhận tội, mà khói vẫn bay?
+MEO: Con ăn thật. Ngon lắm.
+sfx P128*.8
+HOANG: Thế nghĩa là ngươi không ăn.
+MEO: Con bảo là con ăn —
+sfx P128*.8
+! full meo
+N: Khói quấn kín cả người nó. Nó ho sặc sụa. Nó thà chết sặc chứ nhất định không nói.
+~ 1
+HOANG vong: Thắp đèn lên!
+fx M18@meo
+sfx P021*.6 P145*.6
+! est
+N: Trong điện có một ngọn đèn. Soi vào ai thì bóng người ấy in lên vách, mà cái bóng thì không biết nói dối.
+! cu meo
+MEO so: Khoan đã. Xin tắt đèn đi ạ.
+CHO: Sao lại tắt?
+MEO: Ta thua. Ta nhận là ta thua ngươi rồi. Đi về!
+~ 1.4
+N: Muộn rồi. Trên vách, cái bóng của con mèo đứng dậy, bước ra khỏi chân nó.
+~ 1
+# Hồi ba · Trên vách
+## Tèo ăn rồi
+== Vách bóng, chập tối | lt:K22 | night | O43 | 4
+p L52@-1.15,.4 L52@1.1,.4
+@ teo C hien ngoi ; meo L3 nghi ngoi >teo ; cho R3 vui ngoi >teo
+sfx P139*.5 P030*.3
+! full teo
+N: Trên vách hiện ra cái sân kho thóc. Ở đấy có một thằng bé, và nó có đúng một bát cơm.
+! group
+N: Nó xẻ bát cơm ra làm hai. Một nửa cho con chó. Một nửa cho con mèo.
+! two teo cho
+TEO vui: Ăn đi cho chóng lớn. Tèo ăn rồi.
+fx M42@teo*.5
+sfx P128*.6
+~ .6
+! full teo
+~ 1
+N: Khói bay ra từ miệng cái bóng bé tí ấy.
+~ 2
+== Trước án Ngọc Hoàng | lt:K06 | day | O20 | 4
+@ cho R1 ngac dung ; meo L2 buon ngoi
+! cu cho
+CHO run: Nó… chưa ăn à?
+~ 1.6
+== Vách bóng, canh ba | lt:K22 | night | O19 | 4
+p L52@-1.15,.4 L52@1.1,.4 L50@.2,-.9*.42
+@ teo R3 buon nam ; meo L2 nghiem rinh
+@ meo ->L1 nghiem rinh
+sfx P030*.3 P068*.3
+! full meo
+N: Canh ba, thằng bé ngủ. Con chó đi tuần. Con mèo đi bằng đầu ngón chân.
+@ meo -.1,-.15 nghiem cui
+sfx P118*.4
+N: Nó ngoạm bát cơm của nó, trút trở lại vào nồi. Rồi nó tha cả bát cơm của con chó, trút nốt vào nồi.
+@ meo L1 nghi lietm
+! ms meo
+N: Xong nó liếm cái bát sạch bong, để không ai biết.
+~ 1.6
+== Vách bóng, sáng hôm sau | lt:K22 | day | O41 | 4
+p L52@-1.15,.4 L52@1.1,.4 L50@.2,-.9*.42
+@ teo L1 ngac cui ; cho R3 vui dung >teo ; meo L4 nghi ngoi
+sfx P055*.5
+! two teo cho
+TEO ngac: Ơ! Nồi vẫn còn cơm này!
+@ teo vui haitay >cho
+TEO vui het: Chó ơi! Mèo ơi! Nồi nhà mình hay lắm! Xúc mãi không hết!
+~ 1
+@ teo C hien ngoi
+! group
+N: Rồi nó lại xẻ làm hai.
+~ 1.2
+N: Bảy hôm liền như thế. Có đúng một bát cơm, đi vòng quanh cái sân, mà chẳng đứa nào chịu ăn.
+~ 2.2
+# Hồi bốn · Phạt
+## Xin rút đơn
+== Điện trời | lt:K06 | day | O17 | 4
+@ hoang BC buon dung y=.55 >meo ; bach R4 buon dung >meo ; meo L1 buon ngoi ; cho R1 buon dung >meo ; chuot L3 lo dung
+! est
+~ 1
+! mcu bach
+BACH: Nhà nó giữ kho thóc, mà lại đói à?
+! mcu chuot
+CHUOT: Thưa, thóc giống đấy ạ. Đói mấy cũng không ai được ăn thóc giống.
+~ 1
+! two hoang meo
+HOANG: Sao ngươi không nói?
+MEO: Nó đang vui. Nó tưởng cái nồi nhà nó hay.
+~ 1.4
+! mcu cho
+CHO buon: Con thấy nó gầy đi. Thế mà con cứ tưởng là nó đang lớn.
+~ 1.6
+! two meo cho
+CHO buon: Cô bảo ta một tiếng thì đã sao?
+MEO: Bảo ngươi á?
+MEO: Mai nó hỏi, Chó ăn chưa? Ngươi sẽ thưa: báo cáo, chưa.
+~ 1.6
+! cu cho
+CHO nghen: Đúng. Ta sẽ báo cáo là chưa.
+~ 1.4
+! two hoang cho
+CHO: Thưa Ngọc Hoàng, con xin rút đơn.
+HOANG: Rút thì được. Nhưng nói dối trước mặt trẫm tới ba lần, thì phải phạt.
+! cu meo
+MEO: Vâng. Bao nhiêu roi, đánh luôn đi ạ.
+~ 1
+! two hoang cho
+HOANG nghiem: Tuất. Việc này trẫm giao cho ngươi thi hành.
+CHO: Dạ có.
+HOANG: Từ nay mỗi ngày một lần, phải nói với nó hai chữ cảm ơn. Nói cho nó nghe bằng được.
+~ 1.4
+! cu meo
+MEO so: Xin đổi sang đánh đòn được không ạ?
+HOANG: Không đổi.
+! two meo cho
+CHO vui: Cô Mèo ơi! Cảm —
+MEO gian: Im ngay.
+CHO: Cảm ơn —
+@ meo ->OL so chay
+@ cho ->OL vui chay
+sfx P154*.7 P152*.6
+! est
+~ 1.4
+== Đường về | lt:I10 | dusk | O21 | 4
+@ meo R1 nghi dung >cho ; cho L1 vui dung >meo
+sfx P002*.5
+! two cho meo
+N: Đường về cũng chỉ có một lối. Chạy một hồi, cả hai cùng hết hơi.
+MEO: Này. Đừng có cho thằng bé biết.
+CHO: Ta có biết nói dối đâu.
+MEO: Ai bảo ngươi nói dối. Ngươi đừng nói gì cả.
+CHO lo: Thế nhỡ nó hỏi?
+~ .8
+MEO: Thì sủa.
+~ .8
+! full cho
+N: Con chó nghĩ một lúc, thấy cũng được. Từ đó hễ gặp chuyện gì khó nói là chó sủa.
+~ 1
+## Cùng ăn vậy
+== Sân kho thóc | lt:I16+J01 | dusk | O35 | 8
+p L52@-.55,.5 L52@.55,.5
+@ teo C hien ngoi >cho ; cho R2 nghiem ngoi >teo ; meo L2 nghi ngoi
+sfx P030*.4
+! two teo cho
+TEO vui: Đi chơi có vui không? Trên ấy có gì hay?
+@ cho lo sua
+sfx P035
+CHO: Gâu.
+TEO nghi: Hay là gâu à?
+@ cho nghiem ngoi >teo
+MEO: Ăn cơm đi.
+~ .8
+! full teo
+N: Thằng bé lại xẻ bát cơm ra làm hai.
+TEO: Ừ, ăn đi. Tèo ăn —
+! cu cho
+N: Con chó há miệng định sủa. Nó nhìn cái nồi. Nó nhìn hai cổ tay thằng bé.
+~ 1.4
+CHO nghiem: Báo cáo. Chó chưa ăn. Mèo chưa ăn. Tèo cũng chưa ăn.
+~ 2
+! full teo
+N: Thằng bé cúi gằm mặt xuống. Rồi nó trút hai cái bát lại làm một, đặt ra giữa sân.
+p -L52
+p L52@0,.95*1.25
+~ .8
+TEO be: Thế thì cùng ăn vậy.
+~ 1.4
+@ cho R2 vui cui >teo ; meo L2 vui cui >teo
+! group
+N: Một bát cơm, ba cái miệng, mỗi đứa được có mấy hạt.
+TEO vui: No quá!
+CHO: No quá ạ!
+~ .8
+N: Ở đây không phải trong điện, nên chẳng có tí khói nào bay lên.
+~ 1.4
+N: Ba hôm sau thì lúa chín. Người đầu tiên cả làng bưng cơm mới tới cho là thằng cu giữ kho.
+! two teo cho
+TEO vui: Chó ơi, Mèo ơi! Lần này là Tèo ăn rồi thật đấy nhé!
+~ 1
+== Con đường quanh kho thóc | lt:I16+J01 | day | O42 | 8
+@ meo OL gian chay
+@ meo ->OR gian chay t=4
+@ cho OL vui chay
+@ cho ->R1 vui chay t=4
+sfx P154*.8 P152*.5
+! track cho
+N: Từ đó hễ thấy mèo là chó đuổi. Người ta bảo hai đứa có thù với nhau.
+@ cho R1 vui sua
+CHO vui: Cô Mèo ơi! Đứng lại nghe tôi nói một câu!
+MEO vong: Không nghe!
+~ .8
+! full cho
+N: Thù gì đâu. Nó còn nợ con mèo hai chữ. Mà con mèo thì nhất định không chịu đứng lại nghe.
+~ 1
+== Thềm kho thóc về đêm | lt:I16+J01 | night | O40 | 8
+p L52@-.55,.5 L52@.55,.5
+@ meo L2 ngu nam ; cho R2 nghiem ngoi
+sfx P030*.5
+! two meo cho
+N: Nhà bạn có nuôi cả chó lẫn mèo, thì tối nay thử nhìn kỹ hai cái bát mà xem. Cái nào sạch bong quá, coi chừng là có chuyện đấy.
+~ 1.4
