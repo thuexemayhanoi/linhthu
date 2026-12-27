@@ -3,13 +3,13 @@
  "film": "Con hổ ra công đường nhận tội",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Con hổ ở Triệu Thành: ăn thịt người rồi tự ra công đường",
  "title_alternatives": [
   "Hổ đeo dây thừng đi vào cổng huyện",
   "Bà cụ bảy mươi đi kiện một con hổ"
  ],
- "description": "Triệu Thành hổ là chuyện con hổ tự đi vào cổng huyện, tai cụp, cổ buộc một sợi dây kéo nhẹ là đứt.\nMột tháng trước, có bà cụ chống gậy lên huyện đòi kiện nó. Cả công đường cười ồ.\n\nBà cụ chỉ có một đứa con trai. Bà ngồi giữa sân từ sáng tới chiều, không khóc, cũng không về. Để bà chịu đứng lên, ông quan đành viết một tờ trát bắt hổ. Chú lính say rượu bước ra nhận. Tỉnh rượu rồi, chú mới biết mình vừa nhận gì.\n\nSách cổ và dân gian ghi gì: Bà cụ đi kiện, chú lính say nhận trát, sợi dây thừng và cái miếu thờ con hổ có nghĩa đều chép trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Sách không nói vì sao con hổ chịu đi theo. Đoạn ấy kênh đoán thử.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrieuThanhHo #LieuTrai #ChuyenLinhThu",
+ "description": "Triệu Thành hổ là chuyện con hổ tự đi vào cổng huyện, tai cụp, cổ buộc một sợi dây kéo nhẹ là đứt.\nMột tháng trước, có bà cụ chống gậy lên huyện đòi kiện nó. Cả công đường cười ồ.\n\nBà cụ chỉ có một đứa con trai. Bà ngồi giữa sân từ sáng tới chiều, không khóc, cũng không về. Để bà chịu đứng lên, ông quan đành viết một tờ trát bắt hổ. Chú lính say rượu bước ra nhận. Tỉnh rượu rồi, chú mới biết mình vừa nhận gì.\n\nSách cổ và dân gian ghi gì: Bà cụ đi kiện, chú lính say nhận trát, sợi dây thừng và cái miếu thờ con hổ có nghĩa đều chép trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Sách không nói vì sao con hổ chịu đi theo. Đoạn ấy kênh đoán thử.\n\nChương:\n0:00 Bước vào giữa ban ngày\n1:14 Tờ trát trong tay người say\n3:04 Một tháng roi\n4:09 Khách trong miếu\n6:45 Phạm nhân bốn chân\n7:50 Không phải con tôi\n8:53 Con hươu trước cửa\n10:26 Đêm mưa đầu tiên\n11:43 Chùi chân\n13:53 Hai cái bát\n16:17 Gánh nước\n16:53 Lần cuối\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrieuThanhHo #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "triệu thành hổ",
  "secondary_keywords": [
   "triệu thành hổ",
@@ -47,8 +47,8 @@
   "bà cụ kiện hổ",
   "sợi dây mảnh"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,69 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1139.67,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bước vào giữa ban ngày"
+  },
+  {
+   "start": 74,
+   "time": "1:14",
+   "title": "Tờ trát trong tay người say"
+  },
+  {
+   "start": 184,
+   "time": "3:04",
+   "title": "Một tháng roi"
+  },
+  {
+   "start": 249,
+   "time": "4:09",
+   "title": "Khách trong miếu"
+  },
+  {
+   "start": 405,
+   "time": "6:45",
+   "title": "Phạm nhân bốn chân"
+  },
+  {
+   "start": 470,
+   "time": "7:50",
+   "title": "Không phải con tôi"
+  },
+  {
+   "start": 533,
+   "time": "8:53",
+   "title": "Con hươu trước cửa"
+  },
+  {
+   "start": 626,
+   "time": "10:26",
+   "title": "Đêm mưa đầu tiên"
+  },
+  {
+   "start": 703,
+   "time": "11:43",
+   "title": "Chùi chân"
+  },
+  {
+   "start": 833,
+   "time": "13:53",
+   "title": "Hai cái bát"
+  },
+  {
+   "start": 977,
+   "time": "16:17",
+   "title": "Gánh nước"
+  },
+  {
+   "start": 1013,
+   "time": "16:53",
+   "title": "Lần cuối"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
