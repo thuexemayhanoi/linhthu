@@ -220,7 +220,7 @@ BAT: Thế anh tôi đâu rồi?
 N: Long Vương chỉ xuống dưới. Ở chỗ con suối, có một đám khói nhỏ đang bay ra từ mặt nước.
 ~ 2
 == Con suối lạnh | lt:I06 | dusk | O50 | 6
-@ ngo C dau nam ; bat L1 khoc quyviet >ngo ; sa R2 lo dungsan >ngo
+@ ngo C dau ngoi ; bat L1 khoc quyviet >ngo ; sa R2 lo dungsan >ngo
 sfx P012*.6
 ! two bat sa
 N: Khói xông vào mắt, anh nhảy xuống suối cho mát. Nóng quá gặp lạnh quá. Tim anh ngừng lại.

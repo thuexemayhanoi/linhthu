@@ -458,7 +458,7 @@ BA: Tao hỏi mày một câu. Hôm ấy nó có nói gì không?
 N: Con hổ không biết nói. Nó chỉ nhìn lên vách.
 ~ 1.6
 == Rừng núi Đông ngày ấy | lt:I02 | dusk | O50 | 6
-@ tu L1 lo dung hold=L57 ; ho R2 gian dung >tu
+@ tu L1 lo dung ; ho R2 gian dung >tu
 sfx P001*.5 P078*.4
 ! full tu
 N: Trên vách, cái bóng con hổ cứ mờ đi, rồi thành bóng một người. Một anh con trai đeo gùi, đang bới lá tìm rễ cây.
@@ -527,10 +527,10 @@ N: Lý Năng cười. Chú bỏ rượu lâu rồi. Ngồi ăn cơm cũng không
 ## Lần cuối
 == Trong nhà bà cụ | lt:K03 | night | O50 | 7
 p L10@-.9,.5
-@ ba C buon nam ; ho R1 buon ngoi >ba ; hang L3 khoc dung
+@ ba C buon ngoi ; ho R1 buon ngoi >ba ; hang L3 khoc dung
 sfx P078*.4
 ! two ba ho
-N: Rồi bà cụ yếu. Bà nằm, tay thò ra khỏi chiếu, đặt lên đầu con hổ.
+N: Rồi bà cụ yếu. Bà ngồi tựa vách, tay đặt lên đầu con hổ.
 BA be: Tiền bán thịt tao để dành trong chum. Đủ lo cho tao rồi. Còn thừa thì mua cho cái Mít tấm áo.
 ~ 1.4
 ! mcu ba

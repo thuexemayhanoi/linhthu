@@ -154,7 +154,7 @@ N: Nó giơ gậy, đánh ông một cái ngã ra đường. Rồi nó xách hai
 sfx P140*.7
 ~ 2
 == Sa Tăng và Bát Giới trở về | lt:I04 | dusk | O31 | 8
-@ bat L1 so quyviet >thay ; sa R2 lo dung >thay ; thay C dau nam
+@ bat L1 so quyviet >thay ; sa R2 lo dung >thay ; thay C dau ngoi
 sfx P070*.5
 ! two bat sa
 BAT: Thầy! Ai đánh thầy?

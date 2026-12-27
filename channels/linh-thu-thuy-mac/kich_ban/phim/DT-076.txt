@@ -39,7 +39,7 @@ N: Cả xóm nín thở. Bởi vì ba tháng trước, ở trên núi Lao, chín
 ~ 2
 == Nhà họ Vương, bốn tháng trước | lt:K04 | day | O36 | 8
 p L53@.1,.6*1.4
-@ sinh L1 vui nam ; vo R1 lo dung >sinh
+@ sinh L1 vui ngoi ; vo R1 lo dung >sinh
 sfx P118*.4
 ! two vo sinh
 N: Anh tên là Vương Sinh, con thứ bảy, nhà khá giả. Việc nặng nhất anh từng làm là tự mở nắp hộp trà.
