@@ -18,13 +18,14 @@ kem | ng:F09/G13/H03 | N10 | anh lính gầy |
 con | lt:D57 | N32 | con trâu |
 nghe | lt:D57 | N32 | con nghé | o.s=.42
 bach | lt:D61 | N10 | con ngựa |
+moi | ng:F05/G01/H02 | N09 | người mới tới |
 == @intro | lt:J14 | night | O45 | 5
 @ trau L2 nghiem gac ; ngua R2 nghiem gac
 # Hồi một · Tiếng móng gõ
 ## Trước cửa một ngôi nhà
 == Tiếng móng trên nền đá | lt:I16+J01 | night | O45 | 5
 fx M04
-@ trau L1 nghiem dung ; ngua R1 nghiem dung
+@ trau L2 nghiem dung ; ngua R2 nghiem dung
 sfx P040*.3 P097*.6
 ! full trau
 N: Tiếng móng gõ trên nền đá. Cộp, cộp. Tới trước cửa một ngôi nhà thì dừng lại.
@@ -35,7 +36,7 @@ N: Người ta gọi họ là Đầu Trâu, Mặt Ngựa. Ai nghe tiếng móng 
 == Sợi xích tự bay | lt:I16+J01 | night | O36 | 6
 p L98@.2,.2*.6
 fx M30@L98
-@ trau L1 nghiem gac >ngua ; ngua R1 nghiem gac >trau
+@ trau L2 nghiem gac >ngua ; ngua R2 nghiem gac >trau
 sfx P097*.8 P161*.5
 ! two trau ngua
 TRAU: Tên?
@@ -72,7 +73,7 @@ NGUA: Này. Anh đau chân à?
 TRAU: Có ai hỏi đâu mà nói.
 ~ 2
 == Trên đường tới đây | lt:I17 | night | O31 | 12
-@ trau L1 nghiem dung >ngua ; ngua R1 nghi dung >trau
+@ trau L2 nghiem dung >ngua ; ngua R2 nghi dung >trau
 sfx P040*.2
 ! two ngua trau
 NGUA: Nhà lúc nãy, anh có thấy cái mặt ông phú hộ không?
@@ -114,7 +115,7 @@ LUC: Hai chú đợi ta một canh, được không?
 ~ 1.8
 == Cái Mơ mang nước | lt:K03 | night | O50 | 9
 p L10@1.6,-.6
-@ gai L1 nghi dung >ngua ; ngua R1 lo dung >gai ; luc L4 hien ngoi
+@ gai C nghi dung >ngua ; ngua L2 lo dung >gai ; luc R4 hien ngoi
 sfx P109*.3
 ! two gai ngua
 GAI: Ông ơi, nhà có khách ạ?
@@ -129,7 +130,7 @@ NGUA: Dạ… bát.
 N: Mặt Ngựa cầm cái bát bằng hai tay. Sáu trăm năm rồi, chưa ai rót cho ông chén nước nào.
 ~ 1.8
 == Luật là luật | lt:I16+J01 | night | O31 | 7
-@ trau L1 nghiem dung >ngua ; ngua R1 lo dung >trau
+@ trau L2 nghiem dung >ngua ; ngua R2 lo dung >trau
 sfx P097*.3
 ! two trau ngua
 NGUA: Không được đâu. Trễ một khắc là phải khai.
@@ -141,7 +142,7 @@ TRAU: Tôi biết!
 NGUA: Thế sao anh lại xắn tay áo?
 ~ 1.8
 == Đợi một canh | lt:I16+J01 | night | O31 | 11
-@ trau L1 nghi ngoi >ngua ; ngua R1 lo ngoi >trau
+@ trau L2 nghi ngoi >ngua ; ngua R2 lo ngoi >trau
 sfx P109*.4
 ! two trau ngua
 NGUA: Khai thế nào bây giờ?
@@ -227,7 +228,7 @@ DIEM: Được. Vậy các ngươi nói hộ nó đi.
 == Bóng đổi hình | lt:J16 | night | O24 | 6
 fx! M17@trau
 fx! M17@ngua
-@ trau L1 so dung ; ngua R1 so dung ; diem BC nghiem dung
+@ trau L2 so dung ; ngua R2 so dung ; diem BC nghiem dung
 sfx P105*.7 P041*.4
 ! two trau ngua
 N: Bóng của họ trên nền đá mọc ra sừng, mọc ra bờm. Họ nhìn xuống bóng, rồi đưa tay lên sờ mặt.
@@ -384,7 +385,7 @@ N: Diêm Vương gấp cuốn sổ lại. Ngài đợi câu ấy đã rất lâu
 DIEM: Hết hạn rồi. Ta trả lại mặt người cho các ngươi.
 ~ 2
 == Hai người nhìn nhau | lt:J16 | night | O50 | 7
-@ trau L1 nghi dung >ngua ; ngua R1 nghi dung >trau ; diem BC nghi dung
+@ trau L2 nghi dung >ngua ; ngua R2 nghi dung >trau ; diem BC nghi dung
 sfx P109*.3
 ! two trau ngua
 NGUA: Anh muốn lấy lại không?
@@ -414,7 +415,7 @@ TRAU: Dạ không.
 LUC: Thế thì tệ quá. Để ta bảo người ta.
 ~ 2
 == Người mới tới cổng | lt:J14 | night | O50 | 11
-@ trau L2 hien gac >gai ; ngua R2 hien gac ; quy C vui dung
+@ trau L2 hien gac >moi ; ngua R2 hien gac >moi ; moi C lo dung >trau
 sfx P164*.4
 ! two ngua trau
 N: Nên bây giờ, xuống tới cổng, bạn vẫn sẽ gặp một cái đầu trâu và một cái mặt ngựa. Trông thì dữ lắm.
