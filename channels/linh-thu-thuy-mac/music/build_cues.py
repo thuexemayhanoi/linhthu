@@ -1,4 +1,4 @@
-"""Sinh cues.json cho 40 đoạn nhạc O01–O40 (ACE-Step 1.5, chạy trên GitHub Actions). python3 build_cues.py"""
+"""Sinh cues.json cho 50 đoạn nhạc O01–O50 (ACE-Step 1.5, chạy trên GitHub Actions). python3 build_cues.py"""
 import json, os
 H = os.path.dirname(os.path.abspath(__file__))
 NEG = "traditional Chinese instruments, acoustic, cinematic film score, clean recording, instrumental, no vocals"
@@ -44,8 +44,18 @@ O37|lang-que|Ruộng sau mưa|76|C major|90|gentle ruan and erhu, calm rain drop
 O38|ket-phim|Câu chuyện khép lại|72|D major|90|warm erhu theme with zheng and soft drums, bittersweet closing titles
 O39|ket-phim|Còn lại dấu mực|64|A minor|96|reflective guqin with xiao, slow fade of ink, thoughtful ending
 O40|ket-phim|Ngọn đèn truyền tay|80|G major|90|hopeful dizi and erhu duet, growing ensemble, gentle uplifting finale
+O41|tet|Sáng mùng một|112|G major|84|bright bamboo flute and moon lute folk dance, festive hand drums and small cymbals, joyful lunar new year morning
+O42|tet|Trống hội làng|124|D major|84|big village festival drums, gongs and cymbals, lively suona calls, lion dance energy, celebration
+O43|tet|Bếp bánh chưng|80|C major|90|warm zither and bamboo flute lullaby-like folk tune, soft wood percussion, family reunion night by the fire
+O44|tet|Xuân gõ cửa|96|F major|84|playful pipa and dizi, light bells, skipping rhythm, blossoms opening, happy spring story
+O45|coi-am|Qua Quỷ Môn Quan|56|C minor|96|deep slow gong strokes, low bowed drone, distant hollow horn, cold stone gate, solemn underworld procession
+O46|coi-am|Cầu Nại Hà|60|A minor|96|mournful xiao over slow dark zheng ripples, faint bell tolls, misty river of forgetting
+O47|coi-am|Mười điện phán xét|72|D minor|90|heavy ritual drums, bronze bells, stern low sheng chords, woodblock pulses, court of the dead
+O48|coi-am|Bát canh quên|54|E minor|96|sparse guqin with soft glassy tones, hushed erhu harmonics, sleepy uneasy lullaby, memories fading
+O49|tinh-buon|Người trong tranh|62|D minor|96|intimate erhu and pipa duet, slow longing melody, moonlit study room, forbidden love of a scholar and a spirit
+O50|tinh-buon|Gà gáy thì xa|66|G minor|96|tender xiao melody with zheng arpeggios, swelling erhu, lovers parting before dawn, aching farewell
 """
-VI = {'bi-an': 'Bí ẩn và hồi hộp', 'hung-trang': 'Hùng tráng', 'buon': 'Buồn', 'hanh-trinh': 'Hành trình', 'cung-dinh': 'Cung đình và lễ nghi', 'giao-tranh': 'Giao tranh', 'huyen-ao': 'Huyền ảo', 'lang-que': 'Làng quê yên bình', 'ket-phim': 'Kết phim'}
+VI = {'bi-an': 'Bí ẩn và hồi hộp', 'hung-trang': 'Hùng tráng', 'buon': 'Buồn', 'hanh-trinh': 'Hành trình', 'cung-dinh': 'Cung đình và lễ nghi', 'giao-tranh': 'Giao tranh', 'huyen-ao': 'Huyền ảo', 'lang-que': 'Làng quê yên bình', 'ket-phim': 'Kết phim', 'tet': 'Tết dân gian', 'coi-am': 'Cõi âm', 'tinh-buon': 'Tình buồn Liêu Trai'}
 LAI = {'O05': 7}   # bài phải tạo lại → đổi hạt giống
 BO = {'O09': [43, 54], 'O12': [70, 81]}   # đoạn hẫng (giây) trong bản ở Release; lay_nhac.py cắt khi tải về
 out = []
