@@ -5,7 +5,7 @@ A=[];B=[];loi=[]
 for i in range(1,56):
     n=f'{i:03d}'; K=json.load(open(f'{S}/kb/{n}.json')); J=json.load(open(f'{KENH}/seo/dt-{n}/dt-{n}.json'))
     h=[x if x.startswith('#') else '#'+x for x in K['hashtags']]; h=[re.sub(r'\s','',x) for x in h if x.lower()!='#shorts'][:4]+['#Shorts']
-    m=f"{K['description'].strip()}\n\nPhim đầy đủ: \"{J['title']}\" trên kênh Chuyện Linh Thú.\n\nNhân vật và lời thoại do kênh sáng tác. Hoạt hình 3D dựng bằng máy tính. Giọng đọc được tạo bằng AI.\n\n{' '.join(h)}"
+    m=f"{K['description'].strip()}\n\nPhim đầy đủ: \"{J['title']}\" trên kênh Chuyện Linh Thú.\n\nLời thoại và nhiều tình tiết trong phim do kênh sáng tác. Hoạt hình 3D dựng bằng máy tính. Giọng đọc được tạo bằng AI.\n\n{' '.join(h)}"
     tags=[]; [tags.append(t) for t in K['tags']+['chuyện linh thú','linh thú'] if t.lower() not in [x.lower() for x in tags]]
     while len(','.join(tags))>480: tags.pop(-3)
     p=f'{S}/plan/{n}.json'; dur=round(json.load(open(p))['dur'],1) if os.path.exists(p) else ''
