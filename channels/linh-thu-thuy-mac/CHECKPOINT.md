@@ -4,7 +4,7 @@ Repo này chỉ dựng phim dài. Phần short (bộ dựng 2D, rig, storyboard,
 
 ## Hiện trạng (27/12/2026)
 - **Xong 55/55 phim**, tổng khoảng 982 phút. MP4 đã gửi chủ kênh trong khung chat, không nằm trong repo.
-- `seo/<mã phim>/`: đủ `.srt`, `.jpg`, `.json` cho cả 55 phim. Kiểm lại bằng `seo/kiem_seo.py`.
+- `seo/<mã phim>/`: đủ `.srt`, `.jpg`, `.json` cho cả 55 phim. Kiểm lại bằng `cine3d/opus3d/seo/kiem_seo.py`.
 - Master Matrix: 55 phim ghi "Đã giao", kèm QA, phút render và chi phí API.
 - Claude API đã tiêu 82,76/100 USD (`ledger/`).
 - 557/557 tài sản đã QA (`DANH_MUC_TAI_SAN_557.xlsx`).
