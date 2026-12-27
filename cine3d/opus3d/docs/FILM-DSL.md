@@ -48,7 +48,7 @@ Khoảng 1.750–2.000 từ, 105–125 câu, 15–19 cảnh cho 12 phút. `compi
 Giọng VieNeu v3 tốc độ 0,88; `parts.py` tách câu và ghép lại có nhịp nghỉ; `asrqa.py` nghe lại cả phim, câu sai đọc lại. `mix.py`: nhạc nền theo không khí cảnh, tiếng động theo `fx`, tự hạ nhạc dưới lời; bản cuối −14 LUFS.
 
 ## Luật
-Không commit `film.txt` hay phim dạng đọc được lên repo công khai, chỉ gói mã hoá. Khoá nằm ở secret `CINE3D_RUN_KEY`.
+Kịch bản để công khai ở `channels/linh-thu-thuy-mac/kich_ban/phim/<mã phim>.txt` (chủ kênh cho phép 27/12/2026). Phim MP4 không đưa lên repo dạng đọc được, chỉ gói mã hoá. Khoá nằm ở secret `CINE3D_RUN_KEY`.
 
 ## Trình vẽ trên máy GitHub (đo 23/12/2026)
 - Chromium của Playwright mặc định vẽ WebGL bằng SwiftShader: 1.325 ms/khung ở 1600×900 (2 vCPU). Cùng cảnh, lavapipe (Mesa, gói `mesa-vulkan-drivers`): 225–358 ms/khung. Hai ảnh lệch nhau PSNR 48–50 dB, mắt không phân biệt được.

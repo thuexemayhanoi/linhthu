@@ -4,7 +4,7 @@ Kênh YouTube [@chuyenlinhthu](https://youtube.com/@chuyenlinhthu): thần tho�
 
 Repo này chỉ dựng **55 phim dài**: hoạt hình 3D đen trắng, khung 16:9 1920×1080, 24 fps, mỗi phim 12–40 phút, tổng 985 phút. Short không làm ở repo này.
 
-Repo này công khai, nên GitHub Actions dựng phim miễn phí. Không commit kịch bản phim, khoá hay token. Kịch bản được gửi cho máy dựng dưới dạng gói mã hoá.
+Repo này công khai, nên GitHub Actions dựng phim miễn phí. Không commit khoá, token hay MP4. Kịch bản để công khai trong `channels/linh-thu-thuy-mac/kich_ban/phim/` (chủ kênh cho phép 27/12/2026); máy dựng theo lô vẫn nhận gói mã hoá.
 
 ## Cấu trúc
 

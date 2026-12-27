@@ -1,0 +1,495 @@
+title: Tý|Chuột bé nhất|đứng đầu
+slug: dt-056
+ma: DT-056
+phut: 14
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+chuot | lt:D56 | N31 | Chuột,con chuột | o.s=1.15
+trau | lt:D57 | N32 | Trâu,con trâu |
+meo | lt:D59 | N13 | Mèo,con mèo | v.speed=.93
+ho | lt:D58 | N21 | Hổ,con hổ |
+rong | lt:D16 | N20 | con rồng nước | o.s=.9
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.25
+== @intro | lt:I06 | dawn | O42 | 1
+@ chuot C nghiem dungngong
+# Hồi một · Cái chuông nhỏ
+## Bàn chân trên sừng
+== Giữa dòng | lt:I06 | night | O29 | 2
+@ trau C lo boi ; chuot -.02,.62 y=.6 so bam
+sfx P160*.6 P076*.7
+! mcu chuot
+N: Giữa dòng nước xiết, một bàn chân bé bằng hạt lúa bám vào sừng trâu.
+CHUOT het: Trái! Sang trái!
+TRAU lo: Trái nào? Tôi có thấy gì —
+CHUOT: Trái là phía tai cậu đang ướt!
+! full trau
+sfx P041*.6 P063
+N: Trước mặt là bờ bên kia, có cổng trời và ngôi đầu của mười hai năm. Sau lưng, trong một kho thóc, có một con mèo vẫn đang ngủ.
+! cu chuot
+CHUOT be lo: Giá mà mình rung to hơn.
+~ 1.4
+TRAU: Hả? Rung cái gì?
+CHUOT: Không. Bơi đi.
+## Hạt sáng rơi
+== Lời gọi | lt:I16+J01 | dusk | O41 | 3
+@ meo L1 nghi lietm >chuot ; chuot R1 vui an >meo ; bach XC nghiem cuoimay
+fx M27@bach
+sfx P126*.7 P002*.3
+! est
+N: Chiều hôm trước, trời thả xuống làng những hạt sáng. Hạt nào chạm đất cũng cất tiếng nói, và nói cùng một câu.
+! full bach
+sfx P130*.6
+BACH vong nghiem tuyenchi: Sáng mai, qua sông, lên cổng trời. Mười hai con tới trước, mỗi con được giữ một năm.
+BACH vong: Tới sớm thì đứng trước. Tới muộn thì thôi vậy.
+! two meo chuot
+MEO nghi: Lại chạy. Phiền quá.
+CHUOT vui: Một năm đấy, Mèo! Cả một năm mang tên mình!
+MEO: Tên ta thì để làm gì?
+CHUOT dungngong: Để người ta nhớ. Cả làng này có ai gọi tên tôi đâu. Họ chỉ gọi cái chổi.
+~ .9
+! ms meo
+MEO cuoi: Ừ nhỉ.
+@ meo ngoi >chuot
+MEO: Nhưng qua sông thì ngươi bơi kiểu gì? Ngươi ngồi trong bát nước còn sặc.
+CHUOT lo: Thì —
+MEO: Thì sao?
+CHUOT: Thì đi sớm. Bé thì phải đi sớm chứ sao!
+! full meo
+N: Hai con ở chung một kho thóc đã ba mùa. Mèo nằm giữ cửa, Chuột nhặt thóc rơi. Hồi ấy, chưa có chuyện con này đuổi con kia.
+== Ổ rơm | lt:K03 | night | O43 | 4
+@ meo L1 ngu ngutron >chuot ; chuot R1 lo dungngong >meo
+p L03@.9,.7
+sfx P166*.3
+! two chuot meo
+MEO ngu: Ta ngủ say lắm. Trời sập ta cũng chẳng dậy.
+CHUOT: Biết rồi. Năm ngoái mái kho sập thật, cậu có dậy đâu!
+MEO: Có. Ta trở mình.
+@ meo ngoi nghi >chuot
+! ins chuot
+sfx P107*.8
+N: Mèo khều ra một cái chuông đồng bé tẹo, thứ người ta vẫn buộc cổ nghé con.
+! mcu meo
+MEO: Gà chưa gáy thì ngươi rung cái này. Rung cho to vào.
+CHUOT: To cỡ nào?
+MEO nghiem: To tới lúc ta mắng ngươi thì thôi.
+CHUOT cuoi: Nhỡ tôi quên?
+~ 1.2
+! cu meo
+MEO nghi: Ngươi mà quên á? Hạt thóc rơi từ mùa trước ngươi còn nhớ chỗ.
+MEO: Hứa đi.
+! mcu chuot
+CHUOT nghiem: Hứa. Hai đứa cùng đi, cùng tới.
+MEO vui: Ừ. Thế ta ngủ đây.
+@ meo ngutron ngu
+sfx P154*.25
+! full meo
+N: Mèo ngủ ngay. Nó tin tới mức chẳng buồn hé một mắt ra trông chừng.
+## Chuyện người ta kể
+== Trên bờ ruộng | lt:I16 | night | O44 | 5
+@ chuot L1 nghi dungngong ; trau BR2 nhailai
+sfx P030*.4
+! full chuot
+N: Chuyện Chuột ngồi lưng Trâu qua sông là chuyện truyền miệng, mỗi nơi kể một khác. Có nơi bảo Chuột đẩy Mèo xuống nước. Có nơi bảo nó quên.
+! ms chuot
+N: Cái chuông, con rồng nước, và câu hỏi ở cổng trời là phần kênh Chuyện Linh Thú kể thêm. Nghe thì cứ nghe, còn tin bản nào là tùy bụng mỗi người.
+~ 1
+! full trau
+sfx P042*.8
+N: Vì đêm ấy Chuột không ngủ được. Nó ra bờ ruộng nhìn sông, và thấy có kẻ đã dậy trước cả nó.
+# Hồi hai · Mắt và lưng
+## Kẻ đi từ canh hai
+== Bờ ruộng canh hai | lt:I16 | night | O03 | 5
+@ trau R1 lo di ; chuot L1 ngac dungngong >trau
+sfx P030*.3 P066*.7
+! two chuot trau
+CHUOT ngac: Này! Cậu đi đâu giờ này?
+TRAU: Ờ, tôi đi thi. Tôi chậm nên phải đi từ bây giờ, chứ đợi sáng ra thì kịp ai.
+CHUOT: Sông ở đằng kia cơ mà.
+~ .8
+! mcu trau
+TRAU buon: Thế à? Ờ. Đêm xuống là mắt tôi mờ tịt, nhìn cái gì cũng ra cái cây.
+CHUOT nghi: Thế cậu đang nói chuyện với ai?
+TRAU: Với cái cây.
+@ chuot nhay ->C >trau
+sfx P151*.8
+! mcu chuot
+CHUOT vui: Cái cây này có mắt đấy nhé! Mắt tinh nhất làng.
+CHUOT: Cậu có lưng, tôi có mắt. Cho tôi ngồi nhờ, tôi chỉ đường cho.
+! ms trau
+TRAU nghi: Ngồi thì ngồi. Lưng tôi rộng, cò đậu cả ngày tôi có đòi gì đâu.
+TRAU: Nhưng mà đi luôn. Tôi đi một bước mất bằng người ta đi ba bước.
+CHUOT lo: Luôn á? Khoan, tôi còn đứa bạn —
+TRAU: Bạn nào?
+! cu chuot
+CHUOT: Mèo. Nó ngủ trong kho.
+~ 1.3
+! two trau chuot
+TRAU: Ờ. Mèo thì nhẹ, tôi chở được cả hai.
+TRAU: Có điều nó phóng nhanh lắm. Tới bờ bên kia, nó nhảy một cái là xong.
+! cu chuot
+~ 1.5
+CHUOT nghi be: Ừ. Nó nhảy một cái là xong.
+N: Trâu nói thật thà, chẳng có ý gì. Nhưng có những câu thật thà rơi trúng chỗ người ta đang giấu.
+CHUOT: Đợi tôi một lát.
+## Tiếng chuông
+== Cửa kho | lt:K03 | night | O18 | 4
+@ meo L1 ngu ngutron ; chuot OR >meo
+@ chuot ->R1 lo rinh >meo
+p L03@.9,.7
+sfx P067*.3
+! full chuot
+N: Chuột quay lại kho thóc. Cái chuông vẫn nằm đó, chỗ Mèo để.
+! two chuot meo
+CHUOT be: Mèo ơi.
+~ 1.6
+! cu meo
+MEO ngu be: Thóc ở góc trái ấy —
+CHUOT be lo: Không. Mèo, sắp đi rồi.
+~ 1.8
+! ins chuot
+sfx P107*.18
+N: Chuột cầm chuông lên. Chuông có rung.
+~ 2.2
+! full meo
+N: Mèo không dậy. Tai nó khẽ động một cái, rồi thôi.
+! mcu chuot
+CHUOT buon thitham: Tôi rung rồi đấy nhé.
+@ chuot ->OR rinh
+p -L03
+sfx P067*.3
+! full meo
+N: Lúc nó đi, chỗ để chuông trống không.
+## Lối tắt của Hổ
+== Rừng trước sông | lt:I02 | night | O23 | 6
+@ trau C di >FC ; chuot .05,.2 y=1.45 nghiem bam >FC ; ho BR3 rinh >trau
+sfx P005*.5 P032
+! full trau
+CHUOT: Thẳng. Thẳng nữa. Cúi đầu, có cành cây!
+TRAU: Ờ. Sao lưng tôi nghe leng keng?
+CHUOT lo: Tiếng dế đấy.
+TRAU: Dế đồng à?
+~ 1
+@ ho ->R2 gam >trau
+sfx P031 P135*.6
+! thap ho
+HO gam: Đứng lại.
+TRAU ngac: Cái cây này biết nói —
+CHUOT so het: Không phải cây! Hổ! Hổ đấy!
+! two ho trau
+HO nghiem: Ta không ăn. Hôm nay ta đi thi.
+HO: Sông. Lối nào?
+TRAU: Tôi chịu. Tôi có thấy đường đâu.
+! mcu ho
+HO gam: Con bé trên lưng. Ngươi nói.
+~ 1.2
+! cu chuot
+CHUOT nghi: Phía dưới. Nước chỗ ấy chảy êm hơn.
+HO: Thật?
+CHUOT: Thật! Tôi thề là êm hơn.
+@ ho ->OR chay
+sfx P004*.8
+! full ho
+N: Hổ đi rồi. Nước phía dưới êm hơn thật. Chuột chỉ không nói rằng chỗ ấy lòng sông rộng gấp ba.
+! two trau chuot
+TRAU: Cậu tốt bụng quá nhỉ.
+~ 1.4
+CHUOT be: Đi thôi.
+N: Đêm nay nó đã nói hai câu thật. Câu nào cũng thiếu một nửa.
+# Hồi ba · Con sông đứng dậy
+## Bè gỗ
+== Bến nước | lt:I06 | night | O05 | 2
+@ trau C lo dung ; chuot L2 ngac dungngong >trau
+p L95@-3.4,-2.1
+sfx P013*.6
+! est
+N: Sông đêm ấy không giống sông mọi ngày. Nước chảy mà không có tiếng, như đang đợi ai nói trước.
+! two chuot trau
+CHUOT: Có cái bè! Ai buộc sẵn ở đây này.
+TRAU: Bè to không?
+CHUOT: Bé. Vừa đủ cho tôi.
+~ 1.2
+! mcu trau
+TRAU: Ờ. Thế cậu đi bè đi, khỏi ướt.
+CHUOT ngac: Còn cậu?
+TRAU: Tôi cứ bơi thẳng. Thẳng thì chắc cũng tới đâu đó.
+! cu chuot
+CHUOT nghi: Tới biển ấy.
+@ chuot ->-3.2,.5 nghi
+! full chuot
+sfx P122*.4
+N: Chuột trèo lên bè. Ván kêu cót két. Nó đứng đó một lúc, tay đặt trên nút dây.
+~ 1.5
+TRAU: Đi đi, tôi không giận đâu. Tôi quen đi sau rồi.
+N: Chiếc bè nằm đấy, khô ráo, chẳng ai trông. Một con chuột ngồi bè thì qua sông, còn một con trâu mù đêm thì trôi.
+CHUOT gian: Cúi đầu xuống. Tôi lên.
+TRAU ngac: Thế cái bè —
+CHUOT: Kệ cái bè! Cậu bơi, tôi nhìn. Đã bảo thế rồi cơ mà.
+## Rồng nước
+== Nước dựng | lt:I06 | storm | O29 | 2
+@ trau C lo boi ; chuot .1,.5 y=.55 nghiem bam ; rong WC nghiem uonsong >trau
+fx M08
+fx M03
+sfx P009*.8 P160*.7
+! full trau
+N: Tới giữa dòng, con sông đứng dậy.
+! full rong
+sfx P017 P047
+N: Nước xoắn lên thành cổ, thành bờm, thành hai hốc mắt rỗng. Một con rồng bằng nước chắn ngang, không gầm, chỉ cúi nhìn.
+! mcu trau
+TRAU so: Sao im thế? Phía trước có gì?
+~ 1.6
+! cu chuot
+CHUOT so be: Một cái cây.
+TRAU: To không?
+CHUOT: To lắm.
+sfx P049*.7
+! full trau
+TRAU lo: Cậu run đấy à? Sừng tôi rung hết cả lên.
+CHUOT het: Bơi vào giữa hai cái rễ! Giữa ấy! Đừng dừng!
+TRAU: Vào giữa cơ á —
+CHUOT het: Nhắm mắt vào! Đằng nào cậu cũng có thấy đâu!
+fx! M36
+sfx P016 P139
+! thap trau
+N: Trâu nhắm mắt, lao thẳng. Con rồng nước há miệng, và hai đứa đi lọt qua họng nó như đi qua một cái cổng.
+~ 1.2
+sfx P160*.8 P074*.7
+! mcu trau
+TRAU cuoi: Qua cái cây chưa?
+CHUOT nghen: Qua rồi. Cậu húc đổ nó rồi.
+TRAU vui: Ờ. Thế mà cậu cứ làm tôi sợ.
+! cu chuot
+sfx P107*.35
+N: Có tiếng chuông rất khẽ. Lần này Trâu nghe rõ, nhưng nó không hỏi nữa.
+## Mèo dậy
+== Kho thóc rạng đông | lt:K03 | dawn | O31 | 4
+@ meo L1 ngu ngutron
+sfx P153
+! full meo
+N: Trong kho thóc, gà gáy tiếng thứ nhất. Mèo mở mắt.
+@ meo ngac vuonvai
+MEO: Chuột? Tới giờ chưa?
+~ 1.8
+! mcu meo
+MEO: Này. Ngươi đâu?
+@ meo ->C lo rinhmoi
+MEO lo: Chuông của ta đâu?
+~ 2
+! cu meo
+N: Nếu nó quên thì chuông phải còn. Chuông không còn, nghĩa là nó đã tới đây, đã cầm lên.
+MEO gian: Ra vậy.
+@ meo ->OR chay
+sfx P152 P070*.8
+! full meo
+N: Mèo ghét nước hơn mọi thứ trên đời. Sáng hôm ấy, nó chạy một mạch ra sông.
+== Chiếc bè còn lại | lt:I06 | dawn | O23 | 2
+@ meo C lo dung ; ho XR gian rinh
+p L95@.2,-2.1
+sfx P013*.6 P003*.3
+! full meo
+N: Ở bến còn đúng một chiếc bè. Dây buộc bè nguyên vẹn, trên ván có bốn dấu chân bé tí. Dấu chân bước lên, rồi lại bước xuống.
+! ms meo
+MEO nghi: Nó có bè mà không đi. Sao lại không đi?
+~ 1.4
+sfx P031*.4
+! full ho
+HO het: Này! Con kia! Sông này sao rộng thế!
+MEO: Ai bảo ngươi bơi chỗ ấy?
+HO gian: Con chuột ngồi trên lưng trâu! Nó thề là êm!
+! mcu meo
+MEO: Thì có êm không?
+HO: Êm! Nhưng —
+MEO: Thế là nó nói thật. Nó toàn nói thật kiểu ấy.
+~ 1.2
+sfx P121*.7 P160*.4
+! full meo
+N: Mèo cắn đứt dây. Tới giữa dòng thì bè vỡ làm đôi, và nó bơi nốt nửa sông còn lại, mắt không rời cái cổng sáng trên mây.
+# Hồi bốn · Câu nói thật
+## Vạch đích
+== Cổng trời | lt:I14+J13 | dawn | O10 | 7
+@ bach 3.6,-.6 nghiem dung >trau ; trau -2,-.2 vui dung >bach ; chuot -1.95,.3 y=1.4 ngac bam >bach
+p L124@3.6,-3.2
+sfx P143*.4 P112*.6
+! est
+N: Mây hé ra một cái cổng. Bậc cuối cùng có một vạch sáng, và chưa ai giẫm lên.
+! two trau bach
+BACH: Lão đứng đây từ canh một. Các ngươi là đôi đầu tiên.
+TRAU vui: Đầu tiên á? Tôi á? Cả đời tôi chưa đứng trước ai bao giờ!
+! cu chuot
+CHUOT be: Mười bước nữa thôi, Trâu.
+TRAU: Ờ. Cậu ngồi cho chắc nhé.
+@ trau ->.2,-.2 di ; chuot ->.25,.3 y=1.4 bam
+~ 1.3
+! mcu chuot
+N: Năm bước. Ba bước. Trên lưng Trâu, có kẻ đứng thẳng dậy.
+@ chuot ->1.9,.7 y=0 nghiem nhay >bach
+fx! M17@chuot
+sfx P140 P146
+! full chuot
+N: Chuột nhảy. Bốn cái chân bé tí chạm vạch trước mũi Trâu đúng một gang.
+sfx P112 P130
+BACH ngac tuyenchi: Tý. Đứng thứ nhất.
+~ 1.6
+! mcu trau
+TRAU ngac: Ơ. Cậu bảo ngồi nhờ thôi mà.
+CHUOT lo: Tôi —
+TRAU buon: Tôi tưởng hai đứa mình cùng tới.
+! cu chuot
+~ 1.8
+N: Câu ấy nó vừa nghe hôm qua, trong kho thóc. Hôm qua người nói là nó.
+== Dấu ấn | lt:I14+J13 | day | O26 | 7
+@ bach R2 nghiem dung >chuot ; chuot C lo dungngong >bach ; trau L2 buon dung >chuot
+p L124@3.6,-3.2
+fx M16@chuot*.5
+sfx P145*.6
+! two bach chuot
+BACH: Trên trán ngươi có dấu ấn rồi đấy. Đẹp. Nhưng nó mới bén, chưa cháy.
+CHUOT: Thế phải làm gì cho nó cháy ạ?
+BACH nghiem: Nói một câu thật. Nói cho đủ, đừng cắt đôi. Ở trên này lão nghe được chỗ người ta nuốt vào.
+CHUOT lo: Nếu tôi không nói?
+BACH: Thì tắt. Trâu lên thay.
+~ 1.6
+! mcu trau
+TRAU: Khó gì đâu. Cậu cứ bảo cậu nhanh chân là được.
+! ms chuot
+CHUOT: Tôi nhanh chân. Tôi —
+fx -
+sfx P138*.5
+! cu chuot
+N: Dấu ấn mờ đi một nửa.
+BACH: Thiếu.
+@ ho L4 gian gam ; meo OL
+sfx P031*.7
+! full ho
+HO gam: Êm hơn. Êm hơn nhưng rộng gấp ba!
+CHUOT so: Tôi không nói dối —
+HO: Không. Ngươi chỉ quên nói hết.
+~ 1.1
+BACH: Hổ, đứng thứ ba. Yên nào. Còn một người nữa đang lên bậc.
+## Rung khẽ
+== Con mèo ướt | lt:I14+J13 | day | O15 | 7
+@ chuot C so dungngong >meo ; trau BL2 lo dung >chuot ; ho BR2 nghiem ngoi >meo ; bach R3 nghiem dung ; meo OL
+@ meo ->L1 gian di >chuot
+sfx P069*.6 P152*.5
+! full meo
+N: Mèo bước lên, ướt sũng, gầy đi một nửa. Nó không nhìn vạch sáng. Nó chỉ nhìn Chuột.
+! two meo chuot
+MEO: Ngươi quên gọi ta à?
+~ 2.4
+! cu chuot
+N: Chỉ cần gật. Quên thì ai chẳng có lúc quên. Mèo sẽ mắng một trận, rồi tối về lại ngủ chung một ổ.
+! mcu meo
+MEO: Nói đi. Bảo là quên đi.
+~ 1.8
+! cu bach
+BACH be: Lão nghe đây.
+! cu chuot
+CHUOT buon: Tôi không quên.
+~ 1.4
+CHUOT: Tôi có vào. Tôi có cầm chuông.
+MEO: Ngươi có rung không?
+CHUOT: Có.
+~ 2.2
+! mcu chuot
+CHUOT nghen: Tôi rung khẽ.
+~ 2.5
+sfx P076*.6
+! full trau
+N: Không ai trong bốn con nói gì. Trâu cúi đầu nhìn móng mình.
+! two chuot meo
+CHUOT: Tôi sợ cậu dậy. Cậu chỉ cần nhảy một cái là xong.
+CHUOT buon: Còn tôi, cả đời chỉ có lần này.
+MEO: Ta tới trước thì sao? Ta tới trước rồi ta đứng đợi ngươi, đồ ngốc.
+~ 2
+! cu chuot
+CHUOT nghen: Tôi không nghĩ ra.
+MEO buon: Ngươi nhớ cả hạt thóc rơi mùa trước cơ mà.
+~ 1.2
+! mcu trau
+TRAU: Ờ, tôi xin nói một câu được không ạ? Ở bến có cái bè, vừa đúng một con chuột.
+TRAU: Nó trèo lên rồi lại trèo xuống. Nó bảo kệ cái bè. Không có nó thì tôi trôi ra biển rồi.
+BACH: Chuyện ấy sao ngươi không kể, Chuột?
+! cu chuot
+CHUOT: Có ai hỏi đâu ạ. Với lại, đấy có phải chỗ tôi giấu đâu.
+~ 1.6
+! cu meo
+MEO: Ta đi cái bè ấy mà sang.
+fx M16@chuot
+sfx P146 P130
+! ms chuot
+N: Dấu ấn cháy sáng, sáng rực cả bậc đá. Câu nói đã đủ, không thiếu nửa nào.
+BACH: Tý, thứ nhất. Sửu, thứ hai. Dần, thứ ba.
+~ 1
+! mcu bach
+BACH: Mão. Mèo. Thứ tư.
+MEO: Ta không cần.
+BACH: Ngươi bơi qua cả con sông mà ngươi ghét. Không cần thì cũng là của ngươi.
+! cu chuot
+CHUOT: Mèo ơi. Chuông của cậu đây.
+@ meo ->L3 buon di
+~ 1.5
+! ms meo
+MEO: Ngươi giữ lấy. Từ nay ta tự dậy.
+sfx P107*.4
+! full meo
+N: Bên kia núi, người ta kể rằng Mèo trượt, và chỗ thứ tư là của Thỏ. Ở mình thì Mèo có tên. Chỉ có cái ổ rơm là từ hôm ấy nằm một mình.
+## Đêm có tiếng chuông
+== Sân đình ngày Tết | lt:J20 | dusk | O42 | 8
+@ trau R1 vui dung >chuot ; chuot .8,.3 y=1.45 nghi ngoi
+sfx P159*.7 P125*.4
+! est
+N: Tết đầu tiên của năm Tý, cả làng gọi tên Chuột. Gọi thật to, có trống, có pháo.
+! two trau chuot
+TRAU vui: Cậu nghe chưa? Họ gọi cậu đấy.
+CHUOT: Ừ. Nghe rồi.
+TRAU: Sao cậu không cười?
+~ 1.5
+! mcu chuot
+CHUOT buon: Cậu còn giận tôi không?
+TRAU: Ờ, có. Giận chứ. Nhưng tôi chậm, để tôi giận từ từ đã.
+~ 1.2
+TRAU: Mà cái cây hôm ấy, là rồng phải không?
+CHUOT ngac: Cậu biết à —
+TRAU cuoi: Tôi mù đêm, chứ có điếc đâu.
+! cu chuot
+TRAU: Cái bè khô thế mà cậu không đi. Tôi nhớ chỗ ấy hơn.
+~ 1.4
+== Kho thóc cũ | lt:K03 | night | O38 | 4
+@ chuot R1 lo rinh ; meo OL
+p L03@.9,.7
+sfx P166*.3
+! full chuot
+N: Khuya hôm ấy Chuột lẻn về kho thóc, đặt cái chuông vào đúng chỗ cũ, rồi ngồi đợi xem có ai mắng.
+~ 1.8
+CHUOT be: Mèo ơi. Tôi trả chuông.
+~ 2
+! ms chuot
+N: Không có ai. Nó đi ra tới cửa thì sau lưng có tiếng.
+sfx P107*1.3
+~ 1.2
+@ meo ->L1 nghiem rinhmoi >chuot
+! thap meo
+N: Chuông rung. Rung rất to.
+MEO nghiem: Ta dậy rồi đây.
+! cu chuot
+CHUOT ngac: Cậu —
+MEO: Chạy đi. Ta đếm tới ba.
+~ 1.3
+! two meo chuot
+CHUOT: Một là đủ rồi!
+@ chuot ->OR nhay
+sfx P151 P070*.7
+! full meo
+N: Từ đó Mèo đuổi Chuột, đêm nào cũng đuổi. Có người bảo là thù. Nhưng thù thì ai lại rung chuông trước.
+~ 1.6
+== Sừng trâu | lt:I16 | dawn | O44 | 5
+@ trau C vui dung ; chuot .1,.5 y=1.3 vui bam
+sfx P055*.6 P153*.5
+! mcu chuot
+N: Sáng ra, giữa ruộng, vẫn bàn chân bé bằng hạt lúa bám vào sừng trâu. Lần này chẳng có dòng nước nào cả.
+~ 1.2
+! full trau
+N: Sáng mai nhà bạn ai dậy sớm nhất? Nhớ gọi người còn ngủ một tiếng. Mà gọi thì gọi cho to vào nhé.

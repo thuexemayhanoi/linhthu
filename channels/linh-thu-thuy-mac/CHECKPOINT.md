@@ -22,5 +22,5 @@ Repo này dựng 55 phim dài và 55 short trailer 3D của chúng. 30 short 2D 
 - DT-015, DT-027: giấy của cuốn sách phát sáng thoáng qua mặt vài giây.
 
 ## Quy tắc
-- Kịch bản phim không commit (repo công khai); gửi cho máy dựng bằng gói mã hoá (`cine3d/opus3d/cloud/`).
+- Kịch bản phim để công khai ở `kich_ban/phim/<mã phim>.txt` (chủ kênh cho phép 27/12/2026). 55 kịch bản cũ còn trong gói mã hoá `kich_ban/kich_ban_55.tar.gz.enc`. Máy dựng theo lô vẫn nhận gói mã hoá (`cine3d/opus3d/cloud/`).
 - Mỗi phim xong: ghi Trạng thái, QA, link, phút render, chi phí API vào Master Matrix.

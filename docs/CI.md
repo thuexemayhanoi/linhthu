@@ -1,6 +1,6 @@
 # Dựng phim trên GitHub
 
-Repo công khai nên kịch bản, phim và nhật ký chi tiết chỉ rời máy ở dạng mã hoá (AES-256, khoá `CINE3D_RUN_KEY`). Log công khai chỉ có mã phim, số khung, thời gian và kết quả kiểm.
+Kịch bản được để công khai ở `channels/linh-thu-thuy-mac/kich_ban/phim/` (chủ kênh cho phép 27/12/2026), không đặt trong `cine3d/opus3d/films/` vì `dong_goi.sh` sẽ từ chối. Gói gửi máy dựng, phim và nhật ký chi tiết vẫn chỉ rời máy ở dạng mã hoá (AES-256, khoá `CINE3D_RUN_KEY`). Log công khai chỉ có mã phim, số khung, thời gian và kết quả kiểm.
 
 ## Chuẩn bị một lần
 1. Khoá nằm ở `~/.cine3d/run.key` của phiên làm việc (đổi chỗ bằng biến `CINE3D_KEY_FILE`). Không in ra, không commit.

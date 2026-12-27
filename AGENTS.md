@@ -26,7 +26,7 @@
   - `.srt`: phụ đề khớp lời thoại
   - `.jpg`: thumbnail 1280×720
   - `.json`: tiêu đề, mô tả, từ khóa, hashtag và metadata SEO
-- Không commit `film.txt`, khoá, token hay MP4 (repo công khai). Kịch bản gửi máy dựng bằng gói mã hoá.
+- Kịch bản được để công khai trong repo (chủ kênh cho phép 27/12/2026): `channels/linh-thu-thuy-mac/kich_ban/phim/<mã phim>.txt`. Vẫn không commit khoá, token hay MP4.
 - Xong phim nào thì ghi Trạng thái, QA, phút render và chi phí API vào Master Matrix.
 
 ## Nội dung
