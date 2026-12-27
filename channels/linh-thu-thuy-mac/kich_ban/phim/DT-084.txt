@@ -1,0 +1,641 @@
+title: Kim Mao Hống|Ba quả chuông|không giấu được ai
+slug: dt-084
+ma: DT-084
+phut: 21.1
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+hong | lt:D82 | N21 | Kim Mao Hống,yêu vương | o.s=.9
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+gia | lt:D84 | N27 | Ngộ Không giả lính | o.s=.8
+toan | lt:D84 | N22 | lính đưa thư,Có Đi Có Về | o.s=.8
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+vua | ng:F10/G06/H03 | N03 | vua Chu Tử |
+hau | ng:F38/G02/H06 | N13 | Kim Thánh nương nương,hoàng hậu |
+quan | lt:E34 | N37 | Quan Âm |
+dong | ng:F27/G01/H01 | N12 | chú bé giữ thú | o.s=.65
+== @intro | lt:J12+I14 | dusk | O28 | 5
+@ hong C nghiem dung
+# Hồi một · Ba năm không ngủ
+## Lửa, khói, cát
+== Đỉnh núi Kỳ Lân | lt:I04 | night | O28 | 6
+p L107@1.6,.3*2
+@ hong C nghiem rungchuong
+sfx P174*.9
+fx M06@-2,-1*1.2
+! ms hong
+N: Quả chuông thứ nhất kêu lên. Lửa.
+~ .8
+fx M06@-2,-1*1.2 M04
+sfx P174*.9 P022*.6
+! full hong
+N: Quả thứ hai. Khói. Cả thung lũng biến mất.
+~ .8
+fx M11
+sfx P174*1 P029*.9
+N: Quả thứ ba là cát vàng. Cát bay qua ba trăm dặm, tới tận cửa sổ một ông vua.
+~ 1.2
+! mcu hong
+N: Ông vua ấy đang ốm. Đã ba năm rồi, không ai biết ông ốm bệnh gì.
+~ 2.2
+== Tấm bảng vàng | lt:J02+I06 | day | O36 | 7
+@ bat C vui xoabung ; ngo L2 vui vacgay >bat ; sa R3 nghiem dungsan
+sfx P084*.5
+! two ngo bat
+N: Thầy trò Đường Tăng tới nước Chu Tử đúng hôm triều đình dán bảng tìm thầy thuốc.
+NGO: Chú Lợn, trong ngực áo chú có cái gì thò ra kìa.
+BAT: Đâu? Ơ. Tờ bảng vàng. Sao nó lại ở đây?
+~ .8
+! mcu ngo
+NGO: Bóc là phải chữa.
+~ .6
+! mcu bat
+BAT so: Em có bóc đâu! Em ngủ mà! Em —
+NGO cuoi: Thì để ta chữa hộ.
+~ 1
+! mcu sa
+SA: Đại sư huynh biết chữa bệnh từ bao giờ?
+NGO: Từ lúc này.
+~ 2
+== Các quan thầy thuốc | lt:K08 | day | O36 | 7
+@ ngo C vui ngoi ; bat R2 lo dung >ngo ; thay L2 lo dung >ngo
+sfx P084*.4
+! two ngo bat
+N: Các quan thầy thuốc trong cung kéo tới xem mặt đồng nghiệp mới.
+BAT thitham: Anh ơi, họ hỏi anh học thầy nào.
+NGO: Thầy nào?
+BAT: Vâng.
+~ .6
+NGO: Bảo là thầy Đường.
+~ .8
+! mcu thay
+THAY: Ta có dạy con chữa bệnh bao giờ?
+NGO: Thầy ốm suốt. Con học ở thầy đấy.
+~ 1.8
+## Bắt mạch bằng sợi tơ
+== Ngoài rèm cung vua | lt:K10 | day | O25 | 6
+@ ngo L1 nghiem ngoi ; thay L3 lo dung >ngo ; vua OR dau ngoi
+sfx P076*.4 P115*.4
+! two thay ngo
+N: Vua sợ mặt khỉ, không dám cho vào. Ngộ Không bảo không cần vào. Anh nhổ ba sợi lông, hóa thành ba sợi tơ, buộc vào cổ tay vua, còn mình ngồi ngoài rèm.
+~ .8
+THAY thitham: Con mà chữa hỏng, cả nhà mình mất đầu đấy.
+NGO: Suỵt. Con đang nghe.
+~ 1.4
+! mcu ngo
+N: Ngón tay anh đặt lên sợi tơ. Sợi tơ khẽ nảy.
+~ 1
+NGO: Mạch này có hai nhịp. Một nhịp ở đây. Một nhịp cứ chạy ra ngoài cửa.
+~ 1.8
+== Tên của bệnh | lt:K10 | day | O50 | 6
+@ vua R1 dau ngoi >ngo ; ngo L1 nghiem ngoi >vua
+sfx P078*.4
+! two ngo vua
+NGO: Bệnh của ngài tên là, đôi chim lạc nhau.
+~ 1.4
+! mcu vua
+VUA: Ngươi… nói lại xem.
+NGO: Có hai con chim đang bay. Bão tới. Con này không tìm thấy con kia.
+~ 1.4
+! cu vua
+N: Các quan trong triều nghe chẳng hiểu gì. Riêng ông vua thì bật khóc.
+~ 2.2
+# Hồi hai · Tết Đoan Ngọ
+## Bánh chưa bóc
+== Ba năm trước, dưới gốc lựu | lt:J03+I06 | day | O44 | 7
+p L53@.1,.4*1.4
+@ vua L1 vui ngoi >hau ; hau R1 vui ngoi >vua
+sfx P055*.4 P118*.4
+! two vua hau
+N: Hôm ấy tết Đoan Ngọ. Hai người ngồi bóc bánh ú dưới gốc lựu.
+HAU: Bệ hạ bóc rách hết lá rồi.
+VUA: Tại nàng buộc chặt quá.
+HAU: Lỏng thì bung. Để thiếp bóc cho.
+~ .8
+sfx P174*.8 P004*.9
+fx M34@2.4,-1
+@ hong XR gian dung
+~ .6
+HONG vong: Đưa Kim Thánh nương nương đây. Không thì ta rung chuông.
+~ 1.6
+! mcu vua
+N: Cả thành quỳ xuống. Có người khóc. Có người nhìn vua.
+~ 2
+== Trong hầm trú | lt:K21 | night | O31 | 6
+@ vua C lo ngoi ; hau R2 nghi dung >vua
+sfx P029*.6 P174*.4
+! two vua hau
+N: Cả hai chạy xuống hầm. Trên đầu, đất rung lên từng hồi.
+VUA: Ở dưới này an toàn. Đợi nó đi.
+HAU: Còn người trong thành thì sao ạ?
+~ 1
+! mcu vua
+VUA: Họ… họ có hầm của họ.
+~ 1.2
+! mcu hau
+HAU: Không có đâu. Hôm nọ thiếp xin tiền đào hầm cho dân, bệ hạ bảo để sang năm.
+~ 2
+== Nàng tự đi | lt:J03+I06 | day | O50 | 8
+@ hau C buon dung ; vua L2 khoc dung >hau
+sfx P077*.5
+! two vua hau
+VUA khoc: Ta không cho! Ta đánh với nó!
+~ .8
+HAU: Đánh thì cháy cả thành.
+~ .8
+! mcu hau
+N: Hoàng hậu đặt cái bánh đang bóc dở vào tay chồng.
+~ .8
+HAU: Bệ hạ ăn đi kẻo nguội. Thiếp đi rồi về.
+~ 1.4
+@ hau ->OR buon t=3.5
+sfx P071*.5
+! full vua
+N: Cái bánh ấy ông không ăn. Ba năm nay, ông không nuốt trôi thứ gì tử tế cả.
+~ 2.4
+== Cái áo của ông tiên | lt:I04 | dusk | O24 | 7
+@ hau C buon dung ; hong XR nghiem dung
+fx M20
+sfx P003*.4 P126*.5
+! full hau
+N: Nửa đường lên núi, có một ông đạo sĩ đi ngược lại, khoác lên vai nàng cái áo cũ. Áo vừa chạm vai thì mọc gai.
+~ 1
+@ hong ->R3 vui di t=3 >hau
+! two hau hong
+HONG: Có lạnh không? Để ta —
+sfx P136*.6
+@ hong dau
+HONG dau: Ái!
+~ 1.2
+! mcu hau
+N: Nàng lùi một bước. Con thú cũng lùi một bước. Từ đấy ở giữa hai bên luôn luôn có mười bước.
+~ 2.2
+== Viên thuốc đen | lt:K02 | night | O36 | 7
+p L55@.8,.2
+@ ngo C vui dung ; bat L2 nghi dung >ngo ; sa R2 nghiem dungsan
+sfx P109*.5 P163*.4
+! two bat ngo
+BAT: Anh cho cái gì vào thuốc đấy?
+NGO: Đại hoàng. Ba đậu. Tro đáy nồi. Với cả nước tiểu ngựa nhà mình.
+BAT so: Ngựa nhà mình! Anh định cho vua uống cái —
+~ .6
+! mcu ngo
+NGO: Suỵt! Ngựa ấy là rồng. Rồng mà tè xuống suối là cá hóa rồng đấy. Nó còn không muốn cho cơ.
+~ 1
+! mcu sa
+SA: Đại sư huynh. Uống xong có khỏi không?
+~ .8
+! mcu ngo
+NGO: Khỏi cái bụng. Còn cái kia, phải đi đón về mới khỏi.
+~ 2
+== Bát Giới đi xin | lt:J21+I16 | night | O36 | 9
+@ bat L1 lo ngoi hold=L52 ; sa R2 nghiem dung >bat
+sfx P039*.6
+! two bat sa
+N: Nửa đêm, Bát Giới cầm cái bát ngồi sau đuôi con ngựa trắng.
+BAT: Ngựa ơi. Một tí thôi.
+sfx P039*.6
+~ .8
+SA: Nó lắc đầu.
+BAT: Chú nói với nó đi.
+~ .6
+! mcu sa
+SA: Ngựa à. Cứu một mạng người.
+~ 1.2
+! mcu bat
+N: Con ngựa nghiến răng, được đúng ba giọt.
+BAT: Ba giọt! Quý thế! Hay mình đem bán?
+SA: Nhị sư huynh.
+BAT: Đùa. Đùa thôi.
+~ 2
+== Ông vua dậy được | lt:K10 | dawn | O41 | 7
+@ vua R1 lo dung >ngo ; ngo L1 vui dung >vua
+sfx P153*.4
+! two vua ngo
+VUA: Ta khỏi rồi. Ta ăn được cháo rồi.
+NGO: Khỏi hẳn chưa?
+~ 1
+! mcu vua
+VUA: Chưa.
+~ 1
+! two vua ngo
+N: Ông vua tháo trong tay áo ra một cái vòng, vàng đã xỉn.
+VUA: Vòng của nàng. Hôm ấy rơi lại. Ngươi cầm đi, không có nó nàng không tin.
+NGO: Ngài muốn nhắn câu gì không?
+~ 1.2
+! mcu vua
+VUA: Bảo nàng là… bánh vẫn còn.
+~ 2
+# Hồi ba · Anh lính đưa thư
+## Có Đi Có Về
+== Đường xuống núi | lt:I04 | day | O36 | 6
+@ toan L2 buon dung ; ngo R3 nghi dung
+sfx P112*.4 P066*.4
+! full toan
+N: Trên đường lên núi Kỳ Lân, Ngộ Không gặp một anh lính chồn, vừa đi vừa gõ chiêng vừa than thở.
+TOAN: Ba năm rồi. Ngày nào cũng đưa thư. Mà đại vương nhà mình có được cái gì đâu!
+~ .8
+! two toan ngo
+NGO: Không được cái gì là sao?
+TOAN: Thì hoàng hậu có cái áo mọc gai. Đại vương mới xòe chân tới gần, tay đã sưng vù.
+~ 1
+! mcu ngo
+NGO: Áo ở đâu ra thế?
+TOAN: Có ông tiên cho từ hôm đầu. Đại vương tôi ngồi cách mười bước. Ba năm toàn nói chuyện thời tiết.
+~ 1.8
+== Mượn cái tên | lt:I04 | day | O36 | 7
+@ ngo L1 vui dung >toan ; toan R1 vui dung >ngo
+sfx P126*.5
+! two ngo toan
+NGO: Anh tên gì?
+TOAN: Tôi là Có Đi Có Về.
+NGO: Tên hay đấy. Cho ta mượn một hôm. Phần Có Đi thôi.
+~ .8
+! mcu toan
+TOAN nghi: Thế còn phần Có Về thì —
+~ .4
+N: Anh lính chưa nói hết câu thì đã ngủ khò dưới gốc cây. Con sâu ngủ của Ngộ Không bao giờ cũng nhanh hơn một câu hỏi.
+@ -ngo
+fx! M17@1,.2
+@ gia C vui dung
+sfx P127*.7
+~ 1.6
+## Mười bước
+== Cung trong động | lt:K10 | night | O49 | 7
+@ hong BC nghiem nam ; hau C buon ngoi ; gia L4 vui dung
+sfx P022*.3 P174*.2
+! two hong hau
+N: Trong động có một căn phòng rất đẹp. Hoàng hậu ngồi một đầu. Con thú to bằng cái nhà nằm đầu kia. Ở giữa là mười bước chân.
+~ .8
+HONG: Hôm nay trời nhiều mây.
+~ 1.2
+HAU: Vâng.
+~ 1
+HONG: Mai chắc cũng thế.
+~ 1.4
+! mcu gia
+N: Ngộ Không đánh trận nào cũng quen rồi. Trận này thì anh chưa thấy bao giờ.
+~ 2
+== Sau bữa tối | lt:K09 | night | O36 | 8
+@ hong R1 lo nam >gia ; gia L1 nghi dung >hong
+sfx P032*.4
+! two hong gia
+HONG: Có Đi Có Về. Ta nói câu ấy được chưa?
+GIA: Câu nào ạ?
+HONG: Câu nhiều mây.
+~ .8
+GIA: Được ạ.
+HONG: Nàng có cười không?
+~ 1
+! mcu gia
+GIA: Dạ… chưa.
+~ 1.2
+! mcu hong
+HONG: Hay mai ta nói về mưa?
+~ 1.4
+! mcu gia
+N: Ngộ Không tới đây để đánh một con yêu quái. Từ nãy tới giờ anh vẫn đang tìm xem nó ở chỗ nào.
+~ 2.2
+== Lá thư bằng miệng | lt:K10 | night | O49 | 8
+@ hau R1 nghi ngoi >gia ; gia L1 nghi dung >hau
+sfx P076*.4
+! two hau gia
+HAU: Có Đi Có Về, bên kia người ta nói gì?
+GIA: Người ta bảo lấy vợ khác rồi ạ.
+~ 1.4
+! mcu hau
+N: Hoàng hậu không khóc. Nàng xếp lại vạt áo.
+~ .8
+HAU: Ừ. Ông ấy có ăn được cơm không?
+~ 1.4
+! mcu gia
+N: Ngộ Không lấy trong áo ra cái vòng tay cũ, đặt xuống đất.
+~ .8
+GIA thitham: Ông ấy nhắn, bánh vẫn còn.
+~ 2
+! cu hau
+N: Lúc này thì nàng mới khóc.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ hong L3 nghiem nam
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Tây Du Ký chép về nước Chu Tử, có bắt mạch bằng sợi tơ, có chiếc áo mọc gai, có ba chuông lửa, khói, cát của Kim Mao Hống, thú cưỡi của Quan Âm.
+N: Căn phòng mười bước và chuyện con thú hỏi thời tiết là kênh Chuyện Linh Thú vẽ thêm.
+~ 1.6
+# Hồi bốn · Cái chuông
+## Đeo ở cổ
+== Hoàng hậu học cười | lt:K10 | night | O36 | 8
+@ gia L1 vui dung >hau ; hau R1 buon ngoi >gia
+sfx P071*.3
+! two gia hau
+GIA: Nương nương cười thử xem.
+HAU: Ta quên rồi.
+GIA: Nghĩ tới chuyện gì vui ấy ạ.
+~ 1.4
+! mcu hau
+N: Nàng nghĩ. Khóe miệng nhích lên được một tí.
+GIA: Đấy! Nương nương nghĩ tới gì thế?
+~ .8
+HAU: Ông ấy bóc bánh. Lá dính đầy râu.
+~ 1.8
+== Hỏi về cái chuông | lt:K10 | night | O49 | 6
+p L107@2,.2*1.6
+@ hau L1 vui ngoi >hong ; hong R3 vui ngoi >hau ; gia XL nghi dung
+sfx P107*.4
+! two hau hong
+N: Theo lời Ngộ Không dặn, tối hôm ấy hoàng hậu cười với con thú. Lần đầu tiên.
+HAU: Ba cái chuông của ngài đẹp quá. Ai cho ngài thế?
+~ 1.2
+! mcu hong
+HONG: Không ai cho. Người ta đeo cho ta.
+~ .8
+HAU: Đeo để làm gì?
+~ 1
+HONG: Để biết ta đang ở đâu.
+~ 1.6
+! two hau hong
+HAU: Thế sao bây giờ ngài không vứt đi?
+~ 1.4
+! mcu hong
+HONG: Vứt rồi thì… ai biết ta ở đâu nữa.
+~ 2.4
+== Rung nhầm | lt:K09 | night | O28 | 6
+p L107@.4,.3*1.8
+@ gia C vui dung
+sfx P089*.4
+! full gia
+N: Lần đầu, anh trộm được cái chuông ra tận cửa. Anh tò mò quá.
+GIA: Bé thế này mà —
+sfx P174*1
+fx M06@1.4,-.8*1.2 M06@-1.4,-.8*1.2
+~ .5
+@ gia so chay
+GIA het: Nóng! Nóng!
+~ .8
+! full gia
+N: Cháy cả kho cỏ. Lính chạy ra hai nghìn đứa. Ngộ Không hóa ruồi đậu trên khung cửa, tự cốc vào đầu mình ba cái.
+~ 1
+N: Cái chuông thì lăn về chân con thú. Nó nhặt lên, đeo lại, đếm đủ ba quả rồi mới thở.
+~ 2.2
+== Tráo chuông | lt:K10 | night | O31 | 7
+p L107@.6,.3*1.6
+@ gia C nghi dung ; hong R3 hien ngu ; hau L3 lo dung
+sfx P174*.2 P089*.6
+! full gia
+N: Con thú uống say, ngủ. Ngộ Không bò tới. Chuông thật chỉ cần chạm mạnh một cái là cháy nhà.
+~ 1
+! mcu gia
+N: Anh nhổ ba sợi lông, thổi ra ba cái chuông giả, giống tới từng vết xước. Đặt vào, rút ra. Nhẹ như người ta đổi gối cho trẻ con đang ngủ.
+~ 1.4
+sfx P107*.3
+! ms hong
+N: Con thú trở mình. Nó đưa chân sờ lên cổ. Thấy có chuông, nó thở ra, ngủ tiếp.
+~ 2.2
+## Chuông nào thật
+== Đêm cuối trong phòng mười bước | lt:K10 | night | O50 | 7
+@ hau L2 nghi ngoi >hong ; hong R3 buon nam >hau
+sfx P022*.2
+! two hau hong
+HAU: Nhà ngài ở đâu?
+HONG: Xa. Có rừng trúc.
+HAU: Có ai không?
+~ 1
+! mcu hong
+HONG: Có một người hay ngồi. Không nói gì. Tay đặt lên đầu ta.
+~ 1.2
+HAU: Ngài có định về không?
+~ 1.2
+HONG: Người ta có gọi đâu.
+~ 1.6
+! mcu hau
+HAU: Biết đâu người ta gọi rồi. Mà ở đây ồn quá.
+~ 1.4
+! ms hong
+N: Con thú vểnh tai lên. Nó nằm như thế tới sáng.
+~ 2.4
+== Trước cửa động | lt:I04 | day | O28 | 6
+@ hong R2 gian dung ; ngo L2 vui vacgay >hong
+sfx P112*.6
+! two ngo hong
+NGO: Ông ngoại ngươi tới đây! Trả hoàng hậu!
+HONG gian: Đợi ta rung chuông xem ngươi có còn đứng đấy không!
+~ .6
+@ hong rungchuong
+sfx P174*.5
+~ 1.6
+! full hong
+N: Rung cái thứ nhất. Không có lửa. Cái thứ hai. Không có khói. Cái thứ ba thì có một sợi lông khỉ rơi ra.
+~ 1.2
+! mcu ngo
+NGO cuoi: Chuông nhà ngươi là chuông đực, chuông nhà ta là chuông cái. Đực gặp cái là nó nhường!
+~ 1.8
+== Lửa, khói, cát trả lại | lt:I04 | day | O28 | 7
+@ ngo L2 vui vacgay ; hong R2 so dung
+fx M06@1.6,-1.4*1.4
+fx M11
+sfx P174*1 P022*1 P029*.8
+! full ngo
+N: Ngộ Không lấy chuông thật ra, rung cả ba cái cùng một lúc.
+~ .8
+! full hong
+N: Lửa trước mặt, khói sau lưng, cát trên đầu. Con thú chạy bên nào cũng gặp thứ của chính mình.
+~ 1
+! mcu hong
+HONG so: Đừng rung nữa! Ta về! Ta về!
+~ 1.2
+! mcu ngo
+N: Lạ một điều. Nó không bảo tha cho ta. Nó bảo ta về.
+~ 2.2
+# Hồi năm · Một tiếng gọi
+## Nhà ở Nam Hải
+== Nước cam lộ | lt:I04 | day | O24 | 6
+@ quan BC nghiem rayliu ; ngo L2 ngac dung >quan ; hong R2 dau cui
+fx M20
+sfx P126*.7 P106*.5
+! two ngo quan
+QUAN: Ngộ Không. Ta tới tìm con thú nhà ta.
+NGO: Thú của ngài? Ngài có biết nó làm gì ở đây không!
+~ .8
+! mcu quan
+QUAN: Chú bé giữ nó ngủ quên. Nó cắn đứt dây, đi mất. Ba năm nay ta vẫn nghe tiếng chuông.
+~ 1
+! mcu ngo
+NGO: Nghe thấy sao ngài không gọi?
+~ 1.4
+! mcu quan
+QUAN: Ta gọi hằng đêm. Nó rung chuông to quá, không nghe được.
+~ 2.4
+== Con thú kể tội | lt:I04 | dusk | O49 | 6
+@ hong C buon nam >ngo ; ngo L2 nghi ngoi >hong ; quan R4 nghiem dung
+sfx P032*.3
+! two ngo hong
+NGO: Ngươi bắt vợ người ta làm gì?
+HONG: Ta thấy ông ấy đợi nàng dưới gốc lựu. Nàng ra muộn có một tí, mà ông ấy đứng lên ngồi xuống bốn lần.
+~ 1.2
+NGO: Rồi sao?
+~ .8
+! mcu hong
+HONG: Ta muốn có người đứng lên ngồi xuống vì ta.
+~ 1.4
+! mcu ngo
+N: Ngộ Không định nói một câu cho nó đau. Tìm mãi không thấy câu nào đau hơn câu nó vừa nói.
+~ 2.4
+== Nợ của ông vua | lt:I04 | dusk | O49 | 7
+@ quan R1 nghiem dung >ngo ; ngo L1 nghi dung >quan
+sfx P055*.2
+! two quan ngo
+QUAN: Ông vua kia hồi trẻ thích đi săn. Có lần ông bắn trúng đôi chim công con, lạc mất nhau.
+~ .8
+NGO: Hai con chim ấy là con nhà ai?
+QUAN: Con của Khổng Tước Đại Minh Vương. Bà mẹ bảo, để ông ấy xa vợ ba năm, cho biết.
+~ 1.4
+! mcu ngo
+N: Đôi chim lạc nhau. Ngộ Không nhớ lại cái mạch mình bắt hôm nọ. Anh nói trúng bệnh, mà không biết mình đang đọc tên một món nợ.
+~ 2.4
+== Ba năm ở rừng trúc | lt:J12+I14 | night | O50 | 7
+@ dong C buon ngoi ; quan BR3 nghiem ngoi
+sfx P106*.4
+! full dong
+N: Cũng ba năm ấy, ở Nam Hải có một chú bé tối nào cũng đem một bát cỏ ra đầu ngõ.
+~ .8
+DONG: Bồ Tát ơi. Nó có biết đường về không ạ?
+QUAN: Biết.
+DONG: Sao nó chưa về?
+~ 1.2
+! mcu quan
+QUAN: Chắc nó tưởng mình giận.
+~ 1.2
+! mcu dong
+DONG: Con có giận đâu. Con chỉ hết cỏ thôi.
+~ 2.4
+== Con thú, còn chưa về à? | lt:J12+I04 | dusk | O24 | 6
+p L107@-1.6,.4*2
+@ hong C buon cui ; quan L2 nghiem dung >hong ; ngo L4 nghi dung
+sfx P106*.4
+! two quan hong
+N: Bồ Tát bước tới trước mặt con thú. Ngài không rung chuông. Ngài chỉ gọi.
+QUAN: Hống ơi. Còn chưa về à?
+~ 1.8
+fx M16@hong
+@ hong phucphuc
+sfx P130*.6 P032*.4
+! full hong
+N: Mỗi sợi lông vàng trên người nó sáng lên. Nó nằm rạp xuống, đặt cằm lên mu bàn chân ngài.
+~ 1.4
+! mcu hong
+HONG be: Đi xa quá. Quên mất đường.
+~ 2.4
+== Đeo lại chuông | lt:J12+I04 | dusk | O49 | 7
+p L107@.2,.6*1.8
+@ quan L1 vui dung >hong ; hong R2 hien ngoi ; ngo L4 vui dung
+sfx P107*.5
+! two ngo quan
+QUAN: Ngộ Không. Ba quả chuông đâu?
+NGO: Chuông nào ạ? Con có thấy đâu.
+~ .8
+QUAN: Vậy ta đọc bài chú siết vòng nhé.
+NGO so: Đây ạ! Con vừa nhặt được!
+~ 1.4
+! mcu hong
+N: Lúc đeo chuông vào cổ, con thú vươn đầu ra trước. Như đứa trẻ chìa cổ cho mẹ quàng khăn.
+~ 2.4
+## Mười bước cuối
+== Có Đi Có Về tỉnh dậy | lt:I04 | dusk | O36 | 8
+@ toan C ngac dung ; ngo R2 vui dung >toan
+sfx P055*.3
+! two toan ngo
+TOAN: Ơ. Tôi ngủ quên. Muộn chưa?
+NGO: Muộn rồi. Nhà anh dọn đi hết rồi.
+TOAN: Thế thư của tôi?
+~ .8
+NGO: Ta đưa hộ rồi. Trả anh cái tên đây.
+~ 1
+! mcu toan
+TOAN: Trả cả hai phần chứ?
+~ .6
+! mcu ngo
+NGO: Cả hai. Phần Có Về dùng tốt lắm.
+~ 2
+== Trước cổng thành Chu Tử | lt:J02+I06 | day | O41 | 6
+@ hau R2 lo dung >vua ; vua L2 vui dung >hau ; ngo L4 vui vacgay
+sfx P084*.5 P153*.2
+! two vua hau
+N: Hoàng hậu về tới cổng thành. Ông vua chạy ra, cầm tay vợ, rồi hét lên một tiếng.
+@ vua dau
+VUA dau: Đau! Sao tay nàng có gai?
+~ .8
+! mcu hau
+N: Nàng quên mất cái áo. Ba năm mặc quen rồi. Hai người đứng nhìn nhau, vẫn cách mấy bước.
+~ 1.4
+! mcu ngo
+N: Ngộ Không gãi tai, nhìn lên trời, gọi to, ông tiên cho mượn áo đâu, ra lấy về đi chứ!
+~ 1
+fx M20
+sfx P126*.6
+! two vua hau
+N: Có người trên mây chỉ tay một cái. Áo gai rơi xuống thành một nắm cỏ khô.
+~ 2.2
+== Cái bánh ú | lt:J03+I06 | dusk | O50 | 7
+p L53@.1,.4*1.4
+@ vua L1 vui ngoi >hau ; hau R1 vui ngoi >vua
+sfx P118*.4
+! two hau vua
+HAU: Cái gì trong hộp này?
+VUA: Cái bánh hôm nọ nàng bóc dở. Ta để dành.
+~ .8
+HAU: Ba năm rồi. Nó thành hòn đá rồi còn gì.
+~ .8
+! mcu vua
+VUA: Ừ. Nàng dặn ăn kẻo nguội. Ta sợ ăn xong thì hết.
+~ 2.4
+== Bữa tiệc tạ ơn | lt:K10 | night | O25 | 5
+p L121@0,.5*1.3
+@ bat C vui ngoi ; thay L2 vui ngoi ; ngo R2 nghi ngoi ; sa R4 nghiem ngoi
+sfx P118*.5
+! two bat ngo
+BAT: Anh chữa bệnh giỏi thế, chữa cho em cái này. Em ăn mãi không thấy no.
+NGO: Đưa tay đây.
+~ .8
+! mcu ngo
+N: Anh đặt ngón tay lên cổ tay Bát Giới, nhắm mắt lại.
+NGO: Mạch này có một nhịp thôi.
+BAT: Nhịp gì?
+NGO: Nhịp nhai.
+~ 1.2
+! mcu thay
+THAY: Còn mạch của con thì sao, Ngộ Không?
+~ 1.4
+! mcu ngo
+NGO: Con thì con không bắt được mạch con. Hay là thầy bắt hộ.
+~ 2.2
+== Rừng trúc đêm ấy | lt:J12+I14 | night | O49 | 6
+@ hong R2 hien nam ; dong L1 vui ngoi >hong ; quan BL3 nghiem ngoi
+sfx P106*.4 P005*.3
+! two dong hong
+N: Ở Nam Hải, chú bé giữ thú không dám ngủ nữa. Nó buộc một sợi chỉ từ cổ tay mình tới chuông con thú.
+DONG: Ngươi mà đi, là ta biết ngay đấy.
+~ .8
+! mcu hong
+HONG: Hôm nay trời nhiều mây nhỉ.
+~ 1.2
+DONG: Ừ. Mai có đi chơi đâu không?
+~ 1.4
+! mcu hong
+HONG: Đi đâu cũng được. Đi rồi về.
+~ 2.4
+== Con đường sau mưa | lt:I04 | dawn | O41 | 6
+@ ngo C vui dung ; bat R2 vui dung ; thay L2 vui dung
+sfx P055*.4
+! two bat thay
+BAT: Thầy ơi, con vừa đi vệ sinh về đấy. Thầy có đợi con không?
+THAY: Có.
+~ 1
+! est
+N: Có người nào hễ bạn đi xa là lại hỏi, tới nơi chưa? Hôm nay bạn gọi cho người ấy trước nhé.
+~ 2.6
