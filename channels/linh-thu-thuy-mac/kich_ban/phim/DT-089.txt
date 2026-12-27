@@ -9,7 +9,7 @@ narrator: N01
 cast:
 vet | ng:F09/G13/H12 | N10 | anh Vẹt,kẻ trộm chuông |
 me | ng:F30/G14/H08 | N15 | bà mẹ mù |
-tieu | ng:F14/G01/H01 | N12 | chú tiểu | o.s=.7
+tieu | ng:F27/G01/H01 | N12 | chú tiểu | o.s=.7
 ba | ng:F21/G02/H06 | N16 | chị câm bán củi | v.vang=.2
 quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
 phan | lt:E24 | N34 | Phán Quan |

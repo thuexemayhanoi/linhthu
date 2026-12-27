@@ -12,7 +12,7 @@ luc | ng:F32/G02/H06 | N17 | cô gái áo xanh,cô Lục |
 ong | lt:D72 | N17 | con ong,con ong xanh | o.s=1.3
 nhen | lt:D75 | N18 | con nhện | o.s=.85
 to | ng:F30/G14/H08 | N15 | bà Tơ,bà thợ dệt |
-tieu | ng:F14/G01/H01 | N12 | chú tiểu | o.s=.62
+tieu | ng:F27/G01/H01 | N12 | chú tiểu | o.s=.62
 su | ng:F14/G01/H04 | N08 | sư cụ |
 == @intro | lt:K01 | night | O49 | 4
 @ ong C nghiem bay
