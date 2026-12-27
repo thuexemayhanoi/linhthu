@@ -8,7 +8,7 @@ thoai: 2
 narrator: N01
 cast:
 ba | ng:F30/G14/H08 | N15 | bà Tám,bà cụ bán chè |
-quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+quy | lt:E48 | N22 | quỷ sai,anh lính quỷ |
 tho | ng:F29/G04/H04 | N04 | ông Thổ Địa |
 trau | lt:E27 | N32 | Đầu Trâu |
 ngua | lt:E28 | N10 | Mặt Ngựa |
@@ -17,7 +17,7 @@ bach | lt:E23 | N02 | Bạch Vô Thường |
 phan | lt:E24 | N34 | Phán Quan |
 diem | lt:E25 | N33 | Diêm Vương |
 de | ng:F10/G06/H03 | N20 | Phong Đô Đại Đế |
-su | ng:F14/G01/H04 | N08 | ông sư ngồi dưới đáy,Địa Tạng |
+su | ng:F14/G04/H11 | N08 | ông sư ngồi dưới đáy,Địa Tạng |
 thinh | lt:D76 | N32 | Đế Thính |
 chau | ng:F27/G01/H01 | N12 | thằng cháu | o.s=.62
 == @intro | lt:J14 | night | O45 | 5
@@ -265,7 +265,7 @@ N: Còn bà Tám với nồi chè thì là kênh Chuyện Linh Thú bịa ra.
 ~ 1.6
 ## Phong Đô
 == Trước ngai cao nhất | lt:K10 | night | O24 | 6
-@ de BC nghiem ngoi ; ba C lo dung >de
+@ de R1 nghiem ngoi >ba ; ba L2 lo dung >de
 sfx P105*.5
 ! full de
 N: Trên cả mười Diêm Vương, còn một người nữa. Phong Đô Đại Đế, coi sóc toàn bộ cõi này. Nếu hỏi ai ngồi cao nhất, thì là đây.

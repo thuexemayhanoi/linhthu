@@ -519,6 +519,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - E45 Long nữ
 - E46 Thái Bạch Kim Tinh
 - E47 Linh Cát Bồ Tát
+- E48 Lính quỷ cầm đèn
 
 **Trang phục (6)**
 - F36 Áo vong hồn

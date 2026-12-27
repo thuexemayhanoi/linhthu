@@ -10,7 +10,7 @@ cast:
 lanh | ng:F21/G02/H06 | N16 | chị Lành,người hát ru |
 manh | lt:E26 | N35 | Mạnh Bà,bà bán canh |
 be | ng:F27/G01/H01 | N12 | thằng bé rửa bát | o.s=.62
-quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+quy | lt:E48 | N22 | quỷ sai,anh lính quỷ |
 linh | ng:F09/G13/H12 | N28 | anh lính già |
 ong | ng:F29/G04/H04 | N04 | ông lão |
 giau | ng:F20/G09/H10 | N10 | ông nhà giàu |

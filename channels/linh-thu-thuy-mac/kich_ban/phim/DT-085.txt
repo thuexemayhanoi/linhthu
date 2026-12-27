@@ -17,7 +17,7 @@ ly | lt:E39 | N05 | Lý Thiên Vương |
 na | lt:E40 | N36 | Na Tra |
 kim | lt:E46 | N38 | Thái Bạch Kim Tinh | v.vang=.2
 nhat | lt:D56 | N31 | chuột nhắt | o.s=1.1
-su | ng:F14/G01/H04 | N08 | sư trụ trì |
+su | ng:F14/G04/H11 | N08 | sư trụ trì |
 == @intro | lt:K09 | night | O31 | 5
 @ chuot C nghiem dung
 # Hồi một · Tiếng kêu trong rừng thông

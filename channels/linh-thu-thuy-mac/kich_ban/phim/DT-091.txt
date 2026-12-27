@@ -11,7 +11,7 @@ moc | ng:F05/G01/H02 | N09 | anh Mộc |
 be | ng:F28/G03/H05 | N19 | cái Tí,con bé | o.s=.62
 ba | ng:F30/G14/H08 | N15 | bà cụ bán xôi |
 giau | ng:F20/G09/H10 | N10 | ông phú hộ |
-quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+quy | lt:E48 | N22 | quỷ sai,anh lính quỷ |
 den | lt:D65 | N28 | con chó to nhất | o.s=1.3
 ven | lt:D65 | N28 | con Vện,con chó già |
 ga | lt:D64 | N31 | Gà Vàng,con gà trống | o.s=1.3

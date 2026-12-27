@@ -11,7 +11,7 @@ trau | lt:E27 | N32 | Đầu Trâu |
 ngua | lt:E28 | N10 | Mặt Ngựa |
 luc | ng:F29/G04/H04 | N04 | cụ Lực,ông lão chăn trâu |
 gai | ng:F28/G03/H05 | N19 | cái Mơ,cháu gái | o.s=.68
-quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+quy | lt:E48 | N22 | quỷ sai,anh lính quỷ |
 diem | lt:E25 | N33 | Diêm Vương | o.vua=4
 cai | ng:F09/G13/H12 | N32 | anh lính cao |
 kem | ng:F09/G13/H03 | N10 | anh lính gầy |
