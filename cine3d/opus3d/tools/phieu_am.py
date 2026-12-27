@@ -1,5 +1,5 @@
 """Phiếu QA hình cho giọng (N) và nhạc (O): sóng + phổ + tham số → qa/assets/<mã>.jpg.
-python3 phieu_am.py N            (đọc voices/mau)      |  NHAC=<thư mục ogg+json> python3 phieu_am.py O"""
+python3 phieu_am.py N [N31 …]    (đọc voices/mau)      |  NHAC=<thư mục ogg+json> python3 phieu_am.py O"""
 import json, os, subprocess as sp, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from multiprocessing import Pool
@@ -17,10 +17,12 @@ def ve(a):
 if __name__ == '__main__':
     A = []
     if sys.argv[1] == 'N':
-        for i, v in json.load(open(f'{K}/voices/voice_bible.json'))['giong'].items(): t = {a: b for a, b in v.items() if a not in ('ten', 'mau', 'do', 'gan_nhat')}; s = ' · '.join(f'{a} {b}' for a, b in t.items()); A.append((i, v['ten'], [s[:120], f"F0 {v['do']['f0']} Hz · {v['do']['giay']} s · gần giống nhất {v['gan_nhat'][0]} (cách {v['gan_nhat'][1]})" + (f" · máy nghe lại lời {v['asr']:.0%}" if v.get('asr') is not None else ''), ' / '.join(v['mau'])], f'{K}/voices/mau/{i}.mp3'))
+        for i, v in json.load(open(f'{K}/voices/voice_bible.json'))['giong'].items(): t = {a: b for a, b in v.items() if a not in ('ten', 'mau', 'do', 'gan_nhat')}; s = ' · '.join(f'{a} {b}' for a, b in t.items()); A.append((i, v['ten'], [s[:120], f"F0 {v['do']['f0']} Hz · {v['do']['giay']} s · gần giống nhất {v['gan_nhat'][0]} (cách {v['gan_nhat'][1]})" + (f" · máy nghe lại lời {v['asr']:.0%}" if v.get('asr') is not None else f" · máy nghe sai {v['do_ro']['1.0']:.0%} (giọng nền {v['do_ro']['goc']:.0%})" if v.get('do_ro') else ''), ' / '.join(v['mau'])], f'{K}/voices/mau/{i}.mp3'))
     else:
         for c in json.load(open(f'{K}/music/cues.json')):
+            if sys.argv[2:] and c['name'] not in sys.argv[2:]: continue
             f = f"{os.environ['NHAC']}/{c['name']}"; m = json.load(open(f + '.json'))
             A.append((c['name'], c['title'], [f"{c['mood_vi']} · {c['bpm']} BPM · {c['key']} · seed {c['seed']} · {m['dur']} s", f"{m['lufs']} LUFS · đỉnh {m['peak']} dBTP · mối nối vòng {m['seam']} · lặng {m['silent']:.0%}", c['caption']], f + '.ogg'))
+    if sys.argv[2:]: A = [a for a in A if a[0] in sys.argv[2:]]
     with Pool(4) as p: p.map(ve, A)
     print(len(A))

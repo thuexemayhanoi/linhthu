@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A12 · Bộ giọng Linh Thú: 30 giọng (N01–N30) từ 25 giọng nền VieNeu chạy offline + xử lý bằng FFmpeg/numpy.
+"""A12 · Bộ giọng Linh Thú: 38 giọng (N01–N38) từ 25 giọng nền VieNeu chạy offline + xử lý bằng FFmpeg/numpy.
   dung_giong.py mau [N05 …]            dựng mẫu 3 câu → mau/Nxx.mp3 và đo khoảng cách giữa các giọng (voice_bible.json › do)
   dung_giong.py doc N20 "câu thoại" ra.wav   đọc một câu bằng giọng trong sổ (dùng cho phim)
 Cần venv của skill vieneu-tts: đặt VTTS=<đường dẫn scripts/vieneu_tts.py>, VPY=<python của venv>. Không gọi API nào."""
