@@ -13,7 +13,7 @@ ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
 bat | lt:E08 | N28 | Bát Giới |
 thay | lt:E06 | N30 | Đường Tăng,sư phụ |
 gia | ng:F29/G04/H04 | N04 | ông lão bán thuốc mắt |
-chau | ng:F32/G04/H01 | N19 | cháu gái ông lão | o.s=.62
+chau | ng:F28/G03/H05 | N19 | cháu gái ông lão | o.s=.62
 kim | lt:E46 | N38 | ông cụ chỉ đường,Thái Bạch Kim Tinh | v.vang=.2
 linh | lt:E37 | N03 | Linh Cát Bồ Tát | v.vang=.3 o.vi=0
 tieu | lt:D56 | N31 | lính chuột | o.s=1.1

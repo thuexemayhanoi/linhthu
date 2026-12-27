@@ -14,7 +14,7 @@ sa | lt:E09 | N29 | Sa Tăng |
 bang | lt:D77 | N06 | Đại Bàng,con đại bàng | o.s=1.2
 su | lt:D78 | N21 | Thanh Sư,con sư tử |
 voi | lt:D79 | N32 | Bạch Tượng,con voi |
-be | ng:F32/G04/H01 | N19 | con bé bán đèn | o.s=.6
+be | ng:F28/G03/H05 | N19 | con bé bán đèn | o.s=.6
 toan | lt:D84 | N22 | tiểu yêu,lính chồn | o.s=.8
 gia | lt:D84 | N27 | Ngộ Không giả lính | o.s=.8
 kim | lt:E46 | N38 | ông lão tóc bạc,Thái Bạch Kim Tinh | v.vang=.2

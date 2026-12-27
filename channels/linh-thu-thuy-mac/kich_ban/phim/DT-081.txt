@@ -15,7 +15,7 @@ bat | lt:E08 | N28 | Bát Giới |
 sa | lt:E09 | N29 | Sa Tăng |
 vuong | lt:E21 | N17 | nữ vương |
 ba | ng:F30/G14/H08 | N15 | bà bán nước |
-be | ng:F32/G04/H01 | N19 | con hầu nhỏ | o.s=.65
+be | ng:F28/G03/H05 | N19 | con hầu nhỏ | o.s=.65
 quan | lt:E34 | N37 | Quan Âm |
 mao | lt:E38 | N03 | Mão Nhật Tinh Quan |
 ga | lt:D64 | N03 | gà trống khổng lồ | o.s=1.3
