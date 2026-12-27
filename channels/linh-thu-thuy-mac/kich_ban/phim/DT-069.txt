@@ -15,7 +15,7 @@ ngo | ng:F20/G09/H03 | N10 | anh họ Ngô,ông Ngô |
 xom | ng:F01/G01/H12 | N28 | anh hàng xóm |
 thim | ng:F33/G14/H08 | N35 | bà thím | v.vang=.1
 quan | ng:F07/G05/H04 | N34 | quan huyện |
-cao | lt:D50 | N31 | con cáo |
+cao | lt:D50 | N31 | con cáo | o.s=.68
 == @intro | lt:J22+I02 | dusk | O49 | 3
 @ cao C nghiem dung
 # Hồi một · Cành mai rơi

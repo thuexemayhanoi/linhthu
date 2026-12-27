@@ -1,0 +1,624 @@
+title: Hoa Cô Tử|Món nợ|của con hươu xạ
+slug: dt-072
+ma: DT-072
+phut: 20
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+an | ng:F06/G09/H02 | N02 | An Ấu Dư,cậu An |
+huou | lt:D69 | N04 | con hươu,ông lão hươu |
+lao | ng:F29/G04/H04 | N04 | ông lão,ông Chương | o.s=.95
+hoa | ng:F32/G02/H06 | N13 | Hoa Cô Tử,cô Hoa |
+hoahuou | lt:D69 | N13 | Hoa Cô Tử,con hươu cái | o.s=.85
+ba | ng:F30/G14/H08 | N15 | bà lão |
+san | ng:F03/G12/H12 | N28 | người thợ săn |
+ran | lt:D45 | N24 | rắn tinh,con rắn |
+gia | ng:F33/G11/H07 | N18 | người đàn bà lạ |
+hau | ng:F01/G09/H03 | N10 | chú Tín,người nhà |
+diem | lt:E25 | N33 | Diêm Vương |
+== @intro | lt:I02 | night | O49 | 4
+@ huou C nghiem nghenguy
+# Hồi một · Ngọn đèn trong khe núi
+## Phía trước có thứ đang chờ
+== Đường núi ban đêm | lt:I04 | night | O31 | 3
+@ an OL lo dung
+@ an ->C lo t=5
+sfx P001*.5 P058*.4
+! track an
+N: Nửa đêm, có một người đi lạc vào núi Hoa Sơn. Ở khúc rẽ phía trước, có hai đốm sáng đang nhìn anh.
+~ 1
+@ ran XR gian cuon >an
+! ms ran
+N: Hai đốm sáng ấy không chớp.
+sfx P050*.6
+~ 1.6
+! full an
+AN vui: May quá, có nhà! Có đèn kia kìa!
+@ an ->R1 vui t=3
+~ .8
+@ lao L2 lo dung >an
+! two lao an
+N: Anh vừa bước được ba bước thì có một cái gậy chặn ngang trước bụng.
+LAO: Cậu đi đâu đấy?
+AN: Cháu lạc đường. Cháu tới xin ngủ nhờ nhà có hai ngọn đèn kia.
+~ .8
+! mcu lao
+LAO thitham: Đấy không phải đèn.
+~ 1.8
+LAO thitham: Đừng ngoảnh lại. Đi theo tôi. Đi khẽ thôi.
+~ 1.4
+== Căn nhà nhỏ trong khe | lt:K03 | night | O49 | 6
+p L10@-.9,.5
+@ lao L1 vui dung >an ; an R1 vui dung >lao ; ba L3 vui dung >an
+sfx P091*.6 P021*.3
+! two lao an
+N: Ông lão lưng còng, mà đi trong đêm nhanh lạ. Rẽ vào một khe đá thì có căn nhà, thấp bằng cái chòi.
+LAO: Bà nó ơi! Tôi gặp được cậu ấy rồi!
+~ .6
+! mcu ba
+BA ngac: Cậu nào?
+LAO: Cậu ấy ấy!
+~ .8
+! two lao an
+N: Hai ông bà nhìn anh chằm chằm, cười mãi không thôi. Anh An cúi xuống xem áo mình có mặc ngược không.
+~ 1.4
+## Nồi rượu trào
+== Bếp nhà ông lão | lt:K03 | night | O36 | 6
+p L99@.9,-.4*.5 L10@-.9,.5
+@ hoa R2 vui ngoi ; an L1 vui ngoi >hoa ; lao L3 vui ngoi >an
+sfx P163*.4
+! two an lao
+LAO: Con bé nhà tôi tên là Hoa Cô Tử. Nhà không có người hầu, để nó ra hâm rượu mời cậu.
+~ .6
+! full hoa
+N: Cô gái ngồi bên bếp, tay bện cái gì đấy, mắt không nhìn nồi. Rượu sôi, trào cả ra lửa.
+sfx P022*.8
+~ .8
+@ hoa so dung
+HOA so: Ối cha ơi! Cháy!
+~ .6
+! two hoa lao
+LAO gian: Lớn ngần ấy rồi mà không biết trông nồi!
+@ lao dung
+N: Ông lão nhặt cái thứ cô đang bện lên xem. Một con búp bê bằng lõi ngô, mới xong có một nửa.
+LAO: Râu tóc thế này rồi mà còn chơi búp bê!
+~ .8
+! mcu an
+AN cuoi: Cháu thấy đẹp mà bác. Có cả lông mày kia kìa.
+~ .8
+! mcu hoa
+N: Cô liếc anh một cái. Người cô tỏa ra một mùi thơm rất lạ. Không phải mùi hoa. Giống mùi rừng sau mưa.
+~ 1.6
+== Bên bếp lúc ông lão ra ngoài | lt:K03 | night | O49 | 6
+p L10@-.9,.5
+@ hoa R1 nghi dung >an ; an L1 vui dung >hoa
+sfx P021*.4
+! two an hoa
+AN: Cô Hoa này. Cô đã… cô đã hứa hẹn với ai chưa?
+HOA: Cậu đã gõ cửa nhà ai ban đêm mà hỏi câu ấy chưa?
+AN: Tôi có gõ đâu! Cha cô lấy gậy chặn đường, bắt tôi vào đấy chứ!
+~ .8
+! mcu hoa
+N: Cô bật cười, rồi lại nghiêm ngay.
+HOA nghiem: Cậu ngủ sớm đi. Trời sáng là phải xuống núi ngay. Đi đường bên trái, đừng ngoảnh lại.
+~ .8
+! two an hoa
+AN: Sao cả nhà cô ai cũng dặn tôi đừng ngoảnh lại?
+HOA be: Vì cái ở sau lưng cậu, nó thích người ta ngoảnh lại.
+~ 2
+## Lời hỏi không thành
+== Ngoài hiên lúc rạng sáng | lt:I04 | dawn | O50 | 5
+@ lao L1 buon dung >an ; an R1 lo dung >lao
+sfx P055*.5
+! two lao an
+N: Trời sáng, anh An thưa chuyện với ông lão. Anh xin cưới Hoa Cô Tử.
+~ .8
+LAO: Không được.
+AN: Cháu có ruộng, có nhà. Cháu không uống rượu mấy. Hôm qua là —
+LAO: Cậu tốt lắm. Chính vì cậu tốt nên mới không được.
+~ 1.4
+! mcu an
+AN: Bác nói thế thì cháu không hiểu.
+~ .6
+! mcu lao
+LAO: Nhà tôi nợ cậu rồi. Gả con gái cho chủ nợ, người ta lại bảo tôi gán nợ.
+~ 1
+! two lao an
+AN ngac: Nợ gì ạ? Cháu có quen bác đâu!
+~ 1.4
+! mcu lao
+N: Ông lão mở to mắt. Mặt ông trông như vừa bị ai lấy mất cái gì.
+LAO ngac: Cậu… không nhớ à?
+~ 2
+# Hồi hai · Mười lạng bạc năm năm trước
+## Chuyện anh đã quên
+== Đường núi năm năm trước | lt:I02 | day | O36 | 5
+@ san L2 vui dung >an ; an R2 vui dung >san ; huou C buon quy
+sfx P005*.4 P064*.6
+! two san an
+N: Năm năm trước, cũng trên đường này, có người thợ săn kéo theo một con hươu già. Chân nó bị thương, mắt nó ướt.
+SAN: Hươu xạ đấy! Cái túi thơm dưới bụng nó đáng giá hơn vàng. Tôi đem về mổ!
+~ .8
+! mcu huou
+N: Con hươu không kêu. Nó nhìn từng người đi đường một. Ai cũng nhìn đi chỗ khác.
+~ 1.4
+! two san an
+AN: Bao nhiêu thì bác bán?
+SAN: Mười lạng.
+AN: Tôi có đúng mười lạng. Tiền tôi đi mua trâu.
+~ .8
+SAN cuoi: Mua hươu về cày à?
+~ .6
+AN cuoi: Vâng. Bác cởi trói cho nó hộ tôi.
+sfx P120*.6
+~ 1.2
+@ san ->OL vui
+@ huou nghiem dung >an
+! full huou
+N: Con hươu đi được mấy bước thì quay đầu lại. Anh An đã đi mất rồi, vừa đi vừa huýt sáo. Anh chẳng hỏi nó tên gì.
+~ 1.8
+== Bờ ao nhà anh An | lt:I16 | day | O36 | 6
+p L49@.1,.4*1.1
+@ hau L1 gian dung >an ; an R1 vui dung >hau
+sfx P063*.6
+! two hau an
+N: Về tới nhà, chú Tín hỏi trâu đâu. Anh An gãi đầu.
+HAU gian: Hôm nọ cậu mua con cá chép ở chợ, đem ra ao thả. Có đúng không?
+AN: Đúng.
+HAU: Chiều hôm ấy thằng Sẹo câu được nó, đem ra chợ bán. Sáng hôm sau cậu lại mua. Có đúng không?
+AN cuoi: Tôi cũng thấy con cá ấy trông quen quen.
+~ .8
+HAU gian: Ba lần rồi! Cả chợ nuôi con cá ấy để bán cho cậu!
+~ 1.2
+! mcu an
+AN: Thôi thì mỗi lần nó cũng được bơi một buổi.
+~ 1.6
+== Vách đá phủ rêu | lt:I04 | dusk | O49 | 5
+@ huou C nghiem dung
+sfx P003*.3
+! full huou
+N: Từ hôm ấy, ngày nào con hươu già cũng ra vách đá, lấy sừng gạch một vạch vào rêu. Mỗi vạch là một ngày nó nợ người ta mạng sống.
+~ 1.2
+! est
+N: Vách đá ấy bây giờ kín hết rồi.
+~ 2
+== Ngoài hiên lúc rạng sáng | lt:I04 | dawn | O36 | 5
+@ lao L1 gian dung >an ; an R1 lo dung >lao
+! two lao an
+N: Ông lão không kể những chuyện ấy. Ông chỉ đứng run run cái râu.
+LAO: Cậu quên thật à?
+AN: Cháu xin lỗi bác. Cháu hay quên lắm.
+~ .6
+LAO gian: Tôi thì gạch mỏi cả tay! Cậu thì quên!
+~ 1
+AN: Bác gạch gì ạ?
+LAO: Không gạch gì cả! Cậu về đi. Đường bên trái!
+~ 1.8
+== Trong nhà, sau khi khách đi | lt:K03 | day | O36 | 6
+@ lao L1 gian ngoi ; hoa R1 nghi dung >lao
+sfx P055*.3
+! two lao hoa
+N: Khách đi rồi, ông lão ngồi dỗi cả buổi. Không ăn, không nói.
+HOA: Sao cha không kể cho người ta nghe?
+LAO: Kể ra thì thành đòi ơn. Mình mắc nợ, chứ người ta có mắc nợ mình đâu.
+~ .8
+HOA: Thế sao cha giận?
+~ 1
+! mcu lao
+LAO be: Cha chuẩn bị câu cảm ơn năm năm nay. Dài lắm.
+LAO be: Có vần có điệu hẳn hoi. Vừa định đọc thì nó bảo nó quên.
+~ 1.4
+! two lao hoa
+HOA cuoi: Cha đọc con nghe thử nào.
+LAO gian: Không đọc nữa! Hỏng cả hứng!
+~ 1.6
+## Trong sách có chép
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ huou L2 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện này tên là Hoa Cô Tử, chép trong Liêu Trai chí dị của Bồ Tùng Linh. Con hươu xạ được thả, nồi rượu trào, con búp bê lõi ngô, và thứ nằm đợi trong núi, sách đều có kể.
+N: Vách đá đầy vạch, với ông lão hay tính nợ, là phần kênh Chuyện Linh Thú thêm vào.
+~ 1.2
+# Hồi ba · Mùi rừng sau mưa
+## Người tới lúc nửa đêm
+== Phòng anh An | lt:K04 | night | O18 | 6
+p L10@-1,.4
+@ an C buon nam ; hau L3 lo dung >an
+sfx P078*.5
+! full an
+N: Về nhà, anh An ốm. Ngủ không được, mắt cứ mở trừng trừng. Người nhà mời thầy, thầy lắc đầu.
+~ .6
+! two hau an
+HAU: Cậu ơi, cậu thèm ăn gì để tôi đi mua?
+AN be: Rượu. Loại hâm bị trào ấy.
+~ 1.2
+@ hau ->R3 buon ngoi
+N: Chú Tín, người giữ nhà, thức canh ba đêm liền, tới đêm thứ tư thì ngủ gục.
+~ 1.4
+@ hoa OR lo dung
+@ hoa ->R1 lo >an
+sfx P091*.3
+! full hoa
+N: Then cửa vẫn cài. Vậy mà trong phòng có mùi rừng sau mưa.
+~ 1.6
+! two hoa an
+HOA be: Người gì mà dại. Có thế mà cũng ốm.
+AN ngac: Cô Hoa! Tôi mơ à?
+HOA: Cậu nằm yên.
+~ .8
+! mcu hoa
+N: Cô xoa hai bên thái dương cho anh. Tay cô ấm, thơm. Anh thấy như có con suối chảy từ trên đầu xuống tận gót chân.
+sfx P126*.4
+~ 1.8
+! two hoa an
+HOA: Tôi để lại mấy cái bánh. Ba hôm nữa tôi quay lại. Đừng nói với ai.
+@ hoa ->OR lo
+~ 1
+! mcu an
+N: Sáng ra anh ngồi dậy, ăn hết sạch bánh. Chú Tín hỏi bánh gì mà thơm thế. Anh bảo, bánh nằm mơ thấy.
+~ 1.8
+## Đôi tay không giữ được
+== Phòng anh An, ba hôm sau | lt:K04 | night | O50 | 6
+p L10@-1,.4
+@ an L1 vui dung >hoa ; hoa R1 buon dung >an
+sfx P030*.3
+! two an hoa
+N: Ba hôm sau cô tới thật. Anh khỏe hẳn, cứ cười mãi. Cô thì không.
+AN: Để tôi lên núi thưa lại với bác. Lần này tôi đem theo trâu.
+HOA: Cậu đừng lên nữa. Nhà tôi sắp dọn đi rồi.
+~ 1
+AN ngac: Dọn đi đâu?
+~ .8
+! mcu hoa
+HOA: Đi xa. Trong núi có thứ không ở cạnh được.
+~ 1
+HOA: Tôi tới để trả ơn cậu. Trả xong thì thôi.
+~ 1.4
+! two an hoa
+AN: Sao nhà cô ai cũng nói chuyện trả với nợ thế? Tôi có đòi ai cái gì đâu.
+~ 1
+! cu hoa
+HOA nghen: Thì thế. Giá cậu đòi thì dễ.
+~ 2.2
+N: Cô để lại trên bàn con búp bê lõi ngô. Lần này cô bện xong rồi. Nó có hai người, đứng cạnh nhau.
+@ hoa ->OR buon
+~ 2.4
+# Hồi bốn · Hai ngọn đèn
+## Căn nhà giống hệt
+== Đường núi ban đêm | lt:I04 | night | O31 | 3
+@ an OL lo dung
+@ an ->L1 lo t=5
+sfx P001*.5 P058*.4
+! track an
+N: Một tháng không có tin. Anh An cầm con búp bê, một mình đi ngược lên núi.
+~ 1
+N: Đi mãi không thấy khe đá cũ. Trời tối hẳn thì có ánh đèn. Hai ngọn.
+~ 1.4
+@ gia R1 vui dung >an
+! two an gia
+GIA: Cậu tìm Hoa Cô Tử phải không?
+AN vui: Vâng! Cô ấy có nhà không ạ?
+GIA vui: Có. Nó đợi cậu trong kia. Tôi là mợ nó. Vào đi, bên ngoài lạnh.
+~ 1
+! mcu an
+N: Anh bước theo. Anh có thấy lạ một điều. Trong nhà ấy không có mùi rừng sau mưa.
+~ .8
+N: Chỉ có mùi tanh.
+~ 1.8
+== Trong căn nhà giả | lt:K09 | night | O31 | 5
+@ an L1 lo dung >gia ; gia R1 vui dung >an
+sfx P020*.5
+! two an gia
+AN: Mợ ơi, cô Hoa đâu ạ?
+GIA: Đây rồi. Cậu lại gần đây.
+~ .8
+AN: Sao mợ không chớp mắt?
+~ 1.6
+! mcu gia
+GIA: Ta quên mất.
+~ 1
+fx! M17@gia
+sfx P127*.8 P050*.9
+@ -gia
+@ ran R2 gian ngoc >an
+! full ran
+RAN vong: Ngươi quen cái mùi của con hươu ấy. Người ngươi đầy mùi nó.
+~ .8
+! two ran an
+RAN gian: Năm trăm năm ta rình cái túi thơm ấy. Nó khôn, nó không ngoảnh lại. Nhưng ngươi thì có.
+~ .8
+AN het: Cô Hoa! Đừng về đây! Đừng —
+@ ran gian quan
+sfx P049*.8 P135*.6
+~ 2
+== Sườn núi trong đêm | lt:I02 | night | O30 | 6
+@ hoahuou OL so phongqua
+@ hoahuou ->OR so phongqua t=5
+@ huou WL lo dung
+sfx P070*.7 P005*.7
+! track hoahuou
+N: Cách đó hai quả núi, có hai con hươu dựng tai lên. Con trẻ lao đi trước. Nó nhảy qua ba cái vực, gai cào rách cả sườn.
+~ 1.2
+! full huou
+N: Con già chạy sau, chân thọt, chạy một đoạn lại ngã một lần.
+~ 1.2
+N: Lúc hai cha con tới nơi, căn nhà có hai ngọn đèn đã tắt.
+~ 2
+== Dưới chân vách đá | lt:I04 | dawn | O50 | 4
+@ an C buon nam ; hau L2 khoc dung >an
+sfx P003*.5 P057*.4
+! full an
+N: Hai hôm sau, người nhà tìm thấy anh dưới chân vách đá. Người lạnh. Tay vẫn nắm con búp bê lõi ngô.
+~ 1.4
+! mcu hau
+N: Chú Tín cõng anh về. Ở chỗ ấy, trên mặt đất, có một vệt trơn rộng bằng thân cây.
+~ 2
+# Hồi năm · Tính sổ
+## Đừng đóng nắp
+== Nhà anh An, đêm thứ nhất | lt:K04 | night | O50 | 6
+p L08@-1.7,.1 L08@1.7,.1
+@ an C buon nam ; hau L3 khoc dung ; hoa OR khoc dung
+@ hoa ->R1 khoc quyviet >an
+sfx P081*.7
+! full hoa
+N: Cả nhà đang khóc thì có một cô gái lạ chạy vào, gục xuống bên anh. Cô khóc to nhất nhà. Không ai biết cô là ai.
+~ 1
+! two hau hoa
+HAU: Cô ơi, cô là thế nào với cậu nhà tôi?
+~ .8
+HOA khoc: Tôi là người chưa kịp trả nợ.
+~ 1.2
+HOA: Chú nghe đây. Đừng liệm. Để bảy ngày. Nghe rõ chưa? Bảy ngày!
+@ hoa ->OR khoc
+~ 1
+! mcu hau
+N: Chú Tín không hiểu gì. Nhưng trong phòng thơm mùi rừng sau mưa, nên chú nghe theo.
+~ 1.8
+== Căn nhà nhỏ trong khe | lt:K03 | night | O50 | 6
+p L10@-.9,.5
+@ hoa R1 khoc quyviet >lao ; lao L1 buon ngoi >hoa ; ba L3 khoc ngoi
+! two lao hoa
+HOA khoc: Cha ơi, tại con. Con đem mùi của con sang người anh ấy.
+~ 1.4
+LAO: Mấy vạch rồi bà nó nhỉ?
+~ .6
+! mcu ba
+BA nghen: Hai nghìn không trăm sáu mươi tám.
+~ 1.4
+! two lao hoa
+LAO: Ừ. Nhiều đấy. Tôi cũng đang nghĩ không biết trả kiểu gì cho hết.
+HOA ngac: Cha định làm gì?
+~ 1.2
+! mcu lao
+LAO: Cha tu năm trăm năm. Còn độ một trăm năm nữa thì thành tiên.
+LAO: Thành tiên thì nghe nói vui lắm, cả ngày không phải làm gì.
+~ 1.4
+LAO cuoi: Cha nghĩ kỹ rồi. Cả ngày không phải làm gì thì cha chịu không nổi.
+~ 2.4
+== Nhà anh An, đêm thứ tư | lt:K04 | night | O31 | 6
+p L08@-1.7,.1 L08@1.7,.1
+@ an C buon nam ; hau L1 nghiem dung >san ; san R2 lo dung >hau
+sfx P084*.4
+! two hau san
+N: Đêm thứ tư, họ hàng kéo tới, bảo để lâu quá rồi, phải đóng nắp. Chú Tín cầm cái đòn gánh đứng chắn trước giường.
+HAU gian: Cô ấy bảo bảy ngày! Thiếu một canh cũng không được!
+SAN: Chú để tôi vào. Tôi không đóng nắp. Tôi chỉ nhìn cậu ấy một cái.
+~ 1
+! mcu san
+N: Người ấy đội mũ lông, mặt sẹo. Chính là người thợ săn năm năm trước.
+SAN: Ngày trước tôi bán cho cậu ấy một con hươu.
+SAN: Mười lạng ấy tôi đem chữa mắt cho mẹ. Mẹ tôi giờ xâu được kim.
+~ 1.6
+SAN: Tôi cũng có nợ. Bao giờ cần tới nỏ thì chú cứ gọi.
+~ 2
+== Trước cửa khe đá | lt:I04 | night | O50 | 5
+@ lao R1 vui dung >ba ; ba L1 buon dung >lao
+sfx P003*.4
+! two ba lao
+N: Cùng đêm ấy, ông lão chống gậy ra khỏi khe. Bà lão chạy theo, quàng cho ông cái khăn.
+BA: Dưới ấy lạnh. Ông nhớ quàng vào.
+LAO: Tôi có lông mà.
+BA: Lần này về là không biến ra lông được nữa đâu. Với lại cũng không biến ra người được lâu.
+~ 1.2
+! mcu lao
+LAO: Bà lấy tôi hai trăm năm rồi. Bà thích tôi lúc là người hay lúc là hươu?
+~ 1.4
+! two ba lao
+BA cuoi: Lúc nào cũng cãi. Lúc là hươu thì đỡ hơn.
+~ 1.2
+LAO cuoi: Thế thì được rồi.
+~ 2
+## Đổi
+== Điện Diêm Vương | lt:J16 | night | O47 | 3
+@ diem BC nghiem ngutoa >lao ; lao L1 nghiem quyviet >diem
+sfx P105*.5 P112*.5
+! two diem lao
+DIEM: Ông xin đổi năm trăm năm tu luyện lấy một mạng người?
+LAO: Dạ.
+DIEM: Mạng người này sống giỏi lắm thì thêm năm chục năm. Ông lỗ to.
+~ 1
+! mcu lao
+LAO: Bẩm, hôm ấy cậu ta mua con mất mười lạng. Mười lạng là tiền mua trâu.
+LAO: Đem trâu đổi lấy một con hươu già què chân, thì cậu ta có tính lỗ lãi gì đâu.
+~ 1.6
+! full diem
+DIEM nghi: Cậu ta có biết ông là ai không?
+~ .8
+! mcu lao
+LAO buon: Không ạ. Cậu ta quên sạch.
+~ 1.4
+! two diem lao
+DIEM: Quên rồi thì ông còn trả làm gì?
+~ 1.2
+LAO: Bẩm, người cho mà quên thì là người tốt. Người nhận mà quên, thì con… con không muốn làm con vật như thế.
+~ 2.4
+== Bảy ngày bên cầu | lt:J15+I18 | night | O46 | 4
+@ huou C nghiem dung
+fx M33@huou
+sfx P162*.5 P126*.6
+! full huou
+N: Diêm Vương cho đổi. Bảy ngày bảy đêm, ông lão quỳ bên sông, để cho từng năm một rời khỏi mình.
+~ 1.2
+! mcu huou
+N: Mỗi năm là một đốm sáng. Năm trăm đốm bay lên, rồi nhập vào một người đang nằm ở rất xa.
+~ 2.4
+== Nhà anh An, đêm thứ bảy | lt:K04 | night | O49 | 6
+p L08@-1.7,.1 L08@1.7,.1
+@ an C buon nam ; hoa R1 lo ngoi >an ; hau L3 lo dung >an
+fx M33@an
+sfx P126*.7
+! full an
+N: Đêm thứ bảy, ngón tay anh An động đậy.
+~ 1.4
+@ an ngac ngoi >hoa
+sfx P074*.7
+! two an hoa
+AN: Có ai… cho tôi xin tí rượu.
+~ .8
+HOA khoc: Mở mắt ra đã đòi rượu!
+~ 1
+AN: Cô Hoa. Tôi có ngoảnh lại đâu. Tôi chỉ nhìn thẳng, thế mà vẫn bị.
+~ 1.6
+HOA nghen: Biết rồi. Biết rồi mà.
+~ 2.4
+## Nói nốt kẻo quên
+== Căn nhà nhỏ trong khe | lt:K03 | dawn | O50 | 6
+@ lao L1 buon ngoi >hoa ; hoa R1 vui dung >lao
+sfx P055*.3
+! two lao hoa
+HOA vui: Cha ơi! Anh ấy tỉnh rồi! Anh ấy đòi uống rượu!
+~ .8
+! mcu lao
+N: Ông lão cười. Râu ông bạc trắng thêm một nửa. Hai bàn tay ông đặt trên gối, ngón đã bắt đầu cứng lại, tròn lại.
+LAO: Tốt. Thế thì cha nói nốt, kẻo quên. Mất năm trăm năm, là mất cả tiếng người đấy con ạ.
+~ 1.8
+! two lao hoa
+HOA nghen: Cha…
+LAO: Câu cảm ơn cha soạn ấy. Con muốn nghe không?
+HOA khoc: Có ạ.
+~ 1.4
+! cu lao
+N: Ông hắng giọng. Ông soạn năm năm, có vần có điệu. Vậy mà tới lúc mở miệng, ông chỉ còn nhớ được có hai chữ.
+~ 1.6
+LAO nghen: Cảm ơn.
+~ 2
+fx! M17@lao
+sfx P127*.5
+@ -lao
+@ huou L1 hien quy
+! full huou
+N: Từ hôm ấy ông không nói nữa.
+~ 2.6
+## Giờ Thân, trước cửa hang
+== Trước cửa hang rắn | lt:I04 | dusk | O28 | 7
+@ hau L2 nghiem aim >ran ; hoa L3 nghiem dung ; ran R3 gian troilen
+fx M06@.8,-.3*.9
+sfx P022*.9 P050*.7
+! full ran
+N: Chân anh An còn liệt. Hoa Cô Tử bảo, phải có máu con rắn ấy mới chữa được. Đúng giờ Thân, người nhà chất cỏ khô trước cửa hang, châm lửa.
+~ 1
+! two hau ran
+RAN gian: Con hươu già đâu? Bảo nó ra đây!
+~ .8
+! mcu hoa
+HOA: Cha tôi không còn mùi thơm nữa rồi. Ngươi rình nhầm năm trăm năm.
+~ 1
+! full ran
+RAN het: Nói láo! Ta —
+sfx P102*.9 P103*.7
+@ ran so cuon
+~ .8
+sfx P025*.6 P138*.7
+N: Tên bắn ra từ cây nỏ của người thợ săn, và mười một cây nỏ khác. Trong khói, hai ngọn đèn chớp một cái. Lần đầu tiên, và cũng là lần cuối.
+~ 2.2
+# Hồi sáu · Ai nợ ai
+## Đứa bé trong khe núi
+== Ven đường núi | lt:I02 | dawn | O49 | 5
+@ hoa R1 buon dung >an ; an L1 lo dung >hoa
+sfx P055*.4 P005*.4
+! two an hoa
+N: Anh đi lại được thì cô nói lời từ biệt.
+HOA: Cha tôi yếu lắm rồi. Tôi phải đưa cha đi chỗ khác. Không ở gần người được.
+AN: Tôi đi cùng.
+HOA: Cậu đi thì ai cày ruộng? Cậu còn chưa mua trâu.
+~ 1.4
+! mcu an
+AN nghen: Cô trả nợ xong rồi. Thế là hết à?
+~ 2
+! cu hoa
+HOA: Trả xong lâu rồi.
+~ 1.2
+HOA nghen: Mấy hôm sau này là tôi ở thêm.
+~ 2.6
+== Hiên nhà anh An, mùa đông | lt:I16+J01 | night | O50 | 8
+p L10@-.6,.3
+@ an L1 buon ngoi ; hau R2 lo dung >an
+sfx P003*.4
+! two hau an
+N: Từ hôm ấy, đêm nào anh An cũng để cửa.
+HAU: Cậu lại không cài then à? Trộm nó vào thì sao?
+AN: Trộm vào thì mời nó uống rượu.
+~ .8
+HAU: Cậu đợi cô ấy tới bao giờ?
+~ 1.2
+! mcu an
+AN: Chú Tín này. Có người gạch hai nghìn vạch vào đá để nhớ mặt tôi. Tôi mới đợi được có bốn mươi hôm.
+~ 1.8
+! two hau an
+N: Chú Tín không hỏi nữa. Chú vào bếp, đem ra thêm một cái chén.
+~ 2
+== Đường núi một năm sau | lt:I02 | dusk | O49 | 5
+@ an L1 buon dung ; ba OR hien dung
+@ ba ->R1 hien >an
+sfx P005*.4
+! two an ba
+N: Một năm sau, anh An lại lên núi. Giữa đường gặp bà lão, tay ôm một cái bọc.
+BA: Con gái tôi gửi lời hỏi thăm cậu.
+AN vui: Cô ấy đâu ạ?
+~ .8
+! mcu ba
+N: Bà lão không trả lời. Bà đặt cái bọc vào tay anh, rồi bước lùi vào sau gốc cây. Sau gốc cây không còn ai nữa.
+@ ba ->OR hien
+~ 1.4
+! full an
+N: Trong bọc là một thằng bé, đang ngủ. Anh cúi xuống. Tóc nó có mùi rừng sau mưa.
+sfx P079*.3
+~ 2.6
+## Vạch cuối cùng
+== Vách đá phủ rêu | lt:I04 | dawn | O49 | 5
+@ an L1 ngac dung ; huou BR3 hien dung >an ; hoahuou BR1 hien dung >an
+sfx P055*.5
+! full an
+N: Anh bế con đi qua một vách đá. Trên rêu chi chít những vạch. Vạch nào cũng bị gạch chéo, coi như xong.
+~ 1.2
+! mcu an
+N: Riêng chỗ dưới cùng có một vạch mới, khắc sâu hơn cả. Bên cạnh có mấy chữ, nét run run.
+~ 1.2
+N: Vạch này là cậu nợ lão. Nợ một đứa cháu. Liệu mà sống cho lâu, để còn trả.
+~ 2.4
+! two huou hoahuou
+N: Thằng bé thức dậy, với tay sờ vào mấy cái vạch, rồi cười. Tiếng cười dội vào vách đá, vang đi rất xa.
+~ 1
+N: Trên đỉnh dốc có hai con hươu đứng nhìn xuống. Một con già, đi hơi khập khiễng. Một con trẻ.
+~ 1.6
+! mcu an
+AN khoc: Cháu nhớ rồi! Bác ơi! Mười lạng, tiền mua trâu! Cháu nhớ ra bác rồi!
+~ 1.8
+! mcu huou
+N: Con hươu già hích mũi một cái. Trông rất giống người đang bảo, giờ mới nhớ.
+~ 2.4
+== Nhà anh An, nhiều năm sau | lt:I16+J01 | dusk | O49 | 8
+@ an C vui ngoi
+sfx P061*.3 P079*.3
+! full an
+N: Anh An mua được trâu rồi, đặt tên nó là Mười Lạng.
+~ 1
+N: Sách chép rằng anh không lấy ai nữa. Đêm nào anh cũng hâm rượu, và lần nào cũng để cho nó trào ra một ít.
+~ 1.4
+! est
+N: Hôm nay nếu bạn nhớ ra có người từng giúp mình, dù đã lâu, thì nhắn cho người ta một câu. Biết đâu họ quên rồi. Nhưng mình thì đừng.
+~ 2.6

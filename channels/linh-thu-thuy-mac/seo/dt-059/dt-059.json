@@ -3,13 +3,13 @@
  "film": "Mão: Việt Nam có Mèo, Trung Hoa có Thỏ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Vì sao Việt Nam có Mèo, còn Trung Hoa lại có Thỏ?",
  "title_alternatives": [
   "Năm Mão: hai cánh cửa, một con dấu",
   "Mèo và Thỏ tranh nhau thua ở cổng trời"
  ],
- "description": "Vì sao Việt Nam có Mèo trong mười hai con giáp, còn bên kia lại là Thỏ?\nSáng giờ Mão, hai cánh cửa cùng mở, hai con vật ướt sũng nhìn nhau, mà con dấu chỉ có một.\n\nHai ông quan nhà trời ghi hai quyển sổ, xưa nay chưa lệch một chữ. Hôm ấy có hai con vật cùng tới chỗ thứ tư. Lạ một nỗi, con nào cũng cố chạy cho thua. Muốn biết vì sao thì phải nghe cả hai con kể.\n\nSách cổ và dân gian ghi gì: Lịch con giáp của Việt Nam dùng Mèo cho năm Mão, của Trung Hoa dùng Thỏ. Người ta đưa ra nhiều cách giải thích, đều là phỏng đoán, có người tin và có người cãi.\n\nPhần kênh sáng tác: Hai cánh cửa, nửa cái bè và lời hứa bên cửa sổ do kênh nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Lịch con giáp Việt Nam và Trung Hoa.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamMao #MeoVaTho #12ConGiap #ChuyenLinhThu",
+ "description": "Vì sao Việt Nam có Mèo trong mười hai con giáp, còn bên kia lại là Thỏ?\nSáng giờ Mão, hai cánh cửa cùng mở, hai con vật ướt sũng nhìn nhau, mà con dấu chỉ có một.\n\nHai ông quan nhà trời ghi hai quyển sổ, xưa nay chưa lệch một chữ. Hôm ấy có hai con vật cùng tới chỗ thứ tư. Lạ một nỗi, con nào cũng cố chạy cho thua. Muốn biết vì sao thì phải nghe cả hai con kể.\n\nSách cổ và dân gian ghi gì: Lịch con giáp của Việt Nam dùng Mèo cho năm Mão, của Trung Hoa dùng Thỏ. Người ta đưa ra nhiều cách giải thích, đều là phỏng đoán, có người tin và có người cãi.\n\nPhần kênh sáng tác: Hai cánh cửa, nửa cái bè và lời hứa bên cửa sổ do kênh nghĩ ra.\n\nChương:\n0:00 Gọi tên một lượt\n0:39 Một con dấu\n1:37 Tranh nhau thua\n2:35 Thỏ kể\n4:57 Mèo kể\n6:56 Trong thư viện\n8:04 Mặt nước có hai bên\n10:15 Mỗi đứa một bên\n10:42 Hai năm Mão\n\nNguồn: Lịch con giáp Việt Nam và Trung Hoa.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamMao #MeoVaTho #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "vì sao việt nam có mèo",
  "secondary_keywords": [
   "năm mão",
@@ -50,8 +50,8 @@
   "một con dấu",
   "tranh nhau thua"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -59,8 +59,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 749.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Gọi tên một lượt"
+  },
+  {
+   "start": 39,
+   "time": "0:39",
+   "title": "Một con dấu"
+  },
+  {
+   "start": 97,
+   "time": "1:37",
+   "title": "Tranh nhau thua"
+  },
+  {
+   "start": 155,
+   "time": "2:35",
+   "title": "Thỏ kể"
+  },
+  {
+   "start": 297,
+   "time": "4:57",
+   "title": "Mèo kể"
+  },
+  {
+   "start": 416,
+   "time": "6:56",
+   "title": "Trong thư viện"
+  },
+  {
+   "start": 484,
+   "time": "8:04",
+   "title": "Mặt nước có hai bên"
+  },
+  {
+   "start": 615,
+   "time": "10:15",
+   "title": "Mỗi đứa một bên"
+  },
+  {
+   "start": 642,
+   "time": "10:42",
+   "title": "Hai năm Mão"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
