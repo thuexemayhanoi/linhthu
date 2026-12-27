@@ -300,6 +300,32 @@ N: Cả hai cùng ôm đầu. Cả hai cùng lăn.
 ~ .8
 QUAN: Lên trời đi. Trên ấy có người quen mặt con hơn.
 ~ 2
+== Trước cổng trời | lt:J13+I14 | day | O36 | 6
+@ ngo L2 gian vacgay >gia ; gia R2 gian vacgay >ngo ; ly BC lo dung
+sfx P109*.3 P084*.4
+! two ngo gia
+N: Lính gác cổng trời thấy một Tôn Ngộ Không đã muốn đóng cổng. Hôm nay có hai.
+~ .8
+NGO: Mở cổng! Ta hỏi chuyện!
+GIA: Mở cổng! Ta hỏi chuyện!
+~ .6
+! mcu ly
+LY: Khoan. Đứng yên. Năm xưa trộm đào, anh trộm mấy quả?
+~ .8
+! two ngo gia
+NGO: Ai mà đếm!
+GIA: Ai mà đếm!
+~ .8
+! mcu ly
+LY: Trộm rồi giấu lõi ở đâu?
+~ .6
+! two ngo gia
+NGO: Dưới gối ông!
+GIA: Dưới gối ông!
+~ 1.2
+! mcu ly
+N: Thiên Vương đỏ mặt. Hơn năm trăm năm nay, ông vẫn không hiểu sao cái gối của mình lại cộm.
+~ 2
 ## Tấm gương soi yêu
 == Điện Linh Tiêu | lt:J13+I14 | day | O26 | 5
 @ ly BC nghiem trangiu ; ngo L2 gian dung >gia ; gia R2 gian dung >ngo
@@ -525,6 +551,28 @@ N: Tôn Ngộ Không không nói nữa. Anh quay mặt đi, cười một mình.
 ! cu gia
 N: Con khỉ thứ hai đưa tay sờ cái váy. Phẳng phiu, đẹp lắm. Nó nghe được cả thế gian mà chưa ai khâu cho nó cái gì.
 ~ 2.6
+== Hòn đá ven mây | lt:J12+I14 | dusk | O49 | 6
+@ gia L1 buon ngoi >ngo ; ngo R2 nghi ngoi >gia
+sfx P001*.3 P074*.4
+! two gia ngo
+N: Hai con khỉ dừng lại thở. Cây gậy nào cũng nóng rực.
+~ .6
+GIA: Hôm ông ấy đuổi, sao không đánh lại?
+NGO: Đánh ai?
+GIA: Ông thầy ấy.
+~ 1.2
+! mcu ngo
+NGO: Ngươi nghe được cả nghìn dặm, mà hỏi câu ấy à?
+~ 1.2
+! mcu gia
+GIA: Ta nghe thấy ông ấy mắng ngươi. Ngày nào cũng mắng.
+~ .8
+! mcu ngo
+NGO: Còn lúc ông ấy để phần cơm thì sao?
+~ 1.4
+! cu gia
+N: Con khỉ thứ hai ngẩn ra. Người ta để phần cơm cho nhau thì không nói gì cả. Nên nó không nghe thấy.
+~ 2.4
 # Hồi sáu · Cái bát
 ## Bốn loài khỉ
 == Trước tòa sen | lt:J19+I14 | dawn | O24 | 5

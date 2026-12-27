@@ -1,0 +1,642 @@
+title: Hồng Hài Nhi|Ngọn lửa|không dập được
+slug: dt-080
+ma: DT-080
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+hong | lt:E33 | N36 | Hồng Hài Nhi,đứa bé |
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+quan | lt:E34 | N37 | Quan Âm |
+quangia | lt:E34 | N36 | Quan Âm giả |
+long | lt:E01 | N26 | Long Vương |
+cha | lt:D41 | N27 | Ngưu Ma Vương giả | o.s=.75
+nguu | lt:D41 | N32 | Ngưu Ma Vương | o.s=.75
+tho | ng:F29/G04/H04 | N04 | ông thổ địa |
+linh | lt:D84 | N22 | lính chồn,Nhanh Như Gió | o.s=.8
+== @intro | lt:I03 | night | O30 | 5
+@ hong C nghiem hienngang
+# Hồi một · Tiếng kêu trên cây
+## Không có dấu chân
+== Rừng thông khô | lt:I03 | dusk | O31 | 7
+p L127@-1.6,-2.4
+@ hong .2,-2.4 y=2.42 khoc ngoi ; ngo R3 nghi vacgay >hong ; thay R1 lo dung >hong
+sfx P003*.5 P082*.4
+! ms hong
+HONG khoc: Cứu con với! Có ai không!
+~ .8
+! two thay ngo
+N: Trên ngọn cây thông có một đứa bé bị trói, chân tay trắng muốt, khóc khản cả cổ.
+THAY: Mau đưa nó xuống!
+~ .8
+! mcu ngo
+N: Tôn Ngộ Không không nhúc nhích. Anh nhìn xuống gốc cây. Đất mới mưa xong, mềm như bột.
+~ 1
+NGO: Thầy ơi. Ai trói nó mà không để lại dấu chân nào?
+~ 2.2
+== Dưới gốc cây | lt:I03 | dusk | O31 | 8
+@ hong L1 khoc dung >thay ; thay R1 lo quyviet >hong ; ngo R3 nghi vacgay >hong ; bat L4 lo dung
+sfx P081*.4
+! two hong thay
+HONG khoc: Cướp vào nhà con. Cha con mất rồi. Mẹ con bị bắt đi. Chúng treo con lên cây ba hôm nay.
+~ .6
+THAY: Tội nghiệp. Con mấy tuổi?
+HONG: Bảy tuổi ạ.
+~ .8
+! mcu ngo
+NGO: Nhịn ba hôm mà má phính thế kia à?
+~ .8
+! mcu thay
+THAY: Ngộ Không! Con không có lòng thương người!
+~ .8
+! mcu ngo
+NGO: Con có chứ. Nhưng mà —
+THAY: Cõng nó đi.
+~ 1.4
+! cu hong
+N: Đứa bé nép vào áo Đường Tăng. Nó nhìn con khỉ qua kẽ tay. Mắt nó ráo hoảnh.
+~ 2.2
+## Cõng
+== Đường mòn trong rừng | lt:I03 | dusk | O28 | 6
+@ ngo C lo dung ; hong L1 vui dung >ngo ; thay R4 vui dung
+sfx P066*.4
+! two hong ngo
+N: Đường Tăng bắt Ngộ Không cõng nó. Lúc đầu nó nhẹ như cái bánh đa.
+HONG vui: Chú ơi, chú đi êm thế.
+NGO: Ta biết ngươi là cái gì đấy nhé.
+~ .8
+HONG: Là cái gì ạ?
+NGO: Là một cục nợ.
+~ 1
+! mcu ngo
+N: Đi thêm trăm bước, cục nợ nặng bằng con trâu. Thêm trăm bước nữa thì bằng quả núi.
+@ ngo dau
+~ .8
+! ms hong
+@ hong cuoi
+HONG cuoi: Chú mỏi à?
+~ 1.4
+fx M34@thay
+@ hong bay cuoi
+sfx P004*1 P080*.4
+! full thay
+N: Một trận gió nổi lên. Lúc gió tắt, trên đường chỉ còn cái mũ của Đường Tăng.
+@ -thay
+~ 2.2
+== Sau trận gió | lt:I03 | night | O50 | 8
+@ ngo L1 buon ngoi ; bat R1 lo ngoi >ngo ; sa R3 nghiem dungsan >ngo
+sfx P003*.5
+! two ngo bat
+BAT: Hay là mình chia hành lý, ai về nhà nấy?
+NGO: Ừ.
+~ 1
+! mcu bat
+N: Bát Giới giật mình. Câu này anh nói cả trăm lần. Chưa bao giờ có ai ừ.
+~ .8
+BAT: Em… em nói đùa đấy.
+~ .8
+! mcu ngo
+NGO: Ta nhìn thấy nó là yêu. Ta nói rồi. Thầy có nghe đâu.
+~ 1
+! mcu sa
+SA: Đại sư huynh nói nhiều lần quá. Nên thầy không nghe thấy nữa.
+~ 1.6
+! two ngo sa
+NGO: Thế phải làm sao?
+SA: Phải đi tìm.
+~ 2
+== Ông thổ địa rách áo | lt:I03 | dawn | O36 | 6
+@ ngo L1 gian vacgay >tho ; tho R1 so quyviet >ngo ; bat L4 nghi dung
+sfx P112*.3
+! two ngo tho
+N: Ngộ Không nện gậy xuống đất, gọi thổ địa vùng này lên hỏi. Ông thổ địa chui lên, áo quần rách tả tơi.
+NGO: Ông làm thần đất mà ăn mặc thế này à?
+THO: Dạ, có bao nhiêu áo lành, cậu ấy lấy hết rồi ạ.
+~ .8
+NGO: Cậu nào?
+THO thitham: Cậu ở động Hỏa Vân. Đêm nào cũng bắt chúng tôi lên gác cửa, nhóm bếp, kể chuyện.
+~ .8
+! mcu ngo
+NGO: Kể chuyện gì?
+THO: Dạ… chuyện nào có ông bố ấy ạ.
+~ 1.4
+! two bat tho
+BAT: Kể không hay thì sao?
+THO: Thì cậu ấy đốt râu tôi —
+BAT: Thôi. Em không đi đâu.
+~ 2
+# Hồi hai · Lửa Tam Muội
+## Năm cái xe
+== Cửa động Hỏa Vân | lt:I04 | day | O28 | 5
+p L108@2.6,-.4
+@ hong BC nghiem hienngang ; ngo L2 vui vacgay >hong ; bat L4 lo chongcao >hong ; linh R3 lo dung
+sfx P022*.3 P109*.4
+! two ngo hong
+N: Hỏi khắp núi mới biết, đứa bé ấy tên là Hồng Hài Nhi. Bảy tuổi thì đúng, nhưng là bảy tuổi được ba trăm năm rồi.
+~ .8
+NGO vui: Cháu ơi! Cha cháu là Ngưu Ma Vương phải không? Ta với cha cháu kết nghĩa anh em đấy! Gọi chú đi!
+~ .8
+! mcu hong
+HONG: Cha ta chưa kể bao giờ.
+~ .8
+NGO: Chuyện năm trăm năm trước rồi!
+HONG: Cha ta chưa kể chuyện gì với ta bao giờ cả.
+~ 1.4
+! two linh hong
+HONG gian: Đẩy xe ra!
+LINH: Dạ! Năm cái, đủ năm cái!
+~ 2
+== Đứa bé phun lửa | lt:I04 | day | O28 | 6
+@ hong C gian phunlua >ngo ; ngo L3 so muagay ; bat L4 so chay
+fx M06@-.9,.2*1.2 M06@-1.8,-.6
+sfx P022*1.3
+! full hong
+N: Nó đấm vào mũi mình hai cái. Rồi nó há miệng. Lửa phun ra từ miệng, từ mũi, từ cả năm cái xe.
+~ .8
+! mcu bat
+BAT het: Anh ơi! Em thành món quay mất! Em về trước nhé!
+@ bat ->OL so chay t=1.4
+~ .8
+! ms ngo
+N: Ngộ Không niệm chú tránh lửa, lao vào. Lửa thường thì anh không sợ. Lửa này thì khác.
+~ 1
+NGO nghen: Khói… khói cay quá!
+~ .8
+! mcu hong
+HONG: Lửa Tam Muội đấy. Ta luyện ba trăm năm. Ngồi một mình thì có việc gì khác để làm đâu.
+~ 2
+## Mưa
+== Long Vương tới | lt:I14 | day | O33 | 6
+@ long R1 nghi vuotrau >ngo ; ngo L1 lo vacgay >long
+fx M27@ngo M27@long
+sfx P010*.5
+! two ngo long
+N: Ngộ Không chạy ra biển Đông, mời Long Vương tới làm mưa.
+LONG: Đại Thánh à, đám cháy to cỡ nào?
+NGO: Bằng đứa trẻ bảy tuổi.
+LONG cuoi: Thế thì lão mang cái ấm là đủ!
+~ .8
+! mcu ngo
+NGO: Mang hết.
+~ .8
+! mcu long
+N: Long Vương nhìn mặt con khỉ, bớt cười.
+~ 1.6
+== Mưa trên núi lửa | lt:I04 | day | O28 | 7
+@ hong R1 cuoi phunlua ; ngo L2 dau muagay
+fx M02
+fx M06@.2,-.2*1.5
+sfx P007*1 P022*1
+! full hong
+N: Mưa đổ như trút. Mưa rơi vào lửa, như người ta rót dầu vào chảo.
+~ 1
+HONG cuoi: Mưa nữa đi! Mưa nữa đi!
+~ .8
+! ms ngo
+N: Nước chỉ dập được lửa người ta đốt. Lửa này cháy từ trong bụng một đứa trẻ. Càng tạt vào thì nó càng bốc.
+~ 1.2
+@ ngo so ngoi
+sfx P074*.8
+NGO nghen: Ta… không thở được…
+~ 2
+== Trên mây, bốn ông rồng | lt:I14 | dusk | O36 | 7
+@ long C so vuotrau ; bat R3 lo dung >long
+fx M27@long
+sfx P010*.4
+! two long bat
+LONG: Lão làm mưa cả vạn năm. Chưa thấy đám cháy nào uống nước.
+BAT: Ngài mưa thêm tí nữa xem sao?
+LONG gian: Thêm nữa thì nó cháy lên tới râu lão!
+~ .8
+! mcu bat
+BAT: Thế anh tôi đâu rồi?
+~ 1
+! mcu long
+N: Long Vương chỉ xuống dưới. Ở chỗ con suối, có một đám khói nhỏ đang bay ra từ mặt nước.
+~ 2
+== Con suối lạnh | lt:I06 | dusk | O50 | 6
+@ ngo C dau nam ; bat L1 khoc quyviet >ngo ; sa R2 lo dungsan >ngo
+sfx P012*.6
+! two bat sa
+N: Khói xông vào mắt, anh nhảy xuống suối cho mát. Nóng quá gặp lạnh quá. Tim anh ngừng lại.
+~ 1
+BAT khoc: Anh ơi! Dậy đi! Dậy mắng em đi!
+~ 1
+! mcu sa
+SA: Nhị sư huynh. Đừng khóc nữa, xoa ngực cho anh ấy.
+~ .8
+! ms bat
+N: Bát Giới xoa. Xoa mãi, xoa tới khi hai bàn tay nóng rẫy.
+sfx P077*.6
+~ 1.2
+@ ngo lo ngoi
+! mcu ngo
+NGO: Thầy ơi.
+~ 1.4
+! two bat ngo
+BAT: Mở mắt ra đã gọi thầy! Người xoa là em cơ mà!
+~ 2.2
+# Hồi ba · Hai người giả
+## Quan Âm giả
+== Bát Giới gặp Bồ Tát | lt:I04 | day | O36 | 7
+@ quangia R1 nghiem dung >bat ; bat L1 vui quyviet >quangia
+sfx P106*.4
+! two bat quangia
+N: Ngộ Không yếu quá, Bát Giới phải đi Nam Hải mời Quan Âm. Vừa ra khỏi núi, đã gặp ngay Bồ Tát ngồi trên tảng đá.
+BAT vui: May quá! Con đỡ phải bay!
+QUANGIA: Con đi đâu đấy?
+BAT: Con đi tìm ngài. Đứa bé kia nó đốt nhà con!
+~ .8
+! mcu quangia
+QUANGIA: Đứa bé ấy ngoan lắm. Các con vào xin lỗi nó đi.
+~ 1
+! mcu bat
+N: Bát Giới gãi tai. Bồ Tát hôm nay cao có một nửa mọi khi. Mà lại để quên hài, đi chân đất.
+~ 1
+BAT: Vâng, để con vào.
+~ 1.8
+== Trong động lửa | lt:K09 | night | O36 | 7
+@ hong R1 cuoi hienngang ; linh R3 vui dung ; bat L2 so dung
+sfx P022*.4 P080*.3
+! two bat hong
+N: Vào tới nơi, Bồ Tát rút châm tóc, biến thành đứa bé. Bát Giới bị nhét vào túi, treo lên xà nhà.
+BAT het: Thằng oắt con! Thả ông ra! Ông mà —
+HONG: Treo thêm ba hôm cho đói. Rồi hẵng tính.
+~ .8
+! mcu bat
+BAT: Ba hôm! Thà ngươi ăn ta luôn đi!
+~ 1.2
+! two linh hong
+LINH: Đại vương, bắt được Đường Tăng rồi, bao giờ thì mở tiệc ạ?
+~ .8
+! mcu hong
+HONG: Đợi đã. Đi mời cha ta về.
+~ 1.2
+LINH: Lão đại vương… lâu lắm không về đây ạ.
+~ .8
+HONG gian: Thì mới phải mời!
+~ 2.4
+== Đường Tăng trong động | lt:K09 | night | O49 | 6
+p L10@.2,.5
+@ thay L1 nghiem ngoi >hong ; hong R2 nghi dung >thay
+sfx P020*.4
+! two hong thay
+N: Nửa đêm, đứa bé cầm đèn đi xem miếng thịt của nó.
+HONG: Sao ngươi không khóc?
+THAY: Ta khóc lúc chiều rồi. Con ăn cơm chưa?
+~ 1.2
+! mcu hong
+HONG: Ta hỏi ngươi cơ mà!
+~ .8
+THAY: Ngoài kia mấy trăm người, không ai gọi con ăn à?
+~ 1
+HONG: Chúng nó đợi ta ăn xong mới dám ăn.
+THAY: Thế thì con ăn một mình.
+~ 1.4
+! two hong thay
+HONG gian: Mai cha ta về! Ta không ăn một mình!
+~ .8
+! mcu thay
+THAY: Ừ. Thế thì tốt.
+~ 2.2
+== Trong cái túi | lt:K09 | night | O36 | 8
+@ bat C buon ngoi ; ngo OR vui dung
+sfx P168*.4
+! ms bat
+N: Bát Giới bị treo trong túi. Có con ruồi đậu vào tai anh.
+NGO thitham: Chú Lợn. Ta đây.
+BAT: Anh ơi! Nó bảo mai cha nó về, rồi cả nhà nó ăn thầy!
+~ .6
+NGO thitham: Cha nó? Lão Trâu à?
+BAT: Vâng. Nó sai lính đi mời rồi. Anh ơi, anh đừng có nghĩ ra cái trò gì —
+~ 1
+! mcu bat
+N: Con ruồi bay mất. Bát Giới thở dài. Anh ấy nghĩ ra rồi.
+~ 2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ hong L3 nghiem hienngang
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Tây Du Ký kể, bắt được Đường Tăng, Hồng Hài Nhi không vội ăn. Nó sai người đi mời cha về ăn cùng. Mưa làm lửa cháy to hơn, cũng có trong sách.
+N: Còn nó ngồi đợi cha thế nào thì sách bỏ qua. Đoạn ấy kênh Chuyện Linh Thú kể thêm.
+~ 1.6
+## Bữa cơm mời cha
+== Đứa bé bày mâm | lt:K09 | night | O49 | 8
+p L53@.6,.3*1.4
+@ hong L1 vui dung >linh ; linh R3 vui dung >hong
+sfx P118*.6
+! two hong linh
+HONG: Bát này để bên phải. Cha ta thuận tay phải.
+LINH: Đại vương nhớ kỹ thế ạ?
+HONG: Ta nhớ hết. Cha ta ăn mặn. Cha ta ghét người ăn nhai to. Cha ta ngồi ghế nào là gãy ghế ấy.
+~ 1
+LINH: Lần cuối lão đại vương về đây là bao giờ ạ?
+~ 1.4
+! mcu hong
+N: Đứa bé xếp lại đôi đũa cho thẳng.
+HONG: Kê cái ghế đá ấy.
+~ 2.2
+== Trên đường đi mời | lt:I03 | day | O36 | 8
+@ linh L2 vui dung >cha ; cha R1 nghiem dung >linh
+sfx P066*.5
+! two linh cha
+N: Lính Nhanh Như Gió chạy được nửa đường thì gặp ngay Ngưu Ma Vương đang đi săn.
+LINH: Ơ! Lão đại vương! Con đang đi mời ngài đây!
+CHA: Mời ta? Đi đâu?
+LINH: Về ăn cơm ạ. Tiểu đại vương bắt được Đường Tăng, để dành cho ngài miếng ngon nhất.
+~ 1
+CHA: Nó… nó có hay nhắc ta không?
+LINH: Dạ không ạ. Tiểu đại vương chỉ hay ngồi trên nóc động, nhìn ra đường thôi.
+~ 1.2
+! mcu cha
+N: Con trâu gãi tai. Đầu là đầu trâu, mà cách gãi thì đúng là khỉ.
+CHA: Thằng bé này có hiếu nhỉ.
+~ 1.2
+CHA: Đi. Ta về ăn cơm.
+~ 2
+== Cha về | lt:K09 | night | O49 | 6
+p L53@0,.4*1.4
+@ cha BC nghiem ngoi ; hong L2 vui dung ; linh R4 vui dung
+@ hong ->L1 vui quyviet >cha t=1
+sfx P112*.4 P117*.4
+! two hong cha
+N: Đứa bé chạy ra, quỳ xuống lạy bốn lạy. Lạy xong, nó ngẩng lên nhìn, nhìn mãi.
+HONG vui: Cha gầy đi. Cha ngồi đây! Cha ăn cái này đi!
+~ .8
+CHA: Hôm nay ta ăn chay.
+HONG: Cha mà ăn chay?
+~ .6
+CHA: Già rồi. Mẹ con bảo phải tích đức.
+~ 1
+! mcu hong
+N: Đứa bé rót rượu. Rót tràn cả ra ngoài mà không biết.
+HONG: Cha ở lại được mấy hôm?
+~ 1.6
+! mcu cha
+N: Ngộ Không đánh nhau năm trăm năm, chưa bị ai hỏi câu nào khó thế.
+~ .8
+CHA: Để xem đã.
+~ 2.2
+== Câu hỏi | lt:K09 | night | O31 | 7
+p L53@0,.4*1.4
+@ hong L1 vui dung >cha ; cha R1 nghiem ngoi >hong ; linh R4 vui dung
+sfx P022*.3
+! two hong cha
+HONG: Cha này. Có ông thầy bói muốn xem số cho con. Cha nhắc lại giờ sinh của con đi.
+~ 1.2
+! mcu cha
+N: Con khỉ toát mồ hôi.
+CHA: Cha… cha già rồi, hay quên. Để về hỏi mẹ con.
+~ 1.8
+! cu hong
+N: Đứa bé đặt bình rượu xuống. Rất nhẹ.
+~ 1.2
+HONG: Cha ta đi đâu cũng khoe giờ sinh của ta. Khoe tới mức người lạ cũng thuộc.
+~ 1.2
+@ hong ->L3 buon t=1.5
+HONG: Chỉ có chuyện ấy là cha ta không quên bao giờ.
+~ 2.4
+== Lật mặt | lt:K09 | night | O28 | 7
+p L108@-2,.2
+@ hong L2 gian muathuong ; cha R1 lo dung
+fx! M17@cha
+sfx P127*.8
+! two hong cha
+HONG het: Ngươi là ai!
+@ -cha
+@ ngo R1 vui vacgay >hong
+~ .6
+! mcu ngo
+NGO cuoi: Cháu ngoan! Bắt cha lạy bốn lạy, cháu lãi rồi còn gì!
+~ .8
+! two hong ngo
+@ hong gian muathuong
+sfx P100*1
+HONG gian: Trả đây!
+NGO: Trả cái gì?
+~ 1
+! cu hong
+N: Đứa bé há miệng, không nói được là cái gì.
+~ 1.2
+! full ngo
+N: Ngộ Không hóa thành luồng sáng, bay ra khỏi động. Bay một quãng xa, anh vẫn còn cười. Rồi tự nhiên thôi cười.
+~ 2.4
+== Mâm cơm nguội | lt:K09 | night | O50 | 6
+p L53@0,.4*1.4
+@ hong L1 buon ngoi ; linh R2 lo dung >hong
+sfx P020*.4
+! two hong linh
+LINH: Đại vương ơi, thức ăn nguội rồi. Con đem hâm lại nhé?
+HONG: Để đấy.
+~ .8
+LINH: Thế con có phải đi mời nữa không ạ?
+~ 1.2
+! mcu hong
+N: Đứa bé gắp một miếng, bỏ vào cái bát bên phải. Rồi nó mới gắp cho mình.
+~ 1
+HONG: Mai mời.
+~ .8
+! mcu linh
+N: Lính Nhanh Như Gió dạ một tiếng. Anh ta đã chạy con đường ấy một trăm lẻ sáu lần. Lần nào cũng chạy nhanh, lần nào cũng về chậm.
+~ 2.4
+== Ngoài cửa động | lt:I04 | night | O50 | 8
+@ sa L1 nghiem dungsan >ngo ; ngo R1 nghi ngoi >sa
+sfx P003*.4 P030*.2
+! two sa ngo
+SA: Đại sư huynh thắng rồi mà.
+NGO: Ừ. Nó lạy ta bốn lạy.
+~ .8
+SA: Thế sao anh ngồi đây?
+~ 1
+! mcu ngo
+NGO: Nó rót rượu. Nó hỏi, cha ở lại được mấy hôm.
+~ 1.6
+! two sa ngo
+SA: Anh trả lời thế nào?
+NGO: Ta bảo, để xem đã.
+~ 1.2
+! mcu sa
+SA: Chắc nó nghe câu ấy quen rồi.
+~ 2.4
+# Hồi bốn · Tòa sen
+## Bồ Tát nổi giận
+== Nam Hải | lt:J12+I14 | day | O24 | 6
+@ quan BC nghiem ngoi ; ngo C buon quyviet >quan
+sfx P106*.4 P015*.3
+! two ngo quan
+NGO: Nó giả làm ngài, lừa em con.
+QUAN: Nó giả làm ta?
+~ 1
+! mcu quan
+N: Người ta kể Bồ Tát ném cái bình ngọc xuống biển. Từ xưa tới nay ngài chưa ném cái gì bao giờ.
+sfx P119*.6
+~ 1
+QUAN: Lửa ấy không dập bằng nước mưa được. Phải dập bằng thứ khác.
+~ .8
+NGO: Thứ gì ạ?
+~ 1
+! mcu quan
+QUAN: Nước mát thôi. Nhưng phải có người ngồi lại, đợi nó cháy xong.
+~ 2.2
+== Đỉnh núi vắng | lt:J12+I04 | day | O24 | 7
+p L118@1.2,.2*2
+@ quan C nghiem rayliu ; ngo L3 vui vacgay >quan
+sfx P126*.7 P160*.4
+! full quan
+N: Bồ Tát dốc cái bình. Cả một biển nước chảy ra, êm như không, vòng quanh ngọn núi. Thú rừng được dời đi trước, không con nào ướt chân.
+~ 1.2
+! two ngo quan
+QUAN: Con vào gọi nó ra. Chỉ được thua, không được thắng.
+NGO: Thua thì con học mãi rồi.
+~ .8
+N: Ngài viết vào lòng bàn tay anh một chữ, bảo nắm lại.
+~ 1.8
+== Đuổi theo | lt:I04 | day | O28 | 7
+@ ngo L2 vui muagay ; hong R2 gian muathuong >ngo
+sfx P099*.9 P104*.6
+! two ngo hong
+HONG gian: Lại là ngươi!
+NGO: Con ơi! Cha về ăn cơm đây!
+~ .8
+! mcu hong
+N: Câu ấy có phép hay không thì không biết. Đứa bé quên cả xe lửa, quên cả lính, cầm giáo đuổi theo.
+@ ngo ->OL vui chay t=1.6
+@ hong ->OL gian chay t=2.2
+sfx P070*.7
+~ 2
+== Tòa sen bỏ trống | lt:J12+I04 | day | O24 | 6
+@ quan BC nghiem ngoi ; hong R1 gian muathuong >quan
+sfx P126*.4
+! two hong quan
+HONG: Ngươi là cứu binh con khỉ mời tới à?
+~ .8
+N: Bồ Tát không trả lời. Nó đâm một giáo. Ngài hóa thành luồng sáng, bay lên trời, để lại cái tòa sen.
+@ -quan
+~ 1.2
+! full hong
+@ hong ->BC cuoi ngoi t=1.6
+HONG cuoi: Chạy rồi! Cái ghế này là của ta!
+~ 1
+! mcu hong
+N: Nó ngồi xếp bằng, chắp tay, bắt chước Bồ Tát. Cả đời nó, đây là cái ghế đầu tiên không phải để dành cho người khác.
+~ 2.4
+## Năm chiếc vòng
+== Ghế đá hóa đao | lt:J12+I04 | day | O28 | 7
+p L116@1.4,.2*1.6
+@ hong C so ngoi ; quan BR3 nghiem niem ; ngo L4 lo dung
+fx M31@hong
+sfx P131*1 P148*.6
+! full hong
+N: Cánh sen khép lại, thành một vòng sáng. Nó không đứng lên được nữa.
+HONG so: Thả ra! Ta về mách cha ta!
+~ 1.2
+! mcu ngo
+N: Ngộ Không mở miệng định trêu. Rồi lại thôi.
+~ 1
+! mcu quan
+QUAN: Con có muốn theo ta không?
+HONG run: Theo… theo thì có được ăn cơm không?
+~ 1.4
+QUAN: Ngày hai bữa. Ngồi cùng ta.
+~ 2.2
+== Năm chiếc vòng vàng | lt:J12+I04 | dusk | O24 | 6
+p L116@1.4,.2*1.6
+@ hong C gian hienngang >quan ; quan R2 nghiem chieutay >hong ; ngo L3 lo dung
+sfx P126*.4
+! two hong quan
+N: Vừa được thả, nó lại vớ lấy cây giáo. Ba trăm năm quen tay rồi.
+HONG gian: Ai thèm!
+~ .6
+fx M30@L116
+sfx P107*.8 P148*.7
+! full hong
+N: Bồ Tát tung lên một chiếc vòng vàng, một thành năm. Một cái vào đầu, hai cái vào tay, hai cái vào chân.
+~ 1.4
+@ hong khoc ngoi
+! mcu quan
+QUAN: Một bước, một lạy. Lạy tới Nam Hải thì thôi.
+~ .8
+! mcu hong
+HONG nghen: Xa không ạ?
+~ .8
+! mcu quan
+QUAN: Xa. Ta đi cùng.
+~ 2.4
+== Một bước một lạy | lt:I05 | day | O24 | 7
+@ hong L1 buon quyviet ; quan R2 nghiem dung >hong
+sfx P015*.5
+! two hong quan
+N: Nó đi một bước, lạy một lạy. Tới chiều thì hai đầu gối sưng lên.
+HONG: Ngài đi nhanh lên trước đi. Con tự tới.
+~ .8
+QUAN: Ta không vội.
+~ .8
+! mcu hong
+N: Nó lạy thêm mười bước nữa, rồi lén ngoảnh lại. Người vẫn đứng đấy.
+~ 1
+HONG: Tối nay ngài có về chỗ khác ngủ không?
+QUAN: Ta ngồi đây.
+~ 1
+HONG: Cả đêm?
+QUAN: Cả đêm.
+~ 1.4
+! full hong
+N: Từ lúc ấy nó lạy chậm hẳn lại. Đường ra Nam Hải ba ngàn dặm. Tự nhiên thấy ngắn.
+~ 2.4
+# Hồi năm · Người trong mâm cơm
+## Ai ngồi ghế đá
+== Trong động trống | lt:K09 | dusk | O50 | 8
+p L53@.4,.3*1.4
+@ thay R1 vui ngoi ; ngo L1 lo quyviet >thay ; bat L4 vui xoabung ; sa R4 nghiem ganh
+sfx P020*.4
+! two thay ngo
+N: Trong động, thầy trò tìm thấy nhau. Trên mâm vẫn còn bộ bát đũa chưa ai động tới.
+THAY: Con bé bỏng ấy đâu rồi?
+~ .6
+NGO: Bồ Tát dắt đi rồi ạ. Thầy vẫn gọi nó là bé bỏng à?
+~ .8
+! mcu thay
+THAY: Nó khóc trên cây, con bảo là khóc giả. Ta nghe thì có một nửa là thật.
+~ 1.6
+! mcu ngo
+NGO: Nửa nào ạ?
+~ .8
+! mcu thay
+THAY: Có ai không.
+~ 2.4
+== Ngưu Ma Vương về | lt:K09 | night | O50 | 7
+p L53@.4,.3*1.4
+@ nguu C nghiem dung ; linh L3 so dung >nguu
+sfx P066*.6 P003*.4
+! two linh nguu
+N: Kênh chúng tôi kể thêm một đoạn. Nửa tháng sau, có một con trâu to đi vào động.
+NGUU: Thằng bé đâu? Ta nghe bảo nó mời ta về ăn cơm.
+~ .8
+LINH: Dạ… mời hôm mồng ba ạ. Hôm nay là mười tám.
+~ 1.8
+! mcu nguu
+N: Con trâu đứng nhìn cái ghế đá. Nó ngồi xuống. Cái ghế không gãy.
+~ 1.4
+NGUU: Ai kê cái ghế này?
+LINH: Tiểu đại vương tự kê ạ.
+~ 2.6
+== Rừng trúc Nam Hải | lt:J12+I14 | dawn | O24 | 6
+@ hong L1 vui dung >quan ; quan R1 vui ngoi >hong
+sfx P106*.4 P055*.4
+! two hong quan
+N: Đứa bé đổi tên, gọi là Thiện Tài Đồng Tử. Nó đứng bên cạnh Bồ Tát cho tới tận bây giờ.
+HONG: Hôm nay ngài có đi đâu không?
+QUAN: Không. Ta ở nhà.
+~ 1.6
+! cu hong
+N: Người ta bảo ở Nam Hải trời lúc nào cũng mát. Ngọn lửa ấy, nó để dành đun nước pha trà.
+~ 2
+! est
+N: Tối nay nếu ở nhà có người hỏi bạn mấy giờ về, thì bạn đừng bảo để xem đã nhé.
+~ 2.6
