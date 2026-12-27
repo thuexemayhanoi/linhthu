@@ -266,7 +266,7 @@ sfx P127*.7
 ~ 1.6
 ## Mười bước
 == Cung trong động | lt:K10 | night | O49 | 7
-@ hong BC nghiem nam ; hau C buon ngoi ; gia L4 vui dung
+@ hau L2 buon ngoi >hong ; hong R3 nghiem nam >hau ; gia BC vui dung
 sfx P022*.3 P174*.2
 ! two hong hau
 N: Trong động có một căn phòng rất đẹp. Hoàng hậu ngồi một đầu. Con thú to bằng cái nhà nằm đầu kia. Ở giữa là mười bước chân.
