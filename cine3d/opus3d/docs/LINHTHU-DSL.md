@@ -78,9 +78,9 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 | Khoá | Giá trị | Tác dụng |
 |---|---|---|
 | `khongrau` | danh sách mã nhân vật | bỏ râu đi kèm kiểu mặt |
-| `xach` | theo phim | cho đạo cụ xách ở tay, không giơ ngang mặt |
-| `oCao` | `[độ nâng, tỉ lệ, lực tay]` | giơ ô L46 cao hơn đầu |
+| `xach` | `{ "mã đạo cụ": { p: [x, y, z] } }` | xách đạo cụ ở tay phải theo vị trí này, không dùng tư thế cầm mặc định |
+| `oCao` | `[độ nâng, tỉ lệ cao, [x, y, z] của tay phải]` | giơ ô L46 cao hơn đầu |
 | `oTay` | mã nhân vật | ô liền tay chỉ hiện ở khung có `oNay` |
-| `sachThap` | `true` | bỏ ba tờ giấy bay trên cùng của sách L22, để không che mặt |
+| `sachThap` | `1` | bỏ ba tờ giấy bay trên cùng của sách L22, để không che mặt |
 | `quatLien` | mã nhân vật | quạt liền tay ẩn khi ngồi hoặc khi cầm quạt L43 |
 | `nghiengQuat` | góc (radian) | nghiêng quạt L43 ra ngoài mặt |
