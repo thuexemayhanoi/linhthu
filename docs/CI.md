@@ -19,6 +19,21 @@ git add cine3d-queue/lo1.json cine3d-queue/lo1.bundle.enc    # rồi commit, pus
 
 `~/.cine3d/phim/<mã>/` gồm: `<mã>.mp4` (1080p, dưới 390 MB), `<mã>.srt`, `thumb.jpg`, `khung/` (8 khung hình đẹp cho thumbnail), `bang.jpg` (30 khung rải đều), `qa.json`, `tom_tat.txt`, `chapters.txt`, `kiem.txt`, `log.txt`. Nếu bản nét vượt 390 MB, phim có thêm `<mã>.goc.mp4`: lấy bằng `lay_phim.sh <mã> --goc`, dùng để đăng YouTube.
 
+## Đường dựng từ kịch bản công khai
+Dùng cho 37 phim mới (DT-056 trở đi). Khác đường ở trên: không cần secret `CINE3D_RUN_KEY`, không đóng gói bộ máy, máy dựng đọc thẳng `kich_ban/phim/<mã>.txt` trong repo. Đường cũ giữ nguyên.
+```sh
+# 1. kịch bản đã nằm ở channels/linh-thu-thuy-mac/kich_ban/phim/DT-056.txt và qua kiem.py
+echo '{"lo": "p01", "phim": ["DT-056"], "khung_moi_phan": 2500, "song": 6}' > cine3d-cong-khai/p01.json   # commit, push nhánh claude/**
+python3 cine3d/opus3d/cloud/ck_lay.py --tt          # phần nào xong, đang chạy, hỏng
+python3 cine3d/opus3d/cloud/ck_lay.py dt-056        # tải, mở khoá, nối, kiểm → ~/.cine3d/phim/dt-056
+```
+- Khoá: mỗi gói có một khoá AES ngẫu nhiên, khoá đó bọc bằng khoá công khai `cloud/ck_khoa.pub`. Khoá riêng nằm ở `~/.cine3d/ck_rieng.pem` của phiên làm việc, không commit, không in ra. Mất khoá riêng thì tạo cặp mới, thay `ck_khoa.pub` rồi dựng lại phim chưa lấy về.
+- Phần để trần trong artifact chỉ có gói `dan` (kịch bản đã dàn cảnh, vốn công khai). Tiếng và hình luôn ở dạng khoá.
+- Máy dựng nén luôn bản giao (dưới 390 MB cả phim) nên phiên làm việc chỉ nối, không nén lại.
+- `khung_moi_phan`: 2.500 cho một phim cần gấp (khoảng 8 máy), 7.000 khi đẩy nhiều phim. Tài khoản chạy tối đa 20 máy cùng lúc.
+- Phần đã dựng được dùng lại khi đẩy lại cùng phim với cùng bộ máy, cùng kịch bản. Sửa kịch bản hoặc bộ máy thì dựng lại từ đầu.
+- Các file: workflow `linhthu-cong-khai.yml`, `linhthu-cong-khai-phim.yml`; script `cloud/ck.sh` (máy dựng), `ck_am.py`, `ck_nen.py`, `ck_lay.py` (phiên làm việc).
+
 ## Các bước của một phim
 | Việc | Làm gì | Giới hạn |
 |---|---|---|

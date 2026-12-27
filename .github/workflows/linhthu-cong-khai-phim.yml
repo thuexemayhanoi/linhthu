@@ -1,0 +1,86 @@
+name: Linh Thú · một phim (kịch bản công khai)
+
+# Gọi từ linhthu-cong-khai.yml: tiếng → dựng hình chia phần. Phiên làm việc tải các gói đã khoá về, nối và kiểm (cine3d/opus3d/cloud/ck_lay.py).
+on:
+  workflow_call:
+    inputs:
+      id: { type: string, required: true }
+      h: { type: string, required: true }
+      khung: { type: number, default: 7000 }
+      size: { type: string, default: 1920x1080 }
+      q: { type: string, default: final }
+permissions:
+  contents: read
+  actions: read
+env:
+  LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+  ID: ${{ inputs.id }}
+  H: ${{ inputs.h }}
+  KHUNG: ${{ inputs.khung }}
+  SIZE: ${{ inputs.size }}
+  Q: ${{ inputs.q }}
+jobs:
+  tieng:
+    name: tiếng
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    outputs: { so_phan: "${{ steps.lam.outputs.so_phan }}", phan: "${{ steps.lam.outputs.phan }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.vieneu-tts
+            ~/.cache/lt-deb
+          key: ck-tieng-${{ env.LEMO_REF }}-${{ hashFiles('vendor/vieneu-tts/scripts/install.sh', 'vendor/vieneu-tts/scripts/requirements.lock', 'vendor/vieneu-tts/scripts/fetch_models.py') }}-v1
+      - name: Cài giọng đọc
+        timeout-minutes: 60
+        run: LT_W="$GITHUB_WORKSPACE" bash cine3d/opus3d/cloud/may.sh cai tieng
+      - id: lam
+        name: Đọc giọng, trộn tiếng
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/ck.sh tieng
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "ck-${{ inputs.id }}-${{ inputs.h }}-dan", path: "${{ runner.temp }}/ra/dan/dan.tar.gz", compression-level: 0, retention-days: 30, overwrite: true, if-no-files-found: error }
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "ck-${{ inputs.id }}-${{ inputs.h }}-tieng", path: "${{ runner.temp }}/ra/tieng", compression-level: 0, retention-days: 30, overwrite: true, if-no-files-found: error }
+  dung:
+    name: dựng ${{ matrix.phan }}
+    needs: tieng
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: 10, matrix: { phan: "${{ fromJSON(needs.tieng.outputs.phan) }}" } }
+    env: { PHAN: "${{ matrix.phan }}", SO_PHAN: "${{ needs.tieng.outputs.so_phan }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: do
+        name: Đã có sẵn chưa
+        env: { GH_TOKEN: "${{ github.token }}", LT_KIEM_TRUOC: "1" }
+        run: bash cine3d/opus3d/cloud/ck.sh dung
+      - uses: actions/setup-node@v4
+        if: steps.do.outputs.can_cai == 'true'
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        if: steps.do.outputs.can_cai == 'true'
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.cache/ms-playwright
+            ~/.cache/lt-cc0
+            ~/.cache/lt-deb
+          key: ck-dung-${{ env.LEMO_REF }}-${{ hashFiles('cine3d/opus3d/assets/manifest.json') }}-v1
+      - name: Cài máy dựng hình
+        if: steps.do.outputs.can_cai == 'true'
+        timeout-minutes: 50
+        run: LT_W="$GITHUB_WORKSPACE" bash cine3d/opus3d/cloud/may.sh cai dung
+      - id: lam
+        name: Dựng hình
+        if: steps.do.outputs.can_cai == 'true'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: bash cine3d/opus3d/cloud/ck.sh dung
+      - uses: actions/upload-artifact@v4
+        if: steps.lam.outputs.moi == 'true'
+        with: { name: "${{ steps.lam.outputs.ten }}", path: "${{ runner.temp }}/ra/hinh", compression-level: 0, retention-days: 30, overwrite: true, if-no-files-found: error }
