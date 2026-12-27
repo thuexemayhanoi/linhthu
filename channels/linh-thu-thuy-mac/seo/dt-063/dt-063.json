@@ -3,13 +3,13 @@
  "film": "Thân: Khỉ cứu Hổ khỏi lưới thợ săn",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con khỉ: rừng không có Hổ, Khỉ ra làm vua",
  "title_alternatives": [
   "Năm Thân: đêm Khỉ giả tiếng gầm của Hổ",
   "Ngọn đèn thứ mười ở giữa rừng không có nhà ai"
  ],
- "description": "Sự tích con khỉ đứng trong mười hai con giáp bắt đầu từ một ông vua bị treo ngược.\nHổ mắc lưới giữa đêm. Khỉ ngồi trên cành từ chập tối, thấy cả, mà không kêu một tiếng.\n\nMiệng lưới buộc ba lá bùa. Bùa ấy ăn bóng: ai gỡ một lá thì phải để lại một cái bóng. Rừng đêm nay vắng vua, thợ săn thì sắp tới. Con khỉ hay đùa leo lên mỏm đá, ngồi vào đúng chỗ con hổ vẫn ngồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể hổ mắc lưới, khỉ gỡ ra, về sau hổ mang ơn mà xin cho khỉ một chỗ trong mười hai con giáp.\n\nPhần kênh sáng tác: Ngọn đèn thứ mười, ba lá bùa và mấy cái bóng do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThan #ConKhi #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con khỉ đứng trong mười hai con giáp bắt đầu từ một ông vua bị treo ngược.\nHổ mắc lưới giữa đêm. Khỉ ngồi trên cành từ chập tối, thấy cả, mà không kêu một tiếng.\n\nMiệng lưới buộc ba lá bùa. Bùa ấy ăn bóng: ai gỡ một lá thì phải để lại một cái bóng. Rừng đêm nay vắng vua, thợ săn thì sắp tới. Con khỉ hay đùa leo lên mỏm đá, ngồi vào đúng chỗ con hổ vẫn ngồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể hổ mắc lưới, khỉ gỡ ra, về sau hổ mang ơn mà xin cho khỉ một chỗ trong mười hai con giáp.\n\nPhần kênh sáng tác: Ngọn đèn thứ mười, ba lá bùa và mấy cái bóng do kênh kể thêm.\n\nChương:\n0:00 Vua bị treo ngược\n0:55 Người ta đi khoe\n1:31 Ba lá bùa\n2:01 Lạnh thế này\n3:12 Nghe đỡ tối\n4:30 Năm nó còn bé\n5:33 Chào cả nhà\n6:18 Người đặt đèn\n7:02 Bóng khỉ đầy rừng\n7:30 Để đấy\n8:18 Để đèn lại\n8:46 Có người ơi lại\n9:29 Đợi người nhà\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThan #ConKhi #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con khỉ",
  "secondary_keywords": [
   "năm thân",
@@ -49,8 +49,8 @@
   "bùa ăn bóng",
   "ai đang gầm?"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,74 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 691.58,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Vua bị treo ngược"
+  },
+  {
+   "start": 55,
+   "time": "0:55",
+   "title": "Người ta đi khoe"
+  },
+  {
+   "start": 91,
+   "time": "1:31",
+   "title": "Ba lá bùa"
+  },
+  {
+   "start": 121,
+   "time": "2:01",
+   "title": "Lạnh thế này"
+  },
+  {
+   "start": 192,
+   "time": "3:12",
+   "title": "Nghe đỡ tối"
+  },
+  {
+   "start": 270,
+   "time": "4:30",
+   "title": "Năm nó còn bé"
+  },
+  {
+   "start": 333,
+   "time": "5:33",
+   "title": "Chào cả nhà"
+  },
+  {
+   "start": 378,
+   "time": "6:18",
+   "title": "Người đặt đèn"
+  },
+  {
+   "start": 422,
+   "time": "7:02",
+   "title": "Bóng khỉ đầy rừng"
+  },
+  {
+   "start": 450,
+   "time": "7:30",
+   "title": "Để đấy"
+  },
+  {
+   "start": 498,
+   "time": "8:18",
+   "title": "Để đèn lại"
+  },
+  {
+   "start": 526,
+   "time": "8:46",
+   "title": "Có người ơi lại"
+  },
+  {
+   "start": 569,
+   "time": "9:29",
+   "title": "Đợi người nhà"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {

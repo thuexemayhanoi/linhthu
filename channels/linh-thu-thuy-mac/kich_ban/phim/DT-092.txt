@@ -1,0 +1,437 @@
+title: Đầu Trâu Mặt Ngựa|Hai kẻ gác cổng|địa ngục
+slug: dt-092
+ma: DT-092
+phut: 13
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+trau | lt:E27 | N32 | Đầu Trâu |
+ngua | lt:E28 | N10 | Mặt Ngựa |
+luc | ng:F29/G04/H04 | N04 | cụ Lực,ông lão chăn trâu |
+gai | ng:F28/G03/H05 | N19 | cái Mơ,cháu gái | o.s=.68
+quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+diem | lt:E25 | N33 | Diêm Vương | o.vua=4
+cai | ng:F09/G13/H12 | N32 | anh lính cao |
+kem | ng:F09/G13/H03 | N10 | anh lính gầy |
+con | lt:D57 | N32 | con trâu |
+nghe | lt:D57 | N32 | con nghé | o.s=.42
+bach | lt:D61 | N10 | con ngựa |
+== @intro | lt:J14 | night | O45 | 5
+@ trau L2 nghiem gac ; ngua R2 nghiem gac
+# Hồi một · Tiếng móng gõ
+## Trước cửa một ngôi nhà
+== Tiếng móng trên nền đá | lt:I21 | night | O45 | 5
+fx M02@0,-2
+@ trau L1 nghiem dung ; ngua R1 nghiem dung
+sfx P040*.3 P097*.6
+! full trau
+N: Tiếng móng gõ trên nền đá. Cộp, cộp. Tới trước cửa một ngôi nhà thì dừng lại.
+~ 1.2
+! mcu ngua
+N: Người ta gọi họ là Đầu Trâu, Mặt Ngựa. Ai nghe tiếng móng của họ, đều chưa kịp kể lại với ai.
+~ 1.6
+== Sợi xích tự bay | lt:I21 | night | O36 | 6
+p L98@.2,.2*.6
+fx M30@L98
+@ trau L1 nghiem gac >ngua ; ngua R1 nghiem gac >trau
+sfx P097*.8 P161*.5
+! two trau ngua
+TRAU: Tên?
+NGUA: Lực. Tám mươi mốt tuổi. Chăn trâu.
+~ .8
+! ins L98
+N: Lệnh bài bay lên, xoay một vòng tìm tên. Sợi xích trên tay Mặt Ngựa tự bò qua khe cửa.
+~ 1
+! mcu trau
+TRAU: Nhanh lên. Đêm nay còn sáu nhà.
+~ 1.8
+== Ông lão chưa ngủ | lt:K03 | night | O49 | 5
+p L10@.9,-.3
+@ luc C nghi ngoi
+sfx P097*.4 P109*.3
+! full luc
+N: Trong nhà có một ông lão mù, đang ngồi vá cái dây thừng. Sợi xích trườn tới chân ông.
+~ .8
+! mcu luc
+LUC: Trâu nhà ai đi chân thấp chân cao thế kia? Vào đây ta xem.
+~ 2.2
+== Hai người gác cổng đứng ngẩn | lt:K03 | night | O31 | 6
+p L10@1.6,-.6
+@ luc C hien ngoi >trau ; trau L3 ngac dung >luc ; ngua R3 ngac dung >luc
+sfx P042*.4
+! two luc trau
+TRAU: Ông… ông không sợ à?
+LUC: Sợ gì? Nghe tiếng chân là biết. Chân sau bên trái. Đau lâu chưa?
+~ 1
+! mcu ngua
+NGUA: Này. Anh đau chân à?
+~ .8
+! mcu trau
+TRAU: Có ai hỏi đâu mà nói.
+~ 2
+== Trên đường tới đây | lt:I17 | night | O31 | 12
+@ trau L1 nghiem dung >ngua ; ngua R1 nghi dung >trau
+sfx P040*.2
+! two ngua trau
+NGUA: Nhà lúc nãy, anh có thấy cái mặt ông phú hộ không?
+TRAU: Ông ấy trèo lên nóc tủ.
+NGUA: Nhà trước nữa thì chui vào chum.
+~ .8
+! mcu trau
+TRAU: Hôm nào có người mời mình ngồi thì chắc tôi ngã mất.
+~ 1.6
+## Rửa chân
+== Chậu nước ấm | lt:K03 | night | O50 | 7
+p L10@1.6,-.6
+@ luc L1 hien ngoi >trau ; trau R1 lo ngoi >luc ; ngua R4 nghi dung
+sfx P109*.3
+! two luc trau
+LUC: Để yên. Có mảnh đá dăm nằm trong móng đây này.
+TRAU: Á!
+LUC: To xác thế mà kêu.
+~ 1
+! mcu trau
+N: Đầu Trâu gác cổng âm phủ, ai thấy cũng quỳ. Bây giờ ông ngồi bệt dưới đất, để người ta gỡ đá trong móng.
+~ 1.4
+! mcu ngua
+NGUA: Ông ơi. Xem hộ tôi cái gáy với. Ngứa quá —
+TRAU: Đang làm việc mà!
+~ 1.8
+== Chuyện chưa xong | lt:K03 | night | O50 | 8
+p L10@1.6,-.6
+@ luc C nghi ngoi >ngua ; trau L3 hien ngoi ; ngua R3 nghiem dung >luc
+sfx P097*.3
+! two ngua luc
+NGUA: Thưa ông. Bọn tôi… bọn tôi tới đón ông.
+LUC: Ta biết. Ta nghe tiếng xích từ ngoài ngõ rồi.
+~ 1
+! mcu luc
+LUC: Nhưng con trâu nhà ta đêm nay đẻ. Lứa đầu. Nghé nằm ngược.
+~ 1.2
+LUC: Hai chú đợi ta một canh, được không?
+~ 1.8
+== Cái Mơ mang nước | lt:K03 | night | O50 | 9
+p L10@1.6,-.6
+@ gai L1 nghi dung >ngua ; ngua R1 lo dung >gai ; luc L4 hien ngoi
+sfx P109*.3
+! two gai ngua
+GAI: Ông ơi, nhà có khách ạ?
+LUC: Ừ. Rót nước mời hai chú.
+~ .6
+GAI: Chú uống bằng bát hay bằng chậu ạ?
+~ .8
+! mcu ngua
+NGUA: Dạ… bát.
+~ 1
+! mcu ngua
+N: Mặt Ngựa cầm cái bát bằng hai tay. Sáu trăm năm rồi, chưa ai rót cho ông chén nước nào.
+~ 1.8
+== Luật là luật | lt:I21 | night | O31 | 7
+@ trau L1 nghiem dung >ngua ; ngua R1 lo dung >trau
+sfx P097*.3
+! two trau ngua
+NGUA: Không được đâu. Trễ một khắc là phải khai.
+TRAU: Tôi biết.
+NGUA: Diêm Vương mà hỏi —
+TRAU: Tôi biết!
+~ 1
+! mcu ngua
+NGUA: Thế sao anh lại xắn tay áo?
+~ 1.8
+== Đợi một canh | lt:I21 | night | O31 | 11
+@ trau L1 nghi ngoi >ngua ; ngua R1 lo ngoi >trau
+sfx P109*.4
+! two trau ngua
+NGUA: Khai thế nào bây giờ?
+TRAU: Khai là đường xa.
+NGUA: Nhà này gần nhất mà!
+TRAU: Thì khai là… lạc.
+~ .8
+! mcu ngua
+NGUA: Hai kẻ gác cổng đi lạc. Hay thật.
+~ 1.8
+# Hồi hai · Ngày trước họ là ai
+## Hai người lính
+== Bóng trên vách | lt:J14 | night | O49 | 8
+fx M23@-1.6,-1.2
+@ quy C nghi gac
+sfx P164*.3
+! full quy
+N: Ít người biết, ngày trước họ không có đầu trâu, cũng chẳng có mặt ngựa. Anh lính quỷ gác thay đêm ấy kể lại.
+~ .8
+! mcu quy
+QUY: Hai ông ấy từng là người đấy. Lính tải lương. Nổi tiếng khắp cả quân doanh vì… đánh khỏe.
+~ .8
+QUY: Không phải đánh giặc đâu.
+~ 2
+== Con đường tải lương | lt:I16 | dusk | O36 | 6
+@ cai L1 gian dung >con ; con R2 buon keocay ; kem L4 gian dung
+sfx P042*.6 P022*.2
+! two cai con
+CAI: Đi! Sao đứng lì ra đấy?
+~ .6
+! mcu kem
+KEM: Nó giả vờ mệt đấy. Tao lạ gì!
+~ .8
+! mcu con
+N: Con trâu kéo xe ba ngày không nghỉ. Chân sau của nó có mảnh đá dăm. Nó đứng lại, là để nói điều ấy.
+~ 1.6
+== Con ngựa | lt:I16 | night | O49 | 7
+@ bach R1 buon khongcanh ; kem L2 gian dung >bach
+sfx P039*.5
+! two kem bach
+KEM: Còn mày nữa. Đêm nay khỏi ăn!
+~ .8
+! mcu bach
+N: Con ngựa bị yên cọ, sau gáy lở một mảng. Nó cứ dụi đầu vào thân cây. Người ta tưởng nó hư.
+~ 1.6
+== Sáng hôm sau | lt:I16 | dawn | O49 | 8
+@ cai L1 buon dung ; kem R1 buon dung
+sfx P004*.4
+! full cai
+N: Sáng ra, trâu nằm bên đường, ngựa nằm bên đường. Hai người lính đứng cạnh cái xe, không ai kéo nữa.
+~ 1
+! two kem cai
+KEM: Hay là… hôm qua nó mệt thật?
+~ 1.4
+! mcu cai
+CAI: Mình có hỏi đâu.
+~ 2.2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ quy L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Đầu Trâu có gốc từ kinh sách nhà Phật. Mặt Ngựa thì người Trung Hoa thêm vào sau, cho có đôi. Dân gian vẫn dặn nhau, ở ác với trâu ngựa thì xuống dưới sẽ gặp họ.
+~ .6
+N: Còn hai người lính tải lương và ông lão mù là kênh Chuyện Linh Thú viết thêm.
+~ 1.6
+## Bản án
+== Trước Diêm Vương | lt:J16 | night | O47 | 5
+@ diem C nghiem ngutoa ; cai L2 so dung >diem ; kem R2 so dung >diem
+sfx P110*.7
+! full diem
+N: Khi hai người ấy xuống tới đây, Diêm Vương hỏi đúng một câu.
+DIEM: Vì sao các ngươi đánh nó?
+~ .8
+! two cai kem
+CAI: Bẩm, vì nó không chịu nói nó đau.
+~ .6
+KEM: Dạ, nó là con vật mà —
+~ 1
+! mcu diem
+DIEM: Được. Vậy các ngươi nói hộ nó đi.
+~ 2
+== Bóng đổi hình | lt:J16 | night | O24 | 6
+fx! M17@trau
+fx! M17@ngua
+@ trau L1 so dung ; ngua R1 so dung ; diem BC nghiem dung
+sfx P105*.7 P041*.4
+! two trau ngua
+N: Bóng của họ trên nền đá mọc ra sừng, mọc ra bờm. Họ nhìn xuống bóng, rồi đưa tay lên sờ mặt.
+~ 1.2
+! mcu ngua
+NGUA run: Ngứa. Sao gáy tôi ngứa thế này?
+~ .8
+! mcu trau
+TRAU: Chân tôi. Chân sau bên trái.
+~ 2
+== Gác cổng | lt:J14 | night | O45 | 9
+@ trau L2 buon gac ; ngua R2 buon gac
+sfx P164*.4
+! two trau ngua
+N: Từ đấy họ gác cổng. Ai cũng sợ họ. Họ đau thì chẳng ai hỏi, giống như ngày xưa họ chẳng hỏi ai.
+~ 1.2
+NGUA: Anh có thấy mỏi không?
+~ .8
+TRAU: Đừng nói. Nói ra người ta bảo mình giả vờ.
+~ 2.2
+# Hồi ba · Một canh
+## Trong chuồng
+== Con trâu đẻ | lt:K21 | night | O36 | 6
+p L10@1.7,-.6
+@ con R2 lo nam ; luc L1 lo ngoi >con ; trau L4 lo dung >con
+sfx P042*.6
+! two luc con
+N: Trong cái chuồng đất, con trâu mẹ thở phì phò. Ông lão mù sờ bụng nó, trán đầy mồ hôi.
+LUC: Nghé nằm ngược rồi. Tay ta yếu, không xoay được.
+~ 1
+! mcu trau
+TRAU: Để tôi.
+~ 1.6
+== Đầu Trâu hỏi | lt:K21 | night | O50 | 7
+p L10@1.7,-.6
+@ con R2 lo nam ; trau L1 hien ngoi >con ; ngua L4 lo dung
+sfx P042*.4
+! two trau con
+TRAU: Này. Đau ở đâu?
+~ 1.2
+! mcu con
+N: Con trâu mẹ quay đầu lại. Nó nhìn cái đầu trâu to tướng ấy, rồi thở ra một hơi dài.
+~ .8
+! mcu trau
+TRAU: Bên này à? Ừ. Biết rồi. Chịu khó một tí.
+~ 1.4
+! mcu ngua
+NGUA: Anh hiểu nó nói gì à?
+~ .8
+! mcu trau
+TRAU: Tôi hỏi thì nó nói.
+~ 2.2
+== Ông lão kể | lt:K21 | night | O50 | 12
+p L10@1.7,-.6
+@ luc L1 hien ngoi >trau ; trau R1 nghi ngoi >luc ; con R4 lo nam
+sfx P042*.3
+! two luc trau
+TRAU: Ông chăn trâu bao năm rồi?
+LUC: Bảy mươi năm. Hồi còn sáng mắt, ta cũng hay quát nó.
+~ .8
+TRAU: Rồi sao ông thôi?
+~ .6
+! mcu luc
+LUC: Mắt mù rồi, ta mới nghe được. Mỗi bước nó đi là nó đang nói đấy.
+~ 1.6
+! mcu trau
+N: Đầu Trâu cúi nhìn bốn cái móng của mình. Lâu lắm rồi, ông mới thấy chúng cũng là chân.
+~ 2
+== Mặt Ngựa giữ đèn | lt:K21 | night | O31 | 8
+p L10@.2,.3
+@ ngua L1 so dung >gai ; gai R1 vui dung >ngua
+sfx P109*.4
+! two gai ngua
+GAI: Chú ơi, chú giơ đèn cao lên! Chú che hết của ông cháu rồi!
+NGUA: Vâng. Vâng. Thế này được chưa cô?
+~ .8
+! mcu gai
+GAI: Sao mặt chú dài thế?
+~ .6
+! mcu ngua
+NGUA: Tại… tại chú hay buồn.
+~ 1
+! mcu gai
+GAI: Thế chú cúi xuống đây. Cháu gãi gáy cho.
+~ 2
+== Con nghé | lt:K21 | dawn | O50 | 9
+p L10@1.7,-.6
+@ nghe R1 vui dung ; luc L1 vui ngoi >nghe ; trau L4 vui ngoi
+sfx P106*.4 P042*.3
+! full nghe
+N: Gà gáy lần thứ nhất thì con nghé ra. Nó đứng dậy, ngã, rồi lại đứng dậy.
+~ 1
+! mcu luc
+LUC: Tai có vểnh không? Mũi có ướt không?
+~ .6
+! two trau luc
+TRAU: Có. Có cả. Nó đang nhìn tôi.
+~ 1.2
+! mcu trau
+N: Con nghé đi loạng choạng tới, rúc đầu vào ngực Đầu Trâu. Nó nhận nhầm. Đầu Trâu ngồi yên, không dám thở mạnh.
+~ 2.4
+## Đi thôi
+== Ông lão đứng dậy | lt:I21 | dawn | O50 | 8
+@ luc C vui dung ; trau L3 buon dung >luc ; ngua R3 buon dung >luc
+sfx P106*.3
+! full luc
+LUC: Xong rồi. Đi thôi hai chú.
+~ 1
+! two ngua luc
+N: Mặt Ngựa cầm sợi xích, cứ xoay đi xoay lại trong tay. Cuối cùng ông cuộn nó lại, đút vào túi.
+NGUA: Đường trơn. Ông vịn vào vai tôi mà đi.
+~ 1.8
+== Cái Mơ hỏi | lt:I21 | dawn | O50 | 12
+@ gai L1 buon dung >ngua ; ngua R1 buon dung >gai
+sfx P106*.3
+! two gai ngua
+GAI: Chú đưa ông cháu đi đâu?
+~ 1
+NGUA: Đi… đi xa một tí.
+GAI: Ông cháu không nhìn thấy đường đâu.
+~ .8
+! mcu ngua
+NGUA: Chú biết. Chú dắt.
+~ 1
+! mcu gai
+GAI: Chú đi chậm thôi nhé.
+~ 2.2
+== Đi qua sương | lt:I17 | dawn | O45 | 10
+fx M22 M21@.1,-.3*.35
+@ trau L2 hien dung >luc ; luc C vui dung ; ngua R2 hien dung >luc
+sfx P040*.2
+! two trau luc
+LUC: Chân còn đau không?
+TRAU: Hết rồi ạ.
+~ .8
+LUC: Nói dối. Ta nghe thấy mà.
+~ 1
+! mcu trau
+TRAU: Dạ. Còn hơi hơi.
+~ 2
+# Hồi bốn · Trả lại mặt người
+== Diêm Vương gọi | lt:J16 | night | O47 | 6
+@ diem C nghiem ngutoa ; trau L2 lo dung >diem ; ngua R2 lo dung >diem
+sfx P110*.6
+! two diem trau
+DIEM: Trễ một canh. Có gì để khai không?
+TRAU: Bẩm, con hỏi trâu.
+~ .6
+DIEM: Hỏi gì?
+TRAU: Hỏi nó đau ở đâu.
+~ 1.8
+! mcu diem
+N: Diêm Vương gấp cuốn sổ lại. Ngài đợi câu ấy đã rất lâu.
+DIEM: Hết hạn rồi. Ta trả lại mặt người cho các ngươi.
+~ 2
+== Hai người nhìn nhau | lt:J16 | night | O50 | 7
+@ trau L1 nghi dung >ngua ; ngua R1 nghi dung >trau ; diem BC nghi dung
+sfx P109*.3
+! two trau ngua
+NGUA: Anh muốn lấy lại không?
+TRAU: Còn anh?
+~ 1
+! mcu ngua
+NGUA: Có mặt người thì… ai xuống đây cũng chỉ thấy hai thằng lính.
+~ .8
+! mcu trau
+TRAU: Còn mặt này, có người hỏi, trâu nhà ai đau chân thế.
+~ 2.2
+! mcu diem
+DIEM: Tùy các ngươi.
+~ 1.6
+== Cụ Lực qua cổng | lt:J14 | dawn | O50 | 13
+@ luc L1 vui dung >trau ; trau R1 hien gac >luc ; ngua R4 hien gac
+sfx P164*.5
+! two luc trau
+LUC: Tới cổng rồi à? Ta nghe gió nó khác.
+TRAU: Vâng. Ông cứ đi thẳng. Đường phía trước bằng lắm.
+~ .8
+LUC: Này. Hai chú ở đây có ai thay móng cho không?
+~ .8
+TRAU: Dạ không.
+~ .8
+! mcu luc
+LUC: Thế thì tệ quá. Để ta bảo người ta.
+~ 2
+== Người mới tới cổng | lt:J14 | night | O50 | 11
+@ trau L2 hien gac >gai ; ngua R2 hien gac ; quy C vui dung
+sfx P164*.4
+! two ngua trau
+N: Nên bây giờ, xuống tới cổng, bạn vẫn sẽ gặp một cái đầu trâu và một cái mặt ngựa. Trông thì dữ lắm.
+~ .8
+! mcu trau
+TRAU: Tên?
+~ .8
+TRAU: Tuổi?
+~ .8
+TRAU: Đi đường xa, có đau chân không?
+~ 2.4
+== Con nghé ngoài đồng | lt:I21 | dawn | O50 | 10
+@ nghe C vui di ; gai L2 vui dung >nghe
+sfx P106*.3 P042*.2
+! full nghe
+N: Con vật không biết nói. Nó chỉ đứng lại, nằm xuống, bỏ ăn, dụi đầu vào gốc cây.
+~ 1.2
+! mcu nghe
+N: Hôm nay nếu con mèo con chó nhà bạn có gì là lạ, đừng vội mắng. Hỏi nó một câu trước đã nhé.
+~ 2.8
