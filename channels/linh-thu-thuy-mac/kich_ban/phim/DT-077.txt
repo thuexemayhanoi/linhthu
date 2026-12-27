@@ -1,0 +1,661 @@
+title: Cô gái áo xanh|Hát thật khẽ|kẻo có người nghe
+slug: dt-077
+ma: DT-077
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+vu | ng:F06/G09/H02 | N09 | Vu Cảnh,cậu Vu |
+luc | ng:F32/G02/H06 | N17 | cô gái áo xanh,cô Lục |
+ong | lt:D72 | N17 | con ong,con ong xanh | o.s=1.3
+nhen | lt:D75 | N18 | con nhện | o.s=.85
+to | ng:F30/G14/H08 | N15 | bà Tơ,bà thợ dệt |
+tieu | ng:F14/G01/H01 | N12 | chú tiểu | o.s=.62
+su | ng:F14/G01/H04 | N08 | sư cụ |
+== @intro | lt:K01 | night | O49 | 4
+@ ong C nghiem bay
+# Hồi một · Tiếng hát nhỏ nhất
+## Một chữ
+== Trên bàn viết | lt:K01 | night | O49 | 5
+p L25@1.1,.2*3
+@ ong C buon hutmat ; vu BL3 ngac dung >ong
+sfx P076*.5
+! full ong
+N: Nửa đêm, có một con ong bò lên nghiên mực. Nó dìm cả người xuống mực.
+~ .8
+@ ong ->L1 buon vietchu t=4
+fx M19@-1,.5
+sfx P113*.6
+! ms ong
+N: Rồi nó bò trên tờ giấy trắng. Bò rất chậm, để lại một nét. Lại một nét.
+~ 1
+! mcu vu
+VU be: Đừng. Đừng viết nữa. Cô nghỉ đi —
+~ 1.2
+! full ong
+N: Nó viết đúng một chữ.
+~ 2.2
+== Sân chùa Lễ Tuyền, ba tháng trước | lt:J04+I02 | dawn | O36 | 6
+@ tieu L1 vui dung >vu ; vu R1 vui dung >tieu ; ong XR vui bay
+sfx P055*.5 P109*.4
+! two tieu vu
+N: Vu Cảnh là học trò nghèo, xin ở nhờ trong chùa để ôn thi. Chú tiểu dẫn anh đi xem chỗ ở.
+TIEU: Đây là phòng của thí chủ. Cửa sổ rách giấy, chưa có tiền dán.
+VU: Không sao. Mát.
+TIEU: Kia là lầu chuông. Nhưng chùa mình không đánh chuông đâu ạ.
+VU ngac: Chùa mà không đánh chuông?
+~ .6
+TIEU: Sư cụ dặn thế. Con hỏi thì cụ bảo, tai cụ điếc, đánh làm gì cho mỏi tay.
+~ 1.2
+! full ong
+N: Lúc ấy có một con ong bay qua giữa hai người. Con ong màu xanh. Chẳng ai để ý.
+~ 1.8
+## Người khen ngoài cửa sổ
+== Phòng học ban đêm | lt:K01 | night | O49 | 6
+p L10@.3,.4
+@ vu C lo ngoi ; luc OR vui dung
+sfx P030*.4 P114*.6
+! ms vu
+N: Đêm nào Vu Cảnh cũng đọc sách tới khuya. Đọc to, để khỏi ngủ gật.
+~ .6
+LUC vong: Công tử chăm học quá nhỉ!
+~ 1
+! mcu vu
+VU so: Ai đấy?
+~ 1
+@ luc ->R2 vui t=2.5
+sfx P091*.6 P071*.5
+! full luc
+N: Cửa không cài. Một cô gái bước vào, áo xanh, váy dài, cái lưng nhỏ như thắt lại được bằng một sợi chỉ.
+~ .8
+! two vu luc
+VU: Cô… cô ở nhà nào? Quanh đây toàn rừng.
+LUC cuoi: Chàng nhìn xem. Thiếp có giống con gì biết cắn người không?
+VU: Không.
+LUC: Thế thì hỏi kỹ làm gì?
+~ 1.6
+== Phòng học, đêm thứ bảy | lt:K01 | night | O50 | 7
+p L10@0,.4 L54@.5,.3
+@ vu L1 vui ngoi >luc ; luc R1 vui ngoi >vu
+sfx P117*.4 P030*.3
+! two vu luc
+N: Từ hôm ấy, đêm nào cô cũng tới, gà gáy thì về. Hai người uống trà, nói chuyện sách. Cô chỉ xin một thứ, là mật bỏ vào trà.
+VU: Bốn thìa rồi đấy.
+LUC: Còn nhạt.
+~ .8
+! mcu luc
+N: Hôm ấy họ nói sang chuyện đàn hát. Cung nào vào, phách nào ra, cô biết hết.
+VU ngac: Cô rành thế này, chắc cô hát hay lắm!
+~ .6
+LUC: Thiếp không hát.
+VU: Hát một câu thôi.
+LUC lo: Không được.
+VU: Sao không được?
+~ 1
+! cu luc
+LUC be: Sợ có người nghe mất.
+~ 1.8
+== Bài hát | lt:K01 | night | O49 | 7
+p L10@0,.4
+@ vu L1 vui ngoi >luc ; luc R1 nghi ngoi >vu
+! two vu luc
+VU: Ở đây có mỗi tôi, với chú tiểu ngủ như chết.
+LUC: Chàng cứ ép.
+~ .8
+LUC: Thiếp hát khẽ thôi. Chàng ghé tai vào.
+~ .8
+sfx P143*.5 P168*.25
+! mcu luc
+N: Cô gõ mũi giày xuống chân giường làm nhịp, rồi hát. Tiếng hát nhỏ như sợi tơ. Phải nín thở mới nghe được.
+~ 1.2
+! cu vu
+N: Nhưng lắng vào rồi thì nó uốn lên, lượn xuống, đi thẳng vào trong lòng.
+~ 2.4
+@ luc lo dung
+! full luc
+N: Hát xong, cô đứng phắt dậy. Cô mở cửa, nhìn ra ngoài. Rồi cô đi vòng quanh nhà một lượt.
+sfx P091*.5 P071*.4
+~ .8
+! two vu luc
+VU cuoi: Cô tìm ai?
+LUC: Xem ngoài cửa sổ có ai không.
+VU: Người ta bảo, chim phải tên mới sợ cành cong. Cô lo xa quá.
+~ 1
+! mcu luc
+LUC: Chỗ thiếp ở, ai hát to thì không thấy về nữa.
+~ 2
+# Hồi hai · Bà thợ dệt
+## Con gì vo ve
+== Bữa sáng ở chùa | lt:J04+I02 | day | O41 | 7
+p L53@0,.3*1.2
+@ tieu L1 nghi ngoi >vu ; vu R1 lo ngoi >tieu ; su BC vui ngoi
+sfx P055*.4 P118*.4
+! two tieu vu
+TIEU: Thí chủ ơi, đêm qua phòng thí chủ có con gì vo ve ấy.
+VU: Muỗi.
+TIEU: Muỗi gì mà vo ve có vần có điệu?
+~ .8
+VU: Ăn cháo đi.
+TIEU: Với lại, sao hũ mật của chùa vơi nhanh thế ạ?
+~ .8
+! mcu vu
+VU: Tôi ho.
+~ .6
+TIEU: Con có nghe thí chủ ho đâu —
+VU: Ăn cháo đi!
+~ 1.4
+! full su
+N: Sư cụ ngồi bên cạnh, tai điếc, chẳng nghe được gì. Thế mà cụ cứ cúi xuống bát cháo, cười.
+~ 1.8
+== Phòng học, đêm rằm | lt:K01 | night | O50 | 7
+p L10@0,.4 L54@.5,.3
+@ vu L1 lo ngoi >luc ; luc R1 vui ngoi >vu
+sfx P114*.6 P030*.3
+! two vu luc
+VU: Cô nghe tôi đọc bài này nhé. Bài này mà hỏng thì năm nay tôi lại trượt.
+LUC: Chàng trượt mấy lần rồi?
+VU: Ba.
+~ .6
+LUC: Thiếp ngủ gật mấy lần rồi, chàng có biết không?
+~ 1
+! mcu vu
+VU: Mấy lần?
+LUC: Cũng ba.
+~ 1.2
+! two vu luc
+VU: Dở thế cơ à?
+LUC: Không dở. Nhưng câu nào chàng cũng nói to. Người ta nghe hết rồi thì còn ngóng gì nữa.
+~ .8
+! mcu vu
+VU: Thế phải viết thế nào?
+~ .6
+! mcu luc
+LUC: Chỗ nào quý nhất thì nói khẽ thôi.
+~ 1.8
+== Ngoài cửa sổ rách | lt:J04+I02 | night | O36 | 8
+@ tieu C nghi dung
+sfx P030*.5 P066*.3
+! full tieu
+N: Đêm ấy chú tiểu dậy uống nước. Đi ngang phòng Vu Cảnh, chú nghe tiếng nói chuyện, bèn kiễng chân, ghé mắt vào chỗ rách.
+~ 1
+! mcu tieu
+TIEU thitham: Ơ kìa…
+~ 1.2
+== Nhìn qua chỗ rách | lt:K01 | night | O49 | 7
+p L10@0,.4 L54@.5,.3
+@ vu L2 vui ngoi >ong ; ong R1 vui noi >vu
+sfx P168*.4 P117*.4
+! two vu ong
+N: Trong phòng chỉ có Vu Cảnh, đang rót trà, cười nói rất vui. Người ngồi trước mặt anh, là một con ong.
+~ 1.4
+VU: Cô uống thêm chén nữa nhé?
+~ .8
+! full ong
+N: Con ong gật đầu.
+~ 1.8
+== Sáng hôm sau ở giếng | lt:J04+J09+I02 | dawn | O36 | 7
+@ tieu L1 lo dung >vu ; vu R1 vui dung >tieu
+sfx P055*.4 P012*.3
+! two tieu vu
+TIEU: Thí chủ này. Đọc sách nhiều quá thì đầu có làm sao không ạ?
+VU: Không sao.
+TIEU: Hay thí chủ nghỉ mấy hôm đi. Con hái lá xông cho.
+VU ngac: Tôi có ốm đâu?
+~ .8
+! mcu tieu
+TIEU be: Vâng. Ai cũng nói thế ạ.
+~ 2
+== Hiên sau lầu chuông | lt:J04+I02 | dusk | O31 | 8
+@ to R1 nghiem ngoi >vu ; vu OL vui dung
+@ vu ->L1 vui >to
+sfx P003*.4 P170*.4
+! two vu to
+N: Sau lầu chuông có một bà cụ ngồi dệt vải. Khung cửi không thấy đâu, chỉ thấy tay bà đưa qua đưa lại, nhanh thoăn thoắt.
+VU: Cháu chào cụ. Cụ là người trong chùa ạ?
+TO: Tôi ở nhờ. Dưới mái hiên này.
+VU: Cụ dệt gì mà mỏng thế?
+TO: Dệt màn.
+~ .8
+! mcu to
+TO: Cậu ở phòng có cái cửa sổ rách phải không? Đêm đêm tôi nghe có tiếng hát.
+~ 1
+! mcu vu
+VU so: Không… Chắc cụ nghe nhầm. Cháu đọc sách đấy ạ.
+~ .8
+! mcu to
+TO cuoi: Tai tôi thì không nhầm. Tôi nghe bằng tay cơ.
+~ 1.8
+! full to
+N: Bà cụ để một ngón tay lên sợi tơ. Sợi tơ rung rung. Bà gật đầu, như người đang nếm canh.
+~ 2.2
+== Đêm mưa | lt:K01 | night | O49 | 8
+p L10@0,.4
+@ vu L1 lo dung >luc ; luc R1 lo ngoi >vu
+sfx P006*.6
+! two vu luc
+VU: Hiên sau có bà cụ hỏi thăm cô đấy.
+@ luc so dung
+LUC so: Bà cụ nào?
+VU: Bà cụ dệt màn. Tóc bạc.
+~ 1
+! cu luc
+LUC be: Bà ấy có mấy tay?
+~ 1
+! mcu vu
+VU cuoi: Hai chứ mấy! Cô hỏi lạ.
+~ 1.2
+! two vu luc
+LUC: Chàng hứa với thiếp một chuyện. Bài hát hôm nọ, chàng đừng hát ra ngoài. Huýt sáo cũng đừng.
+VU: Có mỗi thế thôi à?
+LUC: Có mỗi thế thôi.
+~ .6
+VU: Hứa!
+~ 2
+## Huýt sáo
+== Giếng chùa buổi sớm | lt:J04+J09+I02 | dawn | O36 | 6
+@ vu C vui dung ; to OR nghiem ngoi
+sfx P055*.5 P012*.3
+! full vu
+N: Lời hứa ấy, Vu Cảnh giữ được chín ngày.
+~ .8
+N: Ngày thứ mười trời đẹp. Anh ra giếng múc nước, bụng đang vui, miệng chúm lại lúc nào không hay.
+sfx P143*.35
+~ 1.6
+! mcu vu
+N: Anh huýt sáo. Đúng bài ấy, không sai một nhịp.
+~ 1.4
+== Dưới mái hiên | lt:K03 | day | O31 | 8
+fx M25@0,-1.2
+@ nhen C nghiem dung
+sfx P170*.7
+! ms nhen
+N: Ở hiên sau, có một sợi tơ rung lên.
+~ 1.2
+@ nhen gian noi
+NHEN thitham: À. Nhịp ba. Nghỉ. Rồi nhịp hai.
+~ 1
+! full nhen
+N: Bà cụ thợ dệt có tám cái chân. Ba tháng nay bà dệt đủ mọi thứ bẫy, mà thiếu đúng một thứ. Bà không biết con ong ấy bay theo nhịp nào.
+~ 1.2
+NHEN: Bây giờ thì biết rồi.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ ong L2 nghiem bay
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện này trong Liêu Trai chí dị tên là Lục Y Nữ, nghĩa là cô gái áo xanh, Bồ Tùng Linh kể rất ngắn. Tiếng hát sợ người nghe, con nhện dưới hiên, chữ viết bằng mực, đều có trong sách.
+N: Còn chú tiểu, sư cụ, bà thợ dệt và câu huýt sáo là kênh Chuyện Linh Thú đặt thêm.
+~ 1.4
+# Hồi ba · Tiếng kêu dưới hiên
+## Đêm nay không vui
+== Phòng học, đêm cuối | lt:K01 | night | O50 | 8
+p L10@0,.4 L54@.5,.3
+@ vu L1 vui ngoi >luc ; luc R1 buon ngoi >vu
+sfx P003*.4
+! two vu luc
+VU: Mật đây. Hôm nay tôi cho năm thìa.
+~ .8
+N: Cô không uống. Cô cứ nhìn ra cửa sổ.
+VU: Cô sao thế?
+LUC: Không biết. Từ chiều tới giờ trong ngực cứ đập loạn lên.
+~ .8
+VU: Mí mắt giật, tim đập nhanh, ai chẳng có lúc. Sách nói thế.
+LUC: Sách nào?
+VU: Sách… tôi vừa nghĩ ra.
+~ 1
+! mcu luc
+LUC cuoi: Chàng nói dối kém lắm.
+~ 1.4
+! two vu luc
+LUC: Có hôm nào chàng lỡ miệng không?
+~ 1.4
+! cu vu
+N: Vu Cảnh nhớ ra cái giếng. Tai anh nóng bừng lên.
+VU be: Có một lần. Ở ngoài giếng. Có mỗi —
+~ 1
+! mcu luc
+LUC: Một lần là đủ.
+~ 2.2
+== Trước cửa phòng | lt:J04+I02 | night | O50 | 7
+@ vu L1 lo dung >luc ; luc R1 lo dung >vu
+sfx P003*.4 P153*.3
+! two vu luc
+N: Gà gáy lần thứ nhất. Cô ra tới cửa, rồi quay vào. Ra, rồi lại quay vào.
+VU: Hay cô ở lại tới sáng?
+LUC: Sáng thì thiếp không ở được.
+~ .6
+LUC: Chàng đưa thiếp ra. Đứng đấy nhìn, bao giờ thiếp qua khỏi góc tường hẵng vào nhé.
+VU: Ừ. Tôi đứng đây.
+~ .8
+@ luc ->R4 lo t=4
+sfx P071*.5
+! full luc
+N: Cô đi dọc theo hiên. Tới góc tường, cô ngoảnh lại một cái. Rồi khuất.
+@ luc ->OR lo t=2
+~ 1.6
+! mcu vu
+N: Anh thở phào. Anh quay vào, tính đi ngủ.
+~ 1.4
+LUC het: Cứu thiếp với!
+~ 1.2
+@ vu ->OR so chay
+sfx P070*.8
+! track vu
+N: Anh chạy ra tới góc tường. Không có ai cả. Tiếng kêu ở ngay trên đầu.
+~ 2
+## Lưới dưới mái hiên
+== Mạng nhện | lt:K03 | night | O31 | 8
+fx M25@.6,-1
+@ nhen R2 gian dung >ong ; ong L1 so noi >nhen
+sfx P170*.8 P168*.7
+! two nhen ong
+N: Dưới mái hiên có một tấm lưới, dệt đúng ba tháng. Giữa lưới có một con ong xanh.
+ONG run: Bà Tơ. Bà già rồi, thịt thiếp có được bao nhiêu —
+NHEN: Ta không cần thịt.
+~ 1
+ONG: Thế bà cần gì?
+~ .8
+! mcu nhen
+NHEN: Bảy mươi năm nay, cứ ta tới đâu là ở đấy im bặt. Dế nín. Ve nín. Chưa bài nào ta được nghe hết.
+~ 1.2
+NHEN gian: Hát đi. Hát hết, rồi ta ăn.
+~ 1.6
+! mcu ong
+ONG: Hát xong cũng chết. Thế thì thiếp không hát.
+~ .8
+! mcu nhen
+NHEN: Bướng.
+~ 1.8
+== Dưới tấm lưới | lt:J04+I02 | night | O28 | 7
+fx M25@1.8,-1.4*.7
+@ vu L1 so dung >to ; to R2 gian dung >vu
+sfx P170*.6 P076*.6
+! two vu to
+N: Vu Cảnh giơ đèn lên. Trong cái lưới ấy có một thứ nhỏ xíu, đang kêu bằng giọng cô.
+VU het: Bà thả ra!
+TO: Lưới của tôi. Ba tháng dệt của tôi. Cậu là người đọc sách, cậu có đi lấy cơm trong bát người khác không?
+~ 1
+! mcu vu
+N: Anh không cãi được. Bà nói đúng.
+~ 1.2
+VU: Lỗi là ở tôi. Tôi huýt sáo.
+TO: Phải. Không có cậu thì tôi chẳng bắt được nó.
+~ 1.4
+! two vu to
+VU: Bà lấy gì của tôi thì lấy.
+TO cuoi: Cậu thì có gì?
+~ .8
+N: Anh sờ khắp người. Có nửa thỏi mực, một cái bút mòn.
+~ 1
+VU: Phòng tôi có cái cửa sổ rách. Đêm nào cũng thắp đèn. Muỗi bay vào nhiều lắm!
+~ 1.4
+! mcu to
+N: Bà thợ dệt đang định cười, bỗng thôi không cười nữa.
+TO nghi: Đèn thắp tới mấy giờ?
+~ 1
+! mcu vu
+VU: Tới gà gáy.
+~ 2.2
+== Một nhát chổi | lt:J04+I02 | night | O28 | 7
+fx M25@.8,-1*.6
+@ vu C lo dung ; to R3 nghi ngoi >vu
+sfx P170*.4
+! full vu
+N: Bà ngồi xuống, tính nhẩm. Bà tính lâu quá.
+~ 1
+TO: Muỗi thì gầy —
+~ .5
+@ vu nghiem dung
+sfx P072*1 P100*.8
+! mcu vu
+N: Anh không đợi. Anh vớ cái chổi, quét một nhát từ trên xuống. Tấm lưới dệt ba tháng rách làm đôi.
+~ 1.4
+! mcu to
+TO gian: Cậu!
+~ .6
+! mcu vu
+VU: Cửa sổ vẫn là của bà. Tôi nói lời giữ lời. Lần này thì giữ.
+~ 2.2
+# Hồi bốn · Mực
+## Chữ tạ
+== Phòng học, gần sáng | lt:K01 | dawn | O49 | 8
+p L25@1.1,.2*3
+@ ong C dau nam ; vu L3 khoc ngoi >ong
+sfx P081*.3
+! two ong vu
+N: Anh gỡ từng sợi tơ, đặt con ong lên bàn. Nó nằm nghiêng, cánh dính chặt vào mình.
+~ 1
+VU: Cô Lục? Có phải cô không?
+~ 1.6
+! full ong
+N: Con ong không nói. Hình như nó không nói được nữa.
+~ .8
+VU: Tôi xin lỗi. Tôi chỉ huýt có một câu. Trời hôm ấy đẹp quá.
+~ 1.6
+@ ong buon dung
+sfx P168*.3
+! ms ong
+N: Lâu lắm, một cái chân cựa. Rồi hai cái. Nó gượng đứng lên.
+~ 1.8
+== Bên nghiên mực | lt:K01 | dawn | O49 | 5
+p L25@1.1,.2*3
+@ ong R1 nghiem hutmat ; vu BL3 lo dung >ong
+sfx P113*.4
+! full ong
+N: Nó bò tới nghiên mực. Ong mà lấm mực thì cánh nặng, không bay được xa. Loài ong con nào cũng biết.
+~ 1
+@ ong ->L1 nghiem vietchu t=5
+fx M19@-1,.5
+sfx P113*.7
+! ms ong
+N: Nó lăn cả mình vào mực, rồi bò ra giấy. Nét ngang. Nét sổ. Chỗ nào mệt thì nét chỗ ấy đậm, vì nó phải đứng nghỉ.
+~ 1.6
+! mcu vu
+VU: Tạ.
+~ 1.4
+N: Chữ ấy nghĩa là cảm ơn. Mà cũng nghĩa là từ biệt.
+~ 2.4
+@ ong ->OR buon bay t=4
+sfx P168*.6
+! full ong
+N: Nó vỗ cánh mấy lần cho mực khô. Rồi nó bay qua chỗ cửa sổ rách.
+~ 1.8
+! mcu vu
+N: Từ hôm ấy, không ai gọi ngoài cửa sổ nữa.
+~ 2.6
+== Rừng sau chùa | lt:I02 | day | O50 | 7
+@ vu L1 lo dung >tieu ; tieu R1 nghi dung >vu
+sfx P005*.4 P062*.4
+! two vu tieu
+N: Vu Cảnh bỏ sách ba ngày, đi khắp rừng, ghé tai vào từng hốc cây.
+TIEU: Thí chủ tìm gì thế ạ?
+VU: Tìm tổ ong.
+TIEU: À, lấy mật chữa ho?
+~ .6
+VU: Không. Tìm một con ong. Màu xanh, trên cánh có vệt mực.
+~ 1
+! mcu tieu
+N: Chú tiểu định khuyên đi hái lá xông. Nhưng nhìn mặt anh, chú lại thôi.
+TIEU: Thế để con tìm bên này. Thí chủ tìm bên kia.
+~ 1.4
+! full vu
+N: Hai người tìm tới tối. Ong thì nhiều lắm. Con nào cũng kêu rất to.
+~ 2.2
+## Mùa đông không dán giấy
+== Phòng học mùa đông | lt:K01 | night | O50 | 9
+p L10@.3,.4 L54@.6,.3
+@ vu L1 dau ngoi >tieu ; tieu R1 lo dung >vu
+fx M01
+sfx P003*.6
+! two vu tieu
+TIEU: Thí chủ ơi, tuyết vào tận giường rồi. Con có giấy đây, để con dán.
+VU nghen: Đừng.
+TIEU: Thí chủ ho thật rồi đấy!
+~ .8
+VU: Cửa sổ này tôi cho người ta thuê rồi.
+TIEU ngac: Ai lại đi thuê cái cửa sổ?
+~ 1
+! mcu tieu
+N: Chú tiểu ngẩng lên. Ở góc khung cửa có một con nhện già đang ngồi. Nó gầy, vì mùa đông làm gì có muỗi.
+~ 1.8
+== Góc cửa sổ | lt:K03 | night | O50 | 8
+fx M25@1.4,-1.4*.6
+@ nhen C buon dung ; vu L3 vui ngoi >nhen
+sfx P170*.4
+! two vu nhen
+NHEN: Này, cậu học trò. Mùa này có con gì đâu mà ăn.
+VU: Tôi biết. Tôi cũng đang ăn cháo loãng.
+~ .8
+NHEN: Thế sao còn thắp đèn?
+~ 1.2
+! mcu vu
+VU: Nhỡ có người đi ngang.
+~ 1.6
+! mcu nhen
+N: Con nhện im một lúc.
+NHEN: Hát cái bài ấy đi.
+VU: Tôi hứa rồi. Không hát.
+~ .8
+NHEN: Thì hát khẽ thôi. Có ai nghe đâu. Có mỗi ta.
+~ 2.4
+== Bài hát của Vu Cảnh | lt:K03 | night | O49 | 8
+fx M25@1.4,-1.4*.6
+@ nhen R1 nghiem dung >vu ; vu L2 vui ngoi >nhen
+sfx P143*.4
+! two vu nhen
+N: Vu Cảnh hát. Giọng anh khàn, lệch mất hai nhịp. Nhưng anh hát hết bài.
+~ 1.6
+! full nhen
+N: Bảy mươi năm, lần đầu tiên có một bài không đứt giữa chừng khi con nhện ngồi đó.
+~ 1.4
+NHEN: Hát dở quá.
+~ .8
+! mcu vu
+VU cuoi: Tôi biết.
+~ .8
+! mcu nhen
+NHEN: Nó hát hay hơn nhiều.
+~ 1
+NHEN be: Cậu có muốn biết nó ở đâu không?
+~ 2.6
+# Hồi năm · Quả chuông câm
+## Tai điếc
+== Dưới lầu chuông | lt:J04+I02 | dawn | O36 | 6
+p L02@1.6,-1*1
+@ su R3 vui dung ; vu OL lo dung
+@ vu ->L1 lo chay
+sfx P070*.6 P055*.3
+! two vu su
+VU: Sư cụ ơi! Quả chuông —
+~ .6
+N: Sư cụ không quay lại. Cụ đang áp hai bàn tay vào quả chuông, mắt nhắm, miệng cười. Y như hôm ăn cháo.
+~ 1.4
+@ vu ngac ->.4,-.4
+! mcu vu
+N: Anh cũng đặt tay lên. Đồng lạnh. Nhưng ở dưới cái lạnh ấy, có thứ gì đang rung.
+~ 1.6
+! mcu su
+SU: Thí chủ cũng thấy rồi à? Hai mươi năm nay tôi nghe bằng tay.
+~ 1.8
+== Trong lòng quả chuông | lt:K09 | dawn | O49 | 7
+@ ong C vui bay
+sfx P168*.8 P062*.5
+fx M16
+! full ong
+N: Trong lòng quả chuông có một tổ ong. Cả nghìn con chen nhau, sưởi cho nhau qua mùa đông.
+~ 1
+N: Vì thế mà chùa này không bao giờ đánh chuông. Sư cụ bảo tai điếc, là bảo cho người ta khỏi hỏi.
+~ 1.4
+! ms ong
+N: Có một con, trên cánh còn vệt mực chưa phai hết.
+~ 2.4
+== Hai bàn tay trên chuông | lt:J04+I02 | dawn | O49 | 6
+p L02@1.6,-1*1
+@ vu .4,-.4 khoc dung ; su R3 vui dung >vu ; tieu L2 ngac dung >vu
+sfx P168*.5 P143*.4
+! two vu su
+VU: Cả đàn đang hát.
+SU: Trước kia chỉ có một đứa biết. Từ mùa thu thì nó dạy cho cả nhà.
+~ 1
+VU: Dạy bài gì ạ?
+~ .8
+! mcu su
+SU cuoi: Thí chủ nghe xem.
+~ 2
+! cu vu
+N: Cả nghìn tiếng hát, tiếng nào cũng thật khẽ. Khẽ tới mức đứng ngoài không nghe thấy gì, phải chạm vào mới biết.
+~ 1.4
+! mcu tieu
+TIEU: Thí chủ khóc à?
+VU: Bụi.
+~ 1
+TIEU: Con có thấy bụi đâu —
+VU: Ăn cháo đi.
+~ 2.2
+## Cửa sổ có người thuê
+== Góc cửa sổ, trước ngày đi | lt:K03 | dawn | O41 | 8
+fx M25@1.4,-1.4*.6
+@ nhen R1 vui dung >vu ; vu L2 vui dung >nhen
+sfx P170*.3 P055*.4
+! two vu nhen
+VU: Tôi đi thi đây. Cửa sổ này bà cứ ở, tôi trả tiền dầu đèn hết năm rồi.
+~ .6
+NHEN: Cậu còn nợ ta một cái.
+VU: Cái gì?
+NHEN: Cái lưới. Ba tháng dệt của ta.
+~ 1
+! mcu vu
+VU: Thế bà lấy gì?
+~ 1
+! mcu nhen
+NHEN: Về đây hát cho ta nghe bài khác. Bài này ta thuộc rồi.
+~ 2
+== Phòng học, mùa xuân | lt:K01 | day | O41 | 6
+@ tieu L1 vui dung ; su R1 vui dung ; nhen BR3 vui dung
+fx M20
+sfx P055*.5
+! two tieu su
+N: Mùa xuân, Vu Cảnh xuống núi đi thi. Anh để lại hũ mật đầy, với một tờ giấy dán trên vách.
+TIEU: Có mỗi một chữ mà thí chủ ấy dặn con lau bụi mỗi ngày.
+SU: Hả?
+TIEU het: Con bảo là, có mỗi một chữ!
+~ .8
+! full nhen
+N: Con nhện ở góc cửa sổ béo lên trông thấy. Mùa này nhiều muỗi.
+~ 1.6
+! full su
+N: Riêng ong thì nó không bắt. Hỏi tại sao, nó bảo ong ở vùng này hát dở.
+~ 2.4
+== Trường thi | lt:K12 | day | O49 | 8
+p L10@.3,.4
+@ vu C lo ngoi ; ong OR vui bay
+sfx P113*.5
+! ms vu
+N: Ở trường thi, Vu Cảnh ngồi trước tờ giấy trắng tới quá trưa. Những câu to tát đã học, anh nhớ hết cả, mà không câu nào chịu xuống bút.
+~ 1.2
+@ ong ->R2 vui t=3
+sfx P168*.4
+! two vu ong
+N: Có con ong bay lạc vào phòng thi, đậu ở mép bàn. Ong thường thôi, chẳng xanh.
+~ 1
+! mcu vu
+N: Anh cười. Anh chấm mực, viết một bài thật ngắn, kể về một người hát rất khẽ.
+~ 1.2
+VU be: Chỗ này thì phải nói khẽ.
+~ 1.4
+! full vu
+N: Quan chấm thi đọc xong, đọc lại lần nữa, rồi đứng dậy khép cửa cho phòng bớt ồn.
+~ 2.2
+== Trước tổ ong | lt:J04+I02 | dusk | O49 | 6
+@ ong C vui bay
+sfx P168*.6
+fx M20
+! full ong
+N: Ngày xưa cô hát khẽ vì sợ có người nghe. Bây giờ cô vẫn hát khẽ. Chỉ khác là trong nhà ai cũng biết hát.
+~ 2
+! ms ong
+N: Đêm nay nếu có con gì vo ve ngoài cửa sổ, bạn khoan hãy đóng lại. Lắng nghe một tí xem, có vần có điệu không.
+~ 2.6
