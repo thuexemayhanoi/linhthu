@@ -1,0 +1,534 @@
+title: Mười Diêm Vương|Vì sao phải|tới mười?
+slug: dt-089
+ma: DT-089
+phut: 15
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+vet | ng:F09/G13/H12 | N10 | anh Vẹt,kẻ trộm chuông |
+me | ng:F30/G14/H08 | N15 | bà mẹ mù |
+tieu | ng:F14/G01/H01 | N12 | chú tiểu | o.s=.7
+ba | ng:F21/G02/H06 | N16 | chị câm bán củi | v.vang=.2
+quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+phan | lt:E24 | N34 | Phán Quan |
+la | lt:E25 | N33 | Diêm La Vương,vua điện năm | o.vua=4
+tan | lt:E25 | N05 | Tần Quảng Vương,vua điện một | o.vua=0
+so | lt:E25 | N28 | Sở Giang Vương,vua điện hai | o.vua=1
+tong | lt:E25 | N08 | Tống Đế Vương,vua điện ba | o.vua=2
+thai | lt:E25 | N38 | Thái Sơn Vương,vua điện bảy | o.vua=6
+luan | lt:E25 | N26 | Chuyển Luân Vương,vua điện mười | o.vua=9
+== @intro | lt:J16 | night | O47 | 4
+@ la C nghiem ngutoa
+# Hồi một · Mười cánh cửa
+## Một tên trộm
+== Mười cửa cùng mở | lt:J16 | night | O47 | 4
+fx M21@vet*.35
+@ vet C so dung
+sfx P164*.8 P110*.5
+! full vet
+N: Mười cánh cửa mở cùng một lúc. Sau mỗi cửa là một ngai vàng. Trên mỗi ngai, một ông vua mặt đen sì nhìn xuống.
+~ 1
+! mcu vet
+N: Dưới sân chỉ có một người. Anh tên Vẹt. Anh trộm chuông chùa.
+~ .8
+VET so: Có… có cần đông thế không ạ?
+~ 2
+== Lính quỷ dẫn đường | lt:J14 | night | O36 | 5
+@ quy R1 nghiem gac >vet ; vet L1 lo dung >quy
+sfx P097*.4
+! two vet quy
+VET: Anh ơi, một ông xử tôi là được rồi. Sao phải mười ông?
+QUY: Tôi cũng từng hỏi thế.
+VET: Rồi sao?
+~ .8
+QUY: Thì tôi bị phạt đi quét sân mười điện.
+~ .8
+! mcu quy
+QUY: Quét tới điện thứ năm, có người kể tôi nghe. Chuyện dài đấy. Anh vội không?
+~ .8
+! mcu vet
+VET: Tôi chết rồi, còn vội gì nữa.
+~ 1.8
+== Hàng người chờ xử | lt:I17 | night | O45 | 6
+fx M21@-2.4,-1.6*.35
+@ vet L1 nghi ngoi >quy ; quy R1 vui ngoi >vet
+sfx P109*.3
+! two quy vet
+QUY: Mà anh trộm chuông kiểu gì? Chuông nặng thế.
+VET: Tôi lăn.
+~ .6
+QUY: Lăn chuông? Nó kêu chết!
+~ .6
+VET: Nó kêu thật. Cả làng dậy.
+~ .8
+! mcu quy
+QUY: Rồi sao anh không chạy?
+~ .6
+! mcu vet
+VET: Thì tôi đã bảo là tôi… đi trộm lần đầu —
+QUY: Thôi thôi. Nghe tôi kể này.
+~ 1.6
+## Ngày xưa chỉ có một
+== Một ông vua, một cái bàn | lt:K06 | night | O26 | 5
+p L96@0,.5*1.4
+@ la C nghiem phanxu ; phan L3 lo xetso >la ; quy OR vui dung
+fx M19@.8,.4
+sfx P114*.7 P165*.6
+! full la
+QUY vong: Ngày xưa, cả cõi âm chỉ có một ông vua. Người chết xếp hàng từ cổng ra tới tận bờ sông.
+~ .6
+! two la phan
+LA: Người tiếp theo!
+PHAN: Bẩm, trộm gà.
+LA: Có tội. Tiếp!
+PHAN: Bẩm, đánh nhau.
+LA: Có tội. Tiếp!
+~ .6
+! mcu la
+LA: Còn bao nhiêu người nữa?
+~ .8
+! mcu phan
+PHAN: Bẩm… từ sáng tới giờ mới vơi được cái đuôi —
+LA: Tiếp!
+~ 1.6
+== Người đàn bà không nói | lt:K06 | night | O49 | 6
+p L96@1.6,-.6*1.2
+@ ba L1 so dung >la ; la R1 gian phanxu >ba ; phan R4 lo dung
+sfx P114*.4
+! two la ba
+LA: Người này tội gì?
+PHAN: Bẩm, đốt kho thóc của nhà chủ. Cả làng nhìn thấy chị ta cầm đuốc.
+~ .6
+LA: Có đốt không?
+~ 1.4
+! mcu ba
+N: Chị lắc đầu. Hai tay chị đưa lên, chỉ vào miệng, rồi chỉ ra xa. Môi chị mấp máy, không ra tiếng nào.
+~ 1.2
+! mcu la
+LA gian: Hỏi không nói, là nhận. Có tội!
+~ .6
+sfx P165*1
+~ 1.8
+== Hai cái bóng đi ra | lt:I17 | night | O49 | 7
+@ ba L1 buon dung ; quy R2 lo gac >ba
+sfx P109*.4
+! two ba quy
+N: Chị bị dẫn đi. Tới cửa, chị quay lại, làm một dấu tay. Hai bàn tay úp vào nhau, rồi mở ra như ngọn lửa.
+~ 1
+! mcu quy
+QUY: Chị bảo gì? Tôi không hiểu.
+~ 1
+! mcu ba
+N: Chị làm lại lần nữa. Rồi lần nữa. Người lính ấy đứng nhìn mãi, đến lúc chợt hiểu ra thì đã muộn.
+~ 1.8
+== Con dấu đóng rồi | lt:K06 | night | O49 | 7
+p L96@0,.5*1.4
+@ la C nghiem ngutoa ; phan L2 buon dung >la
+sfx P114*.4
+! two phan la
+PHAN: Bẩm. Con xin nói một câu.
+LA: Nói nhanh.
+~ .8
+PHAN: Chị ấy câm.
+~ 2
+! mcu la
+N: Cây bút trên tay nhà vua đứng lại. Ngoài cửa, hàng người vẫn dài. Lần đầu tiên, ngài không gọi người tiếp theo.
+~ 2
+== Sao bây giờ mới nói | lt:K06 | night | O49 | 11
+@ la R1 gian dung >phan ; phan L1 lo dung >la
+sfx P114*.3
+! two la phan
+LA: Sao bây giờ ngươi mới nói?
+PHAN: Bẩm, con định nói từ đầu. Mà bệ hạ bảo —
+LA: Bảo gì?
+~ .8
+PHAN: Tiếp.
+~ 2
+! mcu la
+LA: Từ sáng tới giờ, ta nói mấy lần chữ ấy?
+~ .8
+! mcu phan
+PHAN: Bẩm, con có ghi. Chín trăm bốn mươi hai lần.
+~ 1.8
+## Tấm gương
+== Gương soi | lt:K06 | night | O50 | 8
+p L101@1.5,-.5
+@ la L1 nghiem dung ; phan L4 lo dung
+fx M18
+sfx P116*.6
+! full la
+N: Ngài đứng dậy, đi tới tấm gương soi tội. Từ trước tới nay ngài ít soi, vì soi thì lâu.
+~ .8
+LA: Cho ta xem đêm ấy.
+~ 1.4
+! ins L101
+N: Mặt gương gợn lên. Trong gương có lửa. Có một người đàn bà cầm đuốc, đập cửa từng nhà.
+~ 1.4
+== Trong gương | lt:I21 | night | O36 | 5
+fx M02@2.6,-2
+@ ba L1 so dung
+sfx P021*.6 P022*.3
+! full ba
+N: Chị thấy kho thóc cháy từ xa. Chị không kêu được. Nên chị châm một bó đuốc, chạy khắp làng cho người ta thấy.
+~ 1
+! mcu ba
+N: Nhờ thế, không ai chết. Sáng hôm sau, họ hỏi nhau: ai cầm lửa đêm qua?
+~ 2.4
+== Ông vua ngồi bệt | lt:K06 | night | O49 | 9
+p L101@1.8,-.8
+@ la C buon ngoi ; phan L3 buon dung >la
+sfx P114*.3
+! full la
+N: Mặt gương tắt đã lâu. Nhà vua ngồi luôn xuống nền, mũ lệch một bên.
+~ 1
+LA: Ta chỉ nhìn thấy bó đuốc.
+~ 1.4
+! two phan la
+PHAN: Bẩm, một ngày bệ hạ xử cả nghìn người. Ai mà không sót.
+~ .8
+! mcu la
+LA: Với ta thì là một trong một nghìn.
+~ 1
+LA: Với chị ấy thì là tất cả.
+~ 2.4
+# Hồi hai · Chín cái bóng
+## Tìm người giúp
+== Người giúp việc đầu tiên | lt:J14 | night | O31 | 7
+@ la L1 nghi dung >quy ; quy R1 so gac >la
+sfx P097*.3
+! two la quy
+N: Nhà vua ra tận cổng, hỏi từng người lính.
+LA: Ngươi có biết xử án không?
+QUY: Dạ, con chỉ biết quát.
+~ .8
+LA: Thế có bao giờ ngươi quát nhầm người chưa?
+~ .8
+! mcu quy
+QUY: Dạ… một lần. Hôm qua. Cái chị không nói ấy ạ.
+~ 1.6
+! mcu la
+LA: Ta cũng vậy.
+~ 2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ phan L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Trong kinh sách nhà Phật ở Trung Hoa, từ thời Đường đã có mười vị vua xét người chết. Mỗi vị coi một điện, một chặng.
+~ .6
+N: Dân gian còn kể, vua điện năm vốn ngồi ở điện thứ nhất. Vì quá thương người chết oan, ông bị chuyển xuống.
+~ .6
+N: Còn chị bán củi với anh Vẹt thì kênh Chuyện Linh Thú viết thêm.
+~ 1.6
+== Bóng trên tường | lt:K06 | night | O24 | 10
+fx M18
+@ la C nghiem dung ; phan L4 lo dung >la
+sfx P097*.3 P110*.4
+! full la
+N: Đêm ấy nhà vua cho tắt hết đèn, chỉ để lại một ngọn. Bóng ngài đổ lên tường, to bằng cả gian điện.
+~ 1
+LA: Một đôi mắt thì chỉ nhìn được một phía.
+~ .8
+! mcu la
+LA: Các ngươi. Bước ra.
+~ 2
+== Bóng bước ra khỏi tường | lt:J16 | night | O24 | 5
+fx! M17@tan
+fx! M17@so
+@ la C nghiem dung ; tan L2 nghiem dung ; so R2 nghiem dung ; tong R4 nghiem dung ; thai L4 nghiem dung
+sfx P105*.7 P110*.6
+! group
+N: Cái bóng trên tường tách làm hai. Rồi làm bốn. Rồi chín cái bóng bước ra, mỗi bóng một khuôn mặt, một bộ râu.
+~ 1
+! mcu so
+SO vui: Ồ. Ta có bụng này!
+~ .6
+! mcu tong
+TONG: Còn ta sao gầy thế?
+~ .8
+! mcu la
+LA: Mỗi người một điện. Mỗi người chỉ xét một điều. Không ai được đóng dấu một mình.
+~ 2
+== Người cuối cùng đếm lại | lt:J16 | night | O31 | 6
+@ phan C lo xetso ; so R2 vui dung >phan ; tong L2 nghi dung >phan
+sfx P114*.5
+! two phan so
+PHAN: Một, hai, ba… Bẩm, thế con phải chép sổ thành mười bản ạ?
+SO: Mười một. Ta hay làm rơi.
+~ .8
+! mcu phan
+PHAN buon: Vâng.
+~ 1.6
+== Ông vua thứ chín | lt:J16 | night | O50 | 6
+@ la L1 nghiem dung >thai ; thai R1 nghi dung >la
+sfx P110*.3
+! two la thai
+THAI: Nếu chúng ta cãi nhau thì sao?
+LA: Thì cãi.
+~ .6
+THAI: Cãi cả ngày?
+LA: Cả năm cũng được. Người ta chết rồi, họ đợi được.
+~ 1
+! mcu thai
+THAI: Vậy còn ngài? Ngài là người đầu tiên. Ngài ngồi điện một nhé?
+~ 1
+! mcu la
+LA: Ta ngồi điện năm. Ngồi giữa, hai bên đều nhắc được ta.
+~ 2.2
+## Đi hết mười điện
+== Quét sân mười điện | lt:J14 | night | O31 | 6
+@ quy R1 vui dung >vet ; vet L1 nghi dung >quy
+sfx P020*.3
+! two quy vet
+QUY: Thế là có mười điện. Giờ thì tới lượt anh.
+VET: Mỗi ông xét một điều. Mà tôi có mỗi một tội thôi mà.
+~ .8
+QUY: Thì ông nào cũng tìm tội ấy.
+~ .8
+! mcu vet
+VET: Thế có ông nào tìm cái khác không?
+~ 1.8
+== Điện thứ nhất | lt:I17+J16 | night | O47 | 0
+@ tan R1 nghiem ngutoa >vet ; vet L1 so dung >tan
+sfx P110*.6
+! two vet tan
+N: Điện thứ nhất xét sổ. Sống bao lâu, chết lúc nào, có gì ghi nhầm không.
+TAN: Tên?
+VET: Dạ, Vẹt.
+TAN: Trong sổ ghi là Hiền.
+~ 1
+! mcu vet
+VET: Dạ. Lâu quá không ai gọi, con quên mất.
+~ 1.6
+! mcu tan
+TAN: Hiền này. Ngẩng mặt lên.
+~ 2
+== Điện thứ hai | lt:I17+J16 | night | O47 | 1
+p L122@-.2,-1.6
+@ so R2 nghiem ngutoa >vet ; vet L2 so dung >so
+sfx P110*.5 P109*.2
+! two so vet
+N: Điện thứ hai có cái cân. Tội một bên, công một bên.
+SO: Trộm chuông chùa. Nặng đây! Còn bên kia để cái gì?
+~ .8
+VET: Dạ, không có gì ạ.
+~ .8
+! ins L122
+N: Cái cân nghiêng đi. Nhưng chưa chạm đất. Có vật gì nhỏ xíu, đang nằm ở bên kia.
+~ 1
+! mcu so
+SO: Lạ nhỉ. Ngươi giấu ta cái gì?
+~ 1.8
+== Điện thứ ba | lt:I17+J16 | night | O36 | 2
+@ tong R1 nghi ngutoa >vet ; vet L1 lo dung >tong
+sfx P110*.5
+! two tong vet
+N: Điện thứ ba chỉ hỏi một câu. Lấy để làm gì?
+TONG: Bán chuông được bao nhiêu?
+VET: Dạ, ba lạng bạc.
+TONG: Uống rượu?
+VET: Dạ không.
+TONG: Đánh bạc?
+~ .6
+VET: Dạ… không.
+~ .8
+TONG: Vậy ba lạng bạc đi đâu?
+~ 1.6
+! mcu vet
+VET nghen: Đi mua hai con mắt ạ.
+~ 2.4
+== Vật nằm trên đĩa cân | lt:I17+J16 | night | O49 | 1
+p L122@-.2,-1.6
+@ so R2 nghi dung ; phan L2 nghi xetso >so
+sfx P109*.2
+! two so phan
+SO: Phán Quan, lại đây xem. Trên đĩa có cái gì này?
+~ .6
+PHAN: Bẩm, một nắm cơm. Nắm bằng tay, còn hằn vết ngón.
+~ .8
+! mcu so
+SO: Cơm của ai?
+~ .6
+! mcu phan
+PHAN: Của anh ấy. Ngày nào cũng nắm hai nắm. Nắm to để lại cho mẹ, nắm bé mang đi làm.
+~ 1.4
+! mcu so
+N: Ông vua bụng phệ nhìn nắm cơm. Rồi nhìn xuống bụng mình. Ông kéo áo lại cho ngay ngắn.
+~ 2
+# Hồi ba · Con mắt thứ mười
+## Bà mẹ
+== Gian nhà của Vẹt | lt:K03 | dusk | O50 | 7
+@ me L1 vui ngoi ; vet R1 lo ngoi >me
+sfx P109*.2
+! two me vet
+N: Mẹ anh mù đã sáu năm. Có ông thầy lang bảo chữa được, lấy ba lạng.
+ME: Con lấy đâu ra tiền?
+VET: Con đi làm thuê, mẹ ạ. Người ta trả hậu lắm.
+~ 1
+! mcu me
+ME: Làm gì mà tay con mùi đồng thế?
+~ 1.8
+! mcu vet
+N: Anh giấu tay ra sau lưng. Mẹ anh có nhìn thấy đâu. Vậy mà anh vẫn giấu.
+~ 2.2
+== Diêm La hỏi | lt:J16 | night | O49 | 7
+@ la C nghiem ngutoa ; vet L2 khoc dung >la
+sfx P110*.3
+! two la vet
+N: Tới điện thứ năm thì anh gặp ông vua đầu tiên. Ông không cầm bút.
+LA: Rồi mẹ ngươi có sáng mắt không?
+~ 1.2
+VET: Dạ không. Thầy lang lấy tiền rồi đi mất.
+~ 1.4
+! mcu la
+LA: Ngươi trộm. Rồi ngươi bị lừa. Hai việc ấy, ta ghi thành hai dòng.
+~ 1.4
+! mcu vet
+VET: Bẩm, con vẫn là thằng trộm ạ?
+~ .8
+! mcu la
+LA: Vẫn.
+~ 2
+== Bốn điện ở giữa | lt:J14 | night | O31 | 8
+@ quy R1 vui dung >vet ; vet L1 buon dung >quy
+sfx P097*.3
+! two quy vet
+QUY: Được một nửa rồi. Mệt không?
+VET: Anh này. Sao ông nào cũng hỏi khác nhau thế?
+~ .8
+QUY: Thì ông nào cũng đứng một chỗ khác nhau mà.
+~ .8
+! mcu vet
+VET: Lúc sống, chẳng ai hỏi tôi câu nào. Họ bắt được là họ đánh.
+~ 1.8
+! mcu quy
+QUY: Đi thôi. Còn người hỏi nữa.
+~ 1.6
+== Điện thứ bảy | lt:I17+J16 | night | O50 | 6
+@ thai R1 nghi ngutoa >vet ; vet L1 lo dung >thai
+sfx P110*.4
+! two thai vet
+N: Điện thứ bảy xét những người bị ta làm hại.
+THAI: Mất chuông rồi, chùa ấy sống ra sao, ngươi biết không?
+~ .8
+VET: Dạ… con không dám hỏi.
+~ .8
+! mcu thai
+THAI: Chú tiểu gõ mo thay chuông. Gõ ba năm. Chai cả tay.
+~ 1.6
+! mcu vet
+N: Lúc bị xét trộm, anh sợ. Nghe tới chú tiểu, anh mới khóc.
+~ 2.2
+== Chú tiểu gõ mo | lt:K08 | dawn | O50 | 8
+@ thai OR nghiem dung ; tieu C hien ngoi
+sfx P109*.2
+! full tieu
+THAI vong: Sáng nào chú cũng gõ. Mưa cũng gõ. Có người hỏi, chú không giận thằng lấy chuông à?
+~ .8
+! mcu tieu
+TIEU: Chắc nhà họ cần lắm. Chứ chuông có ăn được đâu.
+~ 2.4
+== Mười ông vua bàn nhau | lt:J16 | night | O31 | 8
+@ la C nghiem ngutoa ; tan L2 nghiem dung >la ; so R2 nghi dung >la ; tong R4 nghiem dung >la ; phan L4 lo xetso >la
+sfx P114*.4
+! group
+TAN: Ta thấy một cái tên đẹp.
+SO: Ta thấy một cái cân chưa chạm đất.
+TONG: Ta thấy ba lạng bạc.
+~ .8
+! mcu la
+LA: Nếu chỉ có một mình ta, hôm nay ta thấy gì?
+~ 1.4
+! mcu phan
+PHAN: Bẩm. Một thằng trộm chuông.
+~ 2.2
+## Điện thứ mười
+== Chữ viết thêm | lt:K06 | night | O49 | 12
+p L96@0,.5*1.4
+@ phan C hien xetso ; la R3 nghiem dung >phan
+fx M19@.8,.4
+sfx P114*.6
+! two phan la
+PHAN: Bẩm, con ghi thế nào ạ?
+~ .6
+LA: Ghi tội trộm. Không bớt chữ nào.
+PHAN: Vâng.
+~ .8
+LA: Rồi xuống dòng.
+~ 1
+! mcu la
+LA: Ghi thêm, nắm cơm to để phần mẹ.
+~ 2.2
+== Bánh xe | lt:I17+J16 | dawn | O24 | 9
+fx M35@2.2,-3
+@ luan R1 nghiem dung >vet ; vet L1 lo dung >luan
+sfx P105*.5
+! two luan vet
+N: Điện thứ mười không xét gì nữa. Ở đó có một bánh xe sáng, quay rất chậm. Ai cũng phải đi qua để sống lại một đời khác.
+LUAN: Các vị kia bảo, cho ngươi đi trả nợ trước. Muốn trả bằng gì?
+~ 1.2
+! mcu vet
+VET: Con gõ chuông được không ạ?
+~ 1
+! mcu luan
+LUAN: Chuông đâu mà gõ.
+~ .8
+! mcu vet
+VET: Thì con đi đúc.
+~ 2
+== Quả chuông nhỏ | lt:I21 | dawn | O50 | 9
+@ me L1 vui dung ; quy OR vui dung
+sfx P116*.8 P106*.3
+! full me
+QUY vong: Bốn chục năm sau, làng ấy có ông thợ đúc chuông. Ông đúc cho chùa, không lấy tiền.
+~ 1
+! mcu me
+QUY vong: Ai hỏi thì ông bảo, kiếp trước chắc tôi nợ. Rồi ông cười.
+~ 2.2
+== Người mẹ ở đầu sông | lt:I17 | dawn | O50 | 10
+fx M22
+@ me L1 vui dung >vet ; vet R1 khoc dung >me
+sfx P106*.3
+! two me vet
+N: Trước khi qua bánh xe, anh gặp mẹ. Xuống tới đây, mắt bà sáng lại rồi.
+~ .8
+ME: Hiền đấy à? Sao con gầy thế này.
+~ 1.2
+VET nghen: Mẹ… con không chữa được mắt cho mẹ.
+~ 1
+! mcu me
+ME: Cái hôm con về, tay có mùi đồng. Mẹ biết ngay.
+~ 1.6
+! mcu vet
+VET: Sao mẹ không mắng?
+~ 1
+! mcu me
+ME: Mẹ định mắng. Mà con nắm cơm nóng quá.
+~ 2.6
+== Chị bán củi quay lại | lt:J16 | dawn | O49 | 9
+@ la L1 buon dung >ba ; ba R1 hien dung >la ; quy OR vui dung ; vet OL vui dung
+sfx P106*.3
+! two la ba
+VET vong: Thế còn chị câm? Anh chưa kể nốt.
+~ .8
+QUY vong: Nhà vua đi tìm chị. Ngài xoá con dấu, rồi cúi đầu.
+~ 1.2
+! mcu la
+LA: Hôm ấy ta không nghe chị nói.
+~ 1.6
+! mcu ba
+N: Xuống tới đây thì chị nói được. Chị chỉ nói có một câu.
+~ 1
+BA: Bây giờ nghe cũng được mà.
+~ 2.6
+== Mười ngọn đèn | lt:J16 | night | O47 | 4
+@ la C nghiem ngutoa ; phan L3 hien xetso
+sfx P110*.4 P114*.3
+! full la
+N: Vì thế mà có tới mười. Không phải vì người ta lắm tội. Mà vì một đôi mắt, vội quá, thì hay nhìn thấy mỗi bó đuốc.
+~ 1.4
+! mcu la
+N: Hôm nay nếu bạn có đang giận ai, thử nhìn thêm một lần nữa xem. Biết đâu người ta đang cầm đuốc đi báo cháy.
+~ 2.6

@@ -76,6 +76,8 @@ def soi(f, phut=None, rieng=None):
                     tren = 2.2 if c.get('ma') and (DM.get(c['ma'], {}).get('co') or [0, 9])[1] < .6 else 1.3   # con vật bé (ếch, chuột) được phóng to cho dễ thấy
                     duoi = .3 if str(c.get('ma', '')).startswith('D') else .6   # con non của linh thú
                     if not duoi <= x <= tren: E(n, f'o.s trong khoảng {duoi}..{tren}')
+                elif k in ('o.vi', 'o.vua'):   # chọn một vị trong nhóm: E37 (0-2), E25 (0-9)
+                    if not 0 <= x <= 9: E(n, f'{kv} trong khoảng 0..9')
                 else: E(n, f'tuỳ chọn lạ {k}')
             if p[0] in cast: E(n, f'vai {p[0]} khai hai lần')
             cast[p[0]] = c; continue

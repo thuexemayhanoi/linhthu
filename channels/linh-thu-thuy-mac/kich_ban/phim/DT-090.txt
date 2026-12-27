@@ -1,0 +1,434 @@
+title: Bát canh Mạnh Bà|Người duy nhất|không chịu uống
+slug: dt-090
+ma: DT-090
+phut: 14
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+lanh | ng:F21/G02/H06 | N16 | chị Lành,người hát ru |
+manh | lt:E26 | N35 | Mạnh Bà,bà bán canh |
+be | ng:F27/G01/H01 | N12 | thằng bé rửa bát | o.s=.62
+quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+linh | ng:F09/G13/H12 | N28 | anh lính già |
+ong | ng:F29/G04/H04 | N04 | ông lão |
+giau | ng:F20/G09/H10 | N10 | ông nhà giàu |
+== @intro | lt:I18+J15 | night | O46 | 5
+@ manh C nghiem khuay
+# Hồi một · Bát úp xuống
+## Hàng người
+== Quán canh bên cầu | lt:K16 | night | O46 | 5
+p L99@-1.8,-.9*.5
+@ manh C nghiem khuay ; be L3 nghiem ngoi
+sfx P163*.6 P162*.3
+! full manh
+N: Cuối đường âm phủ có một cây cầu. Đầu cầu có một cái quán. Quán chỉ bán đúng một món, mà không lấy tiền.
+~ .8
+! mcu manh
+N: Bà chủ quán là Mạnh Bà. Uống xong bát canh của bà, người ta quên sạch. Rồi qua cầu, đi sống một đời khác.
+~ 1.8
+== Chỉ một người úp bát | lt:I18+J15 | night | O46 | 5
+fx M21@-2.6,-1.4*.35 M21@2.7,-1.6*.35
+@ lanh C nghiem dung ; quy R3 lo gac >lanh
+sfx P162*.5
+! full lanh
+N: Hàng người dài vô tận. Ai tới lượt cũng đưa hai tay ra. Chỉ có một người úp bát xuống.
+~ 1
+! two quy lanh
+QUY: Này chị. Uống đi, người sau còn đợi.
+LANH: Tôi không uống.
+QUY: Ai cũng uống mà!
+~ .8
+! mcu lanh
+LANH: Tôi thì không.
+~ 1.8
+== Người trước chị | lt:K16 | night | O31 | 6
+p L99@-1.8,-.9*.5
+@ giau L1 vui dung >manh ; manh R1 nghiem moicanh >giau ; lanh L4 nghi dung
+sfx P163*.4
+! two giau manh
+GIAU: Có loại nào quên một nửa không bà? Tôi muốn giữ cái chỗ chôn vàng.
+MANH: Không.
+GIAU: Thế một phần ba —
+MANH: Uống.
+~ .8
+! mcu giau
+N: Ông uống một hơi. Một đốm sáng nhỏ bay ra khỏi trán ông, rơi tõm vào nồi.
+~ .8
+GIAU nghi: Ơ. Tôi vừa hỏi gì nhỉ?
+~ 1.6
+== Anh lính uống hai bát | lt:K16 | night | O49 | 7
+p L99@-1.8,-.9*.5
+fx M33@linh*.6
+@ linh L1 buon dung >manh ; manh R1 nghiem moicanh >linh ; lanh L4 buon dung
+sfx P163*.4
+! two manh linh
+LINH: Bà cho tôi hai bát.
+MANH: Một bát là đủ quên rồi.
+LINH: Tôi đánh trận mười chín năm. Bà múc đầy vào nhé.
+~ 1.4
+! mcu manh
+N: Mạnh Bà múc đầy. Bà đứng nhìn anh uống cho tới giọt cuối cùng.
+~ 1
+! mcu linh
+LINH hien: Hôm nay… trời đẹp nhỉ bà.
+~ 2
+== Ông lão xin nếm trước | lt:K16 | night | O31 | 15
+p L99@-1.8,-.9*.5
+@ ong L1 nghi dung >manh ; manh R1 nghiem moicanh >ong ; lanh L4 nghi dung
+sfx P163*.4
+! two ong manh
+ONG: Bà cho tôi nếm một thìa trước được không?
+MANH: Nếm làm gì?
+ONG: Bà nhà tôi nấu canh nhạt lắm. Tôi chê bốn chục năm. Bây giờ tôi muốn xem ai nhạt hơn.
+~ 1
+! mcu ong
+N: Ông nếm một thìa. Ông đứng ngẩn ra.
+~ 1
+ONG: Bà nấu ngon đấy. Mà… sao tôi lại thèm bát canh nhạt nhỉ?
+~ 1.4
+! mcu manh
+MANH: Uống nhanh đi ông.
+~ 1.8
+## Không uống
+== Hai người đứng nhìn nhau | lt:K16 | night | O36 | 8
+p L99@-2.2,-1*.5
+@ lanh L1 nghiem dung >manh ; manh R1 nghiem moicanh >lanh ; quy R4 lo gac
+sfx P163*.4
+! two manh lanh
+MANH: Tới lượt cô.
+LANH: Bà đổ đi. Tôi không uống đâu.
+~ .6
+MANH: Chê đắng à?
+LANH: Không.
+MANH: Sợ nóng?
+LANH: Không.
+~ .6
+MANH: Vậy cô giữ cái gì?
+~ 1.6
+! mcu lanh
+N: Chị đưa tay lên ngực, giữ chặt lấy, như người ta giữ một con chim non.
+~ 1.8
+== Luật của cây cầu | lt:I18+J15 | night | O46 | 6
+@ quy R1 gian gac >lanh ; lanh L1 nghiem dung >quy
+sfx P162*.5
+! two quy lanh
+QUY: Chị biết luật không? Không uống thì không được qua cầu!
+LANH: Thì tôi đứng đây.
+QUY: Đứng tới bao giờ?
+~ .6
+LANH: Tới lúc các anh mỏi.
+~ 1
+! mcu quy
+QUY: Tôi… tôi đứng đây sáu trăm năm rồi, chưa thấy mỏi.
+~ .8
+! mcu lanh
+LANH: Tôi ru em bé, cũng quen đứng.
+~ 1.8
+== Đêm thứ nhất | lt:I18+J15 | night | O50 | 7
+fx M23@-2.2,-1.4
+@ lanh C buon ngoi
+sfx P162*.6
+! full lanh
+N: Hàng người cứ thế đi qua mặt chị. Chị ngồi xuống bên bờ sông. Chị hát một bài hát ru, khẽ thôi, không có ai để ru cả.
+~ 1.6
+! mcu lanh
+N: Dòng sông này tên Vong Xuyên. Nước của nó chảy mà không có tiếng. Đêm ấy, nó như chậm lại.
+~ 2
+# Hồi hai · Thằng bé rửa bát
+## Người trong quán
+== Rửa bát | lt:K16 | night | O31 | 9
+p L99@-1.8,-.9*.5
+@ be L1 nghi ngoi >manh ; manh R1 nghiem khuay
+sfx P163*.4
+! two be manh
+BE: Bà ơi. Cái cô ngoài kia vẫn chưa uống.
+MANH: Kệ cô ấy.
+BE: Cô ấy hát gì ấy bà ạ. Con nghe rồi —
+MANH: Nghe ở đâu?
+~ 1.2
+! mcu be
+BE: Con không biết. Con nghe rồi.
+~ 1.4
+! mcu manh
+N: Cái muôi trong tay Mạnh Bà dừng lại giữa nồi.
+~ 1.8
+== Ai cho nó ở lại | lt:K16 | night | O49 | 10
+p L99@-1.8,-.9*.5
+@ quy L1 nghi dung >manh ; manh R1 nghiem khuay
+sfx P163*.4
+! two quy manh
+QUY: Bà Mạnh. Thằng bé ấy ở đây bao lâu rồi nhỉ?
+MANH: Bốn mươi năm.
+QUY: Sao nó không qua cầu?
+~ .8
+MANH: Nó không chịu uống.
+~ 1.6
+! mcu quy
+QUY: Thế mà bà bảo chưa ai không uống bao giờ!
+~ .8
+! mcu manh
+MANH: Nó bé quá. Ta nói với nó, rửa hết bát thì thôi.
+~ 1
+! mcu quy
+QUY: Mà bát thì làm gì có lúc hết…
+~ 2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ manh L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Mạnh Bà và bát canh quên là chuyện dân gian Trung Hoa kể từ nhiều trăm năm nay. Mỗi vùng kể một khác. Có nơi nói canh nấu bằng nước mắt.
+~ .6
+N: Còn chị Lành, thằng bé rửa bát và hoa mọc trên đường là đoạn kênh Chuyện Linh Thú viết thêm.
+~ 1.6
+== Mang cho chị bát nước | lt:I18+J15 | night | O50 | 8
+@ be R1 lo dung >lanh ; lanh L1 hien ngoi >be
+sfx P162*.4
+! two be lanh
+BE: Cô ơi. Cô uống nước không? Nước lã thôi, không phải canh đâu.
+LANH: Cảm ơn em. Em tên gì?
+~ 1
+BE: Con không có tên.
+~ 1.2
+! mcu lanh
+LANH: Ai cũng có tên chứ.
+~ .6
+! mcu be
+BE: Con chết sớm quá. Chưa ai kịp đặt.
+~ 2.2
+== Chị giữ cái gì | lt:I18+J15 | night | O50 | 9
+@ lanh L1 buon ngoi >be ; be R1 nghi ngoi >lanh
+sfx P162*.3
+! two lanh be
+BE: Sao cô không uống canh?
+~ .8
+LANH: Ngày trước cô làm vú nuôi. Một đêm mưa, có ai bỏ một đứa bé ngoài cổng.
+~ .6
+LANH: Nhà chủ không nhận. Cô ẵm nó về buồng cô.
+~ 1
+! mcu lanh
+LANH: Nó ở với cô được chín ngày.
+~ 2
+! mcu be
+BE: Rồi sao ạ?
+~ 1.4
+! mcu lanh
+LANH: Trên đời này chỉ có mình cô biết là nó đã từng ở đó. Cô mà quên thì…
+~ 1.6
+LANH: Thì coi như chưa từng có nó.
+~ 2.4
+## Đốm sáng
+== Buồng của chị vú | lt:K03 | night | O50 | 9
+p L46@.9,-.5*.8
+@ lanh C hien ngoi ; quy OR hien dung
+sfx P031*.4 P021*.2
+! full lanh
+N: Chín ngày ấy trời mưa suốt. Chị hát cho nó nghe mỗi một bài, vì chị chỉ thuộc có một bài.
+~ 1
+! mcu lanh
+N: Nó nắm ngón tay chị. Nắm chặt lắm. Người ta bảo trẻ con mới đẻ, đứa nào cũng thế.
+~ .8
+LANH: Không phải đâu. Nó nắm khác.
+~ 2.2
+== Thằng bé chạy về | lt:K16 | night | O49 | 11
+p L99@-1.8,-.9*.5
+@ be L1 lo dung >manh ; manh R1 nghiem khuay
+sfx P109*.5 P163*.3
+! two be manh
+BE: Bà! Bà ơi! Trước con không có tên phải không?
+MANH: Phải.
+BE: Trước con ở đâu?
+~ .8
+MANH: Con kể với ta rồi. Con quên à?
+BE: Con bé quá. Con chỉ biết trời mưa —
+~ 1.4
+! mcu manh
+MANH: Và có người hát.
+~ 2.4
+== Quỷ sai trông hàng | lt:I18+J15 | night | O31 | 14
+@ quy C lo gac ; lanh L4 buon ngoi
+sfx P162*.4
+! full quy
+QUY: Mọi người đợi một tí! Bà chủ… bà chủ đang bận tìm cái muôi.
+~ .8
+! mcu quy
+N: Anh nói dối rất kém. Nhưng hàng người chẳng ai cãi. Đợi thêm một chút nữa, họ lại được nghĩ tới nhà thêm một chút nữa.
+~ 1.8
+== Mạnh Bà bỏ muôi | lt:K16 | night | O50 | 12
+p L99@-1.8,-.9*.5
+@ manh C nghiem dung ; quy L3 nghi dung >manh
+sfx P163*.5
+! full manh
+N: Lần đầu tiên kể từ khi có cây cầu, Mạnh Bà đặt cái muôi xuống. Nồi canh sôi lục bục, không ai khuấy.
+~ 1
+! two quy manh
+QUY: Bà ơi, còn bao nhiêu người đang đợi!
+MANH: Bốn mươi năm nay nó cũng đợi.
+~ 1
+QUY: Ai cơ ạ?
+~ .8
+! mcu manh
+MANH: Trông nồi cho ta. Khét là ta trừ lương.
+~ 2
+# Hồi ba · Người giữ hộ
+## Bên bờ sông
+== Bài hát ấy | lt:I18+J15 | night | O50 | 10
+@ lanh L1 lo dung >be ; be R1 lo dung >lanh ; manh R4 nghiem nhin
+sfx P162*.4
+! two be lanh
+BE: Cô ơi. Cô đưa ngón tay cho con mượn.
+~ 1
+LANH: Để làm gì?
+BE: Cô cứ đưa đây.
+~ 1.6
+! mcu be
+N: Thằng bé nắm lấy ngón tay chị. Nó nắm bằng cả bàn tay, ngón cái quặp vào trong.
+~ 2
+! mcu lanh
+N: Chị đứng im. Trên đời chỉ có một người nắm như thế.
+~ 2.8
+== Bốn mươi năm | lt:I18+J15 | night | O50 | 10
+@ lanh L1 khoc ngoi >be ; be R1 vui ngoi >lanh ; manh R4 buon nhin
+sfx P162*.3
+! two lanh be
+LANH nghen: Em… con lớn thế này rồi à.
+~ 1
+BE: Ở đây ăn cơm ngon lắm. Bà Mạnh cho con ăn cơm cháy.
+~ .8
+LANH: Sao con không qua cầu? Sao con đợi lâu thế?
+~ 1
+! mcu be
+BE: Con sợ cô tới, cô không thấy con.
+~ 2.8
+== Hỏi bà bán canh | lt:I18+J15 | night | O49 | 11
+@ lanh L1 lo dung >manh ; manh R1 nghiem dung >lanh ; be L3 nghi dung >manh
+sfx P162*.4
+! two lanh manh
+LANH: Bà ơi. Bây giờ thì tôi phải uống phải không?
+MANH: Phải.
+~ .8
+LANH: Uống rồi thì tôi quên nó. Nó cũng quên tôi.
+~ .8
+MANH: Phải.
+~ 1.4
+! mcu lanh
+LANH: Vậy những thứ người ta quên… nó đi đâu hả bà?
+~ 2
+! mcu manh
+N: Mạnh Bà bán canh cả nghìn năm. Chưa ai hỏi bà câu ấy. Họ uống xong là đi.
+~ 1.4
+MANH: Đi theo ta.
+~ 1.8
+## Con đường hoa
+== Vườn sau quán | lt:I17 | night | O50 | 11
+fx M22
+@ manh R1 hien dung >lanh ; lanh L1 ngac dung ; be L3 ngac dung
+sfx P106*.3
+! full manh
+N: Sau quán là một con đường đầy hoa. Thứ hoa ấy không có lá, mọc dài tới tận chỗ không nhìn thấy nữa.
+~ 1.2
+! two manh lanh
+MANH: Đêm nào ta cũng vớt trong nồi ra. Ta đem trồng ở đây.
+LANH: Trồng cái gì ạ?
+~ .8
+MANH: Cái người ta quên.
+~ 2
+== Từng bông một | lt:I17 | night | O50 | 12
+fx M22 M33@-1.8,-1*.5
+@ manh R1 hien nhin ; lanh L1 hien dung >manh ; be L3 vui dung
+sfx P106*.3
+! two manh lanh
+MANH: Bông này của một ông thợ mộc. Ông ấy đóng cái nôi đầu tiên cho con, bị lệch một chân.
+~ .8
+MANH: Bông này của một cô bé. Nó giấu cái kẹo cho em, rồi kẹo chảy hết.
+~ 1
+! mcu lanh
+LANH: Bông nào bà cũng thuộc à?
+~ .8
+! mcu manh
+MANH: Cả cái cõi này chỉ có mình ta là chưa uống canh.
+~ 2.4
+== Kể cho bà nghe | lt:I17 | night | O50 | 13
+fx M22
+@ lanh L1 hien ngoi >manh ; manh R1 hien ngoi >lanh ; be L3 vui ngoi >lanh
+sfx P109*.2
+! two lanh manh
+LANH: Thế tôi kể cho bà nghe. Bà giữ hộ tôi nhé.
+MANH: Kể đi. Đừng bỏ sót.
+~ .8
+! mcu lanh
+N: Chị kể chín ngày. Ngày thứ nhất trời mưa. Ngày thứ hai nó hắt hơi. Ngày thứ ba nó cười, mà chắc là nó buồn ngủ.
+~ 1.2
+! mcu manh
+N: Mạnh Bà ngồi nghe hết. Bà không hỏi câu nào. Chỉ có lúc chị hát, môi bà khẽ hát theo.
+~ 2.2
+## Uống canh
+== Hai cái bát | lt:K16 | dawn | O50 | 13
+p L99@-2.2,-1*.5
+fx M33@lanh*.6
+@ lanh L1 hien dung >be ; be C hien dung >lanh ; manh R2 hien moicanh
+sfx P163*.4
+! two lanh be
+BE: Cô uống trước hay con uống trước?
+LANH: Mình uống cùng nhau.
+~ .8
+BE: Có đắng không cô?
+~ .6
+LANH: Thì cô thổi cho.
+~ 1.6
+! mcu be
+N: Một đốm sáng to rơi khỏi ngực chị. Một đốm nhỏ xíu rơi khỏi tay thằng bé. Chúng chạm nhau, trước khi rơi xuống bát.
+~ 2.4
+== Đốm bị giữ lại | lt:K16 | dawn | O50 | 14
+p L99@-1.8,-.9*.5
+@ manh L1 nghi nhin >quy ; quy R1 lo dung >manh
+sfx P163*.3
+! two quy manh
+QUY: Bà Mạnh! Còn một đốm bé tí chưa rơi. Nó dính ở ngón tay cô ấy kìa.
+~ 1
+MANH: Ta già rồi. Mắt kém.
+~ .8
+QUY: Rõ ràng ở kia mà —
+MANH: Ngươi có muốn rửa bát thay thằng bé không?
+~ 1
+! mcu quy
+QUY: Con cũng… không thấy gì ạ.
+~ 2.2
+== Qua cầu | lt:I18+J15 | dawn | O46 | 12
+fx M22
+@ lanh L1 vui dung >be ; be R1 vui dung >lanh
+sfx P162*.4 P106*.3
+! two be lanh
+N: Hai người bước lên cầu. Họ không quen nhau nữa. Chị mỉm cười với một đứa bé lạ.
+~ .8
+BE: Cô ơi, cô đi đâu đấy?
+LANH: Cô không biết. Em đi đâu?
+~ .8
+BE: Con cũng không biết.
+~ 1.2
+! full lanh
+N: Rồi nó nắm lấy ngón tay chị. Nắm chặt, ngón cái quặp vào trong. Mỗi bước hai người đi, một bông hoa nở sau gót chân.
+~ 2.6
+== Bà bán canh ngồi lại | lt:I17 | dawn | O50 | 15
+fx M22
+@ manh C hien ngoi ; quy L3 hien ngoi >manh
+sfx P106*.3
+! full manh
+N: Sáng ấy trên đường có thêm hai bông hoa, một to một nhỏ, mọc chung một gốc.
+~ 1
+! two quy manh
+QUY: Bà ơi. Hai bông này kể chuyện gì?
+~ .8
+MANH: Ngồi xuống. Ngày thứ nhất, trời mưa.
+~ 2.4
+== Dưới trần gian | lt:K03 | dawn | O50 | 16
+@ lanh C vui ngoi
+sfx P106*.3
+! full lanh
+N: Có những đứa trẻ mới sinh, đưa ngón tay cho là nắm chặt không buông. Người ta bảo đứa nào cũng thế.
+~ 1.4
+! mcu lanh
+N: Chắc vậy. Nhưng lần tới có ai nắm tay bạn như thế, bạn cứ ngồi yên thêm một lúc. Biết đâu là người quen cũ.
+~ 2.8
