@@ -1,0 +1,6 @@
+// D66 · Lợn (Hợi): lợn ỉ lưng võng bụng sệ, khoang đen trắng, tai cụp che mắt, đuôi xoắn
+import { con, ss, taiRieng, duoiLon } from './_thuong.js';
+export const asset = con('D66', 'Lợn', { than: 'quad', loai: 'lon', L: .84, Lb: .95, bung: 0, det: 'skin', ds: 2.6, bump: .004, cell: .021, tone: (x, y, z) => { const q = Math.sin(z * 5.2 + .6) + .35 * Math.sin(x * 9 + y * 5); return q > .55 ? .12 : .86; }, toneHead: (x, y, z) => z > .25 ? .72 : .86, rim: 1.2, scale: 1.0, head: { det: 'skin', iris: .1, squint: .22, frown: -.12, eyeS: 1.05, addU: [] },
+  sau: (S, h) => { taiRieng(S, h, 'lon', .3, 'skin'); duoiLon(S, h, .8); },
+  dongtac: ({ ACT }) => ({ ancam: t => ({ ...ACT.cui(1 + t), f: { talk: .5 * Math.abs(Math.sin(t * 9)) }, taiVay: .4 }), ui: t => { const q = Math.sin(t * 4); return { ...ACT.cui(1), nk: [.7, .1 * q], hd: [.15 + .12 * q, 0, 0], f: { talk: .1 } }; }, ngukho: t => ({ ...ACT.ngu(t), roll: .12, f: { blink: 1, talk: .12 + .12 * Math.sin(t * 2) } }), lonton: t => ({ ...ACT.di(t * 1.5, { v: 1.1 }), taiVay: .8 }), bungo: t => ({ ...ACT.ngoi(t), hd: [-.1, Math.sin(t) * .3, .1], f: { talk: .2 } }), noi: t => ({ ...ACT.dung(t), taiVay: .3, f: { talk: .1 + .55 * Math.abs(Math.sin(t * 5)) } }) }) },
+  { anims: [{ act: 'ancam', t: .3 }, { act: 'ngukho', t: 1 }, { act: 'lonton', t: .25 }, { act: 'bungo', t: .6 }], still: 'dung' });

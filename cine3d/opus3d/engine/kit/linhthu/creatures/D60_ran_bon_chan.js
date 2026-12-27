@@ -1,0 +1,6 @@
+// D60 · Rắn có bốn chân (Tỵ): rắn hoa vảy caro, bốn chân ngắn bò chậm; p.chan 1 → 0 thì chân teo mất, thành rắn thường
+import { con, ss } from './_thuong.js';
+export const asset = con('D60', 'Rắn có bốn chân', { than: 'long', loai: 'ran', L: .42, Lb: .9, len: 4.6, r: .155, n: 110, hs: 1.12, chan: 4, cs: 1.0, ngon: 4, chanLong: 0, uc: [.2, .5], van: (u, a) => (Math.sin(u * 58) > 0) !== (Math.sin(a * 3) > .2) ? .28 : 1.25, rim: 1.5, cot: 0, head: { iris: .9, eyeE: .5, slit: 1 }, nghi: 'di', scale: .7,
+  sau: (S, h) => { const v = h.head.jaw; h.ticks.push((t, p) => { const k = p?.chan ?? 1; for (const c of h.chan) { c.h.visible = k > .02; c.h.scale.setScalar(Math.max(.02, k)); } }); },
+  dongtac: ({ ACT }) => ({ dung: t => ({ ...ACT.di(t * .15) }), luoi: t => ({ ...ACT.cuon(t * .6), f: { blink: .85 } }), matchan: t => { const k = 1 - ss(.4, 2, t); return { ...(k > .45 ? ACT.di(t * .3) : ACT.bo(t * .3)), chan: k }; }, truon: t => ({ ...ACT.bo(t), chan: 0 }), ngocdau: t => ({ ...ACT.ngoc(t), chan: 0 }), noi: t => ({ ...ACT.di(t * .15), f: { talk: .1 + .5 * Math.abs(Math.sin(t * 6)) } }) }) },
+  { anims: [{ act: 'luoi', t: .6, el: .3 }, { act: 'matchan', t: 1.1, el: .25, nhan: 'chân đang mất' }, { act: 'truon', t: .5, el: .3 }, { act: 'ngocdau', t: .6 }], still: 'dung', views: [{ az: .95, el: .22 }, { az: 0, el: .1 }, { az: 2.5, el: .3 }] });

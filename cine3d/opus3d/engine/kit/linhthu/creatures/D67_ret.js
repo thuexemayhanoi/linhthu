@@ -1,0 +1,3 @@
+// D67 · Rết: rết chúa 21 đốt vỏ bóng, chân sáng gõ sóng, càng hàm cong; ngóc nửa thân khi doạ
+import { con } from './con.js'; import { makeRet } from '../body/B7_chan_dot.js';
+export const asset = con('D67', 'Rết', S => makeRet(S, { len: 2.4, r: .085, L: .13 }), { anims: [{ act: 'di', t: .4, el: .35 }, { act: 'ngoc', t: 1 }, { act: 'cuon', t: .5, el: .6 }, { act: 'noi', t: .3, frame: { c: [0, .85, .2], r: .42 } }], still: 'ngoc', views: [{ act: 'ngoc', t: 1, az: .8, el: .15 }, { act: 'ngoc', t: 1, az: 0, el: .06 }, { act: 'dung', az: 2.6, el: .45 }], inkView: { act: 'ngoc', t: 1, az: .8 } });
