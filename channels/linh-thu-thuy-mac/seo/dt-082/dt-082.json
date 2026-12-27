@@ -3,13 +3,13 @@
  "film": "Con trâu xanh trốn khỏi cung Lão Quân",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Thanh Ngưu Tinh: chiếc vòng nuốt cả gậy Như Ý của Ngộ Không",
  "title_alternatives": [
   "Con trâu xanh trốn khỏi cung Lão Quân",
   "Na Tra, lửa trời, cát vàng, vòng ấy thu hết"
  ],
- "description": "Thanh Ngưu Tinh tung lên một chiếc vòng trắng bé tí, và gậy Như Ý biến khỏi tay Ngộ Không.\nTrời cử thêm Na Tra, rồi thần lửa, rồi cả đống cát vàng. Mỗi lần chiếc vòng kêu một tiếng, họ lại đi bộ về.\n\nGiữa núi tuyết, Ngộ Không vạch một vòng tròn, dặn thầy ngồi yên trong ấy. Lúc quay lại, chỉ còn mấy vết chân đi ra. Trong ngôi nhà không người có ba cái áo ấm. Mặc vào thì dễ, cởi ra thì không được.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép chiếc vòng thu được gậy Như Ý, binh khí Na Tra, lửa của thần lửa và cát vàng. Ngôi nhà vắng và ba cái áo cũng ở trong sách.\n\nPhần kênh sáng tác: Vết sẹo trên mũi và chuyện con trâu nghĩ gì trong chuồng do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThanhNguuTinh #TayDuKy #ChuyenLinhThu",
+ "description": "Thanh Ngưu Tinh tung lên một chiếc vòng trắng bé tí, và gậy Như Ý biến khỏi tay Ngộ Không.\nTrời cử thêm Na Tra, rồi thần lửa, rồi cả đống cát vàng. Mỗi lần chiếc vòng kêu một tiếng, họ lại đi bộ về.\n\nGiữa núi tuyết, Ngộ Không vạch một vòng tròn, dặn thầy ngồi yên trong ấy. Lúc quay lại, chỉ còn mấy vết chân đi ra. Trong ngôi nhà không người có ba cái áo ấm. Mặc vào thì dễ, cởi ra thì không được.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép chiếc vòng thu được gậy Như Ý, binh khí Na Tra, lửa của thần lửa và cát vàng. Ngôi nhà vắng và ba cái áo cũng ở trong sách.\n\nPhần kênh sáng tác: Vết sẹo trên mũi và chuyện con trâu nghĩ gì trong chuồng do kênh kể thêm.\n\nChương:\n0:00 Cái gậy đâu rồi?\n2:01 Ba cái áo bông\n3:50 Thiên đình mất đồ\n6:19 Kẻ đi ăn trộm\n8:15 Người biết mà không nói\n10:31 Chuồng trâu bỏ trống\n11:35 Vòng ấy để làm gì\n13:43 Xin lỗi con nào\n15:34 Cưỡi trâu về\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThanhNguuTinh #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "thanh ngưu tinh",
  "secondary_keywords": [
   "kim cang trác",
@@ -47,8 +47,8 @@
   "vòng nuốt hết",
   "trâu trốn trời"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1057.42,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cái gậy đâu rồi?"
+  },
+  {
+   "start": 121,
+   "time": "2:01",
+   "title": "Ba cái áo bông"
+  },
+  {
+   "start": 230,
+   "time": "3:50",
+   "title": "Thiên đình mất đồ"
+  },
+  {
+   "start": 379,
+   "time": "6:19",
+   "title": "Kẻ đi ăn trộm"
+  },
+  {
+   "start": 495,
+   "time": "8:15",
+   "title": "Người biết mà không nói"
+  },
+  {
+   "start": 631,
+   "time": "10:31",
+   "title": "Chuồng trâu bỏ trống"
+  },
+  {
+   "start": 695,
+   "time": "11:35",
+   "title": "Vòng ấy để làm gì"
+  },
+  {
+   "start": 823,
+   "time": "13:43",
+   "title": "Xin lỗi con nào"
+  },
+  {
+   "start": 934,
+   "time": "15:34",
+   "title": "Cưỡi trâu về"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
