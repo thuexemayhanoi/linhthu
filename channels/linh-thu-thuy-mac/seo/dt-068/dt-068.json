@@ -3,13 +3,13 @@
  "film": "Nhiếp Tiểu Thiến và đêm ở chùa Lan Nhược",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Nhiếp Tiểu Thiến: cô gái gõ cửa mà không dám bước vào",
  "title_alternatives": [
   "Đừng mời cô ấy vào phòng, đêm ở chùa Lan Nhược",
   "Ba tiếng gõ cửa trong ngôi chùa bỏ hoang mười năm"
  ],
- "description": "Nhiếp Tiểu Thiến gõ cửa phòng Ninh Thái Thần lúc nửa đêm. Cửa không cài, mà cô cứ đứng đợi.\nAnh học trò mới tới chùa hoang lúc chiều, chưa nói tên với ai. Người ngoài cửa lại gọi đúng họ của anh.\n\nHết tiền trọ, Ninh rẽ vào ngôi chùa cỏ mọc lút đầu người. Phòng phía nam có ông khách râu ngáy rung cả song cửa. Bên kia tường, có tiếng đàn bà bàn nhau chuyện gì đó. Cô gái áo trắng đến gõ cửa ba tiếng, và cô cần được mời.\n\nSách cổ và dân gian ghi gì: Ngôi chùa hoang ở Kim Hoa, anh học trò ném vàng ra cửa, cái lỗ trong lòng bàn chân và ông khách họ Yến đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Lý do Tiểu Thiến phải đứng ngoài cửa mà đợi là phần kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NhiepTieuThien #LieuTrai #ChuyenLinhThu",
+ "description": "Nhiếp Tiểu Thiến gõ cửa phòng Ninh Thái Thần lúc nửa đêm. Cửa không cài, mà cô cứ đứng đợi.\nAnh học trò mới tới chùa hoang lúc chiều, chưa nói tên với ai. Người ngoài cửa lại gọi đúng họ của anh.\n\nHết tiền trọ, Ninh rẽ vào ngôi chùa cỏ mọc lút đầu người. Phòng phía nam có ông khách râu ngáy rung cả song cửa. Bên kia tường, có tiếng đàn bà bàn nhau chuyện gì đó. Cô gái áo trắng đến gõ cửa ba tiếng, và cô cần được mời.\n\nSách cổ và dân gian ghi gì: Ngôi chùa hoang ở Kim Hoa, anh học trò ném vàng ra cửa, cái lỗ trong lòng bàn chân và ông khách họ Yến đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Lý do Tiểu Thiến phải đứng ngoài cửa mà đợi là phần kênh kể thêm.\n\nChương:\n0:00 Cửa không cài\n1:55 Chuyện bên kia tường\n4:04 Cậu Lan Khê\n5:28 Trong sách có chép\n5:54 Gõ cửa lần thứ hai\n7:45 Hỏi mượn một cái cuốc\n8:40 Ông khách ngáy to\n11:22 Dưới tổ quạ\n13:12 Che cho người không thấy\n15:08 Nhà này không có chỗ\n16:34 Người mở cửa\n18:06 Việc nhà của một con ma\n19:47 Bát cháo loãng\n21:16 Đừng về vội\n22:15 Cây đèn của chị\n23:38 Tới lượt bà cụ\n25:40 Nó đang đi tới\n26:39 Giọng của mẹ\n28:36 Cái túi còn đói\n29:46 Cháu tên gì\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NhiepTieuThien #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "nhiếp tiểu thiến",
  "secondary_keywords": [
   "chùa lan nhược",
@@ -47,8 +47,8 @@
   "ai gõ cửa?",
   "ba tiếng gõ"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,109 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 31,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1843.62,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cửa không cài"
+  },
+  {
+   "start": 115,
+   "time": "1:55",
+   "title": "Chuyện bên kia tường"
+  },
+  {
+   "start": 244,
+   "time": "4:04",
+   "title": "Cậu Lan Khê"
+  },
+  {
+   "start": 328,
+   "time": "5:28",
+   "title": "Trong sách có chép"
+  },
+  {
+   "start": 354,
+   "time": "5:54",
+   "title": "Gõ cửa lần thứ hai"
+  },
+  {
+   "start": 465,
+   "time": "7:45",
+   "title": "Hỏi mượn một cái cuốc"
+  },
+  {
+   "start": 520,
+   "time": "8:40",
+   "title": "Ông khách ngáy to"
+  },
+  {
+   "start": 682,
+   "time": "11:22",
+   "title": "Dưới tổ quạ"
+  },
+  {
+   "start": 792,
+   "time": "13:12",
+   "title": "Che cho người không thấy"
+  },
+  {
+   "start": 908,
+   "time": "15:08",
+   "title": "Nhà này không có chỗ"
+  },
+  {
+   "start": 994,
+   "time": "16:34",
+   "title": "Người mở cửa"
+  },
+  {
+   "start": 1086,
+   "time": "18:06",
+   "title": "Việc nhà của một con ma"
+  },
+  {
+   "start": 1187,
+   "time": "19:47",
+   "title": "Bát cháo loãng"
+  },
+  {
+   "start": 1276,
+   "time": "21:16",
+   "title": "Đừng về vội"
+  },
+  {
+   "start": 1335,
+   "time": "22:15",
+   "title": "Cây đèn của chị"
+  },
+  {
+   "start": 1418,
+   "time": "23:38",
+   "title": "Tới lượt bà cụ"
+  },
+  {
+   "start": 1540,
+   "time": "25:40",
+   "title": "Nó đang đi tới"
+  },
+  {
+   "start": 1599,
+   "time": "26:39",
+   "title": "Giọng của mẹ"
+  },
+  {
+   "start": 1716,
+   "time": "28:36",
+   "title": "Cái túi còn đói"
+  },
+  {
+   "start": 1786,
+   "time": "29:46",
+   "title": "Cháu tên gì"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
