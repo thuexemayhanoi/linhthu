@@ -22,7 +22,7 @@ bach | lt:D61 | N10 | con ngựa |
 @ trau L2 nghiem gac ; ngua R2 nghiem gac
 # Hồi một · Tiếng móng gõ
 ## Trước cửa một ngôi nhà
-== Tiếng móng trên nền đá | lt:I21 | night | O45 | 5
+== Tiếng móng trên nền đá | lt:I16+J01 | night | O45 | 5
 fx M04
 @ trau L1 nghiem dung ; ngua R1 nghiem dung
 sfx P040*.3 P097*.6
@@ -32,7 +32,7 @@ N: Tiếng móng gõ trên nền đá. Cộp, cộp. Tới trước cửa một 
 ! mcu ngua
 N: Người ta gọi họ là Đầu Trâu, Mặt Ngựa. Ai nghe tiếng móng của họ, đều chưa kịp kể lại với ai.
 ~ 1.6
-== Sợi xích tự bay | lt:I21 | night | O36 | 6
+== Sợi xích tự bay | lt:I16+J01 | night | O36 | 6
 p L98@.2,.2*.6
 fx M30@L98
 @ trau L1 nghiem gac >ngua ; ngua R1 nghiem gac >trau
@@ -128,7 +128,7 @@ NGUA: Dạ… bát.
 ! mcu ngua
 N: Mặt Ngựa cầm cái bát bằng hai tay. Sáu trăm năm rồi, chưa ai rót cho ông chén nước nào.
 ~ 1.8
-== Luật là luật | lt:I21 | night | O31 | 7
+== Luật là luật | lt:I16+J01 | night | O31 | 7
 @ trau L1 nghiem dung >ngua ; ngua R1 lo dung >trau
 sfx P097*.3
 ! two trau ngua
@@ -140,7 +140,7 @@ TRAU: Tôi biết!
 ! mcu ngua
 NGUA: Thế sao anh lại xắn tay áo?
 ~ 1.8
-== Đợi một canh | lt:I21 | night | O31 | 11
+== Đợi một canh | lt:I16+J01 | night | O31 | 11
 @ trau L1 nghi ngoi >ngua ; ngua R1 lo ngoi >trau
 sfx P109*.4
 ! two trau ngua
@@ -330,7 +330,7 @@ TRAU: Có. Có cả. Nó đang nhìn tôi.
 N: Con nghé đi loạng choạng tới, rúc đầu vào ngực Đầu Trâu. Nó nhận nhầm. Đầu Trâu ngồi yên, không dám thở mạnh.
 ~ 2.4
 ## Đi thôi
-== Ông lão đứng dậy | lt:I21 | dawn | O50 | 8
+== Ông lão đứng dậy | lt:I16+J01 | dawn | O50 | 8
 @ luc C vui dung ; trau L3 buon dung >luc ; ngua R3 buon dung >luc
 sfx P106*.3
 ! full luc
@@ -340,7 +340,7 @@ LUC: Xong rồi. Đi thôi hai chú.
 N: Mặt Ngựa cầm sợi xích, cứ xoay đi xoay lại trong tay. Cuối cùng ông cuộn nó lại, đút vào túi.
 NGUA: Đường trơn. Ông vịn vào vai tôi mà đi.
 ~ 1.8
-== Cái Mơ hỏi | lt:I21 | dawn | O50 | 12
+== Cái Mơ hỏi | lt:I16+J01 | dawn | O50 | 12
 @ gai L1 buon dung >ngua ; ngua R1 buon dung >gai
 sfx P106*.3
 ! two gai ngua
@@ -426,7 +426,7 @@ TRAU: Tuổi?
 ~ .8
 TRAU: Đi đường xa, có đau chân không?
 ~ 2.4
-== Con nghé ngoài đồng | lt:I21 | dawn | O50 | 10
+== Con nghé ngoài đồng | lt:I16+J01 | dawn | O50 | 10
 @ nghe C vui di ; gai L2 vui dung >nghe
 sfx P106*.3 P042*.2
 ! full nghe

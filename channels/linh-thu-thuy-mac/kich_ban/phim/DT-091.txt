@@ -260,8 +260,8 @@ N: Núi chó dữ, núi gà vàng trên đường xuống âm phủ là chuyện
 ~ .6
 N: Còn anh Mộc và con Vện thì kênh Chuyện Linh Thú viết ra.
 ~ 1.6
-== Năm anh mười tuổi | lt:I21 | storm | O49 | 7
-fx M09
+== Năm anh mười tuổi | lt:I16+J01 | storm | O49 | 7
+fx M02
 @ ven C buon ngoi ; moc OR buon dung
 sfx P002*.6 P003*.4
 ! full ven
@@ -272,7 +272,7 @@ MOC vong: Tôi bảo nó ngồi yên đấy, chờ tao quay lại đón.
 ~ 1.4
 MOC vong: Nó ngồi yên thật.
 ~ 2.4
-== Người hàng xóm kể lại | lt:I21 | dawn | O49 | 8
+== Người hàng xóm kể lại | lt:I16+J01 | dawn | O49 | 8
 @ moc C buon ngoi
 sfx P004*.3
 ! full moc
@@ -432,7 +432,7 @@ MOC: Ơ, chó nhà ai thế này? Đi lạc à?
 ! mcu ven
 N: Con Vện không đi lạc. Lần này nó không ngồi chờ nữa.
 ~ 2.6
-== Con chó theo về | lt:I21 | dawn | O50 | 9
+== Con chó theo về | lt:I16+J01 | dawn | O50 | 9
 @ ven C vui vayduoi
 sfx P106*.3 P154*.2
 ! full ven

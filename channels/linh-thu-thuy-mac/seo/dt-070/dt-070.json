@@ -3,13 +3,13 @@
  "film": "Chợ biển La Sát: xứ sở coi xấu là đẹp",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "La Sát hải thị: xứ sở coi người đẹp là quái vật",
  "title_alternatives": [
   "Đẹp trai thì bị đuổi, chuyện chợ biển La Sát",
   "Chàng lái buôn và cái chợ mọc lên giữa biển"
  ],
- "description": "La Sát hải thị kể chuyện một chàng trai đẹp vừa bước qua cổng thành thì cả phố bỏ chạy.\nChàng ngoảnh lại sau lưng xem con quái vật ở đâu. Sau lưng chẳng có ai cả.\n\nThuyền buôn gặp bão, Mã Ký trôi vào một nước mà càng xấu thì làm quan càng to. Anh bôi nhọ lên mặt cho giống người ta, và lần đầu tiên được khen. Rồi có người rủ anh ra biển, nơi mỗi năm một lần, chợ mọc lên giữa sóng.\n\nSách cổ và dân gian ghi gì: Xứ La Sát chê đẹp khen xấu, ông quan ba lỗ mũi, chợ giữa biển, con ngựa rẽ nước và con gái Long Vương đều do Bồ Tùng Linh viết trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Cái giếng sau dinh Tể tướng là do kênh đặt thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LaSatHaiThi #LieuTrai #ChuyenLinhThu",
+ "description": "La Sát hải thị kể chuyện một chàng trai đẹp vừa bước qua cổng thành thì cả phố bỏ chạy.\nChàng ngoảnh lại sau lưng xem con quái vật ở đâu. Sau lưng chẳng có ai cả.\n\nThuyền buôn gặp bão, Mã Ký trôi vào một nước mà càng xấu thì làm quan càng to. Anh bôi nhọ lên mặt cho giống người ta, và lần đầu tiên được khen. Rồi có người rủ anh ra biển, nơi mỗi năm một lần, chợ mọc lên giữa sóng.\n\nSách cổ và dân gian ghi gì: Xứ La Sát chê đẹp khen xấu, ông quan ba lỗ mũi, chợ giữa biển, con ngựa rẽ nước và con gái Long Vương đều do Bồ Tùng Linh viết trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Cái giếng sau dinh Tể tướng là do kênh đặt thêm vào.\n\nChương:\n0:00 Cả phố bỏ chạy\n1:27 Làng của những người xấu xí\n4:00 Bài hát trong đêm\n4:58 Được khen\n6:41 Ai đẹp thì đúng\n7:48 Cái giếng sau dinh\n9:16 Đám mây có lầu\n10:39 Con ngựa đi xuống nước\n11:31 Bài phú\n13:50 Con chim biết kêu tiếng nhà\n14:47 Hẹn mồng tám tháng tư\n15:25 Về tới nhà\n16:34 Mồng tám tháng tư\n17:45 Nhà có người ở dưới nước\n18:57 Rửa mặt ban ngày\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LaSatHaiThi #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "la sát hải thị",
  "secondary_keywords": [
   "chợ biển la sát",
@@ -48,8 +48,8 @@
   "xấu mới làm quan",
   "chợ giữa biển"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,84 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1209.75,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cả phố bỏ chạy"
+  },
+  {
+   "start": 87,
+   "time": "1:27",
+   "title": "Làng của những người xấu xí"
+  },
+  {
+   "start": 240,
+   "time": "4:00",
+   "title": "Bài hát trong đêm"
+  },
+  {
+   "start": 298,
+   "time": "4:58",
+   "title": "Được khen"
+  },
+  {
+   "start": 401,
+   "time": "6:41",
+   "title": "Ai đẹp thì đúng"
+  },
+  {
+   "start": 468,
+   "time": "7:48",
+   "title": "Cái giếng sau dinh"
+  },
+  {
+   "start": 556,
+   "time": "9:16",
+   "title": "Đám mây có lầu"
+  },
+  {
+   "start": 639,
+   "time": "10:39",
+   "title": "Con ngựa đi xuống nước"
+  },
+  {
+   "start": 691,
+   "time": "11:31",
+   "title": "Bài phú"
+  },
+  {
+   "start": 830,
+   "time": "13:50",
+   "title": "Con chim biết kêu tiếng nhà"
+  },
+  {
+   "start": 887,
+   "time": "14:47",
+   "title": "Hẹn mồng tám tháng tư"
+  },
+  {
+   "start": 925,
+   "time": "15:25",
+   "title": "Về tới nhà"
+  },
+  {
+   "start": 994,
+   "time": "16:34",
+   "title": "Mồng tám tháng tư"
+  },
+  {
+   "start": 1065,
+   "time": "17:45",
+   "title": "Nhà có người ở dưới nước"
+  },
+  {
+   "start": 1137,
+   "time": "18:57",
+   "title": "Rửa mặt ban ngày"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {

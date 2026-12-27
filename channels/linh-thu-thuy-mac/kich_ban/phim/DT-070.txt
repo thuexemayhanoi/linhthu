@@ -11,10 +11,10 @@ ky | ng:F05/G01/H02 | N02 | Mã Ký,anh lái buôn |
 cha | ng:F20/G09/H04 | N03 | cha Mã Ký,ông cụ |
 da | ng:F04/G09/H09 | N11 | bác Đá,người làng núi |
 dan | lt:E31 | N28 | dân La Sát |
-lao | lt:E31 | N04 | ông quan già | o.s=.92
-te | lt:E31 | N34 | quan Tể tướng | o.s=1.08
+lao | lt:E50 | N04 | ông quan già | o.s=.92
+te | lt:E49 | N34 | quan Tể tướng | o.s=1.08
 tesach | ng:F39/G01/H02 | N34 | quan Tể tướng,người đàn ông bên giếng |
-vua | lt:E31 | N22 | vua La Sát | o.s=1.15
+vua | lt:E50 | N22 | vua La Sát | o.s=1.15
 long | lt:E45 | N16 | Long nữ,công chúa | v.vang=.3
 vuong | lt:E01 | N26 | Long Vương |
 thai | ng:F08/G07/H02 | N05 | thái tử,người cưỡi ngựa |
@@ -22,7 +22,7 @@ ngua | lt:D61 | N20 | con ngựa biển |
 trai | ng:F27/G01/H01 | N12 | thằng bé | o.s=.6
 gai | ng:F28/G02/H05 | N19 | con bé | o.s=.6
 co | ng:F32/G09/H06 | N14 | cô bán cá |
-mua | lt:E31 | N10 | ông bán mặt nạ |
+mua | lt:E51 | N10 | ông bán mặt nạ |
 == @intro | lt:J06+I13 | night | O33 | 4
 @ long C nghiem nangngoc
 # Hồi một · Xứ người ta sợ mình
