@@ -1,0 +1,3 @@
+// L98 · Lệnh bài câu hồn: hai thẻ đen và trắng khắc ba chữ, khuyên vàng, tua; xích bạc nối; bám khuyên.
+import { vat, PI } from './_vat.js'; import { lenhBai, xichHon, grp } from './_phap.js';
+export const asset = vat('L98', 'Lệnh bài câu hồn', (K, S) => { const a = lenhBai(S), b = lenhBai(S, { trang: 1 }), x = xichHon(S, 26, .014); a.position.set(-.12, 0, 0); a.rotation.z = .1; b.position.set(.13, -.02, -.02); b.rotation.z = -.14; x.set([[-.135, .2, 0], [-.08, .1, .05], [0, .05, .07], [.08, .1, .05], [.155, .18, -.02]]); return [a, b, x.mesh]; }, { ds: .4, bam: [-.135, .2, 0], treo: .06, mood: 'dem', moodO: { hI: .8, kI: 2.2 }, views: [{ az: .35, el: .1 }, { az: 0, el: .04, nhan: 'trước' }, { az: 2.8, el: .1 }] });

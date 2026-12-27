@@ -1,0 +1,3 @@
+// L101 · Đài gương soi tội: gương tròn lớn khung đồng đầu thú, bệ đá ba bậc, mặt gương sáng hiện bóng người cũ (o.k độ sáng); đặt nền.
+import { vat } from './_vat.js'; import { guongToi } from './_phap.js'; import { suong } from '../core/phu.js';
+export const asset = vat('L101', 'Đài gương soi tội', (K, S) => { const s = suong(S, 9, (i, a, b, t) => [(a - .5) * 1.5, 1.28 + (b - .5) * 1.1 + .05 * Math.sin(t + i), .16 + .1 * Math.sin(t * .6 + i), .6, .16], { L: 1 }); return [guongToi(S), { mesh: s.mesh, tick: t => s.set(t) }]; }, { ds: 1.4, mood: 'dem', moodO: { hI: .8, kI: 2 }, den: [[0, 1.3, .6, 1.4, 3]], bam: [.62, .75, .05], views: [{ az: .45, el: .08 }, { az: 0, el: .04, nhan: 'trước' }, { az: 2.6, el: .12 }] });

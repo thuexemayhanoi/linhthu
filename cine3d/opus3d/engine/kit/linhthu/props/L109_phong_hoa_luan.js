@@ -1,0 +1,3 @@
+// L109 · Phong Hỏa Luân: đôi bánh xe lửa tám nan cong, xoay ngược chiều, dưới chân Na Tra; bám trục.
+import { vat, PI } from './_vat.js'; import { hoaLuan, grp } from './_phap.js';
+export const asset = vat('L109', 'Phong Hỏa Luân', (K, S) => [1, -1].map(s => { const h = hoaLuan(S, { r: .24 }), g = grp({ p: [s * .33, .4, s * .1], r: [0, s * .3, 0] }); g.add(h.g); return { mesh: g, tick: t => h.tick(t * s) }; }), { ds: .6, bam: [.33, .4, .13], mood: 'dem', moodO: { hI: .9, kI: 2.2 }, den: [[0, .5, .4, 1.6, 2.6]], views: [{ az: .5, el: .12 }, { az: 0, el: .05, nhan: 'trước' }, { az: 2.5, el: .15 }] });
