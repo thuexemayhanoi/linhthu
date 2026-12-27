@@ -97,7 +97,7 @@ DAO: Được. Sáng mai bắt đầu.
 N: Đêm ấy Vương Sinh không ngủ, nằm đoán xem ngày đầu tiên thầy dạy phép gì. Bay, hay là tàng hình.
 ~ 1.4
 == Sân chùa trên núi | lt:J12+I04 | dawn | O36 | 5
-@ dao L1 nghiem dung >sinh ; sinh R1 vui dung >dao ; luc R3 vui dung hold=L57
+@ dao L1 nghiem dung >sinh ; sinh R1 vui dung >dao ; luc R3 vui dung
 sfx P153*.6
 ! two dao sinh
 SINH vui: Thầy ơi, hôm nay học phép gì ạ?
@@ -110,7 +110,7 @@ DAO: Đây là cái rìu.
 DAO: Đi theo anh cả Lực. Chặt củi.
 ~ 1.8
 == Nhát rìu đầu tiên | lt:I02 | day | O36 | 6
-@ sinh L1 lo dung hold=L57 >luc ; luc R1 vui dung hold=L57 >sinh
+@ sinh L1 lo dung >luc ; luc R1 vui dung >sinh
 sfx P005*.4 P065*.4
 ! two sinh luc
 N: Nhát rìu thứ nhất, trượt. Nhát thứ hai, trúng hòn đá. Nhát thứ ba, cái rìu bay lên cây.
@@ -145,7 +145,7 @@ LUC: Hôm ấy tôi còn bận đun nước.
 # Hồi hai · Trăng giấy
 ## Một tháng củi
 == Rừng củi | lt:I02 | day | O36 | 7
-@ luc R1 vui dung hold=L57 ; sinh L1 buon ngoi hold=L57 >luc
+@ luc R1 vui dung ; sinh L1 buon ngoi >luc
 sfx P005*.4 P104*.4
 ! two luc sinh
 N: Một ngày. Mười ngày. Một tháng. Ngày nào cũng củi.
@@ -237,7 +237,7 @@ THO: Tay này được đấy. Tay chị Hằng mềm quá, bế tôi toàn rơi
 N: Anh nhấc con thỏ lên. Nó nhảy tót vào trăng. Trăng tối dần. Lúc thắp đèn lên thì chỉ còn ông thầy ngồi một mình. Trên vách dán một tờ giấy tròn.
 ~ 2.4
 == Rừng củi, sáng hôm sau | lt:I02 | dawn | O36 | 7
-@ sinh L1 vui dung hold=L57 >luc ; luc R1 vui dung hold=L57 >sinh
+@ sinh L1 vui dung >luc ; luc R1 vui dung >sinh
 sfx P005*.4 P104*.4
 ! two sinh luc
 SINH vui: Anh Lực! Hôm qua anh có thấy không? Mặt trăng ấy!
@@ -378,7 +378,7 @@ N: Anh lùi lại bảy bước. Anh nghĩ tới cái vòng. Anh nghĩ tới m�
 sfx P070*.8
 ~ .8
 sfx P135*1.2 P073*.9
-@ sinh dau nam
+@ sinh dau ngoi
 ~ 1.4
 ! full sinh
 N: Bức tường vẫn là bức tường.
@@ -430,7 +430,7 @@ VO vong: Ba. Mình ơi, sáng mai hãy đâm tiếp, để hàng xóm người t
 ~ 2.2
 ## Củi
 == Sân sau nhà họ Vương | lt:I16+J01 | day | O50 | 10
-@ sinh C buon dung hold=L57 ; vo R3 ngac dung >sinh
+@ sinh C buon dung ; vo R3 ngac dung >sinh
 sfx P104*.5
 ! two vo sinh
 N: Cả làng cười anh hết mùa hè. Trẻ con thấy anh là cúi đầu chạy vòng quanh, kêu bốp một cái.
@@ -446,7 +446,7 @@ SINH: Tôi biết. Nhưng tay tôi nó quen rồi.
 N: Chị đứng nhìn chồng chặt củi, đều đặn, từng nhát một. Bốn tháng trước, người này còn không tự mở được nắp hộp trà.
 ~ 2
 == Dạy bổ củi | lt:I16+J01 | day | O36 | 9
-@ sinh L1 vui dung hold=L57 >bom ; bom R1 vui dung >sinh
+@ sinh L1 vui dung >bom ; bom R1 vui dung >sinh
 sfx P104*.4 P084*.4
 ! two sinh bom
 BOM: Chú Bảy ơi, chú dạy cháu đi xuyên tường đi!
@@ -601,7 +601,7 @@ N: Gần nửa đêm, tờ giấy sáng lên. Trong trăng có con thỏ thò đ
 THO: Này, tay ráp. Chị Hằng hỏi có ai rảnh không, trên này đang hết củi.
 ~ 2.4
 == Bậc đá núi Lao | lt:J12+I04 | dawn | O14 | 5
-@ dao R1 vui ngoi ; luc L1 nghi dung hold=L57 >dao
+@ dao R1 vui ngoi ; luc L1 nghi dung >dao
 sfx P001*.3 P055*.4
 ! two luc dao
 LUC: Thầy ơi, sao thầy không nói thẳng cho chú ấy từ đầu?
