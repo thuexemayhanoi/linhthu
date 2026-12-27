@@ -3,13 +3,13 @@
  "film": "Mùi: con Dê mang hạt lúa xuống trần",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con dê ngậm năm hạt thóc của nhà trời",
  "title_alternatives": [
   "Năm Đinh Mùi: vì sao Dê chỉ kêu be be?",
   "Con Dê không chịu nói ai mở cổng cho mình"
  ],
- "description": "Sự tích con dê nhà trời, kẻ đi qua cổng gác mà không dám mở miệng.\nHồi ấy dưới trần chưa ai biết hạt lúa. Một con bé chia cho con dê nửa nắm cỏ, bữa tối của mình.\n\nTrong ruộng nhà trời có đủ lúa, kê, mì, đậu, vừng, trồng chỉ để ngắm. Nửa đêm, con dê không có túi cũng không có tay. Nó chỉ có mỗi cái miệng. Ra tới cổng thì có người lính gác đứng đó, và bác ấy hỏi nó đi đâu.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể con dê nhà trời thương người, nửa đêm lấy trộm ngũ cốc trong ruộng trời, ngậm trong miệng đem xuống trần, rồi bị Ngọc Hoàng trị tội.\n\nPhần kênh sáng tác: Con bé Na, bác Giữ Ruộng và chuyện trả lại năm hạt do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DinhMui #NamConDe #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con dê nhà trời, kẻ đi qua cổng gác mà không dám mở miệng.\nHồi ấy dưới trần chưa ai biết hạt lúa. Một con bé chia cho con dê nửa nắm cỏ, bữa tối của mình.\n\nTrong ruộng nhà trời có đủ lúa, kê, mì, đậu, vừng, trồng chỉ để ngắm. Nửa đêm, con dê không có túi cũng không có tay. Nó chỉ có mỗi cái miệng. Ra tới cổng thì có người lính gác đứng đó, và bác ấy hỏi nó đi đâu.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể con dê nhà trời thương người, nửa đêm lấy trộm ngũ cốc trong ruộng trời, ngậm trong miệng đem xuống trần, rồi bị Ngọc Hoàng trị tội.\n\nPhần kênh sáng tác: Con bé Na, bác Giữ Ruộng và chuyện trả lại năm hạt do kênh kể thêm.\n\nChương:\n0:00 Cả làng ăn cỏ\n1:27 Ruộng để ngắm\n2:53 Năm hạt\n3:36 Đau răng\n4:37 Ướt hết rồi\n5:24 Người canh ruộng\n6:25 Mưa sáng\n7:18 Ai cho ngươi qua\n8:15 Trên gò\n9:27 Mọc lên\n10:35 Lại đau răng\n11:26 Bát cơm\n12:38 Đủ mười hai\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DinhMui #NamConDe #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con dê",
  "secondary_keywords": [
   "năm mùi",
@@ -50,8 +50,8 @@
   "ngậm cái gì?",
   "đừng ăn vội"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -59,8 +59,74 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 807.29,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cả làng ăn cỏ"
+  },
+  {
+   "start": 87,
+   "time": "1:27",
+   "title": "Ruộng để ngắm"
+  },
+  {
+   "start": 173,
+   "time": "2:53",
+   "title": "Năm hạt"
+  },
+  {
+   "start": 216,
+   "time": "3:36",
+   "title": "Đau răng"
+  },
+  {
+   "start": 277,
+   "time": "4:37",
+   "title": "Ướt hết rồi"
+  },
+  {
+   "start": 324,
+   "time": "5:24",
+   "title": "Người canh ruộng"
+  },
+  {
+   "start": 385,
+   "time": "6:25",
+   "title": "Mưa sáng"
+  },
+  {
+   "start": 438,
+   "time": "7:18",
+   "title": "Ai cho ngươi qua"
+  },
+  {
+   "start": 495,
+   "time": "8:15",
+   "title": "Trên gò"
+  },
+  {
+   "start": 567,
+   "time": "9:27",
+   "title": "Mọc lên"
+  },
+  {
+   "start": 635,
+   "time": "10:35",
+   "title": "Lại đau răng"
+  },
+  {
+   "start": 686,
+   "time": "11:26",
+   "title": "Bát cơm"
+  },
+  {
+   "start": 758,
+   "time": "12:38",
+   "title": "Đủ mười hai"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
