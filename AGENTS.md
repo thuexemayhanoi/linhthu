@@ -4,7 +4,8 @@
 
 ## Kênh
 - Chủ kênh: **Thu Hà** (nữ). Khi phim, mô tả hay phần kết cần nhắc tên người làm kênh thì dùng tên Thu Hà.
-- Việc của repo: 55 phim dài trong `channels/linh-thu-thuy-mac/MASTER_MATRIX_55_PHIM.xlsx`. Không làm short.
+- Việc của repo: 55 phim dài trong `channels/linh-thu-thuy-mac/MASTER_MATRIX_55_PHIM.xlsx`, và 55 short trailer 30–50 giây khung dọc 1080×1920, mỗi phim dài một short (chủ kênh yêu cầu 27/12/2026).
+- Short không kể hết truyện, không lộ kết, cuối video mời xem phim đầy đủ. Video và SEO lưu ở Google Drive, thư mục **Linh Thú**; SEO có thêm bản trong `channels/linh-thu-thuy-mac/seo-short/`. Công cụ: `cine3d/opus3d/short/`.
 
 ## Giọng kể
 - Giọng kể chính: **Ngọc Linh** (VieNeu-TTS v3 Turbo, chạy offline, tốc độ 0,93), mã `N01` trong `voices/voice_bible.json`.
