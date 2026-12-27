@@ -1,0 +1,132 @@
+{
+ "id": "DT-032",
+ "film": "Tam Túc Ô, con quạ ba chân trong mặt trời",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Tam Túc Kim Ô và ba dấu chân trong vòng nhật thực",
+ "title_alternatives": [
+  "Con quạ ba chân trong mặt trời đến từ đâu?",
+  "Người đo bóng và ba dấu chân chim trên nền đài"
+ ],
+ "description": "Giữa trưa trời sập tối, ba dấu chân chim hiện trên nền đài đo bóng, gợi nhớ Tam Túc Kim Ô trong chuyện xưa.\nPhim kể một ngày nhật thực của ông Hạo và cô học trò Ngà, xen giữa là hình con quạ trong mặt trời trên bức tranh lụa cổ.\n\nGiờ ngọ, trời tối sớm hơn sổ ghi. Trên nền đài đo bóng hiện ra ba dấu chân chim, ông Hạo bảo là vết bẩn rồi xoá đi, còn cấm cô học trò Ngà ngước lên. Dưới cổng Nam, hàng nghìn người chen nhau đòi biết bao giờ trời sáng. Con gì đã để lại dấu chân ấy, và vì sao người xưa lại vẽ một con quạ trong mặt trời?\n\nSách cổ và dân gian ghi gì: Trên bức tranh lụa mộ Tân Truy có hình mặt trời, bên trong là một con quạ. Tên Tam Túc Ô nghĩa là quạ ba chân.\n\nPhần kênh sáng tác: Ông Hạo đo bóng, cô học trò Ngà, đài đo với cây cọc và ngày trời tối sớm hơn sổ ghi là phần kênh sáng tác. Ba dấu chân trên nền đài và hình con quạ trong phim cũng do kênh tự dựng.\n\nChương:\n0:00 Vạch ba\n3:38 Tấm lụa cũ\n4:33 Sợi dây\n10:15 Đầu cọc\n13:50 Trước cổng\n16:03 Mực đỏ\n16:53 Người ký tên\n19:00 Vườn sau phố\n\nNguồn: Tranh lụa mộ Tân Truy (Mã Vương Đôi).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TamTucKimO #QuaBaChan #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "tam túc kim ô",
+ "secondary_keywords": [
+  "tam túc ô",
+  "quạ ba chân",
+  "kim ô",
+  "三足烏",
+  "quạ trong mặt trời",
+  "tranh lụa mộ tân truy"
+ ],
+ "long_tail_keywords": [
+  "tam túc kim ô là con gì",
+  "quạ tam túc kim ô",
+  "con quạ ba chân trong mặt trời",
+  "vì sao trong mặt trời có con quạ",
+  "truyền thuyết quạ ba chân trung hoa"
+ ],
+ "tags": [
+  "tam túc kim ô",
+  "tam túc ô",
+  "quạ tam túc kim ô",
+  "quạ ba chân",
+  "kim ô",
+  "三足烏",
+  "tam túc kim ô là con gì",
+  "quạ trong mặt trời",
+  "tranh lụa mộ tân truy",
+  "truyền thuyết nhật thực",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TamTucKimO",
+  "#QuaBaChan",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ngày bỗng tối",
+ "thumbnail_text_options": [
+  "mặt trời có gì?",
+  "ngày bỗng tối",
+  "đừng nhìn lâu"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": 1242.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Vạch ba"
+  },
+  {
+   "start": 218,
+   "time": "3:38",
+   "title": "Tấm lụa cũ"
+  },
+  {
+   "start": 273,
+   "time": "4:33",
+   "title": "Sợi dây"
+  },
+  {
+   "start": 615,
+   "time": "10:15",
+   "title": "Đầu cọc"
+  },
+  {
+   "start": 830,
+   "time": "13:50",
+   "title": "Trước cổng"
+  },
+  {
+   "start": 963,
+   "time": "16:03",
+   "title": "Mực đỏ"
+  },
+  {
+   "start": 1013,
+   "time": "16:53",
+   "title": "Người ký tên"
+  },
+  {
+   "start": 1140,
+   "time": "19:00",
+   "title": "Vườn sau phố"
+  }
+ ],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-033",
+   "film": "Ngọc Thố và tiếng chày vọng từ cung trăng"
+  },
+  {
+   "id": "DT-025",
+   "film": "Chu Tước, cánh chim đỏ trước cửa Nam"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ, bạn từng được nghe kể có con vật nào sống trong mặt trời hay mặt trăng chưa? Mình rất muốn biết quê bạn kể thế nào.",
+ "sources": [
+  "Tranh lụa mộ Tân Truy (Mã Vương Đôi)"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-032.mp4",
+  "subtitles": "dt-032.srt",
+  "thumbnail": "dt-032.jpg"
+ }
+}

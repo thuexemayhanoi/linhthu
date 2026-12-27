@@ -1,0 +1,127 @@
+{
+ "id": "DT-005",
+ "film": "Đế Giang, sinh vật vô diện trong hang biết hát",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Đế Giang: điệu hát trong khe núi và kẻ không có mặt",
+ "title_alternatives": [
+  "Vị thần sáu chân bốn cánh trong Sơn Hải Kinh",
+  "Người vẽ bản đồ lần theo tiếng hát trong hang tối"
+ ],
+ "description": "Điệu hát vọng ra từ khe núi, nhưng Đế Giang, kẻ đang ở trong đó, lại chẳng có mặt mũi.\nMột thợ vẽ bản đồ và cô gái đánh trống vào hang giữa đêm, khi đoàn gánh muối chờ đường đi trước lúc gà gáy.\n\nKhe núi cất tiếng hát, đoàn phu gánh muối sợ hãi dừng lại ngoài cửa hang. Thợ vẽ Khuê chỉ còn một đêm để giao tấm bản đồ đường xuyên núi. Anh vào hang cùng Bồng, cô gái đánh trống, rồi gặp một khối tròn to lớn không có mặt. Vì sao Đế Giang lại nhún chân theo tiếng trống, và tấm bản đồ có kịp xong trước khi trời sáng?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi ở Thiên Sơn có vị thần hình như túi vàng, đỏ như lửa, sáu chân bốn cánh, không có mặt mũi, biết ca múa, gọi là Đế Giang.\n\nPhần kênh sáng tác: Thợ vẽ Khuê, cô Bồng đánh trống, lão Đấu, Cai Trạch cùng đoàn gánh muối đều là nhân vật kênh sáng tác. Hang muối, tấm bản đồ phải giao trước lúc gà gáy và cuộc gặp Đế Giang trong đêm cũng do kênh dựng thêm, gợi từ chi tiết vị thần biết ca múa.\n\nChương:\n0:00 Điệu hát trong khe\n1:32 Kẻ không mặt\n2:48 Bốn cánh theo trống\n4:12 Hình của tiếng\n6:00 Nét chồng nét\n8:24 Gà gáy\n10:37 Gánh muối biết hát\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DeGiang #ThanKhongMat #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "đế giang",
+ "secondary_keywords": [
+  "thần đế giang",
+  "thần không mặt",
+  "sinh vật vô diện",
+  "thần sáu chân bốn cánh",
+  "thiên sơn sơn hải kinh",
+  "帝江"
+ ],
+ "long_tail_keywords": [
+  "đế giang là con gì",
+  "đế giang trong sơn hải kinh",
+  "vị thần không có mặt trong sơn hải kinh",
+  "thần thú sáu chân bốn cánh là con gì",
+  "truyền thuyết đế giang biết ca múa"
+ ],
+ "tags": [
+  "đế giang",
+  "đế giang là con gì",
+  "đế giang sơn hải kinh",
+  "thần đế giang",
+  "thần không mặt",
+  "sinh vật vô diện",
+  "thần sáu chân bốn cánh",
+  "tây sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DeGiang",
+  "#ThanKhongMat",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "không có mặt",
+ "thumbnail_text_options": [
+  "không có mặt",
+  "đừng hát theo",
+  "ai dẫn đường?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": 749.21,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Điệu hát trong khe"
+  },
+  {
+   "start": 92,
+   "time": "1:32",
+   "title": "Kẻ không mặt"
+  },
+  {
+   "start": 168,
+   "time": "2:48",
+   "title": "Bốn cánh theo trống"
+  },
+  {
+   "start": 252,
+   "time": "4:12",
+   "title": "Hình của tiếng"
+  },
+  {
+   "start": 360,
+   "time": "6:00",
+   "title": "Nét chồng nét"
+  },
+  {
+   "start": 504,
+   "time": "8:24",
+   "title": "Gà gáy"
+  },
+  {
+   "start": 637,
+   "time": "10:37",
+   "title": "Gánh muối biết hát"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  },
+  {
+   "id": "DT-037",
+   "film": "Hỗn Độn và ngôi làng quên mất lối ra"
+  }
+ ],
+ "pinned_comment": "Nếu soi đèn đi quanh một khối tròn trong hang mà phía nào cũng chỉ thấy lưng, bạn sẽ bỏ chạy hay đứng lại? Kể cho mình ở dưới nhé.",
+ "sources": [
+  "Sơn Hải Kinh, Tây Sơn Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-005.mp4",
+  "subtitles": "dt-005.srt",
+  "thumbnail": "dt-005.jpg"
+ }
+}

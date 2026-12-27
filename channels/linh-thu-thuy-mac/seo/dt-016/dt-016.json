@@ -1,0 +1,147 @@
+{
+ "id": "DT-016",
+ "film": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Kính Hà Long Vương và lệnh mưa bị làm sai giờ",
+ "title_alternatives": [
+  "Long Vương sông Kính và ván cược với thầy bói Viên Thủ Thành",
+  "Lệnh trời đã chốt giờ, vì sao Kính Hà Long Vương giữ mây lại?"
+ ],
+ "description": "Giờ mưa đã ghi trên lệnh trời, Kính Hà Long Vương vẫn giơ tay chặn, không cho mây đi.\nPhim kể lại ván cược về một cơn mưa ở Trường An, đếm theo từng giọt của chiếc đồng hồ nước.\n\nNhờ thầy bói Viên Thủ Thành mách chỗ, người chài lưới sông Kính kéo mẻ nào cũng nặng cá. Long Vương sông Kính tức mình, giả làm tú sĩ lên phố đánh cuộc về giờ mưa và lượng mưa. Nửa đêm, lệnh trời đưa xuống, khớp hệt lời thầy bói. Làm đúng thì thua cuộc, làm sai thì mắc tội trời. Ông sẽ hạ tay hay không?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 9–10 kể Long Vương sông Kính đánh cuộc với thầy bói Viên Thủ Thành về giờ và lượng mưa. Sau đó ông làm sai lệnh trời.\n\nPhần kênh sáng tác: Quân sư cá, bình ngọc, đàn cá con kẹt trong bãi lau và chiếc quạt trong cung là phần kênh dựng thêm. Cốt ván cược và tờ lệnh trời giữ theo truyện gốc.\n\nChương:\n0:00 Giờ Thìn\n0:55 Giờ Mão\n4:15 Giờ Mùi\n7:09 Giờ Tý\n9:04 Giờ Ngọ\n11:47 Giờ Mùi, mưa\n13:58 Giờ Dậu\n16:37 Giờ Tý, trong mộng\n18:27 Giờ Dần\n22:25 Giờ Ngọ, bàn cờ\n27:39 Giờ không ai điểm\n\nNguồn: Tây Du Ký, hồi 9 đến 10.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KinhHaLongVuong #VienThuThanh #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "kính hà long vương",
+ "secondary_keywords": [
+  "kinh hà long vương",
+  "long vương sông kính",
+  "viên thủ thành",
+  "tây du ký hồi 9",
+  "long vương làm mưa",
+  "涇河龍王"
+ ],
+ "long_tail_keywords": [
+  "tây du ký kính hà long vương",
+  "kính hà long vương là ai",
+  "kính hà long vương đánh cược với viên thủ thành",
+  "kính hà long vương làm sai lệnh trời",
+  "long vương sông kính trong tây du ký"
+ ],
+ "tags": [
+  "kính hà long vương",
+  "kinh hà long vương",
+  "tây du ký kính hà long vương",
+  "long vương sông kính",
+  "viên thủ thành",
+  "tây du ký hồi 9",
+  "tây du ký hồi 10",
+  "long vương làm mưa",
+  "thần thoại trung hoa",
+  "truyện rồng",
+  "chuyển thể tích cổ",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#KinhHaLongVuong",
+  "#VienThuThanh",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai dám cãi trời?",
+ "thumbnail_text_options": [
+  "ai dám cãi trời?",
+  "mây chưa được đến",
+  "mực đang nhòe"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": 1731.29,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Giờ Thìn"
+  },
+  {
+   "start": 55,
+   "time": "0:55",
+   "title": "Giờ Mão"
+  },
+  {
+   "start": 255,
+   "time": "4:15",
+   "title": "Giờ Mùi"
+  },
+  {
+   "start": 429,
+   "time": "7:09",
+   "title": "Giờ Tý"
+  },
+  {
+   "start": 544,
+   "time": "9:04",
+   "title": "Giờ Ngọ"
+  },
+  {
+   "start": 707,
+   "time": "11:47",
+   "title": "Giờ Mùi, mưa"
+  },
+  {
+   "start": 838,
+   "time": "13:58",
+   "title": "Giờ Dậu"
+  },
+  {
+   "start": 997,
+   "time": "16:37",
+   "title": "Giờ Tý, trong mộng"
+  },
+  {
+   "start": 1107,
+   "time": "18:27",
+   "title": "Giờ Dần"
+  },
+  {
+   "start": 1345,
+   "time": "22:25",
+   "title": "Giờ Ngọ, bàn cờ"
+  },
+  {
+   "start": 1659,
+   "time": "27:39",
+   "title": "Giờ không ai điểm"
+  }
+ ],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-015",
+   "film": "Đông Hải Long Vương và cánh cửa chìm dưới biển"
+  },
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  }
+ ],
+ "pinned_comment": "Theo bạn, Long Vương làm sai giờ mưa vì sĩ diện hay vì nghĩ sẽ không ai để ý? Kể mình nghe bạn nghiêng về bên nào nhé.",
+ "sources": [
+  "Tây Du Ký, hồi 9 đến 10"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-016.mp4",
+  "subtitles": "dt-016.srt",
+  "thumbnail": "dt-016.jpg"
+ }
+}

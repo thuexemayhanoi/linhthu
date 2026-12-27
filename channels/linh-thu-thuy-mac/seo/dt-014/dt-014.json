@@ -1,0 +1,122 @@
+{
+ "id": "DT-014",
+ "film": "Cá chép vượt Long Môn, cú nhảy cuối cùng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Cá chép vượt Long Môn: con cá bơi ngược về tiếng thác",
+ "title_alternatives": [
+  "Vảy Khuyết, con cá chép thiếu một chiếc vảy trước Long Môn",
+  "Cả đàn bị đẩy lùi, một con cá chép vẫn bơi tiếp"
+ ],
+ "description": "Chuyện cá chép vượt Long Môn ở đây bắt đầu khi cả đàn đã bị đẩy lùi, chỉ một con còn bơi ngược.\nPhim theo Vảy Khuyết, con cá thiếu một chiếc vảy, từ khúc nước xiết bên cầu đá tới dưới chân thác.\n\nNước đổ trắng xóa, cả đàn cá bị đẩy lùi về phía hạ nguồn. Vảy Khuyết, con cá chép thiếu một chiếc vảy, vẫn quay về phía tiếng thác, mặc cô bạn Lụa can ngăn. Nước sông sắp rút, lỡ kỳ này thì cả đàn lại mắc cạn. Điều gì khiến nó không chịu dừng?\n\nSách cổ và dân gian ghi gì: Truyền thuyết Long Môn kể rằng cá chép bơi ngược dòng, con nào vượt được Long Môn thì hóa rồng. Thái Bình Quảng Ký, quyển 466, chép mỗi năm không quá bảy mươi hai con lên nổi, có mây mưa đi theo và lửa trời đốt đuôi.\n\nPhần kênh sáng tác: Vảy Khuyết, cô cá Lụa, cụ Rêu, bé Tẹo và bác Chài đều do kênh sáng tác. Chân cầu đá, mẻ lưới đêm và cái vũng cuối hạ nơi lũ cá nhỏ nằm nghe chuyện cũng là phần kênh thêm vào.\n\nChương:\n0:00 Con quay đầu\n1:45 Hai chặng nước\n5:34 Chín lần rơi\n7:51 Cửa đá\n9:08 Dòng nước lạ\n10:49 Mưa trên vũng\n\nNguồn: Truyền thuyết cá chép vượt Long Môn; Thái Bình Quảng Ký, quyển 466 (dẫn Tam Tần Ký).\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CaChepVuotLongMon #CaChepHoaRong #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "cá chép vượt long môn",
+ "secondary_keywords": [
+  "cá chép hóa rồng",
+  "cá chép vượt vũ môn",
+  "lý ngư vượt long môn",
+  "ngư dược long môn",
+  "truyền thuyết long môn",
+  "cá chép vượt thác"
+ ],
+ "long_tail_keywords": [
+  "cá chép vượt long môn hóa rồng",
+  "cá chép vượt vũ môn hóa rồng",
+  "sự tích cá chép vượt long môn",
+  "cá chép vượt long môn nghĩa là gì",
+  "vì sao cá chép hóa rồng"
+ ],
+ "tags": [
+  "cá chép vượt long môn",
+  "cá chép hóa rồng",
+  "cá chép vượt vũ môn",
+  "cá chép vượt long môn hóa rồng",
+  "cá chép vượt vũ môn hóa rồng",
+  "cá chép vượt thác",
+  "sự tích cá chép hóa rồng",
+  "truyền thuyết long môn",
+  "ngư dược long môn",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#CaChepVuotLongMon",
+  "#CaChepHoaRong",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "chỉ còn một con",
+ "thumbnail_text_options": [
+  "cả đàn đã lùi",
+  "chỉ còn một con",
+  "sao chưa quay về?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": 749.17,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Con quay đầu"
+  },
+  {
+   "start": 105,
+   "time": "1:45",
+   "title": "Hai chặng nước"
+  },
+  {
+   "start": 334,
+   "time": "5:34",
+   "title": "Chín lần rơi"
+  },
+  {
+   "start": 471,
+   "time": "7:51",
+   "title": "Cửa đá"
+  },
+  {
+   "start": 548,
+   "time": "9:08",
+   "title": "Dòng nước lạ"
+  },
+  {
+   "start": 649,
+   "time": "10:49",
+   "title": "Mưa trên vũng"
+  }
+ ],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  },
+  {
+   "id": "DT-020",
+   "film": "Long Mã và đồ hình nổi lên giữa bến sông"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ, ai là người đầu tiên kể cho bạn nghe chuyện cá chép hóa rồng? Mình tò mò mỗi nhà kể khác nhau ra sao.",
+ "sources": [
+  "Truyền thuyết cá chép vượt Long Môn",
+  "Thái Bình Quảng Ký, quyển 466 (dẫn Tam Tần Ký)"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-014.mp4",
+  "subtitles": "dt-014.srt",
+  "thumbnail": "dt-014.jpg"
+ }
+}

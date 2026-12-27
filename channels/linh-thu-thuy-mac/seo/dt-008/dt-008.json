@@ -1,0 +1,132 @@
+{
+ "id": "DT-008",
+ "film": "Tranh và tiếng đá va trong núi Chương Nga",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Dị thú Tranh Sơn Hải Kinh: tiếng đá va ở khe núi không người",
+ "title_alternatives": [
+  "Con thú năm đuôi một sừng trên núi Chương Nga",
+  "Đi tìm tinh thể, gặp tiếng đá va đều như nhịp bước"
+ ],
+ "description": "Dị thú Tranh Sơn Hải Kinh có tiếng kêu như đá va nhau, và đêm ấy khe núi Chương Nga vang lên thứ tiếng giống hệt.\nCự xuống núi với gùi đầy tinh thể, hỏi mua sợi dây dài nhất phố, còn người bạn đi cùng thì chưa thấy về.\n\nĐêm gió lớn, Cự đập cửa hàng bà Kim, đòi mua sợi dây dài nhất. Gùi của anh đầy tinh thể, đủ chuộc lại giấy nhà sắp hết hạn vào sáng mai. Nhưng Nghi, người bạn mười năm chung gùi với anh, không về cùng. Mưa nguồn sắp đổ, và trong khe núi tối, tiếng đá vẫn va đều từng nhịp.\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Chương Nga có loài thú hình như báo đỏ, năm đuôi, một sừng. Tiếng kêu của nó như đá va nhau, tên là Tranh (猙).\n\nPhần kênh sáng tác: Cự, Nghi, bà Kim, chuyến đi lấy tinh thể, sợi dây và lời dặn của phu đá là phần kênh sáng tác. Hình dáng, tiếng kêu và nơi ở của Tranh dựa theo sách.\n\nChương:\n0:00 Sợi dây dài nhất\n1:55 Tiếng trong khe\n3:05 Đầu dây bên kia\n4:33 Nặng quá một người\n6:15 Sợi dây bên vách\n7:07 Buổi sáng đầu tiên\n8:29 Giá của một sợi dây\n9:31 Mép vực\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DiThuTranh #ChuongNga #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "dị thú tranh sơn hải kinh",
+ "secondary_keywords": [
+  "thú tranh",
+  "猙",
+  "núi chương nga",
+  "dị thú năm đuôi một sừng",
+  "báo đỏ năm đuôi",
+  "truyền thuyết sơn hải kinh"
+ ],
+ "long_tail_keywords": [
+  "con tranh trong sơn hải kinh là con gì",
+  "dị thú năm đuôi một sừng tên gì",
+  "dị thú núi chương nga trong sơn hải kinh",
+  "con thú kêu như tiếng đá va nhau",
+  "con thú hình báo đỏ trong sơn hải kinh"
+ ],
+ "tags": [
+  "dị thú tranh sơn hải kinh",
+  "thú tranh",
+  "con tranh sơn hải kinh",
+  "猙",
+  "núi chương nga",
+  "dị thú năm đuôi",
+  "dị thú một sừng",
+  "tây sơn kinh",
+  "dị thú sơn hải kinh",
+  "truyền thuyết sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DiThuTranh",
+  "#ChuongNga",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "năm cái đuôi",
+ "thumbnail_text_options": [
+  "ai đang bước?",
+  "năm cái đuôi",
+  "quay lại đi"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": 717.08,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Sợi dây dài nhất"
+  },
+  {
+   "start": 115,
+   "time": "1:55",
+   "title": "Tiếng trong khe"
+  },
+  {
+   "start": 185,
+   "time": "3:05",
+   "title": "Đầu dây bên kia"
+  },
+  {
+   "start": 273,
+   "time": "4:33",
+   "title": "Nặng quá một người"
+  },
+  {
+   "start": 375,
+   "time": "6:15",
+   "title": "Sợi dây bên vách"
+  },
+  {
+   "start": 427,
+   "time": "7:07",
+   "title": "Buổi sáng đầu tiên"
+  },
+  {
+   "start": 509,
+   "time": "8:29",
+   "title": "Giá của một sợi dây"
+  },
+  {
+   "start": 571,
+   "time": "9:31",
+   "title": "Mép vực"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-009",
+   "film": "Bác, con ngựa một sừng mà hổ cũng phải tránh"
+  },
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  }
+ ],
+ "pinned_comment": "Nghe tiếng đá va đều như nhịp bước trong khe núi vắng, bạn đoán đó là gì đầu tiên? Viết cho mình biết nhé.",
+ "sources": [
+  "Sơn Hải Kinh, Tây Sơn Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-008.mp4",
+  "subtitles": "dt-008.srt",
+  "thumbnail": "dt-008.jpg"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "DT-044",
+ "film": "Cửu Đầu Trùng, chín cái bóng trên đầm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Cửu Đầu Trùng và những cái đầu quay dưới đầm Bích Ba",
+ "title_alternatives": [
+  "Bảo vật chùa Kim Quang biến mất và bóng cánh Cửu Đầu Trùng",
+  "Một bóng cánh, nhiều cái đầu: Cửu Đầu Trùng trong Tây Du Ký"
+ ],
+ "description": "Mặt đầm chỉ in một bóng cánh, nhưng dưới nước, Cửu Đầu Trùng nhìn về chín hướng.\nPhim kể đêm thầy trò Đường Tăng tìm lại viên xá lợi bị mất, từ ngọn tháp chùa Kim Quang xuống đầm Bích Ba.\n\nTháp chùa Kim Quang tắt sáng từ đêm mất xá lợi, và các sư phải đeo gông vì tội trộm. Trống sáng là quan tới giải sư Tuệ Đăng đi. Ông chỉ có một chiếc bát cặn bùn, hứng từ trận mưa rơi đúng một mái chùa. Tôn Ngộ Không cầm chiếc bát ấy lên tháp, rồi lần ra một mặt đầm phẳng lặng. Làm sao tới gần kẻ có chín cái đầu, không lúc nào quên nhìn sau lưng?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 62 đến 63 kể Cửu Đầu Trùng là phò mã của Vạn Thánh Long Vương ở đầm Bích Ba. Nhân vật này dính vào vụ mất xá lợi Phật trên tháp chùa Kim Quang nước Tế Tái.\n\nPhần kênh sáng tác: Sư Tuệ Đăng với chiếc bát cặn bùn, cách chín cái đầu chia nhau canh và nhiều lời đối đáp trong đêm là phần kênh kể thêm. Hình một bóng cánh trên mặt đầm cũng là cách kênh hình dung nhân vật.\n\nChương:\n0:00 Bóng cánh trên đầm\n1:12 Chiếc bát không rửa\n7:26 Kẻ không có sau lưng\n10:38 Nhìn từ đáy lên\n13:58 Phò mã trở về\n17:48 Dưới chân tháp\n\nNguồn: Tây Du Ký, hồi 62 đến 63.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CuuDauTrung #DamBichBa #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "cửu đầu trùng",
+ "secondary_keywords": [
+  "cửu đầu phò mã",
+  "vạn thánh long vương",
+  "đầm bích ba",
+  "chùa kim quang nước tế tái",
+  "quái điểu chín đầu",
+  "九頭蟲"
+ ],
+ "long_tail_keywords": [
+  "cửu đầu trùng tây du ký",
+  "cửu đầu trùng là con gì",
+  "cửu đầu trùng và vạn thánh long vương",
+  "yêu quái chín đầu trong tây du ký",
+  "vụ mất xá lợi chùa kim quang tây du ký"
+ ],
+ "tags": [
+  "cửu đầu trùng",
+  "cửu đầu trùng tây du ký",
+  "cửu đầu trùng là con gì",
+  "cửu đầu phò mã",
+  "vạn thánh long vương",
+  "đầm bích ba",
+  "chùa kim quang",
+  "nước tế tái",
+  "yêu quái chín đầu",
+  "tây du ký",
+  "yêu quái tây du ký",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#CuuDauTrung",
+  "#DamBichBa",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "dưới nước có gì?",
+ "thumbnail_text_options": [
+  "dưới nước có gì?",
+  "đừng nhìn xuống",
+  "ai lấy bảo vật?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 22,
+ "duration_seconds": 1326.25,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bóng cánh trên đầm"
+  },
+  {
+   "start": 72,
+   "time": "1:12",
+   "title": "Chiếc bát không rửa"
+  },
+  {
+   "start": 446,
+   "time": "7:26",
+   "title": "Kẻ không có sau lưng"
+  },
+  {
+   "start": 638,
+   "time": "10:38",
+   "title": "Nhìn từ đáy lên"
+  },
+  {
+   "start": 838,
+   "time": "13:58",
+   "title": "Phò mã trở về"
+  },
+  {
+   "start": 1068,
+   "time": "17:48",
+   "title": "Dưới chân tháp"
+  }
+ ],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-043",
+   "film": "Hoàng Bào Quái và lá thư từ hang sâu"
+  },
+  {
+   "id": "DT-041",
+   "film": "Ngưu Ma Vương và con đường qua núi lửa"
+  }
+ ],
+ "pinned_comment": "Đứng bên đầm đêm ấy, bạn sẽ nhìn theo bóng cánh trên mặt nước hay những cái đầu ở bên dưới? Cho mình biết bạn sợ bên nào hơn nhé.",
+ "sources": [
+  "Tây Du Ký, hồi 62 đến 63"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-044.mp4",
+  "subtitles": "dt-044.srt",
+  "thumbnail": "dt-044.jpg"
+ }
+}

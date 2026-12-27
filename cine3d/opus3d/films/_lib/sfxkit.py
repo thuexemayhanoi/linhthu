@@ -1,10 +1,19 @@
 # Bộ tiếng động tổng hợp (không bản ghi, không model) + nhạc cụ dân gian tổng hợp. Dùng chung cho mọi phim.
-import os, sys, numpy as np
+import os, sys, json, subprocess, numpy as np
 LIB = os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')); sys.path.insert(0, f'{LIB}/core/audio')
 import sfx
 from sfx import SR, add, step, ding, whoosh, creak, thump, click, clack, bp, lp, hp, noise, norm, env_exp, brown
 from scipy.signal import fftconvolve, lfilter
 rng = np.random.default_rng(7)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from direct import kenh; KENH = kenh()
+TIENG = {t['id']: {'ten': t['ten'], 'd': t['d'], 'vong': t.get('vong'), 'nhom': t.get('nhom')} for t in json.load(open(f'{KENH}/sfx/recipes.json'))['tieng']} if KENH else {}; _mau = {}
+def mau(ma):   # tiếng động P001–P150 của kênh Linh Thú, mono, đỉnh dưới −1 dBFS
+    if ma not in _mau: _mau[ma] = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{KENH}/sfx/mau/{ma}.mp3', '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout, np.float32).copy()
+    return _mau[ma]
+def nen(x, thr=.3, ratio=3, att=.004, rel=.09):   # nén động: như sfx.compress nhưng tính hình bao theo khúc 1 ms (nhanh gấp ~40)
+    m = 48; n = -(-len(x) // m); a, r = np.exp(-.001 / att), np.exp(-.001 / rel); e = 0.0; E = np.zeros(n)
+    for i, c in enumerate(np.abs(np.pad(x, (0, n * m - len(x)))).reshape(n, m).max(1)): e = a * e + (1 - a) * c if c > e else r * e + (1 - r) * c; E[i] = e
+    g = np.where(E > thr, (thr + (E - thr) / ratio) / np.maximum(E, 1e-9), 1.0); return x * np.interp(np.arange(len(x)), np.arange(n) * m + m / 2, g)
 def reseed(n):
     global rng; rng = np.random.default_rng(n)
 def chirp(f0=3200, d=.12, v=.05):

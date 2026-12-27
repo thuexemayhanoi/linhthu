@@ -1,0 +1,129 @@
+{
+ "id": "DT-052",
+ "film": "Bóng thú trong ngôi đền đổi hướng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Truyện nghê đá canh đền: chiếc bóng ngả ngược phía nắng",
+ "title_alternatives": [
+  "Bóng con nghê đá không chịu đi theo mặt trời",
+  "Người thợ đá, tấm bia vỡ và mảnh đá bị giấu đi"
+ ],
+ "description": "Truyện nghê đá canh đền bắt đầu khi nắng ở sau đền, còn bóng con nghê lại ngả ngược về phía một người.\nPhim kể về ông Tạc thợ đá được thuê gắn lại tấm bia vỡ, trong ngôi làng tin rằng bóng nghê biết chỉ kẻ nói dối.\n\nÔng Tạc phải gắn xong tấm bia vỡ trước trống lễ sáng mai, mà bia thiếu mất một mảng. Trong sân đền, bóng con nghê đá đổ sai hướng nắng và dừng dưới chân bà từ. Làng truyền nhau rằng bóng ngả về ai thì người ấy vừa nói dối. Rồi cái bóng đổi chỗ, sang một người khác. Con nghê đang trỏ vào điều gì?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Ngôi đền, tấm bia vỡ, ông Tạc, bà từ Lễ, trưởng họ Quý, chị Hiên và chiếc bóng biết đổi hướng đều là sáng tác của kênh. Con nghê đá trong phim cũng do kênh tự tạo hình và đặt chuyện.\n\nChương:\n0:00 Bóng ngược nắng\n1:49 Gạch trưởng họ\n3:38 Bát nước đầu cầu\n5:13 Dưới gót chân\n6:41 Câu đẹp\n8:18 Người không tên\n9:27 Ba chiều bóng\n11:28 Trống lễ\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NgheDa #NgheDaCanhDen #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện nghê đá canh đền",
+ "secondary_keywords": [
+  "nghê đá",
+  "con nghê",
+  "tượng nghê đá",
+  "thú đá canh đền",
+  "linh vật canh đền"
+ ],
+ "long_tail_keywords": [
+  "truyện con nghê đá trong ngôi đền cổ",
+  "phim hoạt hình về con nghê",
+  "truyện bóng tượng đá tự quay",
+  "truyện tượng đá nhận ra người nói dối",
+  "truyện kỳ ảo về ngôi đền cổ"
+ ],
+ "tags": [
+  "truyện nghê đá canh đền",
+  "nghê đá",
+  "con nghê",
+  "tượng nghê đá",
+  "thú đá canh đền",
+  "linh vật canh đền",
+  "truyện ngôi đền cổ",
+  "truyện tượng đá",
+  "truyện kỳ ảo",
+  "truyện linh thú",
+  "phim hoạt hình 3d",
+  "hoạt hình đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NgheDa",
+  "#NgheDaCanhDen",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó nhìn ai?",
+ "thumbnail_text_options": [
+  "nó nhìn ai?",
+  "sai hướng nắng",
+  "sổ cũ thiếu gì?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": 773.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bóng ngược nắng"
+  },
+  {
+   "start": 109,
+   "time": "1:49",
+   "title": "Gạch trưởng họ"
+  },
+  {
+   "start": 218,
+   "time": "3:38",
+   "title": "Bát nước đầu cầu"
+  },
+  {
+   "start": 313,
+   "time": "5:13",
+   "title": "Dưới gót chân"
+  },
+  {
+   "start": 401,
+   "time": "6:41",
+   "title": "Câu đẹp"
+  },
+  {
+   "start": 498,
+   "time": "8:18",
+   "title": "Người không tên"
+  },
+  {
+   "start": 567,
+   "time": "9:27",
+   "title": "Ba chiều bóng"
+  },
+  {
+   "start": 688,
+   "time": "11:28",
+   "title": "Trống lễ"
+  }
+ ],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-048",
+   "film": "Phiên chợ bán những chiếc mặt nạ tự nói"
+  },
+  {
+   "id": "DT-031",
+   "film": "Giải Trãi và phiên xử dưới điện tối"
+  }
+ ],
+ "pinned_comment": "Nếu đứng trước con nghê đá này, bạn có dám kể lại một chuyện mình từng giấu không? Mình tò mò muốn nghe câu trả lời của bạn.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-052.mp4",
+  "subtitles": "dt-052.srt",
+  "thumbnail": "dt-052.jpg"
+ }
+}

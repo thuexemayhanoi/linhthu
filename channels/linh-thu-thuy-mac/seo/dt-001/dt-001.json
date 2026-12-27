@@ -1,0 +1,122 @@
+{
+ "id": "DT-001",
+ "film": "Cửu Vĩ Hồ và tiếng khóc trên núi Thanh Khâu",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Cửu Vĩ Hồ: tiếng trẻ khóc giữa dấu chân cáo trên tuyết",
+ "title_alternatives": [
+  "Cáo chín đuôi núi Thanh Khâu trong Sơn Hải Kinh",
+  "Đừng lần theo tiếng khóc trên núi Thanh Khâu"
+ ],
+ "description": "Tuyết còn nguyên dấu chân cáo, tiếng trẻ khóc vọng xuống từ vách núi, và chuyện Cửu Vĩ Hồ bắt đầu từ đó.\nBà đỡ Thoa phải vượt núi Thanh Khâu trong đêm cho kịp một ca sinh, nhưng tiếng khóc ấy khiến bà không nỡ bỏ đi.\n\nTrời tối, bà đỡ Thoa vượt núi Thanh Khâu để kịp đỡ đẻ cho một nhà bên kia đèo. Giữa sườn tuyết vắng có tiếng trẻ khóc, mà quanh đó chỉ thấy dấu chân cáo. Ông lão ở trạm chân núi dặn bà đừng đáp lại bất cứ tiếng gọi nào. Bên kia núi, ba ngọn đèn báo giờ đang cạn dần dầu.\n\nSách cổ và dân gian ghi gì: Nam Sơn Kinh ghi núi Thanh Khâu có loài thú hình như cáo, chín đuôi, tiếng kêu như trẻ sơ sinh, ăn thịt người. Sách còn ghi ai ăn thịt nó thì không bị mê hoặc.\n\nPhần kênh sáng tác: Bà đỡ Thoa, ông Đình ở trạm chân núi, vợ chồng anh Khiêm cùng đêm tuyết với ba ngọn đèn báo giờ đều do kênh sáng tác. Cách dựng hình Cửu Vĩ Hồ và diễn biến trong phim cũng là hình dung của kênh từ mấy dòng mô tả cổ.\n\nChương:\n0:00 Dấu chân cáo\n1:15 Bát cháo có chủ\n3:45 Đếm đến chín\n8:46 Ngọn đèn tắt sớm\n10:52 Trong hang dê\n14:37 Hai tiếng khóc\n\nNguồn: Sơn Hải Kinh, Nam Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CuuViHo #ThanhKhau #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "cửu vĩ hồ",
+ "secondary_keywords": [
+  "cáo chín đuôi",
+  "hồ ly chín đuôi",
+  "cửu vĩ hồ ly",
+  "núi thanh khâu",
+  "nam sơn kinh",
+  "九尾狐"
+ ],
+ "long_tail_keywords": [
+  "cửu vĩ hồ là con gì",
+  "cửu vĩ hồ trong sơn hải kinh",
+  "truyền thuyết cáo chín đuôi trung quốc",
+  "cửu vĩ hồ ở núi thanh khâu",
+  "sự tích hồ ly chín đuôi"
+ ],
+ "tags": [
+  "cửu vĩ hồ",
+  "cửu vĩ hồ ly",
+  "cáo chín đuôi",
+  "hồ ly chín đuôi",
+  "núi thanh khâu",
+  "nam sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "cửu vĩ hồ là con gì",
+  "truyền thuyết cáo chín đuôi",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#CuuViHo",
+  "#ThanhKhau",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "con nhà ai?",
+ "thumbnail_text_options": [
+  "con nhà ai?",
+  "đừng lại gần",
+  "quay xuống ngay"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": 1046.33,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Dấu chân cáo"
+  },
+  {
+   "start": 75,
+   "time": "1:15",
+   "title": "Bát cháo có chủ"
+  },
+  {
+   "start": 225,
+   "time": "3:45",
+   "title": "Đếm đến chín"
+  },
+  {
+   "start": 526,
+   "time": "8:46",
+   "title": "Ngọn đèn tắt sớm"
+  },
+  {
+   "start": 652,
+   "time": "10:52",
+   "title": "Trong hang dê"
+  },
+  {
+   "start": 877,
+   "time": "14:37",
+   "title": "Hai tiếng khóc"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-007",
+   "film": "Lộc Thục, con thú có giọng người hát"
+  },
+  {
+   "id": "DT-008",
+   "film": "Tranh và tiếng đá va trong núi Chương Nga"
+  }
+ ],
+ "pinned_comment": "Nếu đi núi một mình mà nghe tiếng trẻ khóc giữa tuyết, bạn sẽ lần theo hay quay xuống? Kể mình nghe lý do nhé.",
+ "sources": [
+  "Sơn Hải Kinh, Nam Sơn Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-001.mp4",
+  "subtitles": "dt-001.srt",
+  "thumbnail": "dt-001.jpg"
+ }
+}

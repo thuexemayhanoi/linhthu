@@ -1,0 +1,133 @@
+{
+ "id": "DT-013",
+ "film": "Ứng Long, con rồng có cánh mang mưa trở về",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Ứng Long: bóng rồng có cánh lướt qua đồng hạn",
+ "title_alternatives": [
+  "Con rồng không về được trời và những mùa hạn dưới đất",
+  "Vì sao người xưa làm hình Ứng Long để cầu mưa?"
+ ],
+ "description": "Đất nứt suốt một mùa, rồi bóng cánh của Ứng Long đi qua mà chẳng có lấy một tiếng sấm.\nTrong giỏ người lính trạm là một chiếc cánh rồng bằng đất chưa nung, phải về tới thành trước trống chiều ngày thứ ba.\n\nGiữa mùa hạn, tòa thành khóa cổng, nước chỉ còn đủ dùng ba ngày. Lính trạm Nhạn phải chạy sáu mươi dặm tới lò gốm, lấy về chiếc cánh còn thiếu của pho tượng Ứng Long. Cánh nặn bằng đất chưa nung, gặp nắng là rã. Trên đường về, một bóng cánh lớn cứ bám theo chiếc giỏ của anh.\n\nSách cổ và dân gian ghi gì: Trong Sơn Hải Kinh, Đại Hoang Đông Kinh và Đại Hoang Bắc Kinh ghi Ứng Long giết Xi Vưu và Khoa Phụ, không trở lại trời được nên dưới hạ giới hay hạn. Khi hạn hán, người ta làm hình Ứng Long để cầu mưa. Sách đời sau tả đây là rồng có cánh.\n\nPhần kênh sáng tác: Lính trạm Nhạn, bà Nụ thợ gốm, quan Nghiêm, thằng Cò, lái nước Phúc và tòa thành khóa cổng đều do kênh sáng tác. Chuyến đi mang chiếc cánh đất chưa nung qua đồng hạn để ghép vào tượng Ứng Long cũng là phần kênh kể thêm.\n\nChương:\n0:00 Bóng không có sấm\n1:06 Lệnh ở cổng thành\n4:59 Một ngón tay út\n7:02 Ba đồng một gáo\n9:13 Hơi thở sau lưng\n12:26 Nắm bụi\n14:03 Đường mưa\n17:30 Đất nhớ nước\n\nNguồn: Sơn Hải Kinh, Đại Hoang Đông Kinh; Sơn Hải Kinh, Đại Hoang Bắc Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#UngLong #RongCoCanh #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "ứng long",
+ "secondary_keywords": [
+  "rồng có cánh",
+  "ứng long sơn hải kinh",
+  "rồng cầu mưa",
+  "ứng long xi vưu",
+  "ứng long khoa phụ",
+  "đại hoang bắc kinh"
+ ],
+ "long_tail_keywords": [
+  "ứng long là con gì",
+  "ứng long trong sơn hải kinh",
+  "rồng có cánh trong thần thoại trung hoa",
+  "ứng long giết xi vưu",
+  "vì sao ứng long không về trời được"
+ ],
+ "tags": [
+  "ứng long",
+  "ứng long là con gì",
+  "ứng long sơn hải kinh",
+  "rồng có cánh",
+  "rồng cầu mưa",
+  "ứng long xi vưu",
+  "ứng long khoa phụ",
+  "đại hoang bắc kinh",
+  "sơn hải kinh",
+  "rồng trung hoa",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#UngLong",
+  "#RongCoCanh",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai vừa bay qua?",
+ "thumbnail_text_options": [
+  "trời quên mưa",
+  "đất nứt cả mùa",
+  "ai vừa bay qua?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": 1155.79,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bóng không có sấm"
+  },
+  {
+   "start": 66,
+   "time": "1:06",
+   "title": "Lệnh ở cổng thành"
+  },
+  {
+   "start": 299,
+   "time": "4:59",
+   "title": "Một ngón tay út"
+  },
+  {
+   "start": 422,
+   "time": "7:02",
+   "title": "Ba đồng một gáo"
+  },
+  {
+   "start": 553,
+   "time": "9:13",
+   "title": "Hơi thở sau lưng"
+  },
+  {
+   "start": 746,
+   "time": "12:26",
+   "title": "Nắm bụi"
+  },
+  {
+   "start": 843,
+   "time": "14:03",
+   "title": "Đường mưa"
+  },
+  {
+   "start": 1050,
+   "time": "17:30",
+   "title": "Đất nhớ nước"
+  }
+ ],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-016",
+   "film": "Kính Hà Long Vương, sai một cơn mưa mất cả dòng sông"
+  },
+  {
+   "id": "DT-014",
+   "film": "Cá chép vượt Long Môn, cú nhảy cuối cùng"
+  }
+ ],
+ "pinned_comment": "Ở quê bạn, ngày xưa gặp năm hạn thì người ta cầu mưa bằng cách nào? Kể cho mình nghe với.",
+ "sources": [
+  "Sơn Hải Kinh, Đại Hoang Đông Kinh",
+  "Sơn Hải Kinh, Đại Hoang Bắc Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-013.mp4",
+  "subtitles": "dt-013.srt",
+  "thumbnail": "dt-013.jpg"
+ }
+}

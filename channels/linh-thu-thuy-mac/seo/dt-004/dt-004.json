@@ -1,0 +1,122 @@
+{
+ "id": "DT-004",
+ "film": "Tất Phương, bóng chim một chân bên trời đỏ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Tất Phương: chim một chân và những ngọn đèn lần lượt tắt",
+ "title_alternatives": [
+  "Điềm lửa lạ từ con chim một chân trong Sơn Hải Kinh",
+  "Thung lũng tối dần sau một tiếng chim lạ"
+ ],
+ "description": "Một tiếng chim lạ cất lên, đèn trong thung lũng lần lượt tắt, và cái tên Tất Phương được nhắc tới.\nPhim đi qua một cánh rừng khô để dựng lại hình chim một chân và điềm lửa mà Tây Sơn Kinh từng chép.\n\nNghe tiếng chim lạ đầu hôm, cả thung lũng tự thổi đèn theo lệ làng. Chỉ chị Nhài lén giữ lại một ngọn, băng qua rừng khô để báo người chồng đang đốt than ở phía bên kia. Giữa đường, chị gặp một bóng chim một chân, còn sau lưng có đốm lửa thấp sáng lên. Con chim gọi lửa đến, hay chỉ báo rằng lửa đang tới?\n\nSách cổ và dân gian ghi gì: Tây Sơn Kinh ghi núi Chương Nga có loài chim hình như hạc, một chân, nền xanh vằn đỏ, mỏ trắng, tự kêu tên mình. Sách chép rằng thấy nó thì trong ấp có lửa lạ.\n\nPhần kênh sáng tác: Chị Nhài, anh Đoài, cụ Rạng, lệ cấm đèn khi chim kêu và chuyến băng rừng trong đêm đều do kênh sáng tác. Kênh dựng câu chuyện ấy từ vài dòng sách cổ chép về Tất Phương.\n\nChương:\n0:00 Tiếng kêu đầu hôm\n1:40 Quãng rừng không khói\n5:23 Lò bên ao\n6:49 Vệt sáng theo chân\n8:12 Một chân trên mặt nước\n9:52 Chiếc đèn không bấc\n\nNguồn: Sơn Hải Kinh, Tây Sơn Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TatPhuong #ChimMotChan #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "tất phương",
+ "secondary_keywords": [
+  "chim tất phương",
+  "chim một chân",
+  "chim báo lửa",
+  "núi chương nga",
+  "tây sơn kinh",
+  "畢方"
+ ],
+ "long_tail_keywords": [
+  "tất phương là con gì",
+  "tất phương trong sơn hải kinh",
+  "chim một chân trong sơn hải kinh",
+  "truyền thuyết chim tất phương",
+  "loài chim báo điềm lửa trong thần thoại trung hoa"
+ ],
+ "tags": [
+  "tất phương",
+  "chim tất phương",
+  "tất phương là con gì",
+  "tất phương sơn hải kinh",
+  "chim một chân",
+  "chim báo lửa",
+  "núi chương nga",
+  "tây sơn kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#TatPhuong",
+  "#ChimMotChan",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "lửa từ đâu?",
+ "thumbnail_text_options": [
+  "lửa từ đâu?",
+  "rừng sắp cháy?",
+  "nghe thấy chưa?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": 716.92,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng kêu đầu hôm"
+  },
+  {
+   "start": 100,
+   "time": "1:40",
+   "title": "Quãng rừng không khói"
+  },
+  {
+   "start": 323,
+   "time": "5:23",
+   "title": "Lò bên ao"
+  },
+  {
+   "start": 409,
+   "time": "6:49",
+   "title": "Vệt sáng theo chân"
+  },
+  {
+   "start": 492,
+   "time": "8:12",
+   "title": "Một chân trên mặt nước"
+  },
+  {
+   "start": 592,
+   "time": "9:52",
+   "title": "Chiếc đèn không bấc"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-008",
+   "film": "Tranh và tiếng đá va trong núi Chương Nga"
+  },
+  {
+   "id": "DT-010",
+   "film": "Toan Dữ và đàn chim đến trước nỗi sợ"
+  }
+ ],
+ "pinned_comment": "Theo bạn, Tất Phương là kẻ gây lửa hay kẻ đến báo trước? Mình đang đọc từng ý kiến ở dưới.",
+ "sources": [
+  "Sơn Hải Kinh, Tây Sơn Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-004.mp4",
+  "subtitles": "dt-004.srt",
+  "thumbnail": "dt-004.jpg"
+ }
+}

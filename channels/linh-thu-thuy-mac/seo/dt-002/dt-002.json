@@ -1,0 +1,118 @@
+{
+ "id": "DT-002",
+ "film": "Chúc Long và ngọn núi không có mặt trời",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Chúc Long: ngọn núi nhắm mắt và đêm dài quá bảy nén hương",
+ "title_alternatives": [
+  "Vị thần nhắm mắt thì trời tối trong Sơn Hải Kinh",
+  "Đoàn lữ hành chờ sáng dưới núi của Chúc Long"
+ ],
+ "description": "Bảy nén hương đã tàn mà trời vẫn tối, đoàn xe muối kẹt lại dưới vách núi của Chúc Long.\nPhim đi vào vùng núi nơi ngày đêm đổi nhịp khác thường, rồi đặt cạnh nhau hai đoạn cổ văn tả hai vị thần rất giống nhau.\n\nMột đoàn xe muối dừng dưới vách đá, đợi trời sáng để qua đèo. Cậu bé giữ hương đếm đủ bảy nén, phía đông vẫn tối đen. Trên vách, một vệt sáng mảnh hé ra rồi tắt. Ở nơi này, điều gì quyết định lúc nào là ngày, lúc nào là đêm?\n\nSách cổ và dân gian ghi gì: Đại Hoang Bắc Kinh trong Sơn Hải Kinh ghi ở núi Chương Vĩ có vị thần mặt người mình rắn, màu đỏ, nhắm mắt thì trời tối, mở mắt thì trời sáng, gọi là Chúc Long. Hải Ngoại Bắc Kinh chép một vị rất giống ở Chung Sơn, tên Chúc Âm.\n\nPhần kênh sáng tác: Đoàn xe muối, bà chủ đoàn, người dẫn đường, cậu bé giữ hương và đêm chờ sáng bên đống lửa là phần kênh sáng tác. Khuôn mặt khổng lồ nhắm mắt trong vách đá là cách kênh dựng lại lời tả trong sách.\n\nChương:\n0:00 Nén thứ bảy\n2:40 Mặt núi\n4:57 Bó củi hụt\n7:04 Chiếc xe cuối\n11:01 Trước bình minh\n\nNguồn: Sơn Hải Kinh, Đại Hoang Bắc Kinh; Sơn Hải Kinh, Hải Ngoại Bắc Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChucLong #ChucAm #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "chúc long",
+ "secondary_keywords": [
+  "chúc âm",
+  "thần chúc long",
+  "núi chương vĩ",
+  "chung sơn",
+  "thần mặt người mình rắn",
+  "燭龍"
+ ],
+ "long_tail_keywords": [
+  "chúc long là gì",
+  "chúc long là con gì",
+  "chúc long trong sơn hải kinh",
+  "chúc long và chúc âm có phải là một",
+  "vị thần mở mắt trời sáng nhắm mắt trời tối"
+ ],
+ "tags": [
+  "chúc long",
+  "chúc long là gì",
+  "chúc âm",
+  "thần chúc long",
+  "chúc long sơn hải kinh",
+  "núi chương vĩ",
+  "chung sơn",
+  "thần mặt người mình rắn",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ChucLong",
+  "#ChucAm",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "bao giờ sáng?",
+ "thumbnail_text_options": [
+  "bao giờ sáng?",
+  "nó vừa thức",
+  "đêm chưa tan"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": 887.08,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nén thứ bảy"
+  },
+  {
+   "start": 160,
+   "time": "2:40",
+   "title": "Mặt núi"
+  },
+  {
+   "start": 297,
+   "time": "4:57",
+   "title": "Bó củi hụt"
+  },
+  {
+   "start": 424,
+   "time": "7:04",
+   "title": "Chiếc xe cuối"
+  },
+  {
+   "start": 661,
+   "time": "11:01",
+   "title": "Trước bình minh"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-006",
+   "film": "Lục Ngô và cánh cổng cuối đường lên Côn Lôn"
+  },
+  {
+   "id": "DT-032",
+   "film": "Tam Túc Ô, con quạ ba chân trong mặt trời"
+  }
+ ],
+ "pinned_comment": "Nếu trời mãi không sáng, bạn sẽ ngồi yên chờ hay cầm đèn đi tiếp qua núi? Mình muốn nghe lựa chọn của bạn.",
+ "sources": [
+  "Sơn Hải Kinh, Đại Hoang Bắc Kinh",
+  "Sơn Hải Kinh, Hải Ngoại Bắc Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-002.mp4",
+  "subtitles": "dt-002.srt",
+  "thumbnail": "dt-002.jpg"
+ }
+}

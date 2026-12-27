@@ -1,0 +1,161 @@
+{
+ "id": "DT-043",
+ "film": "Hoàng Bào Quái và lá thư từ hang sâu",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Hoàng Bào Quái và lá thư bí mật sau mười ba năm",
+ "title_alternatives": [
+  "Công chúa Bách Hoa Tu gửi thư từ hang Hoàng Bào Quái",
+  "Động Ba Nguyệt giữ ai? Chuyện Hoàng Bào Quái trong Tây Du Ký"
+ ],
+ "description": "Từ hang sâu của Hoàng Bào Quái, một lá thư lặng lẽ tìm đường về cung điện.\nPhim kể chuyện công chúa Bách Hoa Tu nhờ Đường Tăng mang tin về cho vua cha sau mười ba năm mất dấu.\n\nNước Bảo Tượng đã lập bài vị thờ nàng công chúa thứ ba. Rồi một lá thư mang đúng nét chữ của nàng được đặt lên án vua. Giữa đường, thư từng rơi vào tay chính kẻ giữ nàng trong động Ba Nguyệt, vậy mà hắn trả lại, không bóc. Đêm nào đến canh ba, hắn cũng hỏi nàng cùng một câu. Hắn đang chờ nàng nhớ ra điều gì?\n\nSách cổ và dân gian ghi gì: Tây Du Ký hồi 28 đến 31 kể công chúa Bách Hoa Tu nước Bảo Tượng bị Hoàng Bào Quái giữ ở động Ba Nguyệt suốt mười ba năm. Nàng nhờ Đường Tăng mang thư về cho vua cha.\n\nPhần kênh sáng tác: Câu hỏi mỗi canh ba, lá thư nhặt được dưới gốc cây và dòng chữ bị giấu trong thư là phần kênh thêm vào. Kênh cũng lược bớt vài đoạn trong truyện gốc và kể theo đường đi của lá thư.\n\nChương:\n0:00 Người đã có bài vị\n1:15 Câu hỏi canh ba\n3:52 Dưới gốc cây\n6:15 Dòng bị bỏ\n9:46 Một câu lỡ lời\n13:20 Chàng rể quý\n16:04 Cổng khuya\n17:41 Hoa Quả Sơn\n20:39 Dòng thứ ba\n22:05 Nhớ rồi\n24:26 Chỗ trống trên trời\n25:32 Lựa chọn\n27:50 Về nhà\n29:26 Canh ba\n\nNguồn: Tây Du Ký, hồi 28 đến 31.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoangBaoQuai #BachHoaTu #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "hoàng bào quái",
+ "secondary_keywords": [
+  "công chúa bách hoa tu",
+  "nước bảo tượng",
+  "động ba nguyệt",
+  "yêu quái áo vàng",
+  "黃袍怪"
+ ],
+ "long_tail_keywords": [
+  "hoàng bào quái tây du ký",
+  "hoàng bào quái là ai",
+  "hoàng bào quái và công chúa bách hoa tu",
+  "công chúa nước bảo tượng trong tây du ký",
+  "đường tăng đưa thư cho vua bảo tượng"
+ ],
+ "tags": [
+  "hoàng bào quái",
+  "hoàng bào quái tây du ký",
+  "hoàng bào quái là ai",
+  "bách hoa tu",
+  "công chúa bách hoa tu",
+  "nước bảo tượng",
+  "động ba nguyệt",
+  "đường tăng",
+  "tây du ký",
+  "yêu quái tây du ký",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoangBaoQuai",
+  "#BachHoaTu",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "bóng áo vàng",
+ "thumbnail_text_options": [
+  "nàng còn sống?",
+  "ai sau gốc cây?",
+  "bóng áo vàng"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 30,
+ "duration_seconds": 1842.38,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Người đã có bài vị"
+  },
+  {
+   "start": 75,
+   "time": "1:15",
+   "title": "Câu hỏi canh ba"
+  },
+  {
+   "start": 232,
+   "time": "3:52",
+   "title": "Dưới gốc cây"
+  },
+  {
+   "start": 375,
+   "time": "6:15",
+   "title": "Dòng bị bỏ"
+  },
+  {
+   "start": 586,
+   "time": "9:46",
+   "title": "Một câu lỡ lời"
+  },
+  {
+   "start": 800,
+   "time": "13:20",
+   "title": "Chàng rể quý"
+  },
+  {
+   "start": 964,
+   "time": "16:04",
+   "title": "Cổng khuya"
+  },
+  {
+   "start": 1061,
+   "time": "17:41",
+   "title": "Hoa Quả Sơn"
+  },
+  {
+   "start": 1239,
+   "time": "20:39",
+   "title": "Dòng thứ ba"
+  },
+  {
+   "start": 1325,
+   "time": "22:05",
+   "title": "Nhớ rồi"
+  },
+  {
+   "start": 1466,
+   "time": "24:26",
+   "title": "Chỗ trống trên trời"
+  },
+  {
+   "start": 1532,
+   "time": "25:32",
+   "title": "Lựa chọn"
+  },
+  {
+   "start": 1670,
+   "time": "27:50",
+   "title": "Về nhà"
+  },
+  {
+   "start": 1766,
+   "time": "29:26",
+   "title": "Canh ba"
+  }
+ ],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-042",
+   "film": "Bạch Cốt Tinh và ba người khách trên đường núi"
+  },
+  {
+   "id": "DT-041",
+   "film": "Ngưu Ma Vương và con đường qua núi lửa"
+  }
+ ],
+ "pinned_comment": "Nếu chỉ được viết một câu gửi về nhà sau mười ba năm, bạn sẽ viết gì? Mình đọc từng câu của các bạn ở đây.",
+ "sources": [
+  "Tây Du Ký, hồi 28 đến 31"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-043.mp4",
+  "subtitles": "dt-043.srt",
+  "thumbnail": "dt-043.jpg"
+ }
+}

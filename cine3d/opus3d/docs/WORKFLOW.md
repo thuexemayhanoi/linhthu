@@ -10,7 +10,7 @@ render_queue plan ──► N tác nhân "work" song song (shot × phong cách) 
 ## 1. Kịch bản & giọng
 - `script.md` theo markup của skill `vieneu-tts` (`# Cảnh`, `TÊN: lời`, `[pause 1.5]`), `cast.json` chọn giọng (v3 Turbo, thương mại được).
 - Luôn `vtts synth … --dry-run` trước; tên riêng/thuật ngữ vào `lexicon.json` của phim.
-- Dẫn chuyện giữ một giọng cho cả kênh (đang dùng **Thiện Minh**); hai vai đối thoại liền nhau nên khác giới/vùng (người em: Quốc Tuấn, chim: Ngọc Huyền).
+- Dẫn chuyện giữ một giọng cho cả kênh (kênh Chuyện Linh Thú dùng **Ngọc Linh**, xem `AGENTS.md`); hai vai đối thoại liền nhau nên khác giới/vùng (người em: Quốc Tuấn, chim: Ngọc Huyền).
 
 ## 2. Timeline
 - `timeline.json`: `shots[]` (id, t0, t1 — đúng khung hình), `voice[]` (id stem, `at` giây đặt câu). Hình, nhạc, phụ đề, mix đều đọc file này.

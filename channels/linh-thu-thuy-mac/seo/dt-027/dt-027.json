@@ -1,0 +1,121 @@
+{
+ "id": "DT-027",
+ "film": "Kỳ Lân và dấu chân trên thềm đá",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Kỳ Lân và dấu chân trước cửa nhà người chép sử",
+ "title_alternatives": [
+  "Điềm lạ trước bình minh: người chép sử nên ghi gì?",
+  "Bốn dấu guốc trên thềm có phải của Kỳ Lân?"
+ ],
+ "description": "Nếu kỳ lân để lại dấu chân trên thềm nhà bạn trước bình minh, bạn sẽ ghi lại điều gì?\nPhim kể về ông Thuật chép sử, người chỉ còn tới hồi trống sáng để viết xong trang cuối cuốn sử của năm.\n\nCanh tư, trên thềm nhà ông Thuật có bốn dấu guốc ướt bùn, đi lên mà không đi xuống. Nội giám Dụ tới chúc mừng ngay trong đêm, xin ông ghi đúng một dòng: kỳ lân đã giáng. Ông Thuật chỉ thấy dấu, chưa thấy con thú nào. Dòng chữ ấy khô mực thì trai làng Bến phải đi phu giữa mùa gặt. Trang giấy nên viết gì?\n\nSách cổ và dân gian ghi gì: Kỳ lân được xem là thú báo điềm lành, có một sừng, thân mang vảy và chân guốc, bước đi không làm gãy cỏ. Bảo tàng The Met còn giữ một chiếc chặn giấy tạo hình Kỳ Lân.\n\nPhần kênh sáng tác: Ông Thuật, cô Giáng, nội giám Dụ, bác Cỏ làm vườn, bốn dấu bùn trên thềm và làng Bến là phần kênh sáng tác.\n\nChương:\n0:00 Bùn trên thềm\n4:44 Người nhớ từng bụi cỏ\n10:16 Tờ giấy cuối\n12:50 Cái hộp\n14:54 Hồi trống sáng\n17:26 Ngoài trang sử\n\nNguồn: The Met, chiếc chặn giấy hình Kỳ Lân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KyLan #DiemLanh #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "kỳ lân",
+ "secondary_keywords": [
+  "麒麟",
+  "con lân",
+  "thần thú kỳ lân",
+  "linh vật kỳ lân",
+  "kỳ lân trung hoa",
+  "thú báo điềm lành"
+ ],
+ "long_tail_keywords": [
+  "kỳ lân là con gì",
+  "kỳ lân tượng trưng cho điều gì",
+  "kỳ lân trong thần thoại trung hoa",
+  "vì sao kỳ lân là điềm lành",
+  "kỳ lân đi không giẫm cỏ"
+ ],
+ "tags": [
+  "kỳ lân",
+  "kỳ lân là con gì",
+  "thần thú kỳ lân",
+  "linh vật kỳ lân",
+  "kỳ lân trung hoa",
+  "con lân",
+  "麒麟",
+  "thú báo điềm lành",
+  "truyền thuyết kỳ lân",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#KyLan",
+  "#DiemLanh",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ghi hay giấu?",
+ "thumbnail_text_options": [
+  "ai vừa ghé qua?",
+  "ghi hay giấu?",
+  "đừng xóa vết này"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": 1141.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bùn trên thềm"
+  },
+  {
+   "start": 284,
+   "time": "4:44",
+   "title": "Người nhớ từng bụi cỏ"
+  },
+  {
+   "start": 616,
+   "time": "10:16",
+   "title": "Tờ giấy cuối"
+  },
+  {
+   "start": 770,
+   "time": "12:50",
+   "title": "Cái hộp"
+  },
+  {
+   "start": 894,
+   "time": "14:54",
+   "title": "Hồi trống sáng"
+  },
+  {
+   "start": 1046,
+   "time": "17:26",
+   "title": "Ngoài trang sử"
+  }
+ ],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-028",
+   "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều"
+  },
+  {
+   "id": "DT-029",
+   "film": "Bạch Trạch và cuốn sách gọi tên yêu quái"
+  }
+ ],
+ "pinned_comment": "Nếu là người chép sử, bạn sẽ ghi dấu chân ấy là điềm lành, hay chỉ tả đúng những gì mình thấy? Viết thử cho mình một câu nhé.",
+ "sources": [
+  "The Met, chiếc chặn giấy hình Kỳ Lân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-027.mp4",
+  "subtitles": "dt-027.srt",
+  "thumbnail": "dt-027.jpg"
+ }
+}

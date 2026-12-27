@@ -1,0 +1,121 @@
+{
+ "id": "DT-017",
+ "film": "Bồ Lao và tiếng chuông vọng qua biển đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Bồ Lao, linh thú trên quai chuông và tiếng kêu trong bão",
+ "title_alternatives": [
+  "Vì sao quai chuông cổ có hình Bồ Lao, đứa con thích kêu của rồng?",
+  "Chùa đánh chuông một tiếng, ngoài khơi có tiếng đáp: chuyện Bồ Lao"
+ ],
+ "description": "Bồ Lao là con thú thích kêu trên quai chuông. Chùa ven biển vừa thử chuông mới, ngoài khơi đã có tiếng đáp.\nPhim kể về bác thợ đúc chuông và cô lái thuyền lần theo tiếng đáp ấy khi bão sắp về, xen với lời sách cổ về chín con của rồng.\n\nBão sắp về, chùa Vách Sóng thử quả chuông mới. Tiếng ngân tắt hẳn rồi, ngoài khơi lại có tiếng đáp, và cô Mận suýt lái thuyền vào đá ngầm vì tưởng đó là bến. Đêm nay mười hai thuyền làng phải về trong sương mù, chỉ biết dựa vào tai. Thứ gì đang lên tiếng ngoài hòn Hàm Ếch?\n\nSách cổ và dân gian ghi gì: Lý Đông Dương chép về chín con của rồng, trong đó Bồ Lao thích kêu, hình thú trên quai chuông là di tượng của nó. Danh sách chín con khác nhau giữa các sách.\n\nPhần kênh sáng tác: Bác thợ đúc chuông Hoè, cô Mận, sư cụ Tịnh Viễn, chùa Vách Sóng và hòn Hàm Ếch đều do kênh dựng nên. Tiếng đáp ngoài khơi và mười hai thuyền về bến trong đêm bão cũng là chuyện kênh kể, sách cổ không chép.\n\nChương:\n0:00 Tiếng đáp\n1:18 Ba lần đúc\n2:55 Hòn Hàm Ếch\n7:28 Quả bỏ ngoài sân\n9:00 Tiếng chuông trong sương\n10:18 Dưới mái hiên\n\nNguồn: Lý Đông Dương, Hoài Lộc Đường tập.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BoLao #QuaiChuong #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "bồ lao",
+ "secondary_keywords": [
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "linh thú trên quai chuông",
+  "rồng trên chuông chùa",
+  "con rồng thích kêu",
+  "蒲牢"
+ ],
+ "long_tail_keywords": [
+  "bồ lao là con gì",
+  "bồ lao trên quai chuông",
+  "hình thú trên quai chuông là con gì",
+  "chín con của rồng gồm những con nào",
+  "bồ lao con của rồng thích kêu"
+ ],
+ "tags": [
+  "bồ lao",
+  "bồ lao là con gì",
+  "chín con của rồng",
+  "long sinh cửu tử",
+  "linh thú quai chuông",
+  "rồng trên chuông chùa",
+  "chuông chùa cổ",
+  "người đúc chuông",
+  "truyền thuyết về rồng",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BoLao",
+  "#QuaiChuong",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai vừa đáp lại?",
+ "thumbnail_text_options": [
+  "ai vừa đáp lại?",
+  "ngoài khơi có gì?",
+  "chỉ kéo một lần"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": 691.25,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng đáp"
+  },
+  {
+   "start": 78,
+   "time": "1:18",
+   "title": "Ba lần đúc"
+  },
+  {
+   "start": 175,
+   "time": "2:55",
+   "title": "Hòn Hàm Ếch"
+  },
+  {
+   "start": 448,
+   "time": "7:28",
+   "title": "Quả bỏ ngoài sân"
+  },
+  {
+   "start": 540,
+   "time": "9:00",
+   "title": "Tiếng chuông trong sương"
+  },
+  {
+   "start": 618,
+   "time": "10:18",
+   "title": "Dưới mái hiên"
+  }
+ ],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-018",
+   "film": "Tù Ngưu và khúc đàn giữa nhà hoang"
+  },
+  {
+   "id": "DT-022",
+   "film": "Nhai Tí và hình rồng trên chuôi kiếm cổ"
+  }
+ ],
+ "pinned_comment": "Bạn đã bao giờ nhìn kỹ hình thú trên quai một quả chuông chùa chưa? Nếu có, kể mình nghe bạn thấy nó ở đâu và trông thế nào.",
+ "sources": [
+  "Lý Đông Dương, Hoài Lộc Đường tập"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-017.mp4",
+  "subtitles": "dt-017.srt",
+  "thumbnail": "dt-017.jpg"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "DT-040",
+ "film": "Họa Bì và bức tranh biết thở trong đêm",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Họa Bì Liêu Trai: bức hình nghiêng về phía cửa",
+ "title_alternatives": [
+  "Thư sinh họ Vương và cô gái gặp trên đường: Họa Bì",
+  "Dấu hiệu đầu tiên bị bỏ qua trong truyện Họa Bì"
+ ],
+ "description": "Trong bản kể Họa Bì Liêu Trai này, bức hình trên vách nghiêng về phía cửa khi người treo nó quay lưng.\nPhim kể qua mắt Trần thị, người vợ ba đêm bưng cơm tới trước cánh cửa phòng sách cài kín của chồng.\n\nBa mâm cơm để ngoài ngưỡng, mâm nào cũng còn nguyên. Trong phòng sách, Vương sinh giấu một cô gái lạ gặp lúc tờ mờ sáng. Cô xin một bát nước để rửa, một ngọn đèn nhỏ, và xin đêm đến đừng ai vào. Trần thị đi hỏi khắp chợ mà không nhà nào mất con gái. Vậy người trong phòng kia từ đâu tới?\n\nSách cổ và dân gian ghi gì: Truyện Họa Bì nằm trong Liêu Trai Chí Dị của Bồ Tùng Linh. Sách kể chàng thư sinh họ Vương ở Thái Nguyên đưa một cô gái gặp trên đường về nhà, rồi chứng kiến một chuyện quỷ dị.\n\nPhần kênh sáng tác: Bức chân dung biết nghiêng với khoảng trắng nơi khuôn miệng, góc kể từ phía người vợ và một số tình tiết khác do kênh thêm vào.\n\nChương:\n0:00 Ba đêm cài cửa\n3:44 Chợ dưới dốc\n11:43 Phất trần treo cửa\n16:52 Bà lão ăn ít\n19:21 Người nằm đất\n21:45 Nét miệng\n\nNguồn: Liêu Trai Chí Dị, truyện Họa Bì.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoaBi #LieuTraiChiDi #YeuQuai #ChuyenLinhThu",
+ "primary_keyword": "họa bì liêu trai",
+ "secondary_keywords": [
+  "họa bì liêu trai chí dị",
+  "hoạ bì liêu trai",
+  "畫皮",
+  "bồ tùng linh",
+  "truyện ma liêu trai",
+  "thư sinh họ vương"
+ ],
+ "long_tail_keywords": [
+  "liêu trai chí dị hoạ bì",
+  "phim liêu trai họa bì",
+  "họa bì liêu trai chí dị bồ tùng linh",
+  "truyện họa bì kể về chuyện gì",
+  "họa bì liêu trai hoạt hình 3d"
+ ],
+ "tags": [
+  "họa bì liêu trai",
+  "họa bì",
+  "hoạ bì",
+  "họa bì liêu trai chí dị",
+  "hoạ bì liêu trai",
+  "liêu trai chí dị",
+  "liêu trai chí dị hoạ bì",
+  "phim liêu trai họa bì",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "畫皮",
+  "truyện ma trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoaBi",
+  "#LieuTraiChiDi",
+  "#YeuQuai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai trong phòng?",
+ "thumbnail_text_options": [
+  "đừng quay lưng",
+  "ai trong phòng?",
+  "tranh vừa thở?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 25,
+ "duration_seconds": 1514.46,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ba đêm cài cửa"
+  },
+  {
+   "start": 224,
+   "time": "3:44",
+   "title": "Chợ dưới dốc"
+  },
+  {
+   "start": 703,
+   "time": "11:43",
+   "title": "Phất trần treo cửa"
+  },
+  {
+   "start": 1012,
+   "time": "16:52",
+   "title": "Bà lão ăn ít"
+  },
+  {
+   "start": 1161,
+   "time": "19:21",
+   "title": "Người nằm đất"
+  },
+  {
+   "start": 1305,
+   "time": "21:45",
+   "title": "Nét miệng"
+  }
+ ],
+ "playlist": "Hung thú và yêu quái",
+ "end_screen": [
+  {
+   "id": "DT-039",
+   "film": "Bạch Xà và chiếc ô trong mưa Tây Hồ"
+  },
+  {
+   "id": "DT-042",
+   "film": "Bạch Cốt Tinh và ba người khách trên đường núi"
+  }
+ ],
+ "pinned_comment": "Nếu thấy bức hình trong phòng lệch đi so với lúc nãy, bạn sẽ lại gần xem hay bước ra khỏi phòng? Mình chắc là đứng im một lúc lâu.",
+ "sources": [
+  "Liêu Trai Chí Dị, truyện Họa Bì"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-040.mp4",
+  "subtitles": "dt-040.srt",
+  "thumbnail": "dt-040.jpg"
+ }
+}

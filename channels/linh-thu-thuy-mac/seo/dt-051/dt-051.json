@@ -1,0 +1,129 @@
+{
+ "id": "DT-051",
+ "film": "Hòn đảo chỉ nổi khi không người gọi tên",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Truyện đảo rùa khổng lồ: đọc tên lên là đảo chìm",
+ "title_alternatives": [
+  "Hòn đảo trên lưng rùa và người chị ba mùa đi tìm em",
+  "Đừng đọc to tên hòn đảo này trên bản đồ"
+ ],
+ "description": "Truyện đảo rùa khổng lồ mở ra bằng một cái tên trên bản đồ: vừa đọc lên, cả hòn đảo chìm xuống.\nPhim kể về chị Triều ba mùa biển đi tìm em trai, trên một hòn đảo chỉ nổi khi không ai gọi tên nó.\n\nRừng tre hiện ra trong sương, ngay trước mũi thuyền. Cậu Khải đọc tên đảo trên bản đồ, và cả hòn đảo tụt xuống nước. Em trai chị Triều đang ở trên đó, còn ba ngày nữa gió mùa đóng biển. Ba người trên thuyền phải lái tới một nơi mà không ai được nói tên. Họ sẽ gọi người ở trên đảo bằng cách nào?\n\nNguồn truyện: Đây là truyện do kênh tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Hòn đảo, con rùa chở đảo, chị Triều, ông Bè, cậu Khải và lệ kiêng gọi tên đều do kênh Chuyện Linh Thú nghĩ ra.\n\nChương:\n0:00 Rừng tre trong sương\n1:24 Trò kiêng một chữ\n4:07 Cái chỗ có đốt\n5:55 Hai chữ giống nhau\n7:42 Nghe nước\n9:32 Ngấn nước trên tre\n11:46 Rừng tre trượt\n13:55 Chỗ này nước sâu\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoRuaKhongLo #RuaChoDao #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện đảo rùa khổng lồ",
+ "secondary_keywords": [
+  "rùa khổng lồ",
+  "đảo rùa thần",
+  "rùa chở đảo",
+  "phim rùa khổng lồ",
+  "hòn đảo biến mất"
+ ],
+ "long_tail_keywords": [
+  "truyện hòn đảo trên lưng rùa",
+  "phim hoạt hình về rùa khổng lồ",
+  "truyện hòn đảo biến mất khi gọi tên",
+  "truyện đi thuyền gặp đảo lạ",
+  "truyện kỳ ảo về rùa thần chở đảo"
+ ],
+ "tags": [
+  "truyện đảo rùa khổng lồ",
+  "rùa khổng lồ",
+  "đảo rùa thần",
+  "phim rùa khổng lồ",
+  "rùa chở đảo",
+  "hòn đảo biến mất",
+  "đảo trên lưng rùa",
+  "truyện rùa thần",
+  "truyện kỳ ảo",
+  "truyện linh thú",
+  "phim hoạt hình 3d",
+  "hoạt hình đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DaoRuaKhongLo",
+  "#RuaChoDao",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "im lặng mà chèo",
+ "thumbnail_text_options": [
+  "ai còn trên đó?",
+  "im lặng mà chèo",
+  "biến đâu rồi?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 16,
+ "duration_seconds": 970.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Rừng tre trong sương"
+  },
+  {
+   "start": 84,
+   "time": "1:24",
+   "title": "Trò kiêng một chữ"
+  },
+  {
+   "start": 247,
+   "time": "4:07",
+   "title": "Cái chỗ có đốt"
+  },
+  {
+   "start": 355,
+   "time": "5:55",
+   "title": "Hai chữ giống nhau"
+  },
+  {
+   "start": 462,
+   "time": "7:42",
+   "title": "Nghe nước"
+  },
+  {
+   "start": 572,
+   "time": "9:32",
+   "title": "Ngấn nước trên tre"
+  },
+  {
+   "start": 706,
+   "time": "11:46",
+   "title": "Rừng tre trượt"
+  },
+  {
+   "start": 835,
+   "time": "13:55",
+   "title": "Chỗ này nước sâu"
+  }
+ ],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-049",
+   "film": "Con cá khổng lồ dưới phố cổ"
+  },
+  {
+   "id": "DT-045",
+   "film": "Đêm mực trên bản đồ chảy ngược dòng"
+  }
+ ],
+ "pinned_comment": "Nếu người thân của bạn ở trên một hòn đảo không được gọi tên, bạn sẽ báo cho họ biết mình tới bằng cách nào? Kể cho mình nghe nhé.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-051.mp4",
+  "subtitles": "dt-051.srt",
+  "thumbnail": "dt-051.jpg"
+ }
+}

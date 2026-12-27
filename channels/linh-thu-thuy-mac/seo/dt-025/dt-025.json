@@ -1,0 +1,127 @@
+{
+ "id": "DT-025",
+ "film": "Chu Tước, cánh chim đỏ trước cửa Nam",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Chu Tước và cánh chim đỏ hiện ra khi đèn tắt",
+ "title_alternatives": [
+  "Chu Tước trên mái cửa Nam ngoảnh đầu về đâu?",
+  "Cụ gác đèn kể chuyện Chu Tước, mỗi lần một khác"
+ ],
+ "description": "Chín con Chu Tước nằm trên mái cửa Nam, riêng con ở giữa đã mất đầu, không ai chắc nó từng nhìn về đâu.\nCô thợ ngói Diễm phải khắc lại trước canh tư, nên tìm tới cụ gác đèn hay khoe từng thấy chim.\n\nCanh hai, đèn cuối phố vụt tắt, một cánh chim sáng lướt qua viên ngói cô Diễm đang khắc. Cô cần biết đầu chim quay về hướng nào, nếu không kịp trước canh tư, cả hàng ngói cha để lại sẽ bị dỡ. Cụ Bấc gác đèn nhận là đã thấy chim nhiều lần, nhưng mỗi lần kể lại một khác. Cô ôm viên ngói còn ẩm, theo cụ và bé Cúc đi qua từng mái nhà trong đêm.\n\nSách cổ và dân gian ghi gì: Chu Tước là linh vật phương Nam trong Tứ tượng, gắn với bảy chòm sao phương Nam trong nhị thập bát tú và mùa hạ. Chu Tước và phượng hoàng là hai hình tượng khác nhau, tuy đời sau hay bị lẫn.\n\nPhần kênh sáng tác: Cô thợ ngói Diễm, cụ Bấc gác đèn, bé Cúc, ông Lệ, con phố cửa Nam và viên ngói vỡ đầu chim đều do kênh sáng tác. Chuyện đi tìm hướng nhìn của chim trong một đêm cũng là phần kể thêm.\n\nChương:\n0:00 Ngọn đèn cuối phố\n3:09 Mỗi mái một đầu chim\n5:54 Mái không hoa văn\n8:52 Hai mươi năm giấy trắng\n11:09 Chiếc mũ gác\n12:50 Khi phố tối\n15:03 Viên ngói cuối\n\nNguồn: Bảo tàng Thượng Hải, tư liệu về bốn linh vật giữ bốn phương.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuTuoc #ChuTuocTuTuong #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "chu tước",
+ "secondary_keywords": [
+  "朱雀",
+  "chu tước tứ tượng",
+  "chu tước phương nam",
+  "chim đỏ phương nam",
+  "linh vật phương nam",
+  "bảy chòm sao phương nam"
+ ],
+ "long_tail_keywords": [
+  "chu tước là con gì",
+  "chu tước có phải phượng hoàng không",
+  "chu tước và phượng hoàng khác nhau thế nào",
+  "chu tước trong tứ tượng là gì",
+  "chu tước tượng trưng cho mùa nào"
+ ],
+ "tags": [
+  "chu tước",
+  "chu tước là con gì",
+  "chu tước tứ tượng",
+  "朱雀",
+  "chu tước phương nam",
+  "chu tước và phượng hoàng",
+  "chim đỏ phương nam",
+  "tứ tượng",
+  "nhị thập bát tú",
+  "linh vật trung hoa",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ChuTuoc",
+  "#ChuTuocTuTuong",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "chim nhìn về đâu",
+ "thumbnail_text_options": [
+  "chim nhìn về đâu",
+  "nhìn về phía nam",
+  "ai thấy nó bay?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": 1058.75,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ngọn đèn cuối phố"
+  },
+  {
+   "start": 189,
+   "time": "3:09",
+   "title": "Mỗi mái một đầu chim"
+  },
+  {
+   "start": 354,
+   "time": "5:54",
+   "title": "Mái không hoa văn"
+  },
+  {
+   "start": 532,
+   "time": "8:52",
+   "title": "Hai mươi năm giấy trắng"
+  },
+  {
+   "start": 669,
+   "time": "11:09",
+   "title": "Chiếc mũ gác"
+  },
+  {
+   "start": 770,
+   "time": "12:50",
+   "title": "Khi phố tối"
+  },
+  {
+   "start": 903,
+   "time": "15:03",
+   "title": "Viên ngói cuối"
+  }
+ ],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-026",
+   "film": "Huyền Vũ, rùa rắn dưới hồ phương Bắc"
+  },
+  {
+   "id": "DT-028",
+   "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều"
+  }
+ ],
+ "pinned_comment": "Nếu là cô Diễm, bạn sẽ khắc đầu chim ngoảnh sang trái, sang phải hay ngửa lên trời? Kể mình nghe vì sao bạn chọn hướng ấy nhé.",
+ "sources": [
+  "Bảo tàng Thượng Hải, tư liệu về bốn linh vật giữ bốn phương"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-025.mp4",
+  "subtitles": "dt-025.srt",
+  "thumbnail": "dt-025.jpg"
+ }
+}

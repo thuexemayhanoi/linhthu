@@ -1,0 +1,65 @@
+name: Linh Thú · vá hình
+
+# Đẩy cine3d-va/<lô>.json + <lô>.bundle.enc lên nhánh claude/** thì dựng lại các khúc hình cần sửa của phim đã xong. Gói và kết quả đều mã hoá.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["cine3d-va/*.json"]
+permissions:
+  contents: read
+jobs:
+  ke-hoach:
+    if: github.repository == 'thuexemayhanoi/linhthu'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs: { lo: "${{ steps.k.outputs.lo }}", so: "${{ steps.k.outputs.so }}", phan: "${{ steps.k.outputs.phan }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: k
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'cine3d-va/*.json' | head -1)
+          python3 - "$f" >> "$GITHUB_OUTPUT" <<'P'
+          import json, re, sys
+          d = json.load(open(sys.argv[1])); assert re.fullmatch(r'[a-z0-9-]+', d['lo']); n = int(d['so_phan']); assert 1 <= n <= 120
+          print('lo=' + d['lo']); print(f'so={n}'); print('phan=' + json.dumps(list(range(n))))
+          P
+  va:
+    needs: ke-hoach
+    name: vá ${{ matrix.phan }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { phan: "${{ fromJSON(needs.ke-hoach.outputs.phan) }}" } }
+    env:
+      LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+      ID: _va
+      H: ${{ needs.ke-hoach.outputs.lo }}
+      GOI: ${{ needs.ke-hoach.outputs.lo }}.bundle.enc
+      LT_HANG: ${{ github.workspace }}/cine3d-va
+      PHAN: ${{ matrix.phan }}
+      SO_PHAN: ${{ needs.ke-hoach.outputs.so }}
+      VIEC: va${{ matrix.phan }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mở gói
+        env: { CINE3D_RUN_KEY: "${{ secrets.CINE3D_RUN_KEY }}" }
+        run: bash cine3d/opus3d/cloud/may.sh mo
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.cache/ms-playwright
+            ~/.cache/lt-cc0
+            ~/.cache/lt-deb
+          key: lt-dung-${{ env.LEMO_REF }}-${{ hashFiles('cine3d/opus3d/assets/manifest.json') }}-v1
+      - name: Cài máy dựng hình
+        timeout-minutes: 50
+        run: bash cine3d/opus3d/cloud/may.sh cai dung
+      - name: Dựng khúc vá
+        env: { CINE3D_RUN_KEY: "${{ secrets.CINE3D_RUN_KEY }}" }
+        run: bash cine3d/opus3d/cloud/may.sh va
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "lt-va-${{ env.H }}-${{ matrix.phan }}-${{ github.run_attempt }}", path: "${{ runner.temp }}/ra/lt-va-${{ env.H }}-${{ matrix.phan }}.enc", compression-level: 0, retention-days: 7, if-no-files-found: warn }

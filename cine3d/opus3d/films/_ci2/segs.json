@@ -1,0 +1,74 @@
+{
+"segments": [
+{
+"text": "Đêm thử máy, một con cáo ngồi trước đền.",
+"voice": "N01",
+"kieu": null,
+"v": {}
+},
+{
+"text": "Lão đốt đuốc đi đâu đấy?",
+"voice": "N18",
+"kieu": null,
+"v": {
+"speed": 0.95
+}
+},
+{
+"text": "Tôi thử ánh sáng thôi.",
+"voice": "N04",
+"kieu": "run",
+"v": {
+"tone": -1.0
+}
+},
+{
+"text": "Sáng quá, tôi chói mắt.",
+"voice": "N18",
+"kieu": "vong",
+"v": {
+"speed": 0.95
+}
+},
+{
+"text": "Bên sông, con rồng ngẩng đầu trong mưa.",
+"voice": "N01",
+"kieu": null,
+"v": {}
+},
+{
+"text": "Ngài to quá, máy quay có vừa không?",
+"voice": "N06",
+"kieu": "thitham",
+"v": {}
+},
+{
+"text": "Lùi lại ba bước là vừa.",
+"voice": "N12",
+"kieu": null,
+"v": {
+"vang": 0.4
+}
+},
+{
+"text": "Hai người về nhà ghi lại buổi thử.",
+"voice": "N01",
+"kieu": null,
+"v": {}
+},
+{
+"text": "Cháu chép xong chưa?",
+"voice": "N04",
+"kieu": null,
+"v": {
+"tone": -1.0
+}
+},
+{
+"text": "Dạ xong rồi, đèn vẫn sáng.",
+"voice": "N06",
+"kieu": null,
+"v": {}
+}
+]
+}

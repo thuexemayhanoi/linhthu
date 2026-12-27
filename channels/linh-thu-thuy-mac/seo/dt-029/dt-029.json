@@ -1,0 +1,116 @@
+{
+ "id": "DT-029",
+ "film": "Bạch Trạch và cuốn sách gọi tên yêu quái",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Bạch Trạch và cái tên tự hiện trên trang sách trắng",
+ "title_alternatives": [
+  "Người vẽ quái thú và cuốn sách gọi tên yêu quái",
+  "Họa sĩ Nhuệ, ba con yêu và con thú biết nói"
+ ],
+ "description": "Truyền thuyết kể Bạch Trạch rõ chuyện quỷ thần, còn trong phim, một cái tên tự hiện lên trang sách trắng.\nHọa sĩ Nhuệ mua chịu cuốn sách ấy của bà Cam, giữa lúc cả phố tin có ba con yêu và đổ cho nhà bà.\n\nHọa sĩ Nhuệ kiếm sống bằng tranh yêu quái bán cho cả phố. Một chiều, trên cuốn sách trắng anh mua chịu, một cái tên tự hiện ra dù bút chưa chạm giấy. Dân phố tin có ba con yêu từ nhà bà Cam mà ra, nếu đến lúc gà gáy phố chưa yên thì bà phải rời đi. Nhuệ cùng cậu học trò Nghé tìm sang nhà hoang cuối ngõ, nơi có một con thú biết nói nhưng chỉ toàn hỏi lại.\n\nSách cổ và dân gian ghi gì: Tích xưa kể Bạch Trạch là con thú biết nói, hiểu rõ yêu quái trong thiên hạ.\n\nPhần kênh sáng tác: Họa sĩ Nhuệ, cậu học trò Nghé, bà Cam, ông Bân và khu phố sợ ba con yêu đều do kênh sáng tác. Cuốn sách trắng tự hiện tên và cuộc gặp Bạch Trạch trong nhà hoang cũng là phần kênh dựng thêm.\n\nChương:\n0:00 Trang giấy tự viết\n1:53 Ba con yêu\n8:30 Hai cái bát\n10:30 Trang thứ ba\n14:01 Gọi giữa chợ\n16:31 Cửa trống\n\nNguồn: Truyền thuyết về Bạch Trạch.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachTrach #ThuBietNoi #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "bạch trạch",
+ "secondary_keywords": [
+  "bạch trạch thần thú",
+  "白澤",
+  "thần thú biết nói",
+  "sách gọi tên yêu quái"
+ ],
+ "long_tail_keywords": [
+  "bạch trạch là con gì",
+  "bạch trạch trong thần thoại trung hoa",
+  "con thú biết nói rõ chuyện quỷ thần"
+ ],
+ "tags": [
+  "bạch trạch",
+  "bạch trạch thần thú",
+  "bạch trạch là con gì",
+  "白澤",
+  "thần thú biết nói",
+  "sách gọi tên yêu quái",
+  "yêu quái trung hoa",
+  "thần thú trung hoa",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BachTrach",
+  "#ThuBietNoi",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "nó tên là gì?",
+ "thumbnail_text_options": [
+  "ai viết chữ này?",
+  "đừng đọc to",
+  "nó tên là gì?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 18,
+ "duration_seconds": 1060.92,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Trang giấy tự viết"
+  },
+  {
+   "start": 113,
+   "time": "1:53",
+   "title": "Ba con yêu"
+  },
+  {
+   "start": 510,
+   "time": "8:30",
+   "title": "Hai cái bát"
+  },
+  {
+   "start": 630,
+   "time": "10:30",
+   "title": "Trang thứ ba"
+  },
+  {
+   "start": 841,
+   "time": "14:01",
+   "title": "Gọi giữa chợ"
+  },
+  {
+   "start": 991,
+   "time": "16:31",
+   "title": "Cửa trống"
+  }
+ ],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-027",
+   "film": "Kỳ Lân và dấu chân trên thềm đá"
+  },
+  {
+   "id": "DT-055",
+   "film": "Trang sách cuối cùng tự viết lúc nửa đêm"
+  }
+ ],
+ "pinned_comment": "Hồi nhỏ bạn từng sợ một thứ mà không biết gọi tên là gì chưa? Nếu được đặt tên cho nó, bạn sẽ gọi là gì, kể mình nghe với.",
+ "sources": [
+  "Truyền thuyết về Bạch Trạch"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-029.mp4",
+  "subtitles": "dt-029.srt",
+  "thumbnail": "dt-029.jpg"
+ }
+}

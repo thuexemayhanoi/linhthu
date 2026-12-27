@@ -1,0 +1,131 @@
+{
+ "id": "DT-011",
+ "film": "Quỳ, bóng thú một chân trong cơn giông biển",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Quỳ Ngưu: dấu chân lạ dưới vách đá đêm giông",
+ "title_alternatives": [
+  "Con thú một chân đi cùng mưa gió trong Sơn Hải Kinh",
+  "Quỳ và chiếc trống da vang xa năm trăm dặm"
+ ],
+ "description": "Sét lóe ba lần, và lần nào dưới vách đá cũng có thêm một dấu chân của Quỳ Ngưu.\nPhim lần theo loài thú một chân trong Sơn Hải Kinh, dọc một bờ biển đang vào cơn giông.\n\nĐêm giông, sau mỗi lần chớp, dưới vách đá lại hiện thêm một dấu chân to lạ thường, không thấy dấu của bàn chân bên kia. Thợ trống Bưu phải tìm da Quỳ để làm chiếc trống thứ hai cho Hoàng Đế trước giờ ra trận, nếu không mười hai nhà phường trống sẽ phải đứng hàng đầu. Đi cùng ông có tướng Khắc và bé Sò, đứa trẻ làng chài thuộc từng lối ghềnh. Họ đi săn con thú, nhưng dấu chân lại hướng về phía có người.\n\nSách cổ và dân gian ghi gì: Sơn Hải Kinh, phần Đại Hoang Đông Kinh, ghi núi Lưu Ba giữa Đông Hải có loài thú hình như bò, thân xanh, không sừng, một chân, tên là Quỳ. Nó ra vào nước ắt có mưa gió, tiếng như sấm. Hoàng Đế lấy da nó làm trống, tiếng vang năm trăm dặm.\n\nPhần kênh sáng tác: Thợ trống Bưu, bé Sò, tướng Khắc, con Quỳ thứ hai và lệnh làm thêm một chiếc trống trước giờ ra trận đều do kênh sáng tác. Cuộc săn đêm giông ven biển, với những dấu chân hiện ra sau mỗi lần chớp, cũng là phần kênh kể thêm.\n\nChương:\n0:00 Ba lần chớp\n1:43 Lệnh ngoài cổng thành\n3:46 Nhịp gọi, nhịp đuổi\n5:45 Đồng nứt\n9:05 Kẻ trong hang\n10:59 Tấm da thứ nhất\n14:40 Nhịp cuối\n18:34 Ba lần chớp nữa\n\nNguồn: Sơn Hải Kinh, Đại Hoang Đông Kinh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#QuyNguu #ThuMotChan #SonHaiKinh #ChuyenLinhThu",
+ "primary_keyword": "quỳ ngưu",
+ "secondary_keywords": [
+  "quỳ sơn hải kinh",
+  "thú một chân",
+  "trống da quỳ",
+  "núi lưu ba",
+  "dị thú đông hải",
+  "đại hoang đông kinh"
+ ],
+ "long_tail_keywords": [
+  "quỳ ngưu là con gì",
+  "quỳ ngưu trong sơn hải kinh",
+  "con thú một chân trong sơn hải kinh",
+  "hoàng đế lấy da quỳ làm trống",
+  "dị thú có tiếng kêu như sấm"
+ ],
+ "tags": [
+  "quỳ ngưu",
+  "quỳ sơn hải kinh",
+  "quỳ ngưu là con gì",
+  "thú một chân",
+  "trống da quỳ",
+  "núi lưu ba",
+  "đại hoang đông kinh",
+  "sơn hải kinh",
+  "dị thú sơn hải kinh",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#QuyNguu",
+  "#ThuMotChan",
+  "#SonHaiKinh",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "dấu chân thứ ba",
+ "thumbnail_text_options": [
+  "dấu chân thứ ba",
+  "ai gõ trống?",
+  "đừng ra biển"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": 1184.04,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Ba lần chớp"
+  },
+  {
+   "start": 103,
+   "time": "1:43",
+   "title": "Lệnh ngoài cổng thành"
+  },
+  {
+   "start": 226,
+   "time": "3:46",
+   "title": "Nhịp gọi, nhịp đuổi"
+  },
+  {
+   "start": 345,
+   "time": "5:45",
+   "title": "Đồng nứt"
+  },
+  {
+   "start": 545,
+   "time": "9:05",
+   "title": "Kẻ trong hang"
+  },
+  {
+   "start": 659,
+   "time": "10:59",
+   "title": "Tấm da thứ nhất"
+  },
+  {
+   "start": 880,
+   "time": "14:40",
+   "title": "Nhịp cuối"
+  },
+  {
+   "start": 1114,
+   "time": "18:34",
+   "title": "Ba lần chớp nữa"
+  }
+ ],
+ "playlist": "Dị thú Sơn Hải Kinh",
+ "end_screen": [
+  {
+   "id": "DT-004",
+   "film": "Tất Phương, bóng chim một chân bên trời đỏ"
+  },
+  {
+   "id": "DT-003",
+   "film": "Tinh Vệ và những hòn đá ném xuống biển"
+  }
+ ],
+ "pinned_comment": "Nếu đi biển đêm mà thấy trên cát chỉ có dấu của một bàn chân, bạn sẽ lần theo hay quay về? Kể mình nghe nhé.",
+ "sources": [
+  "Sơn Hải Kinh, Đại Hoang Đông Kinh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-011.mp4",
+  "subtitles": "dt-011.srt",
+  "thumbnail": "dt-011.jpg"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "DT-028",
+ "film": "Phượng Hoàng, tiếng hót trước lúc đổi triều",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Chim Phượng Hoàng và buổi lễ bỗng im tiếng nhạc",
+ "title_alternatives": [
+  "Tiếng chim lạ trên mái cung, qua mắt người giữ trống",
+  "Hai hồi trống đã điểm, Phượng Hoàng hót trên mái điện"
+ ],
+ "description": "Chim phượng hoàng vốn là điềm lành, vậy sao tiếng hót trên mái điện lại khiến cả buổi lễ trong cung lặng đi?\nPhim kể một buổi sáng đổi ngôi qua mắt ông Lãng giữ trống, khi chỉ còn một hồi trống chưa điểm.\n\nĐại lễ của triều này có ba hồi trống. Hồi hai vừa dứt, trên mái điện có tiếng chim hót đáp lại, cả dàn nhạc buông tay. Chưa điểm hồi ba thì không ai được rút gươm, không cửa thành nào được mở. Ông Lãng nhận được mảnh giấy chép bằng ký hiệu trống, xin ông đừng đánh hồi cuối. Nén hương cháy dần, ông sẽ nghe theo ai?\n\nSách cổ và dân gian ghi gì: Bảo tàng The Met giữ một bức tranh dệt hình năm con phượng hoàng trong vườn. Trong quan niệm xưa, phượng hoàng là chim báo điềm lành, thường gắn với lúc thiên hạ yên ổn.\n\nPhần kênh sáng tác: Vua Thiệu, Thái hậu, ông Lãng giữ trống, cung nữ Tơ, luật ba hồi trống và cuộc đổi ngôi là phần kênh sáng tác. Dáng chim trong phim học từ những hình phượng hoàng xưa.\n\nChương:\n0:00 Tiếng trên mái\n4:10 Vòng tròn hở\n6:02 Dưới chân tường\n8:15 Khách trên mái\n12:32 Áo chưa thay\n14:57 Hồi thứ ba\n20:08 Buổi chầu cuối\n\nNguồn: The Met, bức tranh dệt năm con phượng hoàng trong vườn.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#PhuongHoang #ChimPhuongHoang #ThanThu #ChuyenLinhThu",
+ "primary_keyword": "chim phượng hoàng",
+ "secondary_keywords": [
+  "phượng hoàng",
+  "鳳凰",
+  "chim phượng",
+  "thần điểu phượng hoàng",
+  "phượng hoàng trung hoa"
+ ],
+ "long_tail_keywords": [
+  "chim phượng hoàng là con gì",
+  "chim phượng hoàng trong thần thoại trung hoa",
+  "chim phượng hoàng tượng trưng cho điều gì",
+  "truyền thuyết chim phượng hoàng"
+ ],
+ "tags": [
+  "chim phượng hoàng",
+  "phượng hoàng",
+  "chim phượng",
+  "鳳凰",
+  "phượng hoàng trung hoa",
+  "truyền thuyết chim phượng hoàng",
+  "thần điểu",
+  "thần thoại trung hoa",
+  "phim hoạt hình 3d đen trắng",
+  "chuyện linh thú",
+  "vì sao phượng hoàng là điềm lành"
+ ],
+ "hashtags": [
+  "#PhuongHoang",
+  "#ChimPhuongHoang",
+  "#ThanThu",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai đang hót?",
+ "thumbnail_text_options": [
+  "ai đang hót?",
+  "trên mái có gì?",
+  "đừng gõ trống"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": 1292.21,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng trên mái"
+  },
+  {
+   "start": 250,
+   "time": "4:10",
+   "title": "Vòng tròn hở"
+  },
+  {
+   "start": 362,
+   "time": "6:02",
+   "title": "Dưới chân tường"
+  },
+  {
+   "start": 495,
+   "time": "8:15",
+   "title": "Khách trên mái"
+  },
+  {
+   "start": 752,
+   "time": "12:32",
+   "title": "Áo chưa thay"
+  },
+  {
+   "start": 897,
+   "time": "14:57",
+   "title": "Hồi thứ ba"
+  },
+  {
+   "start": 1208,
+   "time": "20:08",
+   "title": "Buổi chầu cuối"
+  }
+ ],
+ "playlist": "Thần thú và linh vật",
+ "end_screen": [
+  {
+   "id": "DT-027",
+   "film": "Kỳ Lân và dấu chân trên thềm đá"
+  },
+  {
+   "id": "DT-025",
+   "film": "Chu Tước, cánh chim đỏ trước cửa Nam"
+  }
+ ],
+ "pinned_comment": "Nếu bạn là người giữ trống lúc cả dàn nhạc ngừng lại, bạn sẽ đánh tiếp hay buông dùi lắng nghe? Mình muốn biết lựa chọn của bạn.",
+ "sources": [
+  "The Met, bức tranh dệt năm con phượng hoàng trong vườn"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-028.mp4",
+  "subtitles": "dt-028.srt",
+  "thumbnail": "dt-028.jpg"
+ }
+}

@@ -17,3 +17,4 @@ films/*
 !films/_lib/
 !films/_qa4/
 !films/_ci/
+!films/_ci2/

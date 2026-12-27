@@ -1,0 +1,137 @@
+{
+ "id": "DT-021",
+ "film": "Vô Chi Kỳ, bóng thủy quái dưới sông Hoài",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Vô Chi Kỳ: thứ gì kéo căng dây neo dưới sông Hoài?",
+ "title_alternatives": [
+  "Sợi xích dưới sông Hoài và thủy quái Vô Chi Kỳ",
+  "Đại Vũ trị thủy và thủy thần hình vượn Vô Chi Kỳ"
+ ],
+ "description": "Có phải Vô Chi Kỳ đang ở dưới sông Hoài, khi dây neo trên bờ bỗng căng lên như bị kéo từ đáy?\nPhim kể về Trai, người lặn duy nhất dám xuống khúc sông ấy, xen với tích Đại Vũ trị thủy.\n\nChiều lặng gió, dây neo của chiếc thuyền chở thóc giống tự căng lên. Trai lặn xuống gỡ, tay chạm một sợi xích to nằm vắt ngang lòng sông, thước nào cũng có hình bàn tay in vào sắt. Quan Lý Thang nghe tin, đòi kéo cả sợi xích lên ngay trong đêm. Người già ở bến thì dặn phải chặt dây, đừng hỏi. Đầu kia sợi xích buộc thứ gì?\n\nSách cổ và dân gian ghi gì: Thái Bình Quảng Ký quyển 467, mục Lý Thang, ghi Vô Chi Kỳ là thủy thần sông Hoài và sông Qua. Nó có hình như vượn, mũi tẹt trán cao, mình xanh đầu trắng, mắt vàng răng trắng, sức hơn chín con voi. Tích này gắn với chuyện Đại Vũ trị thủy.\n\nPhần kênh sáng tác: Kênh thêm vào chàng thợ lặn Trai, chị Thắm, cụ Ruộng chăn trâu và dấu bàn tay khắc trên từng thước xích. Tên và tích Vô Chi Kỳ bị xích dưới sông Hoài lấy từ sách.\n\nChương:\n0:00 Thứ kéo từ đáy\n3:34 Một đêm thôi\n6:05 Người đi ngược sông\n9:16 Buộc xuống\n10:54 Bàn tay chúc xuống\n14:44 Lên bờ\n16:38 Sức nặng phút chót\n17:59 Buông tay\n20:48 Luống cày\n\nNguồn: Thái Bình Quảng Ký, quyển 467, mục Lý Thang.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#VoChiKy #DaiVuTriThuy #RongTrungHoa #ChuyenLinhThu",
+ "primary_keyword": "vô chi kỳ",
+ "secondary_keywords": [
+  "無支祁",
+  "thủy thần sông hoài",
+  "thủy quái sông hoài",
+  "đại vũ trị thủy",
+  "thái bình quảng ký",
+  "thủy quái trung hoa"
+ ],
+ "long_tail_keywords": [
+  "vô chi kỳ là con gì",
+  "vô chi kỳ là ai",
+  "vô chi kỳ và đại vũ trị thủy",
+  "vô chi kỳ trong thái bình quảng ký",
+  "truyền thuyết thủy quái sông hoài"
+ ],
+ "tags": [
+  "vô chi kỳ",
+  "vô chi kỳ là con gì",
+  "vo chi ky",
+  "無支祁",
+  "thủy thần sông hoài",
+  "thủy quái sông hoài",
+  "đại vũ trị thủy",
+  "thái bình quảng ký",
+  "thủy quái trung hoa",
+  "thần thoại trung hoa",
+  "truyền thuyết trung hoa",
+  "phim hoạt hình 3d",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#VoChiKy",
+  "#DaiVuTriThuy",
+  "#RongTrungHoa",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "mắt vàng đáy sâu",
+ "thumbnail_text_options": [
+  "ai ở đáy nước?",
+  "mắt vàng đáy sâu",
+  "đừng xuống nước"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 22,
+ "duration_seconds": 1372.92,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Thứ kéo từ đáy"
+  },
+  {
+   "start": 214,
+   "time": "3:34",
+   "title": "Một đêm thôi"
+  },
+  {
+   "start": 365,
+   "time": "6:05",
+   "title": "Người đi ngược sông"
+  },
+  {
+   "start": 556,
+   "time": "9:16",
+   "title": "Buộc xuống"
+  },
+  {
+   "start": 654,
+   "time": "10:54",
+   "title": "Bàn tay chúc xuống"
+  },
+  {
+   "start": 884,
+   "time": "14:44",
+   "title": "Lên bờ"
+  },
+  {
+   "start": 998,
+   "time": "16:38",
+   "title": "Sức nặng phút chót"
+  },
+  {
+   "start": 1079,
+   "time": "17:59",
+   "title": "Buông tay"
+  },
+  {
+   "start": 1248,
+   "time": "20:48",
+   "title": "Luống cày"
+  }
+ ],
+ "playlist": "Rồng và thủy quái",
+ "end_screen": [
+  {
+   "id": "DT-012",
+   "film": "Giao Long dưới giếng khóa, đêm mực nước dâng"
+  },
+  {
+   "id": "DT-013",
+   "film": "Ứng Long, con rồng có cánh mang mưa trở về"
+  }
+ ],
+ "pinned_comment": "Nếu đứng trên bờ và thấy dây neo tự căng lên, bạn sẽ giữ dây hay chặt dây? Kể mình nghe lý do của bạn nhé.",
+ "sources": [
+  "Thái Bình Quảng Ký, quyển 467, mục Lý Thang"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-021.mp4",
+  "subtitles": "dt-021.srt",
+  "thumbnail": "dt-021.jpg"
+ }
+}

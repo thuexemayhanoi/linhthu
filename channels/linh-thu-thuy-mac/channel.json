@@ -1,6 +1,7 @@
 {
   "name": "Linh Thú Thủy Mặc",
   "language": "vi",
+  "owner": "Thu Hà",
   "profile": {
     "niche": "Thần thoại Trung Hoa kể bằng tiếng Việt: rồng, dị thú Sơn Hải Kinh, Tứ tượng, hung thú, yêu quái Tây Du Ký, Liêu Trai và truyện kỳ ảo nguyên bản. Phong cách tranh thủy mặc.",
     "audience": "Người xem Việt Nam 16-45 tuổi thích thần thoại, cổ trang, truyện kỳ ảo",
@@ -12,9 +13,9 @@
     "long"
   ],
   "tts": {
-    "provider": "edge",
-    "voice": "vi-VN-NamMinhNeural",
-    "rate": "-5%"
+    "provider": "vieneu",
+    "voice": "Ngọc Linh",
+    "rate": "-7%"
   },
   "subtitles": {
     "burn_long": false,

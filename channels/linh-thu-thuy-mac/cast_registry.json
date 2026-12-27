@@ -1,0 +1,3926 @@
+[
+{
+"phim": "DT-001",
+"vai": "thoa",
+"net": {
+"do": "F05",
+"toc": "G14",
+"mu": "G14",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-001",
+"vai": "moc",
+"net": {
+"do": "F27",
+"toc": "G01",
+"mu": "",
+"mat": "H01",
+"dang": "be",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-001",
+"vai": "dinh",
+"net": {
+"do": "F03",
+"toc": "G12",
+"mu": "G12",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-001",
+"vai": "khiem",
+"net": {
+"do": "F04",
+"toc": "G09",
+"mu": "G09",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-001",
+"vai": "ho",
+"net": {
+"do": "D01",
+"toc": "D01",
+"mu": "D01",
+"mat": "D01",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-002",
+"vai": "bat",
+"net": {
+"do": "F35",
+"toc": "G12",
+"mu": "G12",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-002",
+"vai": "luu",
+"net": {
+"do": "F33",
+"toc": "G11",
+"mu": "G11",
+"mat": "H07",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-002",
+"vai": "teo",
+"net": {
+"do": "F27",
+"toc": "G09",
+"mu": "G09",
+"mat": "H01",
+"dang": "be",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-002",
+"vai": "lam",
+"net": {
+"do": "F01",
+"toc": "G03",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-002",
+"vai": "chuc",
+"net": {
+"do": "D02",
+"toc": "D02",
+"mu": "D02",
+"mat": "D02",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-003",
+"vai": "van",
+"net": {
+"do": "F02",
+"toc": "G08",
+"mu": "G08",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-003",
+"vai": "vantre",
+"net": {
+"do": "F02",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-003",
+"vai": "sen",
+"net": {
+"do": "F02",
+"toc": "G02",
+"mu": "",
+"mat": "H06",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-003",
+"vai": "nuoa",
+"net": {
+"do": "F28",
+"toc": "G03",
+"mu": "",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-003",
+"vai": "viemde",
+"net": {
+"do": "E13",
+"toc": "E13",
+"mu": "E13",
+"mat": "E13",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-003",
+"vai": "chim",
+"net": {
+"do": "D03",
+"toc": "D03",
+"mu": "D03",
+"mat": "D03",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-003",
+"vai": "chimb",
+"net": {
+"do": "D03",
+"toc": "D03",
+"mu": "D03",
+"mat": "D03",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-003",
+"vai": "chimc",
+"net": {
+"do": "D03",
+"toc": "D03",
+"mu": "D03",
+"mat": "D03",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-004",
+"vai": "nhai",
+"net": {
+"do": "F01",
+"toc": "G02",
+"mu": "",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-004",
+"vai": "rang",
+"net": {
+"do": "F29",
+"toc": "G09",
+"mu": "G09",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-004",
+"vai": "doai",
+"net": {
+"do": "F04",
+"toc": "G01",
+"mu": "",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-004",
+"vai": "chim",
+"net": {
+"do": "D04",
+"toc": "D04",
+"mu": "D04",
+"mat": "D04",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-005",
+"vai": "khue",
+"net": {
+"do": "F22",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.45
+}
+},
+{
+"phim": "DT-005",
+"vai": "bong",
+"net": {
+"do": "F26",
+"toc": "G03",
+"mu": "",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-005",
+"vai": "trach",
+"net": {
+"do": "F20",
+"toc": "G09",
+"mu": "G09",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-005",
+"vai": "dau",
+"net": {
+"do": "F01",
+"toc": "G09",
+"mu": "G09",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-005",
+"vai": "giang",
+"net": {
+"do": "D05",
+"toc": "D05",
+"mu": "D05",
+"mat": "D05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-006",
+"vai": "dieuan",
+"net": {
+"do": "F16",
+"toc": "G04",
+"mu": "",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.55
+}
+},
+{
+"phim": "DT-006",
+"vai": "lo",
+"net": {
+"do": "F35",
+"toc": "G08",
+"mu": "G08",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-006",
+"vai": "suu",
+"net": {
+"do": "F01",
+"toc": "G12",
+"mu": "G12",
+"mat": "H02",
+"dang": "nho",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-006",
+"vai": "cha",
+"net": {
+"do": "F04",
+"toc": "G01",
+"mu": "",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-006",
+"vai": "bean",
+"net": {
+"do": "F28",
+"toc": "G08",
+"mu": "G08",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-006",
+"vai": "lucngo",
+"net": {
+"do": "D06",
+"toc": "D06",
+"mu": "D06",
+"mat": "D06",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-007",
+"vai": "chat",
+"net": {
+"do": "F04",
+"toc": "G08",
+"mu": "G08",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-007",
+"vai": "mien",
+"net": {
+"do": "F03",
+"toc": "G03",
+"mu": "",
+"mat": "H06",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-007",
+"vai": "phuho",
+"net": {
+"do": "F33",
+"toc": "G02",
+"mu": "",
+"mat": "H07",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-007",
+"vai": "loc",
+"net": {
+"do": "D07",
+"toc": "D07",
+"mu": "D07",
+"mat": "D07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-008",
+"vai": "cu",
+"net": {
+"do": "F05",
+"toc": "G09",
+"mu": "G09",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-008",
+"vai": "nghi",
+"net": {
+"do": "F03",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-008",
+"vai": "kim",
+"net": {
+"do": "F33",
+"toc": "G14",
+"mu": "G14",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-008",
+"vai": "tranh",
+"net": {
+"do": "D08",
+"toc": "D08",
+"mu": "D08",
+"mat": "D08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-009",
+"vai": "luc",
+"net": {
+"do": "F03",
+"toc": "G08",
+"mu": "G08",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-009",
+"vai": "nhim",
+"net": {
+"do": "F27",
+"toc": "G12",
+"mu": "G12",
+"mat": "H01",
+"dang": "be",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-009",
+"vai": "bang",
+"net": {
+"do": "F07",
+"toc": "G01",
+"mu": "",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-009",
+"vai": "bac",
+"net": {
+"do": "D09",
+"toc": "D09",
+"mu": "D09",
+"mat": "D09",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-010",
+"vai": "tam",
+"net": {
+"do": "F24",
+"toc": "G09",
+"mu": "G09",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-010",
+"vai": "hen",
+"net": {
+"do": "F30",
+"toc": "G14",
+"mu": "G14",
+"mat": "H08",
+"dang": "nho",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-010",
+"vai": "cat",
+"net": {
+"do": "F17",
+"toc": "G10",
+"mu": "G10",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.4
+}
+},
+{
+"phim": "DT-010",
+"vai": "hoi",
+"net": {
+"do": "F29",
+"toc": "G01",
+"mu": "",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-010",
+"vai": "nu",
+"net": {
+"do": "F28",
+"toc": "G09",
+"mu": "G09",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-010",
+"vai": "toan",
+"net": {
+"do": "D10",
+"toc": "D10",
+"mu": "D10",
+"mat": "D10",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-011",
+"vai": "buu",
+"net": {
+"do": "F19",
+"toc": "G01",
+"mu": "",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-011",
+"vai": "so",
+"net": {
+"do": "F32",
+"toc": "G02",
+"mu": "",
+"mat": "H05",
+"dang": "be",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-011",
+"vai": "khac",
+"net": {
+"do": "F08",
+"toc": "G07",
+"mu": "G07",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-011",
+"vai": "hoangde",
+"net": {
+"do": "E12",
+"toc": "E12",
+"mu": "E12",
+"mat": "E12",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-011",
+"vai": "quy",
+"net": {
+"do": "D11",
+"toc": "D11",
+"mu": "D11",
+"mat": "D11",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-012",
+"vai": "vinh",
+"net": {
+"do": "F24",
+"toc": "G02",
+"mu": "",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-012",
+"vai": "ocu",
+"net": {
+"do": "F01",
+"toc": "G08",
+"mu": "G08",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-012",
+"vai": "phu",
+"net": {
+"do": "F07",
+"toc": "G05",
+"mu": "G05",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-012",
+"vai": "tham",
+"net": {
+"do": "F32",
+"toc": "G09",
+"mu": "G09",
+"mat": "H07",
+"dang": "vua",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-012",
+"vai": "linh",
+"net": {
+"do": "F09",
+"toc": "G13",
+"mu": "G13",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-012",
+"vai": "giaolong",
+"net": {
+"do": "D12",
+"toc": "D12",
+"mu": "D12",
+"mat": "D12",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-013",
+"vai": "nhan",
+"net": {
+"do": "F09",
+"toc": "G12",
+"mu": "G12",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-013",
+"vai": "nu",
+"net": {
+"do": "F30",
+"toc": "G02",
+"mu": "",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-013",
+"vai": "nghiem",
+"net": {
+"do": "F07",
+"toc": "G03",
+"mu": "",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-013",
+"vai": "co",
+"net": {
+"do": "F27",
+"toc": "G08",
+"mu": "G08",
+"mat": "H01",
+"dang": "be",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-013",
+"vai": "phuc",
+"net": {
+"do": "F35",
+"toc": "G09",
+"mu": "G09",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-013",
+"vai": "rong",
+"net": {
+"do": "D13",
+"toc": "D13",
+"mu": "D13",
+"mat": "D13",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-014",
+"vai": "chai",
+"net": {
+"do": "F02",
+"toc": "G09",
+"mu": "G09",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-014",
+"vai": "khuyet",
+"net": {
+"do": "D14",
+"toc": "D14",
+"mu": "D14",
+"mat": "D14",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-014",
+"vai": "lua",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-014",
+"vai": "balua",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-014",
+"vai": "reu",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-014",
+"vai": "teo",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-015",
+"vai": "longba",
+"net": {
+"do": "F11",
+"toc": "G11",
+"mu": "G11",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.92
+}
+},
+{
+"phim": "DT-015",
+"vai": "ngaokham",
+"net": {
+"do": "F10",
+"toc": "G06",
+"mu": "G06",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.13
+}
+},
+{
+"phim": "DT-015",
+"vai": "khau",
+"net": {
+"do": "F14",
+"toc": "G10",
+"mu": "G10",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.86
+}
+},
+{
+"phim": "DT-015",
+"vai": "tepba",
+"net": {
+"do": "E03",
+"toc": "E03",
+"mu": "E03",
+"mat": "E03",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-015",
+"vai": "doigach",
+"net": {
+"do": "E04",
+"toc": "E04",
+"mu": "E04",
+"mat": "E04",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-015",
+"vai": "longvuong",
+"net": {
+"do": "E01",
+"toc": "E01",
+"mu": "E01",
+"mat": "E01",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-015",
+"vai": "rong",
+"net": {
+"do": "D15",
+"toc": "D15",
+"mu": "D15",
+"mat": "D15",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-015",
+"vai": "ngokhong",
+"net": {
+"do": "E07",
+"toc": "E07",
+"mu": "E07",
+"mat": "E07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "truongsao",
+"net": {
+"do": "F02",
+"toc": "G03",
+"mu": "",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-016",
+"vai": "thaitong",
+"net": {
+"do": "F10",
+"toc": "G06",
+"mu": "G06",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.13
+}
+},
+{
+"phim": "DT-016",
+"vai": "kinhha",
+"net": {
+"do": "E02",
+"toc": "E02",
+"mu": "E02",
+"mat": "E02",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "kinhrong",
+"net": {
+"do": "D16",
+"toc": "D16",
+"mu": "D16",
+"mat": "D16",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "thuthanh",
+"net": {
+"do": "E18",
+"toc": "E18",
+"mu": "E18",
+"mat": "E18",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "quansu",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "nguytrung",
+"net": {
+"do": "E17",
+"toc": "E17",
+"mu": "E17",
+"mat": "E17",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-016",
+"vai": "ngochoang",
+"net": {
+"do": "E19",
+"toc": "E19",
+"mu": "E19",
+"mat": "E19",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-017",
+"vai": "hoe",
+"net": {
+"do": "F19",
+"toc": "G08",
+"mu": "G08",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-017",
+"vai": "tinhvien",
+"net": {
+"do": "F15",
+"toc": "G04",
+"mu": "",
+"mat": "H11",
+"dang": "thap",
+"ao": 0.66
+}
+},
+{
+"phim": "DT-017",
+"vai": "man",
+"net": {
+"do": "F34",
+"toc": "G08",
+"mu": "G08",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-017",
+"vai": "bolao",
+"net": {
+"do": "D17",
+"toc": "D17",
+"mu": "D17",
+"mat": "D17",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-018",
+"vai": "thieu",
+"net": {
+"do": "F26",
+"toc": "G11",
+"mu": "G11",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-018",
+"vai": "thuan",
+"net": {
+"do": "F20",
+"toc": "G01",
+"mu": "",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-018",
+"vai": "bavi",
+"net": {
+"do": "F30",
+"toc": "G03",
+"mu": "",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-018",
+"vai": "tungu",
+"net": {
+"do": "D18",
+"toc": "D18",
+"mu": "D18",
+"mat": "D18",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-019",
+"vai": "ngan",
+"net": {
+"do": "F23",
+"toc": "G03",
+"mu": "",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-019",
+"vai": "onglau",
+"net": {
+"do": "F29",
+"toc": "G08",
+"mu": "G08",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-019",
+"vai": "phan",
+"net": {
+"do": "F20",
+"toc": "G12",
+"mu": "G12",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-019",
+"vai": "utlac",
+"net": {
+"do": "F28",
+"toc": "G14",
+"mu": "G14",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-019",
+"vai": "lylong",
+"net": {
+"do": "D19",
+"toc": "D19",
+"mu": "D19",
+"mat": "D19",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-020",
+"vai": "luc",
+"net": {
+"do": "F21",
+"toc": "G05",
+"mu": "G05",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-020",
+"vai": "laosao",
+"net": {
+"do": "F34",
+"toc": "G03",
+"mu": "",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-020",
+"vai": "hoan",
+"net": {
+"do": "F06",
+"toc": "G10",
+"mu": "G10",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-020",
+"vai": "ngan2",
+"net": {
+"do": "F01",
+"toc": "G14",
+"mu": "G14",
+"mat": "H07",
+"dang": "vua",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-020",
+"vai": "longma",
+"net": {
+"do": "D20",
+"toc": "D20",
+"mu": "D20",
+"mat": "D20",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-021",
+"vai": "trai",
+"net": {
+"do": "F23",
+"toc": "G08",
+"mu": "G08",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-021",
+"vai": "lythang",
+"net": {
+"do": "F07",
+"toc": "G12",
+"mu": "G12",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-021",
+"vai": "thamvo",
+"net": {
+"do": "F04",
+"toc": "G03",
+"mu": "",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-021",
+"vai": "curuong",
+"net": {
+"do": "F01",
+"toc": "G01",
+"mu": "",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-021",
+"vai": "canhthin",
+"net": {
+"do": "F08",
+"toc": "G08",
+"mu": "G08",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-021",
+"vai": "daivu",
+"net": {
+"do": "E11",
+"toc": "E11",
+"mu": "E11",
+"mat": "E11",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-021",
+"vai": "vochiky",
+"net": {
+"do": "D21",
+"toc": "D21",
+"mu": "D21",
+"mat": "D21",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-022",
+"vai": "dan",
+"net": {
+"do": "F19",
+"toc": "G03",
+"mu": "",
+"mat": "H12",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-022",
+"vai": "khoa",
+"net": {
+"do": "F24",
+"toc": "G13",
+"mu": "G13",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-022",
+"vai": "trang",
+"net": {
+"do": "F08",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-022",
+"vai": "hanh",
+"net": {
+"do": "F33",
+"toc": "G03",
+"mu": "",
+"mat": "H06",
+"dang": "cao",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-022",
+"vai": "nhai",
+"net": {
+"do": "D22",
+"toc": "D22",
+"mu": "D22",
+"mat": "D22",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-023",
+"vai": "yen",
+"net": {
+"do": "F14",
+"toc": "G10",
+"mu": "G10",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.86
+}
+},
+{
+"phim": "DT-023",
+"vai": "voi",
+"net": {
+"do": "F05",
+"toc": "G01",
+"mu": "",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-023",
+"vai": "binh",
+"net": {
+"do": "F07",
+"toc": "G09",
+"mu": "G09",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-023",
+"vai": "thoc",
+"net": {
+"do": "F09",
+"toc": "G03",
+"mu": "",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-023",
+"vai": "long",
+"net": {
+"do": "D23",
+"toc": "D23",
+"mu": "D23",
+"mat": "D23",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-024",
+"vai": "thach",
+"net": {
+"do": "F24",
+"toc": "G07",
+"mu": "G07",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-024",
+"vai": "hung",
+"net": {
+"do": "F09",
+"toc": "G08",
+"mu": "G08",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-024",
+"vai": "tam2",
+"net": {
+"do": "F05",
+"toc": "G03",
+"mu": "",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-024",
+"vai": "vinhlai",
+"net": {
+"do": "F35",
+"toc": "G01",
+"mu": "",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-024",
+"vai": "ho",
+"net": {
+"do": "D24",
+"toc": "D24",
+"mu": "D24",
+"mat": "D24",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-025",
+"vai": "bac",
+"net": {
+"do": "F29",
+"toc": "G13",
+"mu": "G13",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-025",
+"vai": "diem",
+"net": {
+"do": "F32",
+"toc": "G14",
+"mu": "G14",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-025",
+"vai": "le",
+"net": {
+"do": "F20",
+"toc": "G03",
+"mu": "",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-025",
+"vai": "cuc",
+"net": {
+"do": "F01",
+"toc": "G09",
+"mu": "G09",
+"mat": "H05",
+"dang": "be",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-025",
+"vai": "chu",
+"net": {
+"do": "D25",
+"toc": "D25",
+"mu": "D25",
+"mat": "D25",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-026",
+"vai": "bach",
+"net": {
+"do": "F04",
+"toc": "G12",
+"mu": "G12",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-026",
+"vai": "thuy",
+"net": {
+"do": "F03",
+"toc": "G09",
+"mu": "G09",
+"mat": "H07",
+"dang": "cao",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-026",
+"vai": "quan",
+"net": {
+"do": "F06",
+"toc": "G12",
+"mu": "G12",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-026",
+"vai": "ongdong",
+"net": {
+"do": "F09",
+"toc": "G09",
+"mu": "G09",
+"mat": "H04",
+"dang": "cao",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-026",
+"vai": "huyenvu",
+"net": {
+"do": "D26",
+"toc": "D26",
+"mu": "D26",
+"mat": "D26",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-027",
+"vai": "thuat",
+"net": {
+"do": "F21",
+"toc": "G01",
+"mu": "",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-027",
+"vai": "du",
+"net": {
+"do": "F13",
+"toc": "G05",
+"mu": "G05",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-027",
+"vai": "giang",
+"net": {
+"do": "F32",
+"toc": "G03",
+"mu": "",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-027",
+"vai": "bacco",
+"net": {
+"do": "F01",
+"toc": "G08",
+"mu": "G08",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-027",
+"vai": "kylan",
+"net": {
+"do": "D27",
+"toc": "D27",
+"mu": "D27",
+"mat": "D27",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-028",
+"vai": "lang",
+"net": {
+"do": "F26",
+"toc": "G09",
+"mu": "G09",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-028",
+"vai": "vua",
+"net": {
+"do": "F10",
+"toc": "G06",
+"mu": "G06",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.13
+}
+},
+{
+"phim": "DT-028",
+"vai": "thieu",
+"net": {
+"do": "F05",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-028",
+"vai": "thaihau",
+"net": {
+"do": "F11",
+"toc": "G02",
+"mu": "",
+"mat": "H08",
+"dang": "vua",
+"ao": 0.92
+}
+},
+{
+"phim": "DT-028",
+"vai": "cuong",
+"net": {
+"do": "F08",
+"toc": "G03",
+"mu": "",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-028",
+"vai": "to",
+"net": {
+"do": "F12",
+"toc": "G02",
+"mu": "",
+"mat": "H06",
+"dang": "vua",
+"ao": 0.9
+}
+},
+{
+"phim": "DT-028",
+"vai": "phuong",
+"net": {
+"do": "D28",
+"toc": "D28",
+"mu": "D28",
+"mat": "D28",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-029",
+"vai": "nhue",
+"net": {
+"do": "F06",
+"toc": "G03",
+"mu": "",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-029",
+"vai": "cam",
+"net": {
+"do": "F30",
+"toc": "G09",
+"mu": "G09",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-029",
+"vai": "nghe",
+"net": {
+"do": "F01",
+"toc": "G03",
+"mu": "",
+"mat": "H01",
+"dang": "be",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-029",
+"vai": "ban",
+"net": {
+"do": "F20",
+"toc": "G08",
+"mu": "G08",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-029",
+"vai": "bachtrach",
+"net": {
+"do": "D29",
+"toc": "D29",
+"mu": "D29",
+"mat": "D29",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-030",
+"vai": "quyen",
+"net": {
+"do": "F24",
+"toc": "G03",
+"mu": "",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-030",
+"vai": "phat",
+"net": {
+"do": "F35",
+"toc": "G03",
+"mu": "",
+"mat": "H12",
+"dang": "cao",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-030",
+"vai": "duc",
+"net": {
+"do": "F19",
+"toc": "G09",
+"mu": "G09",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-030",
+"vai": "tyhuu",
+"net": {
+"do": "D30",
+"toc": "D30",
+"mu": "D30",
+"mat": "D30",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-030",
+"vai": "tyhai",
+"net": {
+"do": "D30",
+"toc": "D30",
+"mu": "D30",
+"mat": "D30",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-031",
+"vai": "doan",
+"net": {
+"do": "F07",
+"toc": "G05",
+"mu": "G05",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.2
+}
+},
+{
+"phim": "DT-031",
+"vai": "voc",
+"net": {
+"do": "F32",
+"toc": "G08",
+"mu": "G08",
+"mat": "H07",
+"dang": "thap",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-031",
+"vai": "ky",
+"net": {
+"do": "F21",
+"toc": "G09",
+"mu": "G09",
+"mat": "H12",
+"dang": "thap",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-031",
+"vai": "ro",
+"net": {
+"do": "F05",
+"toc": "G08",
+"mu": "G08",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-031",
+"vai": "muu",
+"net": {
+"do": "F05",
+"toc": "G12",
+"mu": "G12",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-031",
+"vai": "giai",
+"net": {
+"do": "D31",
+"toc": "D31",
+"mu": "D31",
+"mat": "D31",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-032",
+"vai": "hao",
+"net": {
+"do": "F17",
+"toc": "G09",
+"mu": "G09",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.4
+}
+},
+{
+"phim": "DT-032",
+"vai": "nga",
+"net": {
+"do": "F14",
+"toc": "G02",
+"mu": "",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.86
+}
+},
+{
+"phim": "DT-032",
+"vai": "truc",
+"net": {
+"do": "F13",
+"toc": "G12",
+"mu": "G12",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-032",
+"vai": "vung",
+"net": {
+"do": "F09",
+"toc": "G01",
+"mu": "",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-032",
+"vai": "ti",
+"net": {
+"do": "F01",
+"toc": "G08",
+"mu": "G08",
+"mat": "H01",
+"dang": "be",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-032",
+"vai": "quo",
+"net": {
+"do": "D32",
+"toc": "D32",
+"mu": "D32",
+"mat": "D32",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-033",
+"vai": "ngai",
+"net": {
+"do": "F18",
+"toc": "G01",
+"mu": "",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.74
+}
+},
+{
+"phim": "DT-033",
+"vai": "duyen",
+"net": {
+"do": "F32",
+"toc": "G02",
+"mu": "",
+"mat": "H07",
+"dang": "cao",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-033",
+"vai": "mo",
+"net": {
+"do": "F32",
+"toc": "G01",
+"mu": "",
+"mat": "H05",
+"dang": "be",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-033",
+"vai": "hangnga",
+"net": {
+"do": "E10",
+"toc": "E10",
+"mu": "E10",
+"mat": "E10",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-033",
+"vai": "tho",
+"net": {
+"do": "D33",
+"toc": "D33",
+"mu": "D33",
+"mat": "D33",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-034",
+"vai": "vai",
+"net": {
+"do": "F25",
+"toc": "G04",
+"mu": "",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-034",
+"vai": "muong",
+"net": {
+"do": "F25",
+"toc": "G02",
+"mu": "",
+"mat": "H05",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-034",
+"vai": "can",
+"net": {
+"do": "F13",
+"toc": "G03",
+"mu": "",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-034",
+"vai": "tuyen",
+"net": {
+"do": "F10",
+"toc": "G06",
+"mu": "G06",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.13
+}
+},
+{
+"phim": "DT-034",
+"vai": "hat",
+"net": {
+"do": "F01",
+"toc": "G12",
+"mu": "G12",
+"mat": "H01",
+"dang": "be",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-034",
+"vai": "thao",
+"net": {
+"do": "D34",
+"toc": "D34",
+"mu": "D34",
+"mat": "D34",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-035",
+"vai": "tuong",
+"net": {
+"do": "F04",
+"toc": "G03",
+"mu": "",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-035",
+"vai": "lam",
+"net": {
+"do": "F04",
+"toc": "G02",
+"mu": "",
+"mat": "H08",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-035",
+"vai": "khanh",
+"net": {
+"do": "F29",
+"toc": "G10",
+"mu": "G10",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-035",
+"vai": "nep",
+"net": {
+"do": "F04",
+"toc": "G08",
+"mu": "G08",
+"mat": "H05",
+"dang": "be",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-035",
+"vai": "cungky",
+"net": {
+"do": "D35",
+"toc": "D35",
+"mu": "D35",
+"mat": "D35",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-036",
+"vai": "vuoc",
+"net": {
+"do": "F03",
+"toc": "G14",
+"mu": "G14",
+"mat": "H07",
+"dang": "cao",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-036",
+"vai": "dang",
+"net": {
+"do": "F03",
+"toc": "G09",
+"mu": "G09",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-036",
+"vai": "khoai",
+"net": {
+"do": "F03",
+"toc": "G08",
+"mu": "G08",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-036",
+"vai": "sung",
+"net": {
+"do": "F05",
+"toc": "G12",
+"mu": "G12",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-036",
+"vai": "dao",
+"net": {
+"do": "D36",
+"toc": "D36",
+"mu": "D36",
+"mat": "D36",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-037",
+"vai": "ngoan",
+"net": {
+"do": "F33",
+"toc": "G09",
+"mu": "G09",
+"mat": "H06",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-037",
+"vai": "thao",
+"net": {
+"do": "F01",
+"toc": "G11",
+"mu": "G11",
+"mat": "H07",
+"dang": "cao",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-037",
+"vai": "dien",
+"net": {
+"do": "F06",
+"toc": "G09",
+"mu": "G09",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-037",
+"vai": "tau",
+"net": {
+"do": "F26",
+"toc": "G08",
+"mu": "G08",
+"mat": "H04",
+"dang": "cao",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-037",
+"vai": "hondon",
+"net": {
+"do": "D37",
+"toc": "D37",
+"mu": "D37",
+"mat": "D37",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-038",
+"vai": "lich",
+"net": {
+"do": "F05",
+"toc": "G12",
+"mu": "G12",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-038",
+"vai": "xuan",
+"net": {
+"do": "F28",
+"toc": "G12",
+"mu": "G12",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-038",
+"vai": "nhung",
+"net": {
+"do": "F33",
+"toc": "G08",
+"mu": "G08",
+"mat": "H08",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-038",
+"vai": "tao",
+"net": {
+"do": "F35",
+"toc": "G08",
+"mu": "G08",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-038",
+"vai": "nien",
+"net": {
+"do": "D38",
+"toc": "D38",
+"mu": "D38",
+"mat": "D38",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-039",
+"vai": "bachxa",
+"net": {
+"do": "F32",
+"toc": "G02",
+"mu": "",
+"mat": "H06",
+"dang": "vua",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-039",
+"vai": "chihua",
+"net": {
+"do": "F32",
+"toc": "G09",
+"mu": "G09",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-039",
+"vai": "anhre",
+"net": {
+"do": "F24",
+"toc": "G01",
+"mu": "",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-039",
+"vai": "laiho",
+"net": {
+"do": "F34",
+"toc": "G12",
+"mu": "G12",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-039",
+"vai": "batran",
+"net": {
+"do": "F05",
+"toc": "G08",
+"mu": "G08",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-039",
+"vai": "suhua",
+"net": {
+"do": "F15",
+"toc": "G04",
+"mu": "",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.66
+}
+},
+{
+"phim": "DT-039",
+"vai": "huatien",
+"net": {
+"do": "E14",
+"toc": "E14",
+"mu": "E14",
+"mat": "E14",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-039",
+"vai": "xa",
+"net": {
+"do": "D39",
+"toc": "D39",
+"mu": "D39",
+"mat": "D39",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-039",
+"vai": "tieuthanh",
+"net": {
+"do": "E16",
+"toc": "E16",
+"mu": "E16",
+"mat": "E16",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-039",
+"vai": "phaphai",
+"net": {
+"do": "E15",
+"toc": "E15",
+"mu": "E15",
+"mat": "E15",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-040",
+"vai": "tranthi",
+"net": {
+"do": "F20",
+"toc": "G02",
+"mu": "",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-040",
+"vai": "vuongsinh",
+"net": {
+"do": "F06",
+"toc": "G05",
+"mu": "G05",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-040",
+"vai": "co",
+"net": {
+"do": "F31",
+"toc": "G03",
+"mu": "",
+"mat": "H06",
+"dang": "thap",
+"ao": 1.0
+}
+},
+{
+"phim": "DT-040",
+"vai": "balao",
+"net": {
+"do": "F30",
+"toc": "G08",
+"mu": "G08",
+"mat": "H08",
+"dang": "vua",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-040",
+"vai": "nhilang",
+"net": {
+"do": "F05",
+"toc": "G09",
+"mu": "G09",
+"mat": "H02",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-040",
+"vai": "daosi",
+"net": {
+"do": "F14",
+"toc": "G10",
+"mu": "G10",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.86
+}
+},
+{
+"phim": "DT-040",
+"vai": "anmay",
+"net": {
+"do": "F29",
+"toc": "G12",
+"mu": "G12",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-040",
+"vai": "quy",
+"net": {
+"do": "D40",
+"toc": "D40",
+"mu": "D40",
+"mat": "D40",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "ngocdien",
+"net": {
+"do": "F31",
+"toc": "G11",
+"mu": "G11",
+"mat": "H06",
+"dang": "thap",
+"ao": 1.0
+}
+},
+{
+"phim": "DT-041",
+"vai": "thodia",
+"net": {
+"do": "F01",
+"toc": "G10",
+"mu": "G10",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-041",
+"vai": "thoc",
+"net": {
+"do": "F05",
+"toc": "G01",
+"mu": "",
+"mat": "H01",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-041",
+"vai": "nguuma",
+"net": {
+"do": "D41",
+"toc": "D41",
+"mu": "D41",
+"mat": "D41",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "ngokhong",
+"net": {
+"do": "E07",
+"toc": "E07",
+"mu": "E07",
+"mat": "E07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "khigia",
+"net": {
+"do": "D41",
+"toc": "D41",
+"mu": "D41",
+"mat": "D41",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "nguugia",
+"net": {
+"do": "E08",
+"toc": "E08",
+"mu": "E08",
+"mat": "E08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "thietphien",
+"net": {
+"do": "E20",
+"toc": "E20",
+"mu": "E20",
+"mat": "E20",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "duongtang",
+"net": {
+"do": "E06",
+"toc": "E06",
+"mu": "E06",
+"mat": "E06",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "batgioi",
+"net": {
+"do": "E08",
+"toc": "E08",
+"mu": "E08",
+"mat": "E08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-041",
+"vai": "satang",
+"net": {
+"do": "E09",
+"toc": "E09",
+"mu": "E09",
+"mat": "E09",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "satang",
+"net": {
+"do": "E09",
+"toc": "E09",
+"mu": "E09",
+"mat": "E09",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "ngokhong",
+"net": {
+"do": "E07",
+"toc": "E07",
+"mu": "E07",
+"mat": "E07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "duongtang",
+"net": {
+"do": "E06",
+"toc": "E06",
+"mu": "E06",
+"mat": "E06",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "batgioi",
+"net": {
+"do": "E08",
+"toc": "E08",
+"mu": "E08",
+"mat": "E08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "bachcot",
+"net": {
+"do": "D42",
+"toc": "D42",
+"mu": "D42",
+"mat": "D42",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "lotthieunu",
+"net": {
+"do": "D42",
+"toc": "D42",
+"mu": "D42",
+"mat": "D42",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "lotbalao",
+"net": {
+"do": "D42",
+"toc": "D42",
+"mu": "D42",
+"mat": "D42",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-042",
+"vai": "lotonglao",
+"net": {
+"do": "D42",
+"toc": "D42",
+"mu": "D42",
+"mat": "D42",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "phoma",
+"net": {
+"do": "F06",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-043",
+"vai": "khue",
+"net": {
+"do": "F08",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-043",
+"vai": "vua",
+"net": {
+"do": "F10",
+"toc": "G06",
+"mu": "G06",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.13
+}
+},
+{
+"phim": "DT-043",
+"vai": "chuan",
+"net": {
+"do": "F13",
+"toc": "G01",
+"mu": "",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-043",
+"vai": "tien",
+"net": {
+"do": "F31",
+"toc": "G15",
+"mu": "G15",
+"mat": "H06",
+"dang": "vua",
+"ao": 1.0
+}
+},
+{
+"phim": "DT-043",
+"vai": "tu",
+"net": {
+"do": "E21",
+"toc": "E21",
+"mu": "E21",
+"mat": "E21",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "bao",
+"net": {
+"do": "D43",
+"toc": "D43",
+"mu": "D43",
+"mat": "D43",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "khong",
+"net": {
+"do": "E07",
+"toc": "E07",
+"mu": "E07",
+"mat": "E07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "giatu",
+"net": {
+"do": "E21",
+"toc": "E21",
+"mu": "E21",
+"mat": "E21",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "gioi",
+"net": {
+"do": "E08",
+"toc": "E08",
+"mu": "E08",
+"mat": "E08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "sa",
+"net": {
+"do": "E09",
+"toc": "E09",
+"mu": "E09",
+"mat": "E09",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-043",
+"vai": "tang",
+"net": {
+"do": "E06",
+"toc": "E06",
+"mu": "E06",
+"mat": "E06",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "tuedang",
+"net": {
+"do": "F15",
+"toc": "G04",
+"mu": "",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.66
+}
+},
+{
+"phim": "DT-044",
+"vai": "vanthanh",
+"net": {
+"do": "F31",
+"toc": "G15",
+"mu": "G15",
+"mat": "H10",
+"dang": "thap",
+"ao": 1.0
+}
+},
+{
+"phim": "DT-044",
+"vai": "longba",
+"net": {
+"do": "F11",
+"toc": "G08",
+"mu": "G08",
+"mat": "H08",
+"dang": "vua",
+"ao": 0.92
+}
+},
+{
+"phim": "DT-044",
+"vai": "nhilang",
+"net": {
+"do": "F08",
+"toc": "G07",
+"mu": "G07",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-044",
+"vai": "cuudau",
+"net": {
+"do": "D44",
+"toc": "D44",
+"mu": "D44",
+"mat": "D44",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "gia",
+"net": {
+"do": "D44",
+"toc": "D44",
+"mu": "D44",
+"mat": "D44",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "ngokhong",
+"net": {
+"do": "E07",
+"toc": "E07",
+"mu": "E07",
+"mat": "E07",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "batgioi",
+"net": {
+"do": "E08",
+"toc": "E08",
+"mu": "E08",
+"mat": "E08",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "duongtang",
+"net": {
+"do": "E06",
+"toc": "E06",
+"mu": "E06",
+"mat": "E06",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-044",
+"vai": "bonba",
+"net": {
+"do": "E05",
+"toc": "E05",
+"mu": "E05",
+"mat": "E05",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-045",
+"vai": "ninh",
+"net": {
+"do": "F22",
+"toc": "G14",
+"mu": "G14",
+"mat": "H06",
+"dang": "vua",
+"ao": 0.45
+}
+},
+{
+"phim": "DT-045",
+"vai": "phac",
+"net": {
+"do": "F22",
+"toc": "G10",
+"mu": "G10",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.45
+}
+},
+{
+"phim": "DT-045",
+"vai": "ganh",
+"net": {
+"do": "F34",
+"toc": "G09",
+"mu": "G09",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.62
+}
+},
+{
+"phim": "DT-045",
+"vai": "xa",
+"net": {
+"do": "D45",
+"toc": "D45",
+"mu": "D45",
+"mat": "D45",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-045",
+"vai": "xalon",
+"net": {
+"do": "D45",
+"toc": "D45",
+"mu": "D45",
+"mat": "D45",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-046",
+"vai": "may",
+"net": {
+"do": "F05",
+"toc": "G02",
+"mu": "",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-046",
+"vai": "nhan",
+"net": {
+"do": "F30",
+"toc": "G08",
+"mu": "G08",
+"mat": "H07",
+"dang": "cao",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-046",
+"vai": "moc",
+"net": {
+"do": "F04",
+"toc": "G08",
+"mu": "G08",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-046",
+"vai": "hac",
+"net": {
+"do": "D46",
+"toc": "D46",
+"mu": "D46",
+"mat": "D46",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-047",
+"vai": "to",
+"net": {
+"do": "F27",
+"toc": "G03",
+"mu": "",
+"mat": "H02",
+"dang": "nho",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-047",
+"vai": "dom",
+"net": {
+"do": "F28",
+"toc": "G13",
+"mu": "G13",
+"mat": "H05",
+"dang": "be",
+"ao": 0.95
+}
+},
+{
+"phim": "DT-047",
+"vai": "chanh",
+"net": {
+"do": "F30",
+"toc": "G03",
+"mu": "",
+"mat": "H08",
+"dang": "cao",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-047",
+"vai": "chu",
+"net": {
+"do": "F04",
+"toc": "G13",
+"mu": "G13",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-047",
+"vai": "ho",
+"net": {
+"do": "D47",
+"toc": "D47",
+"mu": "D47",
+"mat": "D47",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-048",
+"vai": "hoan",
+"net": {
+"do": "F20",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-048",
+"vai": "phuong",
+"net": {
+"do": "F26",
+"toc": "G10",
+"mu": "G10",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-048",
+"vai": "thom",
+"net": {
+"do": "F32",
+"toc": "G08",
+"mu": "G08",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-048",
+"vai": "be",
+"net": {
+"do": "F05",
+"toc": "G09",
+"mu": "G09",
+"mat": "H01",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-048",
+"vai": "khach",
+"net": {
+"do": "F35",
+"toc": "G09",
+"mu": "G09",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-048",
+"vai": "chusap",
+"net": {
+"do": "D48",
+"toc": "D48",
+"mu": "D48",
+"mat": "D48",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-049",
+"vai": "soi",
+"net": {
+"do": "F01",
+"toc": "G04",
+"mu": "",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-049",
+"vai": "ti",
+"net": {
+"do": "F05",
+"toc": "G04",
+"mu": "",
+"mat": "H01",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-049",
+"vai": "rieu",
+"net": {
+"do": "F25",
+"toc": "G14",
+"mu": "G14",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-049",
+"vai": "thinh",
+"net": {
+"do": "F13",
+"toc": "G09",
+"mu": "G09",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-049",
+"vai": "kinh",
+"net": {
+"do": "D49",
+"toc": "D49",
+"mu": "D49",
+"mat": "D49",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-050",
+"vai": "ngon",
+"net": {
+"do": "F21",
+"toc": "G12",
+"mu": "G12",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-050",
+"vai": "hau",
+"net": {
+"do": "F20",
+"toc": "G14",
+"mu": "G14",
+"mat": "H10",
+"dang": "thap",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-050",
+"vai": "phong",
+"net": {
+"do": "F35",
+"toc": "G03",
+"mu": "",
+"mat": "H02",
+"dang": "vua",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-050",
+"vai": "loan",
+"net": {
+"do": "F32",
+"toc": "G08",
+"mu": "G08",
+"mat": "H06",
+"dang": "cao",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-050",
+"vai": "me",
+"net": {
+"do": "F04",
+"toc": "G14",
+"mu": "G14",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-050",
+"vai": "be",
+"net": {
+"do": "F05",
+"toc": "G08",
+"mu": "G08",
+"mat": "H01",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-050",
+"vai": "gai",
+"net": {
+"do": "F01",
+"toc": "G02",
+"mu": "",
+"mat": "H05",
+"dang": "be",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-050",
+"vai": "cao",
+"net": {
+"do": "D50",
+"toc": "D50",
+"mu": "D50",
+"mat": "D50",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-051",
+"vai": "trieu",
+"net": {
+"do": "F02",
+"toc": "G14",
+"mu": "G14",
+"mat": "H09",
+"dang": "vua",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-051",
+"vai": "vong",
+"net": {
+"do": "F23",
+"toc": "G12",
+"mu": "G12",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-051",
+"vai": "be",
+"net": {
+"do": "F02",
+"toc": "G12",
+"mu": "G12",
+"mat": "H03",
+"dang": "cao",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-051",
+"vai": "khai",
+"net": {
+"do": "F22",
+"toc": "G09",
+"mu": "G09",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.45
+}
+},
+{
+"phim": "DT-051",
+"vai": "rua",
+"net": {
+"do": "D51",
+"toc": "D51",
+"mu": "D51",
+"mat": "D51",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-052",
+"vai": "tac",
+"net": {
+"do": "F19",
+"toc": "G04",
+"mu": "",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.3
+}
+},
+{
+"phim": "DT-052",
+"vai": "le",
+"net": {
+"do": "F24",
+"toc": "G14",
+"mu": "G14",
+"mat": "H08",
+"dang": "vua",
+"ao": 0.24
+}
+},
+{
+"phim": "DT-052",
+"vai": "quy",
+"net": {
+"do": "F06",
+"toc": "G08",
+"mu": "G08",
+"mat": "H03",
+"dang": "thap",
+"ao": 0.88
+}
+},
+{
+"phim": "DT-052",
+"vai": "hien",
+"net": {
+"do": "F32",
+"toc": "G09",
+"mu": "G09",
+"mat": "H06",
+"dang": "cao",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-052",
+"vai": "nghe",
+"net": {
+"do": "D52",
+"toc": "D52",
+"mu": "D52",
+"mat": "D52",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-053",
+"vai": "dat",
+"net": {
+"do": "F05",
+"toc": "G13",
+"mu": "G13",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-053",
+"vai": "than",
+"net": {
+"do": "F25",
+"toc": "G09",
+"mu": "G09",
+"mat": "H08",
+"dang": "vua",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-053",
+"vai": "oanh",
+"net": {
+"do": "F08",
+"toc": "G13",
+"mu": "G13",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-053",
+"vai": "hom",
+"net": {
+"do": "F27",
+"toc": "G14",
+"mu": "G14",
+"mat": "H01",
+"dang": "be",
+"ao": 0.72
+}
+},
+{
+"phim": "DT-053",
+"vai": "chim",
+"net": {
+"do": "D53",
+"toc": "D53",
+"mu": "D53",
+"mat": "D53",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-054",
+"vai": "lu",
+"net": {
+"do": "F35",
+"toc": "G01",
+"mu": "",
+"mat": "H12",
+"dang": "vua",
+"ao": 0.78
+}
+},
+{
+"phim": "DT-054",
+"vai": "huyen",
+"net": {
+"do": "F26",
+"toc": "G14",
+"mu": "G14",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.84
+}
+},
+{
+"phim": "DT-054",
+"vai": "duc",
+"net": {
+"do": "F20",
+"toc": "G09",
+"mu": "G09",
+"mat": "H03",
+"dang": "vua",
+"ao": 0.7
+}
+},
+{
+"phim": "DT-054",
+"vai": "khoi",
+"net": {
+"do": "F29",
+"toc": "G03",
+"mu": "",
+"mat": "H04",
+"dang": "vua",
+"ao": 0.42
+}
+},
+{
+"phim": "DT-054",
+"vai": "rong",
+"net": {
+"do": "D54",
+"toc": "D54",
+"mu": "D54",
+"mat": "D54",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-055",
+"vai": "nghien",
+"net": {
+"do": "F21",
+"toc": "G02",
+"mu": "",
+"mat": "H10",
+"dang": "cao",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-055",
+"vai": "cay",
+"net": {
+"do": "F01",
+"toc": "G01",
+"mu": "",
+"mat": "H02",
+"dang": "cao",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-055",
+"vai": "luong",
+"net": {
+"do": "F13",
+"toc": "G08",
+"mu": "G08",
+"mat": "H12",
+"dang": "thap",
+"ao": 0.36
+}
+},
+{
+"phim": "DT-055",
+"vai": "goc",
+"net": {
+"do": "F01",
+"toc": "G12",
+"mu": "G12",
+"mat": "H04",
+"dang": "thap",
+"ao": 0.5
+}
+},
+{
+"phim": "DT-055",
+"vai": "khiem",
+"net": {
+"do": "F21",
+"toc": "G03",
+"mu": "",
+"mat": "H09",
+"dang": "thap",
+"ao": 0.28
+}
+},
+{
+"phim": "DT-055",
+"vai": "thom",
+"net": {
+"do": "F32",
+"toc": "G03",
+"mu": "",
+"mat": "H10",
+"dang": "vua",
+"ao": 0.85
+}
+},
+{
+"phim": "DT-055",
+"vai": "tuong",
+"net": {
+"do": "F08",
+"toc": "G09",
+"mu": "G09",
+"mat": "H09",
+"dang": "cao",
+"ao": 0.18
+}
+},
+{
+"phim": "DT-055",
+"vai": "begoc",
+"net": {
+"do": "F05",
+"toc": "G12",
+"mu": "G12",
+"mat": "H01",
+"dang": "be",
+"ao": 0.6
+}
+},
+{
+"phim": "DT-055",
+"vai": "thuten",
+"net": {
+"do": "D55",
+"toc": "D55",
+"mu": "D55",
+"mat": "D55",
+"ao": 0.5
+},
+"thu": 1
+},
+{
+"phim": "DT-055",
+"vai": "thunho",
+"net": {
+"do": "D55",
+"toc": "D55",
+"mu": "D55",
+"mat": "D55",
+"ao": 0.5
+},
+"thu": 1
+}
+]

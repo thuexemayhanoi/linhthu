@@ -1,0 +1,119 @@
+{
+ "id": "DT-045",
+ "film": "Đêm mực trên bản đồ chảy ngược dòng",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Truyện kỳ ảo bản đồ sông chảy ngược mỗi lần tắt nến",
+ "title_alternatives": [
+  "Linh xà canh mực và bến sông bị bỏ hoang trên bản đồ",
+  "Người vẽ bản đồ và con sông trên giấy không chịu yên"
+ ],
+ "description": "Truyện kỳ ảo bản đồ sông chảy ngược bắt đầu khi nến tắt và nét mực trên giấy đổi hướng.\nPhim kể về cô Ninh, học trò vẽ bản đồ, mang bản gốc vào rừng tìm ba thuyền thóc ba đêm chưa về.\n\nMỗi lần cô Ninh tắt nến, con sông trên giấy lại chảy ngược, và nét mực ngóc đầu dậy như một con rắn. Lần nào nó cũng dừng ở một cái bến nhỏ mà bản đồ ghi là ngõ cụt. Ba thuyền thóc với mười hai người đang đi theo bản sao của cô. Thầy dặn đừng soi giấy, đừng hỏi. Vậy nên tin nét vẽ, hay tin dòng nước?\n\nNguồn truyện: Đây là truyện do kênh Chuyện Linh Thú tự sáng tác hoàn toàn, không lấy từ sách cổ nào.\n\nPhần kênh sáng tác: Toàn bộ câu chuyện là sáng tác của kênh, từ cô Ninh, thầy Phác, lái Gành, bến sông bị ghi là ngõ cụt đến linh xà canh mực.\n\nChương:\n0:00 Tắt nến\n3:14 Nước nói một đằng\n4:49 Ngõ cụt\n7:05 Soi đèn\n9:55 Xuống nước\n12:03 Nét cong\n\nNguồn: Truyện nguyên bản của kênh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BanDoSongChayNguoc #LinhXaCanhMuc #TruyenKyAo #ChuyenLinhThu",
+ "primary_keyword": "truyện kỳ ảo bản đồ sông chảy ngược",
+ "secondary_keywords": [
+  "linh xà canh mực",
+  "truyện linh xà",
+  "những truyện kỳ ảo",
+  "truyện kỳ bí",
+  "truyện người vẽ bản đồ"
+ ],
+ "long_tail_keywords": [
+  "phim những chuyện kỳ ảo",
+  "truyện kỳ ảo về rắn thần dưới sông",
+  "truyện kỳ bí về tấm bản đồ cổ",
+  "truyện con sông chảy ngược trong đêm",
+  "phim hoạt hình 3d truyện kỳ ảo"
+ ],
+ "tags": [
+  "truyện kỳ ảo bản đồ sông chảy ngược",
+  "những truyện kỳ ảo",
+  "phim những chuyện kỳ ảo",
+  "truyện kỳ ảo",
+  "truyện kỳ bí",
+  "truyện kỳ lạ",
+  "linh xà",
+  "linh xà canh mực",
+  "người vẽ bản đồ",
+  "bản đồ bí ẩn",
+  "sông chảy ngược",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BanDoSongChayNguoc",
+  "#LinhXaCanhMuc",
+  "#TruyenKyAo",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng thổi nến",
+ "thumbnail_text_options": [
+  "đừng thổi nến",
+  "mực còn ướt?",
+  "bến nào đây?"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": 852.46,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tắt nến"
+  },
+  {
+   "start": 194,
+   "time": "3:14",
+   "title": "Nước nói một đằng"
+  },
+  {
+   "start": 289,
+   "time": "4:49",
+   "title": "Ngõ cụt"
+  },
+  {
+   "start": 425,
+   "time": "7:05",
+   "title": "Soi đèn"
+  },
+  {
+   "start": 595,
+   "time": "9:55",
+   "title": "Xuống nước"
+  },
+  {
+   "start": 723,
+   "time": "12:03",
+   "title": "Nét cong"
+  }
+ ],
+ "playlist": "Truyện kỳ ảo nguyên bản",
+ "end_screen": [
+  {
+   "id": "DT-055",
+   "film": "Trang sách cuối cùng tự viết lúc nửa đêm"
+  },
+  {
+   "id": "DT-050",
+   "film": "Tiệm đèn đổi một ký ức lấy một đêm"
+  }
+ ],
+ "pinned_comment": "Nếu con sông trên bản đồ của bạn bỗng chảy ngược, bạn sẽ đi theo nó hay thắp nến lại? Kể mình nghe lựa chọn của bạn.",
+ "sources": [],
+ "original_story": true,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-045.mp4",
+  "subtitles": "dt-045.srt",
+  "thumbnail": "dt-045.jpg"
+ }
+}
