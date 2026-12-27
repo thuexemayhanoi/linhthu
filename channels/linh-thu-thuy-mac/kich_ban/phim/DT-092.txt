@@ -250,8 +250,8 @@ TRAU: Đừng nói. Nói ra người ta bảo mình giả vờ.
 ~ 2.2
 # Hồi ba · Một canh
 ## Trong chuồng
-== Con trâu đẻ | lt:K21 | night | O36 | 6
-p L10@1.7,-.6
+== Con trâu đẻ | lt:I21+J21 | night | O36 | 6
+p L10@1.7,.4
 @ con R2 lo nam ; luc L1 lo ngoi >con ; trau L4 lo dung >con
 sfx P042*.6
 ! two luc con
@@ -261,8 +261,8 @@ LUC: Nghé nằm ngược rồi. Tay ta yếu, không xoay được.
 ! mcu trau
 TRAU: Để tôi.
 ~ 1.6
-== Đầu Trâu hỏi | lt:K21 | night | O50 | 7
-p L10@1.7,-.6
+== Đầu Trâu hỏi | lt:I21+J21 | night | O50 | 7
+p L10@1.7,.4
 @ con R2 lo nam ; trau L1 hien ngoi >con ; ngua L4 lo dung
 sfx P042*.4
 ! two trau con
@@ -280,8 +280,8 @@ NGUA: Anh hiểu nó nói gì à?
 ! mcu trau
 TRAU: Tôi hỏi thì nó nói.
 ~ 2.2
-== Ông lão kể | lt:K21 | night | O50 | 12
-p L10@1.7,-.6
+== Ông lão kể | lt:I21+J21 | night | O50 | 12
+p L10@1.7,.4
 @ luc L1 hien ngoi >trau ; trau R1 nghi ngoi >luc ; con R4 lo nam
 sfx P042*.3
 ! two luc trau
@@ -296,7 +296,7 @@ LUC: Mắt mù rồi, ta mới nghe được. Mỗi bước nó đi là nó đan
 ! mcu trau
 N: Đầu Trâu cúi nhìn bốn cái móng của mình. Lâu lắm rồi, ông mới thấy chúng cũng là chân.
 ~ 2
-== Mặt Ngựa giữ đèn | lt:K21 | night | O31 | 8
+== Mặt Ngựa giữ đèn | lt:I21+J21 | night | O31 | 8
 p L10@.2,.3
 @ ngua L1 so dung >gai ; gai R1 vui dung >ngua
 sfx P109*.4
@@ -313,8 +313,8 @@ NGUA: Tại… tại chú hay buồn.
 ! mcu gai
 GAI: Thế chú cúi xuống đây. Cháu gãi gáy cho.
 ~ 2
-== Con nghé | lt:K21 | dawn | O50 | 9
-p L10@1.7,-.6
+== Con nghé | lt:I21+J21 | dawn | O50 | 9
+p L10@1.7,.4
 @ nghe R1 vui dung ; luc L1 vui ngoi >nghe ; trau L4 vui ngoi
 sfx P106*.4 P042*.3
 ! full nghe

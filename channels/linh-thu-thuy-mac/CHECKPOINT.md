@@ -2,6 +2,15 @@
 
 Repo này dựng 55 phim dài và 55 short trailer 3D của chúng. 30 short 2D đã đăng trước đây (bộ dựng, rig, storyboard, SEO) còn nguyên ở repo `thuexemayhanoi/video-youtube`.
 
+## Đợt 37 phim (DT-056 … DT-092), chủ kênh giao 27/12/2026
+- Đủ 37 kịch bản ở `kich_ban/phim/`, đủ chữ SEO ở `seo/_chu.json` và `seo/_phim_37.json` (tên, từ khóa, số phút thật).
+- Phim 1–10 (DT-056 … DT-065) đã gửi MP4 trong khung chat, SEO đủ ba file. Gửi tiếp theo đúng thứ tự từ phim 11 (DT-066).
+- Phim xếp hàng dựng trên GitHub bằng file lô `cine3d-cong-khai/pNN.json`. Lô mới nhất xem trong thư mục đó. Phim nào chưa có tên trong lô nào là chưa dựng: xem bảng phân cảnh trước, sửa, rồi mới xếp.
+- Lấy phim: `cd cine3d/opus3d; . ./env.sh; python3 cloud/ck_lay.py dt-0xx` (cần khoá riêng `~/.cine3d/ck_rieng.pem`, chỉ có trên máy của phiên đang làm). Xem tình trạng: `python3 cloud/ck_lay.py --tt`.
+- Mất khoá riêng: tạo cặp mới, thay `cine3d/opus3d/cloud/ck_khoa.pub`, dựng lại các phim chưa lấy về.
+- Liêu Trai và Tây Du Ký dài khoảng 20 phút (DT-068 31 phút, DT-069 22 phút), con giáp 11–14 phút, Cõi Âm 12–14 phút.
+- Đợt này chưa dùng Claude API; kịch bản và SEO viết trong phiên.
+
 ## Hiện trạng (27/12/2026)
 - **Xong 55/55 phim**, tổng khoảng 982 phút. MP4 đã gửi chủ kênh trong khung chat, không nằm trong repo.
 - `seo/<mã phim>/`: đủ `.srt`, `.jpg`, `.json` cho cả 55 phim. Kiểm lại bằng `cine3d/opus3d/seo/kiem_seo.py`.
