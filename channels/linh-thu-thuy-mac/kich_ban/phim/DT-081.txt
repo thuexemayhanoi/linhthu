@@ -485,6 +485,24 @@ MAO: Đâu phải tại tôi. Mà cũng không phải không tại tôi.
 ~ 2.2
 # Hồi năm · Hai tiếng gáy
 ## Đĩa bánh cuối cùng
+== Cửa động lúc sớm | lt:I04 | dawn | O36 | 8
+@ be L1 lo dung >co ; co R1 nghi ngoi >be
+sfx P055*.3
+! two be co
+BE: Cô chủ ơi, hôm qua cô có đốt cái ông môi dày ấy không?
+CO: Có.
+BE: Cô bảo cô sẽ nhịn cơ mà.
+~ .8
+! mcu co
+CO: Ta có nhịn. Ta đếm tới ba. Hắn bước tới ở tiếng thứ hai.
+~ 1.2
+! two be co
+BE: Hay cô đeo găng vào đuôi?
+CO: Đeo rồi. Thủng.
+~ 1
+! mcu be
+N: Con hầu nghĩ một lúc, rồi ngồi xuống bậc cửa. Vẫn cách cô chủ đúng ba bước. Ba bước là chỗ nó thấy an toàn, mà cô chủ vẫn thấy có người.
+~ 2.4
 == Trong động, giữa trưa | lt:K09 | day | O50 | 8
 p L53@.1,.4*1.3
 @ co L1 vui ngoi >thay ; thay R1 vui ngoi >co ; be R4 lo dung
