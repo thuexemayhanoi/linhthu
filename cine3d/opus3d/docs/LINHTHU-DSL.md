@@ -54,6 +54,32 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 - Địa hình `I` là nền chính, `J` đứng phía sau sân khấu. Chỉ ghi `J` thì dùng khu đất riêng của kiến trúc đó. `K` là phòng kín, không cộng với I/J.
 - Bầu sáng lấy theo tài sản, cột thời gian (`day dawn dusk night storm`) đổi sáng tối. `storm` không tự có mưa: thêm `fx M02` và `fx M03`.
 - Hiệu ứng theo chỗ: `M05 M06 M09 M12 M16 M17 M19 M20` nhận `@vai`, `@đạo cụ` hoặc `@x,z`. Hiệu ứng phủ cả cảnh: `M01 M02 M03 M04 M07 M08 M10 M11 M13 M14 M15`. `M18` (bóng tường) cần cảnh `K` và một vai.
+- **Phép thuật M21–M41** (dùng được trong phim từ 27/12/2026; trước đó gọi mà máy không vẽ):
+
+| Mã | Cách gọi | Ghi chú |
+|---|---|---|
+| M21 hồn trong suốt | `M21@vai` | vai mờ dần thành hồn suốt đoạn `fx` |
+| M22 hoa bỉ ngạn nở | `M22` | nở lan từ giữa sân khấu; cảnh I17 đã có hoa sẵn |
+| M23 lửa ma | `M23@vai` hoặc `M23` | có vai thì tụ vòng quanh vai |
+| M24 xuyên tường | `M24@vai` | sóng gợn tại chỗ vai, cho vai đi qua cùng lúc |
+| M25 tơ nhện | `M25` hoặc `M25@vai` | |
+| M26 nghìn mắt | `M26@vai` | tia từ ngực vai |
+| M27 cưỡi mây | `M27@vai` | mây dưới chân, vai tự được nâng 0,4 m |
+| M28 phóng to, thu nhỏ | `M28@vai*2.5`, `M28@vai*.3` | số là cỡ mới; cuối đoạn trở lại cỡ cũ. Quay `est` hoặc `full` |
+| M29 phân thân | `M29@vai` | sáu bản sao; `*.5` còn ba |
+| M30 pháp bảo bay | `M30@vai` | bay món vai đang `hold`; không cầm gì thì là vòng Kim Cang |
+| M31 bùa, trận pháp | `M31@vai` | |
+| M32 chưởng, kiếm khí | `M32@vai` | tay không thì chưởng trước, cầm vũ khí thì kiếm khí trước |
+| M33 hồn rời, nhập | `M33@vai` | rời lúc đầu, nhập lại lúc cuối đoạn |
+| M34 gió cuốn người | `M34@vai` | vai bị nhấc xoay tròn |
+| M35 vòng luân hồi | `M35` | |
+| M36 nước rẽ đôi | `M36` | cảnh có nước; thú đang `boi` tự hạ chân xuống lòng sông |
+| M37 tiếng gáy | `M37@ga` | kèm `ga gay`, `sfx P153` |
+| M38 lúa trổ bông | `M38` | |
+| M39 mặt trời mọc | `M39` | cảnh `night` hoặc `dawn`, quay `est`; trời sáng dần trong 7 giây |
+| M40 hoa hóa mào | `M40@ga` | hoa chạm đầu ở giây 2,4: đổi `ga` sang `nhanmao` lúc đó |
+| M41 trăng giấy, tiên nữ | `M41` | giấy dán tường 2,4 giây, tiên nữ lớn bằng người ở giây 4,6 |
+
 - `fx M03`: tia sét đánh ở giây 0,5 · 6,1 · 12,7 · 17,3 kể từ lúc gọi; tiếng sấm đặt bằng `sfx` ngay dưới dòng `fx` là khớp tia đầu. `M15` dưới 3 giây thì mực phủ kín khung (chuyển cảnh), dài hơn thì chỉ loang một phần. `M08 M09` cần cảnh có nước.
 - Người ghép cưỡi thú: `@ nga on=long`, máy tự cho ngồi. `->R1 chay`: chạy tới chỗ.
 - Ảnh bìa `thumb=1`: chỉ giữ nhân vật lớn nhất của cảnh `@intro`, tên phim nằm phía con vật nhìn. Vì vậy cảnh `@intro` phải có linh thú chính của phim.

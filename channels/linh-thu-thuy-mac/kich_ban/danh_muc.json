@@ -682,5 +682,14 @@
 "E43":{"ten": "Yến Xích Hà", "phim": "DT-068", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "vackiem", "phikiem", "chem", "uongruou"], "co": [0.88, 1.86, 0.75]},
 "E44":{"ten": "Tỳ Lam Bà", "phim": "DT-083", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "namkim", "nemkim", "theu", "chao"], "co": [0.62, 1.87, 0.56]},
 "E45":{"ten": "Long nữ", "phim": "DT-070", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "nangngoc", "boi", "khoc", "dangngoc"], "co": [0.6, 1.92, 0.54]},
-"E46":{"ten": "Thái Bạch Kim Tinh", "phim": "DT-056, DT-078", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "cuoi", "tuyenchi", "cuoimay"], "co": [0.96, 1.82, 0.78]}
+"E46":{"ten": "Thái Bạch Kim Tinh", "phim": "DT-056, DT-078", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "cuoi", "tuyenchi", "cuoimay"], "co": [0.96, 1.82, 0.78]},
+"L125":{"ten": "Bông hoa trời ban", "phim": "DT-064", "nhom": "Phim con giáp, Liêu Trai, Tây Du, cõi âm", "co": [0.33, 0.66, 0.33]},
+"L126":{"ten": "Nấm mộ cũ và bia", "phim": "DT-068, DT-069", "nhom": "Phim con giáp, Liêu Trai, Tây Du, cõi âm", "co": [3.3, 1.35, 3.6]},
+"J21":{"ten": "Chuồng gia súc (lợn, trâu)", "phim": "DT-057, DT-066, DT-082, DT-086"},
+"J22":{"ten": "Nhà đầy hoa giữa núi", "phim": "DT-069"},
+"I22":{"ten": "Núi gà vàng", "phim": "DT-091"},
+"K20":{"ten": "Trong bụng yêu quái", "phim": "DT-085"},
+"M39":{"ten": "Mặt trời mọc", "phim": "DT-064"},
+"M40":{"ten": "Hoa trời hóa mào gà", "phim": "DT-064"},
+"M41":{"ten": "Trăng giấy, đũa hóa tiên nữ", "phim": "DT-076"}
 }
