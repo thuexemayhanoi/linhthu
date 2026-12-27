@@ -1,0 +1,628 @@
+title: Chuột tinh động Không Đáy|Người cha nuôi|quên mất con
+slug: dt-085
+ma: DT-085
+phut: 21.1
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+nu | ng:F32/G02/H07 | N18 | cô gái trong rừng,nữ yêu |
+chuot | lt:D83 | N18 | chuột lông vàng,chuột tinh |
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+ly | lt:E39 | N05 | Lý Thiên Vương |
+na | lt:E40 | N36 | Na Tra |
+kim | lt:E46 | N38 | Thái Bạch Kim Tinh | v.vang=.2
+nhat | lt:D56 | N31 | chuột nhắt | o.s=1.1
+su | ng:F14/G01/H04 | N08 | sư trụ trì |
+== @intro | lt:K09 | night | O31 | 5
+@ chuot C nghiem dung
+# Hồi một · Tiếng kêu trong rừng thông
+## Hương vẫn cháy
+== Sâu dưới lòng đất | lt:K09 | night | O49 | 6
+p L111@0,-.6*1.6 L07@0,.3
+fx M05@0,.3
+@ chuot R2 nghiem nhe ; ngo OL nghi dung
+sfx P020*.5
+! full chuot
+N: Ba trăm dặm dưới lòng đất, có một nén hương đang cháy. Trước nén hương là hai tấm bài vị.
+~ 1
+@ ngo ->L2 nghi dung t=2
+! mcu ngo
+N: Tôn Ngộ Không cúi xuống đọc. Đọc xong, anh dụi mắt, đọc lại.
+~ .8
+NGO: Lý Thiên Vương? Ông ấy còn sống sờ sờ trên trời cơ mà!
+~ 2.2
+== Rừng thông đen | lt:I02 | dusk | O31 | 7
+@ nu R2 khoc dung ; thay L1 lo dung >nu ; ngo L3 nghi vacgay >nu ; bat R4 lo dung
+sfx P005*.4 P081*.4
+! two thay nu
+N: Bảy hôm trước, trong rừng thông. Có một cô gái bị trói vào gốc cây, nửa người dưới vùi trong đất.
+NU khoc: Cứu tôi với! Cướp bỏ tôi ở đây năm hôm rồi!
+THAY: Ngộ Không, cởi trói cho người ta.
+~ .8
+! mcu ngo
+NGO: Thầy ơi. Trong rừng này đến con ruồi cũng không có. Lấy đâu ra cô gái?
+~ .8
+! two thay ngo
+THAY: Con thấy ai cũng là yêu.
+NGO: Tại ai thầy cũng thấy là người!
+~ 1.4
+! mcu nu
+N: Cô gái cúi đầu khóc. Khóc mà tai cứ dựng lên nghe.
+~ 1.8
+== Gió đưa lời | lt:I02 | dusk | O50 | 8
+@ thay C lo dung ; nu OR khoc dung ; ngo L2 vui dung >thay
+sfx P003*.4
+! mcu thay
+N: Đi được một quãng, có gió thổi ngược. Gió đưa một câu tới đúng tai Đường Tăng.
+NU vong: Người sống mà không cứu, ông đi lấy kinh gì?
+~ 1.4
+! two thay ngo
+THAY: Con có nghe thấy gì không?
+NGO: Có. Tiếng gió.
+THAY: Quay lại.
+~ .8
+NGO: Thầy ơi —
+THAY: Quay lại!
+~ 2
+== Ba người đi sau | lt:I02 | dusk | O36 | 7
+@ bat L1 vui dung >sa ; sa R1 nghiem ganh >bat ; ngo R4 nghi vacgay
+sfx P066*.4
+! two bat sa
+BAT: Chú Sa, chú thấy cô ấy là người hay là yêu?
+SA: Nhị sư huynh thấy sao?
+BAT: Anh thấy cô ấy đói.
+~ .8
+SA: Sao biết?
+BAT: Cô ấy nhìn cái tay nải. Mà nhìn đúng chỗ để nến.
+~ 1.2
+! mcu sa
+SA: Người đói thì nhìn chỗ để bánh.
+~ 1
+! mcu bat
+BAT: Ừ nhỉ.
+~ 1.8
+## Chùa Trấn Hải
+== Cổng chùa | lt:J04+I02 | dusk | O36 | 6
+@ su R1 lo dung >thay ; thay L1 vui dung >su ; nu L3 vui dung ; bat R3 vui xoabung
+sfx P105*.4
+! two su thay
+SU: Mời thầy vào nghỉ. Còn cô nương này…
+THAY: Bần tăng cứu trên đường.
+SU: Vâng. Thế xếp cô ấy ngủ ở điện sau, cạnh nhà kho.
+~ .8
+! mcu nu
+NU cuoi: Có xa chỗ để nến không ạ?
+~ .8
+! mcu su
+N: Sư trụ trì thấy câu hỏi hơi lạ. Nhưng người ta mới bị cướp, hỏi gì chẳng được.
+~ 1.8
+== Thầy ốm | lt:K03 | night | O50 | 7
+p L10@-.8,.4
+@ thay C dau ngoi ; ngo L1 lo quyviet >thay ; sa R2 lo dung
+sfx P078*.5
+! two thay ngo
+THAY: Ngộ Không. Đầu ta nặng quá. Con viết hộ ta lá thư gửi vua Đường.
+NGO: Viết gì ạ?
+THAY: Bảo là ta không đi tiếp được. Xin người cử người khác.
+~ 1
+NGO: Nét chữ con xấu lắm. Người ta không đọc được đâu.
+~ .8
+! mcu thay
+THAY: Con viết đi.
+~ .8
+! mcu ngo
+NGO: Con không biết chữ từ. Con biết mỗi chữ đi.
+~ 2.2
+== Bát cháo của Ngộ Không | lt:K02 | night | O36 | 8
+@ ngo L1 lo dung >sa ; sa R1 nghiem dungsan >ngo
+sfx P163*.4 P021*.3
+! two sa ngo
+SA: Đại sư huynh nấu cháo?
+NGO: Chú đừng nói với ai.
+SA: Cháo có vỏ trứng.
+NGO: Cho nó bổ —
+SA: Thầy ăn chay.
+~ 1.2
+! mcu ngo
+N: Ngộ Không đổ nồi cháo đi, nấu lại từ đầu. Tới nồi thứ tư thì trời sáng.
+~ .8
+! mcu sa
+SA: Lúc nãy thầy bảo viết thư. Thầy nói thật đấy.
+~ 1
+! mcu ngo
+NGO: Ta biết. Nên ta mới nấu cháo.
+~ 2.2
+== Sáu đôi dép | lt:J04+I02 | dawn | O31 | 7
+@ su R1 khoc dung >ngo ; ngo L1 nghi dung >su
+sfx P153*.3
+! two su ngo
+SU: Ba đêm nay, đêm nào chùa cũng mất hai chú tiểu. Sáng ra chỉ còn đôi dép.
+NGO: Mất ở đâu?
+SU: Lên gác đánh chuông. Đi lên thì có, đi xuống thì không.
+~ 1.2
+! mcu ngo
+N: Ngộ Không nhìn sáu đôi dép xếp trước cửa. Trên một chiếc có dính sáp nến.
+~ 1
+NGO: Tối nay để ta đánh chuông.
+~ 2
+# Hồi hai · Chiếc giày thêu
+## Chú tiểu đánh chuông
+== Gác chuông nửa đêm | lt:J04+I02 | night | O31 | 8
+p L02@-1.8,-1*1
+@ ngo C vui dung ; nu OR vui dung
+@ nu ->R2 vui dung >ngo t=2.4
+sfx P105*.6 P071*.5
+! two nu ngo
+N: Ngộ Không hóa thành chú tiểu mười hai tuổi, vừa gõ chuông vừa đọc kinh sai bét.
+NU: Tiểu ơi. Khuya rồi, sao chưa ngủ?
+NGO: Con đợi chị.
+~ .8
+NU: Đợi chị làm gì?
+~ .6
+! mcu ngo
+@ ngo vacgay
+NGO: Để hỏi chị ăn nến có ngon không!
+~ 1.6
+== Chiếc giày | lt:J04+I02 | night | O28 | 7
+@ nu R1 gian dung ; ngo L1 gian muagay >nu
+sfx P099*.8 P104*.7
+! two ngo nu
+N: Hai thanh kiếm đỡ một cây gậy. Đánh từ gác chuông xuống sân, từ sân ra vườn rau.
+~ .6
+fx M29@nu*.4
+sfx P129*.8
+! full nu
+N: Cô ta lùi một bước, tháo chiếc giày bên trái, thổi một hơi. Chiếc giày đứng lên, thành một người y hệt.
+~ 1
+@ -nu
+p L115@.9,.2*2
+sfx P073*.4
+! ins L115
+N: Ngộ Không đập một gậy. Dưới đất chỉ có một chiếc giày thêu.
+~ 1.4
+! mcu ngo
+NGO: Thầy!
+~ 1.8
+== Giường không | lt:K03 | night | O50 | 8
+p L115@.6,.4*2
+@ ngo C so dung ; bat L2 lo dung ; sa R2 lo dung
+sfx P091*.6
+! two ngo bat
+NGO: Thầy đâu? Ta bảo hai chú canh cơ mà!
+BAT: Em chợp mắt có một tí…
+NGO: Một tí là bao nhiêu?
+BAT: Là từ tối.
+~ .8
+@ ngo gian vacgay
+! mcu sa
+SA: Đại sư huynh đánh nhị sư huynh thì ai đi tìm thầy?
+~ 1.4
+! mcu ngo
+N: Anh hạ gậy xuống. Tay vẫn run.
+~ 2
+## Lỗ trong núi
+== Miệng động | lt:I04 | day | O31 | 6
+@ ngo L1 nghi vacgay >bat ; bat R1 lo dung ; sa R3 nghiem dungsan
+sfx P003*.6 P020*.3
+! two ngo bat
+N: Dưới chân núi Hãm Không có một cái miệng hang, tròn như miệng chum. Ném đá xuống, đợi mãi không nghe tiếng rơi.
+BAT: Sâu quá. Hay mình gọi thầy lên?
+~ .8
+BAT het: Thầy ơi!
+~ 1.4
+! mcu sa
+SA: Có tiếng trả lời.
+BAT vui: Thầy bảo gì?
+SA: Thầy bảo, thầy ơi.
+~ 1.4
+! mcu ngo
+NGO: Hai chú đứng đây. Ta xuống.
+~ 2
+== Rơi | lt:K21 | night | O31 | 6
+@ ngo C nghi dung
+fx M28@ngo*.5
+sfx P003*.6
+! full ngo
+N: Anh rơi một canh giờ mới chạm đất. Phía dưới có nắng, có gió, có vườn cây. Có người đã đào cả một bầu trời ở dưới này.
+~ 1.6
+! mcu ngo
+N: Người ta chỉ đào sâu thế này khi sợ một cái gì đó lắm.
+~ 2.2
+== Chuột nhắt gác cổng | lt:K21 | day | O36 | 7
+@ nhat R1 nghi dung >ngo ; ngo L1 vui dung >nhat
+fx M28@ngo*.6
+sfx P151*.5
+! two nhat ngo
+NHAT: Ai đấy? Mật khẩu là gì?
+NGO: Nến.
+NHAT: Ơ, đúng rồi. Sao biết hay thế?
+~ .8
+NGO: Trong nhà có gì vui không?
+NHAT: Cô chủ có khách. Cô chủ lau nhà ba lượt. Cô chủ hát nữa. Lâu lắm không có ai tới ăn cơm.
+~ 1.2
+! mcu ngo
+NGO: Khách có muốn ở lại không?
+~ .8
+! mcu nhat
+NHAT: Cô chủ bảo khách nào lúc đầu cũng khóc. Rồi thì… rồi thì khách cũng vẫn khóc.
+~ 2
+# Hồi ba · Quả đào đỏ
+## Khách quý
+== Bữa cỗ dưới đất | lt:K10 | night | O49 | 6
+p L53@.1,.4*1.4
+@ nu L1 vui ngoi >thay ; thay R1 so ngoi ; nhat R4 vui dung
+sfx P118*.4 P151*.3
+! two nu thay
+NU: Ông ăn đi. Rau này tôi nhặt ba lần rồi. Không có tí mỡ nào.
+THAY: Thí chủ ăn thịt sáu người trong chùa.
+~ 1.2
+! mcu nu
+NU: Ai bảo ông thế?
+~ .8
+THAY: Sáu đôi dép.
+~ 1
+! two nu nhat
+NU: Nhắt. Dẫn ông ấy đi xem.
+NHAT: Dạ. Họ ngủ ở kho nến ạ. Ngáy to lắm.
+~ 1.2
+! mcu thay
+N: Trong sách thì sáu chú tiểu không về nữa. Ở đây, kênh cho họ ngủ một giấc.
+~ 2
+== Thầy hỏi con chuột | lt:K03 | night | O49 | 7
+p L10@.1,.4
+@ thay R1 nghiem ngoi >nu ; nu L1 nghi ngoi >thay
+sfx P020*.3
+! two thay nu
+THAY: Cô ở dưới này một mình bao lâu rồi?
+NU: Ba trăm năm.
+THAY: Sao không lên trên kia mà ở?
+~ .8
+! mcu nu
+NU: Trên ấy trống lắm. Đi đâu cũng thấy như có ai sắp giơ chân.
+~ 1.2
+THAY: Cô có ai thân không?
+~ 1
+NU: Có chứ. Cha tôi làm quan to. Anh tôi đánh trận giỏi nhất nhà trời.
+~ .8
+! mcu thay
+THAY: Họ có hay xuống thăm không?
+~ 1.4
+! mcu nu
+NU: Ông ăn đi. Nguội rồi.
+~ 2.2
+== Con ruồi trong chén | lt:K10 | night | O36 | 7
+p L53@.1,.4*1.4
+@ nu L1 nghi ngoi >thay ; thay R1 lo ngoi ; ngo OR vui dung
+sfx P168*.4 P117*.4
+! two nu thay
+N: Ngộ Không hóa con ruồi đậu vào chén rượu. Cô ta lấy móng tay búng một cái, văng mất.
+~ .8
+NGO thitham: Thầy ơi! Thầy rủ cô ta ra vườn hái đào đi. Quả nào đỏ nhất thì đưa cho cô ta.
+THAY thitham: Đào đỏ nhất là con à?
+NGO thitham: Vâng. Thầy đừng ăn nhầm.
+~ 1.8
+== Vườn đào | lt:I02 | day | O22 | 6
+@ thay L1 lo dung >nu ; nu R1 vui dung >thay
+sfx P055*.4
+! two thay nu
+THAY: Thí chủ… quả này đỏ. Mời thí chủ.
+NU ngac: Ông hái cho tôi?
+~ 1.2
+! mcu nu
+N: Cô ta cầm quả đào, xoay đi xoay lại. Hình như lâu lắm chưa có ai hái cho cô ta cái gì.
+~ 1
+NU: Thế ông ăn quả xanh à?
+THAY: Bần tăng… thích chua.
+~ .8
+sfx P089*.6
+@ nu so dau
+! mcu nu
+N: Cô ta há miệng. Chưa kịp cắn, quả đào đã tự lăn xuống bụng.
+~ 1.8
+== Trong bụng | lt:K20 | night | O31 | 5
+@ ngo C vui nhinxa ; nu OL lo dung
+sfx P077*.5
+! full ngo
+NGO: Tối nhỉ. Nhưng mà ấm.
+~ .8
+NU vong: Ai? Ai ở trong bụng ta?
+NGO: Quả đào đây!
+~ .6
+@ ngo muagay
+sfx P101*.6
+! mcu ngo
+NGO: Cõng thầy ta lên miệng hang. Không thì ta tập võ trong này!
+~ 1
+N: Trong bụng một con yêu quái, Ngộ Không vào nhiều lần rồi. Lần này anh thấy lạ. Trong ấy trống không. Cô ta chưa ăn gì mấy hôm nay.
+~ 2.2
+@ -ngo
+== Đợi trên miệng hang | lt:I04 | day | O36 | 8
+@ bat L1 lo ngoi >sa ; sa R1 nghiem dungsan
+sfx P003*.4
+! two bat sa
+BAT: Chú Sa. Nếu thầy không lên nữa thì sao?
+SA: Thì mình xuống.
+BAT: Xuống thì lên bằng gì?
+~ .8
+! mcu sa
+SA: Xuống rồi hẵng nghĩ.
+~ 1.2
+! mcu bat
+N: Bát Giới ngồi nhìn cái lỗ. Lần đầu tiên anh không bàn chuyện chia hành lý.
+~ 2
+== Cõng lên | lt:I04 | day | O41 | 6
+@ nu C dau dung ; thay L2 lo dung ; bat R3 vui dung ; sa R4 nghiem dungsan ; ngo OL vui dung
+sfx P074*.6
+! two nu thay
+N: Cô ta cõng Đường Tăng lên đủ ba trăm dặm. Lên tới nơi thì mồ hôi ướt đẫm.
+NU: Đấy. Trả thầy. Ra đi.
+@ ngo ->L4 vui vacgay t=1.4
+~ .8
+! two bat ngo
+BAT vui: Anh ơi, đánh luôn đi!
+~ .4
+sfx P099*.7
+N: Ba anh em xông vào. Không ai đứng cạnh thầy cả.
+~ 1.4
+== Chiếc giày bên phải | lt:I04 | day | O28 | 7
+p L115@.6,.3*2
+@ ngo L1 gian muagay ; bat R1 so dung ; sa R3 lo dung
+sfx P004*.8
+! ins L115
+N: Dưới đất lại có một chiếc giày thêu. Lần này là chiếc bên phải.
+~ 1.4
+! two ngo bat
+BAT: Thầy đâu rồi?
+~ 1.2
+! mcu ngo
+N: Cùng một mẹo, trong ba ngày, lừa được Tôn Ngộ Không hai lần. Chuyện này sau không ai dám nhắc.
+~ 2.2
+# Hồi bốn · Kiện lên trời
+## Hai tấm bài vị
+== Căn phòng thơm mùi hương | lt:K09 | night | O49 | 6
+p L111@0,-.6*1.6 L07@0,.3
+fx M05@0,.3
+@ ngo L1 nghi dung ; nhat R1 so dung >ngo
+sfx P020*.4
+! two ngo nhat
+N: Ngộ Không xuống lần nữa thì nhà đã dọn đi. Chỉ còn một căn phòng khóa kín, hương đang cháy.
+NGO: Nhắt con. Thờ ai đây?
+NHAT: Dạ, thờ cha với anh của cô chủ ạ.
+~ .8
+NGO: Cha nào?
+NHAT: Lý Thiên Vương. Anh thì là Na Tra. Ngày nào cô chủ cũng thắp hương hai lần. Hoa quả thay luôn.
+~ 1
+! mcu ngo
+NGO: Họ có biết không?
+~ 1.2
+! mcu nhat
+NHAT: Dạ… cô chủ bảo cha bận.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ chuot L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Tây Du Ký chép về động Không Đáy, con chuột tinh dùng giày thêu làm thân giả, và trong động có bài vị Lý Thiên Vương cùng Na Tra. Ngộ Không vác bài vị lên trời kiện, sách cũng có.
+N: Còn nén hương ngày hai lần có ý nghĩa thế nào, kênh Chuyện Linh Thú kể theo cách của mình.
+~ 1.6
+== Đơn kiện viết tay | lt:K03 | day | O36 | 8
+@ ngo C nghi ngoi ; sa L2 nghiem ngoi >ngo ; bat R2 vui ngoi >ngo
+sfx P113*.6
+! two ngo bat
+NGO: Chú Sa, chữ kiện viết thế nào?
+SA: Đại sư huynh bảo anh không biết chữ cơ mà.
+NGO: Ta không biết viết thư xin về. Đơn kiện thì phải biết.
+~ .8
+BAT: Anh kiện ai?
+NGO: Kiện bố nó. Tội không dạy con.
+~ 1
+! mcu bat
+BAT: Thế anh có bố không?
+~ 1.2
+! mcu ngo
+NGO: Không. Ta có thầy. Nên ai mà bắt thầy ta —
+~ .8
+! mcu sa
+N: Sa Tăng viết xong, thổi mực cho khô. Cả lá đơn chỉ có bốn chữ. Trả thầy cho con.
+~ 2.2
+== Cửa nhà Lý Thiên Vương | lt:J13+I14 | day | O28 | 5
+p L111@-1.2,.3*1.4
+@ ngo L1 gian vacgay >ly ; ly R1 gian trangiu >ngo ; na R3 nghi dung ; kim L4 lo dung
+sfx P094*.8
+! two ngo ly
+NGO: Ông thả con gái xuống trần bắt thầy ta! Bài vị đây!
+LY gian: Láo! Ta có một đứa con gái, năm nay mới bảy tuổi! Trói con khỉ này lại!
+~ .8
+! mcu kim
+KIM: Thiên Vương! Đừng! Kiện chưa xong đã trói —
+~ .4
+! two ly ngo
+LY: Vu cho ta là cha yêu quái! Ta chém!
+~ .6
+! mcu ngo
+N: Ngộ Không không cãi. Anh nằm xuống đất cho người ta trói. Anh cười. Người ta trói xong rồi mới biết mình sai, thì vui lắm.
+~ 1.8
+== Na Tra nhớ ra | lt:J13+I14 | day | O49 | 6
+@ na C lo dung >ly ; ly R2 gian dung >na ; ngo L3 vui ngoi
+sfx P076*.4
+! two na ly
+NA: Cha. Cha có một đứa con gái nữa.
+LY: Con nói linh tinh gì thế?
+~ .8
+NA: Con chuột lông vàng. Ba trăm năm trước.
+~ 1.4
+! mcu ly
+N: Thiên Vương hạ thanh đao xuống. Từ từ.
+~ 2.4
+## Ba trăm năm trước
+== Dưới chân Linh Sơn | lt:J19+I14 | night | O49 | 6
+p L08@-1.6,.4
+@ chuot C so nhe ; ly R3 nghiem trangiu >chuot ; na L3 nghiem dung >chuot
+sfx P151*.5 P105*.3
+! two ly chuot
+N: Ba trăm năm trước, có con chuột ăn vụng nến thơm trước mặt Phật. Hai cha con nhà này được sai đi bắt.
+CHUOT: Con đói. Con không biết nến là của ai.
+~ 1
+! mcu ly
+N: Đao đã giơ lên. Có người bảo, thôi, con chuột bé thế, tha cho nó.
+LY: Đi đi.
+~ 1.4
+! mcu chuot
+CHUOT: Ngài là người đầu tiên bảo con đi mà không đánh. Con gọi ngài là cha được không?
+~ 1.2
+! mcu ly
+N: Thiên Vương đang vội. Ông gật đầu một cái, rồi về.
+~ 2.4
+== Dưới ngọn đèn nhỏ | lt:K09 | night | O50 | 7
+p L111@.8,-.4*1.4 L07@.8,.4
+fx M05@.8,.4
+@ chuot L1 vui nhe
+sfx P020*.4
+! full chuot
+N: Con chuột tu luyện, thành người, đào một cái nhà thật sâu. Việc đầu tiên nó làm là khắc hai tấm bài vị.
+~ 1
+! mcu chuot
+N: Nó không biết chữ thờ chỉ dùng cho người đã khuất. Nó chỉ thấy nhà nào có gốc gác thì cũng có một tấm như thế.
+~ 1.2
+CHUOT: Thưa cha, hôm nay con ăn cơm rồi.
+~ 2.6
+== Ngài có tha cho không | lt:J13+I14 | dusk | O50 | 7
+@ ly C buon dung ; na L2 buon dung >ly ; ngo R2 vui ngoi
+sfx P003*.3
+! two na ly
+LY: Một cái gật đầu. Ta quên mất.
+NA: Con cũng quên. Con chỉ nhớ hôm ấy đói bụng.
+~ 1
+! two ly ngo
+LY: Đại Thánh. Để ta cởi trói cho.
+NGO: Không cởi! Cứ khiêng ta nguyên thế này đi gặp Ngọc Hoàng!
+~ .8
+! mcu ly
+LY: Ta xin lỗi.
+~ 1.2
+! mcu ngo
+NGO: Xin lỗi ta làm gì. Dưới kia có người đang đợi câu khác.
+~ 2.2
+# Hồi năm · Cha đến
+## Góc nhà tối nhất
+== Thiên binh xuống động | lt:K21 | night | O28 | 7
+@ na C nghiem dung ; ngo L2 nghi vacgay ; ly R2 nghiem trangiu
+sfx P087*.6 P020*.4
+! two na ngo
+NA: Ba trăm dặm, nhà nào cũng trống. Không thấy ai.
+NGO: Tìm chỗ nào tối nhất, nhỏ nhất ấy.
+NA: Sao chú biết?
+~ .8
+! mcu ngo
+NGO: Chuột mà sợ thì có đi chỗ rộng bao giờ.
+~ 1.8
+== Người trong góc | lt:K09 | night | O49 | 7
+@ nu R2 so ngoi ; thay R4 nghiem ngoi ; ly OL lo dung ; na OL lo dung
+sfx P076*.5 P109*.3
+! two nu thay
+N: Trong góc động, cô ta ôm con chuột nhắt, ngồi co ro. Đường Tăng ngồi bên cạnh đọc kinh.
+NU: Người ta tới bắt tôi đấy. Ông vui rồi chứ?
+THAY: Bần tăng đọc cho cô đỡ run.
+~ 1.4
+@ ly ->L2 lo dung t=2
+@ na ->L4 lo dung t=2
+! mcu nu
+N: Có tiếng bước chân. Cô ta ngẩng lên. Người ấy cao lớn, tay nâng cái tháp. Đúng như trong bài vị.
+~ 2.4
+== Cha | lt:K09 | night | O49 | 6
+@ nu R1 khoc quyviet >ly ; ly L1 buon dung >nu ; na L3 buon dung
+sfx P076*.6
+! two nu ly
+NU khoc: Cha.
+~ 2
+! mcu ly
+N: Thiên Vương cầm quân ba nghìn năm. Không có cuốn binh thư nào dạy ông câu trả lời.
+~ 1.2
+LY: Nhà… đào sâu thế này, có lạnh không?
+~ 1.6
+! mcu nu
+NU: Có ạ.
+~ 1
+NU: Nhưng con quen rồi.
+~ 2.6
+== Tội thì vẫn là tội | lt:K09 | night | O49 | 7
+@ nu R1 buon quyviet >ly ; ly L1 nghiem dung >nu ; ngo L4 nghi dung ; thay R3 lo dung
+sfx P148*.4
+! two ly nu
+LY: Con bắt người. Con phải về trời chịu tội.
+NU: Vâng.
+~ .8
+NU: Cha đưa con đi ạ?
+~ 1.4
+! mcu ly
+LY: Ừ. Ta đưa.
+~ 1.4
+! mcu nu
+N: Từ xưa tới nay chưa có yêu quái nào bị giải về trời mà lại chải tóc cho gọn như thế.
+~ 2.4
+## Nén hương cuối
+== Ngưỡng cửa động | lt:I04 | dawn | O50 | 7
+@ thay L1 nghiem dung >nu ; nu R1 buon dung >thay ; ngo L3 nghi vacgay
+sfx P055*.3
+! two nu thay
+NU: Tôi nhốt ông mấy hôm. Ông có giận không?
+THAY: Có.
+~ .8
+THAY: Nhưng cỗ của cô, rau nhặt sạch lắm.
+~ 1.2
+! mcu nu
+N: Cô ta bật cười. Cười xong, cô ta tháo nén hương còn dở trong túi áo, đưa cho ông.
+NU: Ông tới chỗ Phật thì thắp hộ tôi. Bảo là tôi trả tiền nến.
+~ 1.2
+! mcu ngo
+NGO: Thắp mấy nén?
+~ .6
+! mcu nu
+NU: Một thôi. Hồi ấy tôi mới kịp cắn có một cây.
+~ 2.2
+== Trên đường lên trời | lt:I14 | dawn | O50 | 6
+@ ly R1 nghiem dung ; chuot L2 hien dung ; na R3 vui dung >chuot
+fx M27@ly M27@na
+sfx P071*.3
+! two na chuot
+NA: Này em. Em ăn nến có ngon không?
+CHUOT: Nến trắng thì nhạt. Nến ở Linh Sơn mới thơm.
+NA: Để hôm nào anh lấy cho.
+~ .6
+! mcu ly
+LY: Na Tra.
+NA: Dạ, con đùa.
+~ 1.4
+! full chuot
+N: Sách chỉ chép tới chỗ giải về trời. Xử thế nào thì không thấy nói.
+~ 2.2
+== Sáu chú tiểu thức dậy | lt:J04+I02 | dawn | O41 | 7
+p L02@-2,-1*1
+@ su C vui dung ; thay L2 vui dung ; ngo R2 vui vacgay ; bat R4 vui dung
+sfx P105*.6
+! two su thay
+N: Chùa Trấn Hải lại có tiếng chuông. Sáu chú tiểu ngủ dậy, chú nào cũng kêu mơ thấy mùi nến.
+SU: Còn chiếc giày này, xử thế nào ạ?
+~ .8
+! mcu ngo
+NGO: Có hai chiếc. Để cạnh cửa đi. Nhỡ có người quay lại lấy.
+~ 2
+== Căn phòng dưới đất | lt:K09 | night | O49 | 6
+p L07@0,.3
+fx M05@0,.3
+@ nhat C vui dung
+sfx P020*.4 P151*.2
+! full nhat
+N: Dưới động Không Đáy, con chuột nhắt vẫn thắp hương ngày hai lần. Nhưng hai tấm bài vị thì không còn ở đấy nữa.
+~ 1.2
+NHAT: Cô chủ dặn cất đi rồi. Người ta còn sống, ai lại thờ.
+~ 1.6
+! est
+N: Có ai từng gật đầu với bạn một cái, mà bạn nhớ mãi không? Chắc người ấy quên rồi đấy. Nhắc họ một câu nhé.
+~ 2.6
