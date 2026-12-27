@@ -3,13 +3,13 @@
  "film": "Thìn: Rồng mượn sừng Gà Trống rồi không trả",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Rồng mượn sừng Gà rồi không trả, chuyện năm Thìn",
  "title_alternatives": [
   "Năm Thìn: con Rồng điếc và đôi sừng của người khác",
   "Sáng nào Gà cũng gáy ra biển để đòi nợ"
  ],
- "description": "Rồng mượn sừng Gà để lên trời, hẹn một hôm, rồi lặn xuống biển không trả.\nTừ đó sáng nào con gà trống cũng quay mặt ra biển mà gọi. Vì sao Rồng im lặng?\n\nNgày ấy trên đầu gà trống có một đôi sừng rất đẹp. Còn con Rồng thì dài hơn nếp nhà mà đầu trống trơn, tai lại điếc. Rết đứng ra bảo lãnh, Gà cho mượn đúng một hôm. Đeo sừng vào, lần đầu tiên Rồng nghe được tiếng người ta gọi mưa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể truyền miệng chuyện rồng mượn sừng của gà rồi không trả. Bản thảo cương mục chép tai rồng nghe kém, và trên đầu rồng có vật gọi là xích mộc, thiếu nó thì rồng không lên trời được.\n\nPhần kênh sáng tác: Lý do Rồng không trả và những gì nó nghe thấy do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp; Bản thảo cương mục, mục Long.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThin #ConRong #12ConGiap #ChuyenLinhThu",
+ "description": "Rồng mượn sừng Gà để lên trời, hẹn một hôm, rồi lặn xuống biển không trả.\nTừ đó sáng nào con gà trống cũng quay mặt ra biển mà gọi. Vì sao Rồng im lặng?\n\nNgày ấy trên đầu gà trống có một đôi sừng rất đẹp. Còn con Rồng thì dài hơn nếp nhà mà đầu trống trơn, tai lại điếc. Rết đứng ra bảo lãnh, Gà cho mượn đúng một hôm. Đeo sừng vào, lần đầu tiên Rồng nghe được tiếng người ta gọi mưa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể truyền miệng chuyện rồng mượn sừng của gà rồi không trả. Bản thảo cương mục chép tai rồng nghe kém, và trên đầu rồng có vật gọi là xích mộc, thiếu nó thì rồng không lên trời được.\n\nPhần kênh sáng tác: Lý do Rồng không trả và những gì nó nghe thấy do kênh kể thêm.\n\nChương:\n0:00 Gọi ra biển\n0:57 Ngày gà còn sừng\n2:15 Đi hỏi khắp nơi\n2:55 Rết đứng ra bảo lãnh\n4:19 Tiếng đầu tiên\n4:39 Quay đầu\n5:53 Một hơi nhẹ thôi\n6:10 Sừng này của ai\n6:46 Thử một lần\n7:18 Đúng hẹn\n8:48 Nghe rất rõ\n9:33 Trả lãi\n10:04 Giếng cạn\n11:12 Sao nhanh thế\n12:20 Kẻ được gọi trước\n\nNguồn: Truyện dân gian về mười hai con giáp; Bản thảo cương mục, mục Long.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThin #ConRong #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "rồng mượn sừng gà",
  "secondary_keywords": [
   "năm thìn",
@@ -49,8 +49,8 @@
   "ai đứng bảo lãnh",
   "rồng bị điếc"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,84 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 807.21,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Gọi ra biển"
+  },
+  {
+   "start": 57,
+   "time": "0:57",
+   "title": "Ngày gà còn sừng"
+  },
+  {
+   "start": 135,
+   "time": "2:15",
+   "title": "Đi hỏi khắp nơi"
+  },
+  {
+   "start": 175,
+   "time": "2:55",
+   "title": "Rết đứng ra bảo lãnh"
+  },
+  {
+   "start": 259,
+   "time": "4:19",
+   "title": "Tiếng đầu tiên"
+  },
+  {
+   "start": 279,
+   "time": "4:39",
+   "title": "Quay đầu"
+  },
+  {
+   "start": 353,
+   "time": "5:53",
+   "title": "Một hơi nhẹ thôi"
+  },
+  {
+   "start": 370,
+   "time": "6:10",
+   "title": "Sừng này của ai"
+  },
+  {
+   "start": 406,
+   "time": "6:46",
+   "title": "Thử một lần"
+  },
+  {
+   "start": 438,
+   "time": "7:18",
+   "title": "Đúng hẹn"
+  },
+  {
+   "start": 528,
+   "time": "8:48",
+   "title": "Nghe rất rõ"
+  },
+  {
+   "start": 573,
+   "time": "9:33",
+   "title": "Trả lãi"
+  },
+  {
+   "start": 604,
+   "time": "10:04",
+   "title": "Giếng cạn"
+  },
+  {
+   "start": 672,
+   "time": "11:12",
+   "title": "Sao nhanh thế"
+  },
+  {
+   "start": 740,
+   "time": "12:20",
+   "title": "Kẻ được gọi trước"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {

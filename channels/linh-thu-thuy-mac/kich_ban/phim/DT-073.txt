@@ -186,7 +186,7 @@ THANH: Chỉ có người mới nói thế thôi. Quạ đói thì quạ kêu.
 ~ 1.8
 == Cành cây bên miếu | lt:J05+I20 | dusk | O49 | 6
 p L127@-1.9,-2.1
-@ thanh -.55,-2.1 vui dau y=2.42 >dungq ; dungq .4,-2.1 buon dau y=2.42
+@ thanh -.85,-2.1 vui dau y=2.42 >dungq ; dungq .7,-2.1 buon dau y=2.42
 sfx P005*.4
 ! two thanh dungq
 THANH: Kêu thử xem.
@@ -298,7 +298,7 @@ N: Sóng dựng lên, thuyền lính lật úp. Không ai chết, nhưng từ đ
 ## Miếng mồi trong mỏ
 == Trong tổ trên ngọn cây | lt:J05+I20 | night | O50 | 6
 p L127@-1.9,-2.1
-@ dungq -.55,-2.1 buon dau y=2.42 ; thanh .4,-2.1 khoc dau y=2.42 >dungq
+@ dungq -.85,-2.1 buon dau y=2.42 ; thanh .7,-2.1 khoc dau y=2.42 >dungq
 sfx P003*.4
 ! two thanh dungq
 N: Trúc Thanh tha mồi về, mớm cho anh từng tí một. Anh không nuốt được nữa.
