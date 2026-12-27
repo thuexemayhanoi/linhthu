@@ -3,13 +3,13 @@
  "film": "Anh Ninh, nàng hồ ly không biết khóc",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Anh Ninh Liêu Trai: cô gái cười mãi giữa thung lũng không người",
  "title_alternatives": [
   "Vì sao cô ấy cứ cười, kể cả hôm cưới?",
   "Cành mai rơi và nàng con gái của một con cáo"
  ],
- "description": "Anh Ninh Liêu Trai là cô gái hễ mở miệng là cười, giữa ngọn núi chẳng có nhà ai.\nAnh học trò nhặt được cành mai cô đánh rơi, giấu dưới gối tới khi hoa khô, rồi đi tìm.\n\nQuanh đó ba mươi dặm không có một mái nhà, tới lối mòn cũng không. Vậy mà tiếng cười cứ trong veo vọng ra. Cô về làm dâu, cười cả trong đám cưới. Người ta khó chịu, người ta bảo cô thôi đi. Rồi một hôm, cô thôi thật.\n\nSách cổ và dân gian ghi gì: Cành mai, câu nói đùa của ông anh họ, thung lũng đầy hoa và người mẹ là con cáo đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Sách không nói vì sao cô cười. Lời giải trong phim là cách kênh nghĩ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AnhNinh #LieuTrai #ChuyenLinhThu",
+ "description": "Anh Ninh Liêu Trai là cô gái hễ mở miệng là cười, giữa ngọn núi chẳng có nhà ai.\nAnh học trò nhặt được cành mai cô đánh rơi, giấu dưới gối tới khi hoa khô, rồi đi tìm.\n\nQuanh đó ba mươi dặm không có một mái nhà, tới lối mòn cũng không. Vậy mà tiếng cười cứ trong veo vọng ra. Cô về làm dâu, cười cả trong đám cưới. Người ta khó chịu, người ta bảo cô thôi đi. Rồi một hôm, cô thôi thật.\n\nSách cổ và dân gian ghi gì: Cành mai, câu nói đùa của ông anh họ, thung lũng đầy hoa và người mẹ là con cáo đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Sách không nói vì sao cô cười. Lời giải trong phim là cách kênh nghĩ.\n\nChương:\n0:00 Tiếng cười không có đường vào\n1:11 Ốm vì một cành hoa\n2:14 Trong sách có chép\n2:38 Bà cụ nặng tai\n4:17 Gái lớn mà cười thế à\n5:58 Hoa khô với hoa tươi\n7:47 Đi theo người ta mà học\n9:21 Dì nào cơ?\n10:17 Soi dưới nắng\n11:33 Đám cưới không lạy được\n13:25 Leo tường\n14:19 Trước mặt quan\n14:51 Con thề\n16:43 Lần đầu tiên cô khóc\n18:44 Bới trong bụi gai\n19:44 Ba tiếng\n20:45 Dì tới chơi\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AnhNinh #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "anh ninh liêu trai",
  "secondary_keywords": [
   "anh ninh",
@@ -47,8 +47,8 @@
   "cười cả đám cưới",
   "cô thôi cười"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,94 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 22,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1325.92,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tiếng cười không có đường vào"
+  },
+  {
+   "start": 71,
+   "time": "1:11",
+   "title": "Ốm vì một cành hoa"
+  },
+  {
+   "start": 134,
+   "time": "2:14",
+   "title": "Trong sách có chép"
+  },
+  {
+   "start": 158,
+   "time": "2:38",
+   "title": "Bà cụ nặng tai"
+  },
+  {
+   "start": 257,
+   "time": "4:17",
+   "title": "Gái lớn mà cười thế à"
+  },
+  {
+   "start": 358,
+   "time": "5:58",
+   "title": "Hoa khô với hoa tươi"
+  },
+  {
+   "start": 467,
+   "time": "7:47",
+   "title": "Đi theo người ta mà học"
+  },
+  {
+   "start": 561,
+   "time": "9:21",
+   "title": "Dì nào cơ?"
+  },
+  {
+   "start": 617,
+   "time": "10:17",
+   "title": "Soi dưới nắng"
+  },
+  {
+   "start": 693,
+   "time": "11:33",
+   "title": "Đám cưới không lạy được"
+  },
+  {
+   "start": 805,
+   "time": "13:25",
+   "title": "Leo tường"
+  },
+  {
+   "start": 859,
+   "time": "14:19",
+   "title": "Trước mặt quan"
+  },
+  {
+   "start": 891,
+   "time": "14:51",
+   "title": "Con thề"
+  },
+  {
+   "start": 1003,
+   "time": "16:43",
+   "title": "Lần đầu tiên cô khóc"
+  },
+  {
+   "start": 1124,
+   "time": "18:44",
+   "title": "Bới trong bụi gai"
+  },
+  {
+   "start": 1184,
+   "time": "19:44",
+   "title": "Ba tiếng"
+  },
+  {
+   "start": 1245,
+   "time": "20:45",
+   "title": "Dì tới chơi"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
