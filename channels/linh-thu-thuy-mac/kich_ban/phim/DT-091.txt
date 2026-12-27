@@ -1,0 +1,443 @@
+title: Núi chó dữ|Đường tới|cầu Nại Hà
+slug: dt-091
+ma: DT-091
+phut: 13
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+moc | ng:F05/G01/H02 | N09 | anh Mộc |
+be | ng:F28/G03/H05 | N19 | cái Tí,con bé | o.s=.62
+ba | ng:F30/G14/H08 | N15 | bà cụ bán xôi |
+giau | ng:F20/G09/H10 | N10 | ông phú hộ |
+quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+den | lt:D65 | N28 | con chó to nhất | o.s=1.3
+ven | lt:D65 | N28 | con Vện,con chó già |
+ga | lt:D64 | N31 | Gà Vàng,con gà trống | o.s=1.3
+manh | lt:E26 | N35 | Mạnh Bà,bà bán canh |
+== @intro | lt:I19 | night | O48 | 4
+@ den C gian chodu
+# Hồi một · Chân núi
+## Cơm nắm
+== Tiếng sủa trong sương | lt:I19 | night | O36 | 4
+p L100@-1.2,.3*.6 L100@1.4,.2*.5
+@ den C gian chodu
+sfx P154*.8 P004*.3
+! est
+N: Tiếng sủa vang trong sương. Dưới chân toàn là cơm nắm người ta bỏ lại.
+~ .8
+! full den
+N: Người chết đi tới cầu Nại Hà, phải qua một ngọn núi. Trên núi không có gì, chỉ có chó.
+~ 1.8
+== Lính quỷ dặn dò | lt:I17 | night | O31 | 5
+fx M21@-2.5,-1.6*.35
+@ quy C nghiem gac ; moc L2 so dung >quy ; giau R2 nghi dung >quy ; ba R4 nghi dung >quy
+sfx P097*.4
+! two quy moc
+QUY: Ai cũng có cơm nắm cả rồi chứ? Trước khi đi, người nhà đặt vào tay ấy.
+~ .6
+! mcu quy
+QUY: Chó ra thì ném cơm. Nó ăn, mình đi. Đừng chạy. Càng sợ nó càng to.
+~ .8
+! mcu moc
+MOC so: To… to cỡ nào ạ?
+~ .8
+! mcu quy
+QUY: To bằng cái sợ của anh.
+~ 1.8
+== Anh Mộc sợ chó | lt:I17 | night | O31 | 6
+@ moc L1 so dung >ba ; ba R1 vui dung >moc
+sfx P109*.3
+! two ba moc
+BA: Cậu run thế kia. Sợ chó à?
+MOC: Dạ. Con sợ từ năm mười tuổi.
+BA: Nó cắn à?
+~ .8
+MOC: Dạ không.
+~ .8
+! mcu ba
+BA: Không cắn thì sợ cái gì?
+~ 1
+! mcu moc
+N: Anh Mộc nhìn nắm cơm trong tay. Anh không trả lời.
+~ 1.8
+== Ông phú hộ khoe rổ cơm | lt:I17 | night | O31 | 8
+p L100@.4,.2*.7
+@ giau L1 vui dung >ba ; ba R1 nghi dung >giau ; moc L4 lo dung
+sfx P109*.3
+! two giau ba
+GIAU: Bà có mỗi một nắm thôi à? Tôi có ba mươi nắm.
+BA: Chết thì ăn sao hết ba mươi nắm.
+GIAU: Để ném chó! Con nào tôi cũng cho hai nắm.
+~ .8
+! mcu ba
+BA: Ai nắm cho ông?
+~ .6
+! mcu giau
+GIAU nghi: Ai nắm à? Thì… người làm.
+~ .8
+BA: Con cháu đâu?
+GIAU: Chúng nó đang bận chia —
+~ 1.6
+== Con bé không có cơm | lt:I17 | night | O50 | 7
+p L100@.1,.4*.4
+@ be L1 buon ngoi >moc ; moc R1 lo dung >be
+sfx P109*.3
+! two moc be
+MOC: Em sao thế? Cơm của em đâu?
+BE: Em không có. Lúc em đi, nhà em không còn ai.
+~ 1.4
+! mcu moc
+N: Anh nhìn lên núi. Tiếng sủa lại vang xuống, lần này gần hơn.
+~ 1
+! two be moc
+MOC: Này. Cầm lấy.
+BE: Thế còn anh?
+~ .8
+MOC: Anh… anh chạy nhanh lắm.
+~ 2
+== Con bé hỏi anh | lt:I17 | night | O50 | 9
+@ be L1 nghi dung >moc ; moc R1 nghi dung >be
+sfx P109*.3
+! two be moc
+BE: Nắm cơm này ai nắm cho anh?
+MOC: Mẹ anh.
+BE: Mẹ anh nắm to thế!
+~ .8
+! mcu moc
+MOC: Bà cụ bảo, nhỡ dọc đường gặp ai đói.
+~ 1.6
+! mcu be
+BE: Em gặp chó thì em xin nó đừng cắn, được không anh?
+~ .8
+! mcu moc
+MOC: Em cứ ném cơm đã. Xin sau.
+~ 1.8
+## Lên núi
+== Ông phú hộ đi trước | lt:I19 | night | O31 | 5
+fx M02@0,-3
+@ giau L1 vui dung >den ; den R3 gian chodu >giau
+sfx P154*.8
+! two giau den
+GIAU: Tránh ra! Ông có cả rổ cơm đây này!
+~ .6
+! mcu den
+N: Con chó hít hít. Nó không ăn. Cơm của ông là cơm nhà bếp nắm hộ, chẳng ai trong nhà biết ông đã đi.
+~ 1
+! mcu giau
+GIAU so: Ơ hay… chê à? Gạo ngon đấy!
+~ .8
+! full giau
+GIAU: Cứu tôi với!
+~ 1.6
+== Bà cụ bán xôi | lt:I19 | night | O31 | 6
+@ ba L1 vui dung >den ; den R2 nghi ngoi >ba
+sfx P154*.3
+! two ba den
+BA: Này, lại đây. Nắm này cháu tôi nó nắm đấy, méo xệch. Ăn đi con.
+~ 1
+@ den vui vayduoi
+! mcu den
+N: Con chó to như con trâu bỗng nhỏ xuống. Nhỏ nữa. Chỉ còn bằng con chó giữ nhà, đuôi vẫy tít.
+~ 1
+! mcu ba
+BA: Có thế thôi mà cứ dọa nhau.
+~ 1.8
+== Tới lượt con bé | lt:I19 | night | O50 | 7
+@ be L1 lo dung >den ; den R2 gian chodu >be ; moc L3 so dung
+sfx P154*.6
+! two be den
+BE: Chó ơi. Cơm này của anh kia cho. Anh ấy sợ mày lắm, nhưng anh ấy vẫn cho.
+~ 1.2
+@ den nghi ngoi
+! mcu den
+N: Con chó ngậm nắm cơm rất khẽ, không chạm răng vào tay con bé.
+~ .8
+! mcu be
+BE: Anh Mộc ơi, qua đi! Nó hiền mà!
+~ 1.8
+== Ông phú hộ được cứu | lt:I19 | night | O31 | 14
+p L100@.2,.5*.5
+@ ba L1 vui dung >giau ; giau R1 so ngoi >ba
+sfx P154*.3
+! two ba giau
+BA: Ông ngồi bệt ở đây làm gì thế?
+GIAU: Nó… nó đi chưa bà?
+BA: Tôi còn nửa nắm đây. Ông nắm lại đi.
+~ .6
+GIAU: Nắm để làm gì?
+BA: Để có cái do tay ông làm.
+~ 1.6
+! mcu giau
+N: Cả đời ông chưa nắm cơm bao giờ. Nắm cơm ấy vừa méo vừa nát. Con chó đi tới, ăn hết.
+~ 2
+# Hồi hai · Con to nhất
+## Không còn cơm
+== Con bé muốn quay lại | lt:I19 | night | O50 | 15
+@ quy R1 nghiem gac >be ; be L1 lo dung >quy
+sfx P097*.3
+! two quy be
+BE: Chú ơi, anh Mộc còn ở phía sau. Anh ấy hết cơm rồi.
+QUY: Không được quay lại. Qua rồi là phải đi tiếp.
+~ .8
+BE: Nhưng cơm của anh ấy là em ăn —
+QUY: Là chó ăn chứ!
+~ .8
+! mcu be
+BE: Thì cũng là tại em.
+~ 1.6
+! mcu quy
+QUY: Đi đi. Để tôi… tôi đứng đây trông cho.
+~ 1.8
+== Đàn chó tản đi | lt:I19 | night | O36 | 8
+@ moc C so dung
+sfx P004*.4 P109*.4
+! full moc
+N: Mọi người qua hết. Cả đàn chó no bụng, nằm rải rác hai bên đường. Chỉ còn một mình anh Mộc, tay không.
+~ 1.2
+! mcu moc
+MOC run: Mình cứ đi thật khẽ. Đi khẽ là được —
+~ .8
+sfx P154*1
+~ 1.6
+== Con thứ một trăm | lt:I19 | night | O36 | 9
+fx M02@den
+@ den R1 gian chodu >moc ; moc L3 so dung >den
+sfx P004*.5 P110*.6
+! two den moc
+N: Sương trên đỉnh núi cuộn lại. Sương mọc ra tai, mọc ra bốn chân. Một con chó lớn chưa từng có đứng chắn giữa đường.
+~ 1
+! mcu moc
+MOC so: Tôi… tôi không có cơm. Tôi xin lỗi.
+~ .8
+! mcu den
+N: Anh nói xin lỗi, nó lại lớn thêm một vòng.
+~ 1.8
+== Chạy | lt:I19 | night | O27 | 10
+fx M28@den*.6
+@ moc C so dung ; den R4 gian chay
+sfx P154*.9 P109*.8
+! track moc
+N: Anh quên lời dặn. Anh chạy.
+~ .8
+! mcu den
+N: Anh chạy một bước, nó lớn thêm một bước. Bóng nó trùm kín cả sườn núi.
+~ .8
+! mcu moc
+MOC so: Đừng! Đừng theo tao nữa!
+~ 1.6
+== Hốc đá | lt:K09 | night | O49 | 6
+@ moc C so ngoi
+sfx P020*.4 P154*.3
+! full moc
+N: Anh chui vào một hốc đá. Bên ngoài, bốn bàn chân to như bốn cái cột, đi qua, rồi đi lại.
+~ 1
+! mcu moc
+MOC thitham: Nó có cắn mình bao giờ đâu.
+~ 1.6
+N: Anh nghe chính anh nói câu ấy. Tự dưng anh thôi run.
+~ 2
+## Trận lụt
+== Lính quỷ thắp đèn | lt:I19 | night | O49 | 16
+fx M23@1.2,-1
+@ quy C lo gac
+sfx P109*.3
+! full quy
+QUY: Này, anh nhát gan! Anh ở đâu thế?
+~ 1.4
+! mcu quy
+QUY: Tôi bảo rồi mà. Nó to bằng cái sợ của anh. Anh đừng nhìn nó. Anh nhìn cái làm anh sợ ấy!
+~ 1.2
+N: Tiếng anh lính vọng vào tới hốc đá.
+~ 1.8
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ quy L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Núi chó dữ, núi gà vàng trên đường xuống âm phủ là chuyện dân gian Trung Hoa. Có nơi đặt bánh nắm vào tay người đã khuất, để đi qua đàn chó.
+~ .6
+N: Còn anh Mộc và con Vện thì kênh Chuyện Linh Thú viết ra.
+~ 1.6
+== Năm anh mười tuổi | lt:I21 | storm | O49 | 7
+fx M09
+@ ven C buon ngoi ; moc OR buon dung
+sfx P002*.6 P003*.4
+! full ven
+MOC vong: Nhà tôi có con chó tên Vện. Năm ấy lụt. Cả nhà lên thuyền, bố tôi bảo thuyền chật rồi.
+~ 1.2
+! mcu ven
+MOC vong: Tôi bảo nó ngồi yên đấy, chờ tao quay lại đón.
+~ 1.4
+MOC vong: Nó ngồi yên thật.
+~ 2.4
+== Người hàng xóm kể lại | lt:I21 | dawn | O49 | 8
+@ moc C buon ngoi
+sfx P004*.3
+! full moc
+N: Nước rút, người ta kể có con chó ngồi trên nóc nhà ba ngày. Ai chèo thuyền tới gọi, nó cũng không xuống.
+~ 1.4
+! mcu moc
+MOC nghen: Từ đấy, cứ thấy con chó nào nhìn tôi là tôi bỏ chạy.
+~ 2.4
+== Trong hốc đá, một mình | lt:K09 | night | O49 | 9
+@ moc C buon ngoi
+sfx P020*.3
+! full moc
+MOC: Mày to thế, là tại tao sợ mày. Mà tao sợ mày…
+~ 1.4
+! mcu moc
+MOC: Là tại mày chưa từng trách tao.
+~ 2.4
+# Hồi ba · Gọi tên
+## Bước ra
+== Ra khỏi hốc đá | lt:I19 | night | O50 | 11
+@ moc L1 buon dung >den ; den R2 gian chodu >moc
+sfx P004*.4
+! two moc den
+N: Anh bò ra. Con chó cúi cái đầu to như cái nhà xuống, hai mắt sáng rực.
+~ 1
+! mcu moc
+N: Anh không chạy. Chân anh run lắm, nhưng anh không chạy.
+~ .8
+MOC: Vện.
+~ 2
+! mcu den
+N: Hai cái tai vểnh lên.
+~ 1.6
+== Con chó già | lt:I19 | night | O50 | 12
+fx M02@ven*.6
+@ ven R1 nghi ngoi >moc ; moc L1 khoc ngoi >ven
+sfx P106*.3
+! two moc ven
+N: Sương tan ra từng lớp. Bên trong con chó khổng lồ, chỉ có một con chó già gầy nhom, ngồi rất ngay ngắn.
+~ 1.4
+! mcu ven
+N: Nó ngồi y như năm ấy. Đúng cái dáng anh bảo nó ngồi.
+~ 2
+! mcu moc
+MOC nghen: Tao đến muộn quá. Tao xin lỗi mày.
+~ 2.4
+== Nó vẫy đuôi | lt:I19 | night | O50 | 13
+@ ven R1 vui vayduoi >moc ; moc L1 khoc ngoi >ven
+sfx P106*.3 P154*.2
+! two moc ven
+N: Con Vện nghiêng đầu. Rồi nó đứng dậy, đi vòng quanh anh một vòng, ngửi tay, ngửi áo.
+~ 1
+! mcu ven
+N: Bốn mươi năm nay nó chặn đường mọi người, là để tìm có mỗi một mùi này.
+~ 1.8
+! mcu moc
+MOC: Tao không còn nắm cơm nào cho mày. Tao cho người ta mất rồi.
+~ 1.2
+! full ven
+N: Nó liếm tay anh. Ở đó còn dính mấy hạt cơm.
+~ 2.4
+== Đi tiếp hai mình | lt:I19 | dawn | O50 | 17
+@ moc L1 vui dung >ven ; ven R1 vui vayduoi >moc
+sfx P106*.3
+! two moc ven
+MOC: Mày gầy quá. Ở đây không có ai cho ăn à?
+~ .8
+! mcu ven
+N: Con Vện hắt hơi một cái.
+~ .8
+! mcu moc
+MOC: Thế mà mày dọa cả quả núi. Giỏi thật đấy.
+~ 1.8
+## Núi gà vàng
+== Núi thứ hai | lt:I22 | dawn | O31 | 5
+@ ga C gian mo ; ven L4 nghi dung
+sfx P152*.5
+! full ga
+N: Qua núi chó là tới núi gà vàng. Bọn gà ở đây hay mổ vào chân người có tật giật mình.
+~ .8
+! mcu ga
+GA: Đứng lại! Ai lén lút đi đấy?
+~ 1.4
+== Con Vện đứng chắn | lt:I22 | dawn | O31 | 6
+@ ga R1 gian xoe >ven ; ven L1 nghiem canhnha >ga ; moc L4 lo dung
+sfx P154*.7
+! two ga ven
+GA: Chó núi bên kia, sang đây làm gì?
+~ .8
+! mcu ven
+N: Con Vện không gầm. Nó chỉ đứng yên trước mặt anh Mộc, bốn chân dang ra.
+~ .8
+! two moc ga
+MOC: Nó… nó đi với tôi.
+GA: Nó già thế kia thì che được ai?
+~ .8
+MOC: Che được tôi.
+~ 1.4
+! mcu ga
+GA: Thôi, qua đi. Nhìn mà ngứa cả mào.
+~ 2
+## Cây cầu
+== Đầu cầu Nại Hà | lt:I18+J15 | dawn | O46 | 8
+@ quy R1 vui gac >moc ; moc L1 vui dung >quy ; ven L3 vui ngoi
+sfx P162*.4
+! two quy moc
+QUY: Ơ, cậu nhát gan! Cậu không còn cơm mà qua được à?
+MOC: Dạ, có người đón.
+~ .8
+! mcu quy
+N: Lính quỷ nhìn con chó. Anh ta dụi mắt, nhìn lại lần nữa.
+QUY: Con này… sao hôm nay bé tí thế?
+~ 1.8
+== Con bé đợi ở đầu cầu | lt:I18+J15 | dawn | O50 | 11
+@ be L1 vui dung >moc ; moc R1 vui dung >be ; ven R3 vui vayduoi
+sfx P162*.4
+! two be moc
+BE: Anh Mộc! Em biết ngay là anh qua được!
+MOC: Sao em chưa qua cầu?
+BE: Em để phần anh cái này.
+~ 1
+! mcu be
+N: Con bé xoè tay ra. Trong tay có một hạt cơm, đúng một hạt.
+~ 1.4
+! mcu moc
+MOC: Em ăn đi.
+~ .8
+BE: Mỗi đứa một nửa!
+~ 2
+== Bà bán canh ra xem | lt:I18+J15 | dawn | O50 | 9
+@ manh R1 nghiem moicanh >moc ; moc L1 lo dung >manh ; ven L3 nghi ngoi
+sfx P162*.4
+! two manh moc
+MANH: Uống đi rồi qua cầu.
+MOC: Bà ơi. Uống xong tôi có còn biết nó là ai không?
+~ .8
+MANH: Không.
+~ 1.6
+! mcu moc
+MOC: Thế nó có phải uống không bà?
+~ 1.4
+! mcu manh
+N: Mạnh Bà cúi xuống nhìn con Vện. Con Vện nhìn bà, đuôi quét nhè nhẹ trên mặt đất.
+~ 1
+MANH: Luật chỉ ghi là người.
+~ 2.4
+== Qua cầu | lt:I18+J15 | dawn | O50 | 10
+fx M22
+@ moc L1 vui dung ; ven R1 vui vayduoi >moc
+sfx P162*.3 P106*.3
+! full moc
+N: Anh Mộc uống xong, bước lên cầu, thấy có con chó lạ đi sát chân mình.
+~ .8
+! two moc ven
+MOC: Ơ, chó nhà ai thế này? Đi lạc à?
+~ 1.2
+! mcu ven
+N: Con Vện không đi lạc. Lần này nó không ngồi chờ nữa.
+~ 2.6
+== Con chó theo về | lt:I21 | dawn | O50 | 9
+@ ven C vui vayduoi
+sfx P106*.3 P154*.2
+! full ven
+N: Thỉnh thoảng ngoài đường có một con chó lạ, chẳng quen biết gì, mà cứ lẽo đẽo theo về tận nhà.
+~ 1.4
+! mcu ven
+N: Nếu một hôm nó chọn bạn, đừng vội đuổi. Cứ hỏi thử một câu: đợi tao lâu chưa?
+~ 2.8
