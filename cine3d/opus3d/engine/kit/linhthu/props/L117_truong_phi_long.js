@@ -1,0 +1,3 @@
+// L117 · Trượng Phi Long: trượng gỗ rồng vàng quấn, đầu rồng ngẩng phun khí; ném ra hóa rồng (chuyển sang D03 khi hóa hình); bám giữa cán.
+import { vat } from './_vat.js'; import { truongRong, suong } from './_phap2.js';
+export const asset = vat('L117', 'Trượng Phi Long', (K, S) => { const s = suong(S, 8, (i, a, b, t) => { const u = (t * .35 + a) % 1; return [(b - .5) * .1 * u, 1.05 + .06 * Math.sin(u * 5), .28 + .45 * u, .06 + .22 * u, .55 * (1 - u)]; }, { L: 1 }); return [truongRong(S), { mesh: s.mesh, tick: t => s.set(t) }]; }, { nghieng: [0, .5, -.18], views: [{ az: .7, el: .08 }, { az: .9, el: .05, nhan: 'đầu rồng', loc: [0, .98, .1], r: .3 }, { az: .4, el: .2, nhan: 'chỗ cầm', loc: [0, 0, 0], r: .4, tay: 1 }] });
