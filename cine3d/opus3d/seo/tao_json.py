@@ -9,7 +9,7 @@ sys.path.insert(0, f'{KENH}/ledger')
 BUOC, TRAN = 'seo-youtube', 8.0          # trần riêng của việc này, USD
 CHU = f'{SEO}/_chu.json'; KH = threading.Lock(); F = phim()
 CHUONG = '(Mốc chương được điền khi phim hoàn tất)'
-MUC = {'Dị thú Sơn Hải Kinh': '#SonHaiKinh', 'Rồng và thủy quái': '#RongTrungHoa', 'Thần thú và linh vật': '#ThanThu', 'Hung thú và yêu quái': '#YeuQuai', 'Truyện kỳ ảo nguyên bản': '#TruyenKyAo'}
+MUC = {'Dị thú Sơn Hải Kinh': '#SonHaiKinh', 'Rồng và thủy quái': '#RongTrungHoa', 'Thần thú và linh vật': '#ThanThu', 'Hung thú và yêu quái': '#YeuQuai', 'Truyện kỳ ảo nguyên bản': '#TruyenKyAo', '12 con giáp': '#12ConGiap', 'Liêu Trai': '#LieuTrai', 'Tây Du Ký': '#TayDuKy', 'Cõi Âm': '#CoiAm'}
 HE = """Bạn là biên tập SEO YouTube cho kênh tiếng Việt "Chuyện Linh Thú" của chị Thu Hà: phim hoạt hình 3D đen trắng 12–40 phút kể thần thoại Trung Hoa và truyện kỳ ảo. Giọng văn trầm, bí ẩn, cụ thể, nhiều hình ảnh; câu ngắn, tự nhiên như người Việt viết.
 
 Luật bắt buộc:

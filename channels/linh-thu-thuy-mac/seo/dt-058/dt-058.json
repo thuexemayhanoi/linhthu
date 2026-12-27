@@ -1,0 +1,87 @@
+{
+ "id": "DT-058",
+ "film": "Dần: ai khắc chữ Vương lên trán Hổ?",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con hổ: ai khắc chữ Vương lên trán chúa rừng?",
+ "title_alternatives": [
+  "Năm Dần: con Hổ sợ tối và chín ngọn đèn",
+  "Thầy Mèo dạy Hổ, giấu lại đúng một ngón"
+ ],
+ "description": "Sự tích con hổ với chữ Vương trên trán, bắt đầu từ ba vệt cào còn dính nhựa cây.\nCon hổ này sợ tối. Đêm nào nó cũng đếm đủ chín ngọn đèn dưới làng rồi mới ngủ.\n\nMèo nhận dạy Hổ nghề săn mồi, nhưng có một điều thầy không nói với trò. Dưới núi, những ngọn đèn của chín nhà đang tắt dần. Hổ chỉ có ba vạch trên trán, và chữ Vương thì còn thiếu một nét.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa và Việt Nam đều kể chuyện mèo dạy hổ mà giấu nghề leo cây. Truyện con giáp thì kể hổ thắng nhiều trận, được khắc chữ Vương lên trán.\n\nPhần kênh sáng tác: Vết nhựa cây trên đá, chín ngọn đèn và điều Mèo đang giấu do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamDan #ConHo #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con hổ",
+ "secondary_keywords": [
+  "năm dần",
+  "chữ vương trên trán hổ",
+  "mèo dạy hổ",
+  "sự tích con hổ 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "vì sao trán hổ có chữ vương",
+  "mèo dạy hổ leo cây",
+  "sự tích con hổ 12 con giáp",
+  "vì sao hổ không biết leo cây"
+ ],
+ "tags": [
+  "sự tích con hổ",
+  "năm dần",
+  "mèo dạy hổ",
+  "chữ vương trên trán hổ",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamDan",
+  "#ConHo",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "thiếu một nét",
+ "thumbnail_text_options": [
+  "thiếu một nét",
+  "hổ sợ tối?",
+  "thầy giấu nghề"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-063",
+   "film": "Thân: Khỉ cứu Hổ khỏi lưới thợ săn"
+  },
+  {
+   "id": "DT-057",
+   "film": "Sửu: Trâu vốn là sứ giả nhà trời"
+  }
+ ],
+ "pinned_comment": "Có điều gì thầy cô từng giấu bạn mà mãi sau bạn mới hiểu vì sao không?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-058.mp4",
+  "subtitles": "dt-058.srt",
+  "thumbnail": "dt-058.jpg"
+ }
+}

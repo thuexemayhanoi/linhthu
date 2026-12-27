@@ -1,6 +1,6 @@
 """Dữ liệu SEO gốc của 55 phim: từ khóa chính (mỗi phim một ý định tìm kiếm riêng) và phần được phép nói là "sách cổ ghi".
 Chữ trong SU_THAT là giới hạn: mô tả không được thêm chi tiết cổ văn nào ngoài đây. Kịch bản đổi nguồn thì sửa ở đây trước."""
-import os
+import json, os
 GOC = os.path.abspath(f'{os.path.dirname(os.path.abspath(__file__))}/../../..')
 KENH = f'{GOC}/channels/linh-thu-thuy-mac'; SEO = f'{KENH}/seo'; MATRIX = f'{KENH}/MASTER_MATRIX_55_PHIM.xlsx'; FONT = f'{GOC}/cine3d/opus3d/assets/fonts'
 TEN_KENH = 'Chuyện Linh Thú'; TEN_CAM = ['ngọc linh', 'ngoc linh', 'ngoclinh']   # tên giọng máy: không được lộ ra ngoài
@@ -61,4 +61,6 @@ def phim():
     for r in w['Master Matrix'].iter_rows(values_only=True):
         if r and len(r) > 12 and str(r[1]).startswith('DT-'):
             i = int(r[1][3:]); o[i] = dict(id=r[1], mua=r[2], ten=r[3], phut=int(r[4]), linh_thu=r[7], hinh_thuc=r[8], mo_dau=r[9], huong=r[10], canh_dinh=r[11], nguon=r[12], tu_khoa=SU_THAT[i][0], su_that=SU_THAT[i][1])
-    assert len(o) == 55, len(o); return o
+    assert len(o) == 55, len(o)
+    for k, x in json.load(open(f'{SEO}/_phim_37.json')).items(): o[int(k[3:])] = x      # 37 phim dài: con giáp, Liêu Trai, Tây Du, cõi âm
+    return o

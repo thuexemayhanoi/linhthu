@@ -1,0 +1,87 @@
+{
+ "id": "DT-064",
+ "film": "Dậu: Gà Trống gọi mặt trời",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con gà trống: hôm ấy Gà không gáy, trời không sáng",
+ "title_alternatives": [
+  "Năm Dậu: đi gõ chiêng gọi mặt trời dậy",
+  "Có lại đôi sừng, Gà quên mất một việc"
+ ],
+ "description": "Sự tích con gà trống có một đêm dài tới mức thằng bé dậy ba lần vẫn chưa thấy sáng.\nGà đứng ngay giữa sân, không ốm, không ngủ. Nó chỉ không gáy, và trên đầu nó có một đôi sừng.\n\nMặt trời ngủ quên, cả làng ra bờ biển đợi. Gà trống vừa lấy lại được thứ mà nó đòi suốt mấy năm. Dưới biển, có một kẻ lại chẳng nghe được gì nữa. Muốn trời sáng thì phải có người gọi, mà Gà thì chưa muốn.\n\nSách cổ và dân gian ghi gì: Sách xưa chép trong mặt trời có con quạ ba chân. Dân gian Trung Hoa kể gà được xếp vào mười hai con giáp nhờ công gọi trời sáng.\n\nPhần kênh sáng tác: Chuyện trộm sừng, đêm dài và cái mào bằng hoa là cách kể của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamDau #GaTrong #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con gà trống",
+ "secondary_keywords": [
+  "năm dậu",
+  "gà gọi mặt trời",
+  "gà trống gáy sáng",
+  "sự tích con gà 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "vì sao gà gáy buổi sáng",
+  "sự tích con gà 12 con giáp",
+  "gà trống gọi mặt trời",
+  "vì sao gà trống có mào đỏ"
+ ],
+ "tags": [
+  "sự tích con gà trống",
+  "năm dậu",
+  "gà gọi mặt trời",
+  "vì sao gà gáy buổi sáng",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamDau",
+  "#GaTrong",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "gà không gáy",
+ "thumbnail_text_options": [
+  "gà không gáy",
+  "bao giờ sáng?",
+  "ai gọi mặt trời"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-060",
+   "film": "Thìn: Rồng mượn sừng Gà Trống rồi không trả"
+  },
+  {
+   "id": "DT-065",
+   "film": "Tuất: vụ kiện giữa Chó và Mèo"
+  }
+ ],
+ "pinned_comment": "Việc bạn làm mỗi ngày mà chẳng ai để ý, nhưng thiếu nó thì cả nhà loạn, là việc gì?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-064.mp4",
+  "subtitles": "dt-064.srt",
+  "thumbnail": "dt-064.jpg"
+ }
+}

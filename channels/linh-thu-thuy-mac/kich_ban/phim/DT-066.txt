@@ -1,0 +1,404 @@
+title: Hợi|Chết đói bên mâm cỗ|mười món
+slug: dt-066
+ma: DT-066
+phut: 12
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+phuc | ng:F06/G01/H10 | N07 | cậu Phúc,cậu ấm | v.speed=1.08 v.vang=.15
+lon | lt:D66 | N07 | Lợn,con lợn | v.speed=1.08 v.vang=.15
+vu | ng:F30/G14/H08 | N15 | vú Năm,bà vú | o.s=.93
+diem | lt:E25 | N33 | Diêm Vương |
+tao | ng:F07/G05/H04 | N04 | ông Táo |
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+trau | lt:D57 | N32 | Trâu,con trâu |
+ho | lt:D58 | N21 | Hổ,con hổ |
+khi | lt:D63 | N27 | Khỉ,con khỉ |
+ga | lt:D64 | N10 | Gà Trống,con gà |
+cho | lt:D65 | N06 | Chó,con chó | v.speed=1.06
+chuot | lt:D56 | N31 | Chuột,con chuột | o.s=1.6
+ngua | lt:D61 | N02 | Ngựa,con ngựa |
+tho | lt:D33 | N09 | Thỏ,con thỏ |
+manh | lt:E26 | N35 | Mạnh Bà,bà bán canh |
+lai | ng:F35/G09/H03 | N03 | người lái lợn |
+== @intro | lt:I16+J21 | dusk | O42 | 3
+@ lon C nghiem dung
+# Hồi một · Chiếc ghế trống
+## Mười món còn nguyên
+== Nhà lớn không người | lt:K10 | night | O18 | 5
+p L121@0,.3*1.3
+sfx P003*.6 P021*.3
+! ins L121
+N: Trên mâm có đủ mười món, chưa ai động đũa. Nến đã cháy tới chân. Chiếc ghế của chủ nhà thì bỏ trống.
+~ .8
+@ vu L2 buon dung
+! full vu
+N: Người ta vừa khiêng chủ nhà đi. Cậu ấy chết đói.
+~ 1.6
+N: Chết đói, ngay bên cạnh một mâm cỗ mười món. Cả phố không ai hiểu ra làm sao.
+~ 1
+== Điện Diêm Vương | lt:J16 | night | O47 | 3
+@ diem BC nghiem ngutoa >phuc ; phuc L1 gian dung >diem
+sfx P105*.5 P144*.5
+! two phuc diem
+PHUC gian: Các ông ghi nhầm sổ rồi! Con chết thế nào được!
+DIEM: Sổ ghi rõ ràng. Phúc, hai mươi lăm tuổi, chết đói.
+PHUC: Lúc con đẻ ra, thầy tướng xem rồi. Trán rộng, mặt tròn, tai to. Thầy bảo con cả đời ngồi ăn không hết.
+DIEM: Thế ngươi có ngồi không?
+PHUC: Có ạ.
+DIEM: Ngồi suốt cả đời?
+PHUC: Vâng. Suốt cả đời.
+~ .8
+DIEM: Thì hết.
+~ 1.2
+! full phuc
+N: Cậu ấm nhà giàu ngồi ăn tới chết đói, xuống kiện Diêm Vương, rồi phải làm kiếp lợn. Chuyện ấy dân gian Trung Hoa kể đã lâu. Còn vì sao mâm cỗ vẫn nguyên, là phần kênh Chuyện Linh Thú kể thêm.
+## Ông Táo khai
+== Điện Diêm Vương, có người làm chứng | lt:J16 | night | O36 | 3
+@ diem BC nghiem ngutoa >tao ; phuc L2 nghi dung >tao ; tao R1 nghiem dung hold=L21 >diem
+sfx P114*.6
+! two tao diem
+DIEM: Ông Táo. Bếp nhà nó ông ngồi hai mươi lăm năm. Ông nói xem.
+TAO: Thưa, nó chưa tự cầm đũa bao giờ.
+PHUC: Thì có vú Năm đút cho mà.
+TAO: Chưa bao giờ biết gạo nấu mấy nước. Chưa bao giờ hỏi xem trong bếp còn ai.
+! mcu phuc
+PHUC: Trong bếp thì có ai? Có mỗi vú Năm.
+~ 1
+! two tao diem
+TAO: Cha mẹ nó mất. Tiền hết dần. Người ở bỏ đi, vú Năm nó cũng cho nghỉ.
+TAO: Cuối cùng nó bán nốt cái tủ, bày một mâm cỗ, mời mười người bạn.
+DIEM nghi: Cỗ bày ngay trước mặt, sao nó lại chết đói?
+TAO: Dạ, nó đợi.
+~ .8
+! two phuc diem
+DIEM: Đợi ai đút cho à?
+PHUC: Không ạ. Con đợi khách. Khách chưa đến, ai lại ăn trước bao giờ.
+~ 1.4
+DIEM: Ngươi đợi mấy hôm?
+PHUC be: Bốn hôm.
+~ 1
+== Nhà lớn, bốn hôm trước | lt:K10 | night | O43 | 5
+p L121@0,.3*1.3
+@ phuc C vui dung
+sfx P021*.3
+! full phuc
+N: Hôm thứ nhất cậu mặc áo mới, đứng ở cửa, tập nói một câu cho thật tự nhiên.
+PHUC vui: Ôi, các anh tới rồi đấy à! Mời vào, mời —
+~ 1
+@ phuc L1 lo ngoi
+N: Hôm thứ hai cậu đếm lại ghế. Hôm thứ ba mùi thịt kho bốc lên thơm quá, cậu cầm đũa.
+~ .8
+! mcu phuc
+PHUC: Thôi. Nhỡ mình vừa ăn thì họ tới, trông kỳ lắm.
+~ .8
+! full phuc
+N: Cậu lại đặt đũa xuống, xếp cho ngay ngắn. Tới hôm thứ tư thì cậu không cầm nổi đũa lên nữa.
+~ 1.6
+== Điện Diêm Vương, có người làm chứng | lt:J16 | night | O19 | 3
+@ diem BC nghiem ngutoa >phuc ; phuc L1 buon dung >diem ; tao R3 buon dung >phuc
+! cu phuc
+DIEM vong: Có ai đến không?
+~ 2
+N: Cậu ấm nhìn xuống mũi giày.
+~ 1.2
+! two phuc diem
+DIEM: Thế thì thầy tướng xem đúng đấy. Ông ấy bảo ngươi cả đời ăn không hết. Mười món còn nguyên kia kìa.
+~ 1.4
+## Một câu chưa hỏi
+== Điện Diêm Vương, lúc tuyên án | lt:J16 | night | O17 | 3
+@ diem BC nghiem ngutoa >phuc ; phuc C buon dung >diem
+! two phuc diem
+DIEM: Lười thì phải phạt. Kiếp sau cho làm lợn. Ăn cám, và phải tự mà ăn lấy.
+PHUC ngac: Lợn ạ? Lợn thì có được ngồi —
+DIEM: Không.
+~ .8
+DIEM: Ta dặn thêm. Cả đời ngươi có một câu chưa hỏi ai bao giờ. Về dưới ấy mà nghĩ cho ra.
+PHUC: Câu gì ạ?
+DIEM: Nghĩ ra thì khỏi phải hỏi ta.
+sfx P165*.8
+~ 1
+== Vòng luân hồi | lt:J15+I18 | night | O48 | 4
+@ phuc R1 lo dung >manh ; manh L1 nghiem moicanh >phuc
+sfx P162*.5 P163*.4
+! two manh phuc
+N: Ai đi qua đây cũng phải uống một bát canh quên, để khỏi nhớ chuyện kiếp trước.
+MANH: Uống đi, rồi còn đi cho sớm.
+PHUC: Bà để con đợi thêm mấy người nữa, uống cùng cho vui.
+MANH nghi: Ở chỗ này mà cậu còn đợi cho đủ người à?
+~ .8
+N: Đợi mãi. Tới lượt nó phải đi, bát canh vẫn còn nguyên trên tay.
+@ -manh
+@ phuc C so dung
+fx M35
+sfx P139 P127
+~ 1
+! full phuc
+N: Tay ngắn lại. Tai dài ra. Cái mũi cứ to dần, to dần.
+@ -phuc
+@ lon C ngac bungo
+fx M35
+sfx P155*.8
+~ 1.6
+# Hồi hai · Cám nguội
+## Đặt tên là Phúc
+== Chuồng lợn cuối làng | lt:J21+I16 | dawn | O35 | 3
+@ lon R1 ngac dung >vu ; vu L1 vui dung hold=L48 >lon
+sfx P155*.5 P055*.4
+! two vu lon
+VU: Úi chà. Con này tai to, mặt lớn, nom có phúc quá.
+~ .6
+VU: Hay là gọi con là Phúc nhé. Ngày trước vú trông một cậu, cũng tên là Phúc.
+~ 1.6
+! cu lon
+N: Con lợn nhận ra giọng ấy ngay. Hai mươi lăm năm, ngày ba bữa, giọng ấy bảo nó há miệng ra.
+~ 1.4
+! two lon vu
+LON vui: Vú Năm! Vú ơi! Con đây mà!
+sfx P155*.8
+VU cuoi: Kêu gì mà kêu dữ thế? Đói rồi hả?
+~ .8
+N: Bà vú chỉ nghe thấy ụt ịt.
+~ 1
+== Chuồng lợn buổi trưa | lt:J21+I16 | day | O36 | 3
+p L49@.55,.5
+@ lon R2 nghiem dung ; vu L3 nghi dung >lon
+! two vu lon
+N: Bà đổ cám vào máng. Con lợn đứng đợi. Đợi tới trưa, chẳng thấy ai đút.
+VU lo: Sao không ăn hả con? Chê cám của vú à?
+~ .8
+VU: Lạ thật. Y như cậu nhà tôi. Không có người ngồi cạnh là cậu ấy bỏ bữa.
+@ vu ->L2 hien ngoi >lon
+~ 1
+VU hien: Đây. Vú ngồi đây rồi. Ăn đi.
+~ 1.4
+@ lon buon ancam
+sfx P155*.4
+! full lon
+N: Nó cúi xuống. Cám thì nguội, lại lẫn cả trấu. Đấy là bữa đầu tiên trong hai kiếp nó tự ăn lấy.
+~ 1.2
+## Củ khoai trong bếp
+== Chuồng lợn ban đêm | lt:J21+I16 | night | O19 | 3
+p L10@-1.6,.4
+@ lon R2 nghi dung >vu ; vu L3 buon ngoi
+sfx P030*.5
+! two lon vu
+N: Khuya, dọn dẹp xong đâu đấy, bà vú mới ra ngồi một góc, bóc củ khoai. Có mỗi một củ. Bà ăn cả vỏ.
+~ 1
+! cu lon
+N: Con lợn đứng nhìn. Ngày trước nó ăn xong là đi ngủ. Nó chưa bao giờ nghĩ sau đó thì vú ăn cái gì.
+~ 1.4
+@ lon ->R1 nghi di >vu
+@ lon hien ui
+sfx P155*.4
+! two lon vu
+VU ngac: Ơ kìa. Đẩy máng cám ra đây làm gì?
+~ .8
+VU cuoi: Con mời vú đấy à?
+~ 1.2
+VU: Hai mươi lăm năm vú đút cho cậu ấy ăn.
+VU: Cậu ăn xong vú mới xuống bếp, còn gì thì ăn nấy. Mà cậu có biết đâu.
+~ .8
+! mcu vu
+VU buon: Cậu nhà tôi mà mời được một câu như thế, chắc tôi khóc mất.
+~ 1.8
+! two lon vu
+VU: Hôm nghe tin cậu bày cỗ, tôi mừng quá. Tôi đi bộ về, đi mất bốn hôm —
+@ lon ngac dung >vu
+VU buon: Tới nơi thì người ta vừa khiêng cậu đi.
+~ 2.4
+! cu lon
+N: Thế là hôm ấy có một người khách tới thật.
+~ 1
+N: Nó gửi mười cái thiệp mời, mà quên mất người ấy.
+~ 2
+== Người lái lợn ghé qua | lt:J21+I16 | day | O36 | 3
+@ lai L3 vui dung >vu ; vu L1 lo dung >lai ; lon R2 lo dung >lai
+sfx P055*.4
+! two lai vu
+LAI: Bà bán con lợn này cho tôi đi. Được khối tiền, ăn gạo trắng cả năm.
+VU: Tôi không bán.
+LAI: Nhà bà có còn gì ăn đâu mà giữ nó?
+~ .8
+! mcu vu
+VU: Có mỗi nó ngồi ăn cơm với tôi. Bán rồi thì tôi ăn với ai?
+~ 1.4
+! cu lon
+N: Con lợn đứng trong chuồng, nghe không sót chữ nào.
+~ 1.2
+# Hồi ba · Đường lên trời
+## Ăn chưa
+== Ngõ nhà bà vú | lt:I16+J01 | dawn | O42 | 6
+@ lon R1 nghi dung >vu ; vu L1 vui dung >lon
+sfx P055*.5 P110*.5
+! two vu lon
+N: Rồi nhà trời gõ trống gọi muôn loài đi thi. Bà vú buộc nắm cơm vào cổ con lợn.
+VU: Đi đi con. Nhanh hay chậm cũng được, nhớ ăn cho no.
+~ .8
+! cu lon
+N: Nó đi được ba bước thì đứng lại. Nó nghĩ ra cái câu Diêm Vương dặn rồi.
+~ 1.4
+LON: Vú ăn chưa?
+sfx P155*.5
+~ .8
+VU cuoi: Rồi rồi. Vú ăn rồi. Đi đi kẻo muộn.
+~ 1
+== Dọc đường | lt:I06 | day | O21 | 4
+@ lon OL nghiem lonton
+@ lon ->R1 nghiem lonton t=6
+sfx P002*.4
+! track lon
+N: Từ hôm ấy gặp ai nó cũng hỏi câu ấy. Nó hỏi con cóc. Nó hỏi ông lão cày. Nó hỏi cả đàn kiến đang tha mồi.
+@ lon R1 vui dung ; tho L2 lo dunghai >lon
+! two tho lon
+LON: Này, ăn chưa?
+THO lo: Tôi á? Tôi… hình như từ sáng tới giờ chưa.
+LON vui: Ngồi xuống đây. Có cơm nắm.
+THO: Nhưng mà đang thi! Bạn không vội à?
+LON: Vội chứ. Nhưng ăn một mình thì nuốt không trôi.
+~ 1
+N: Thỏ ăn xong thì chạy tiếp, về thứ tư. Con lợn cũng đi tiếp, được một quãng thì nghe tiếng vó.
+@ -tho
+@ ngua WL gian phi ts=matcanh:1
+@ ngua ->L3 gian phi t=2
+@ ngua gian dung >lon
+sfx P040
+! two ngua lon
+NGUA gian: Tránh ra! Ta đang vội!
+LON: Ăn chưa?
+NGUA: Ta đã bảo là ta đang —
+~ .8
+NGUA nghi: Có gì ăn?
+~ 1
+@ -ngua
+@ cho OL nghiem di
+@ cho ->L2 nghiem di >lon
+! two cho lon
+LON: Bác Chó! Sao lại đi ngược đường thế?
+CHO: Báo cáo, về xem lại then cửa. Lần thứ tư.
+LON: Thế ăn chưa?
+CHO: Báo cáo, chưa.
+LON vui: Thì ngồi xuống đã. Cái cửa nó có chạy đi đâu.
+~ 1
+@ -cho
+! full lon
+N: Cứ thế. Đi thêm một đoạn, nó lại gặp người khác chưa ăn. Lần nào nó cũng ngồi đợi cho người ta ăn xong mới đứng dậy.
+N: Nắm cơm hết từ lâu. Mặt trời lặn. Trên đường chẳng còn ai.
+~ 1.2
+== Dọc đường, lúc tối | lt:I06 | night | O19 | 4
+@ lon C buon di
+sfx P030*.4
+! full lon
+LON be: Bụng ơi, kêu bé thôi. Sắp tới nơi rồi.
+~ .8
+N: Nó đói. Đói y như cái hôm thứ tư ngồi bên mâm cỗ. Có điều hôm ấy nó thấy sợ, còn hôm nay thì không.
+~ 1.2
+# Hồi bốn · Đủ mâm
+## Chưa ai động đũa
+== Tiệc trên trời, mâm thứ nhất | lt:K10 | night | O25 | 5
+p L121@0,.5*1.3
+@ khi L2 lo ngoi >ho ; ho R2 nghiem ngoi ts=vuong:1,sang:0 ; chuot L1 nghi dung >khi ; ga R1 gian dau ts=sung:0,mao:0
+sfx P118*.4
+! est
+N: Trong điện nhà trời, cỗ bày xong đã lâu. Mười một con vật ngồi quanh mâm. Có một chỗ còn bỏ trống.
+! two khi ho
+KHI: Đói lắm rồi. Hay là ăn trước đi?
+HO: Đợi.
+KHI: Đợi ai cơ?
+HO: Còn một đứa.
+~ .8
+! mcu ga
+GA: Mà sao con Rồng nó ngồi tít ngoài kia thế? Bảo nó vào đây ta hỏi chuyện!
+! mcu chuot
+CHUOT cuoi: Vì bác ngồi trong này đấy ạ.
+~ .8
+== Tiệc trên trời, mâm thứ hai | lt:K10 | night | O36 | 5
+p L121@0,.5*1.3
+@ cho R2 nghiem ngoi >ngua ; ngua L4 nghi dung ts=matcanh:1 >cho ; tho L1 hien dunghai >cho
+! two tho cho
+CHO: Báo cáo. Cơm nguội rồi. Còn đợi nữa không?
+THO: Đợi thêm tí nữa đi ạ. Bạn ấy cho tôi ăn dọc đường.
+~ .6
+! mcu ngua
+NGUA ngac: Ơ. Nó cũng cho ta ăn mà.
+CHO: Báo cáo. Cả ta nữa.
+THO ngac: Thế thì bạn ấy lấy gì mà ăn?
+~ 1.4
+! group
+N: Cả mâm nhìn nhau. Không ai cầm đũa lên.
+~ 1
+## Thứ mười hai
+== Cổng trời ban đêm | lt:I14+J13 | night | O20 | 7
+@ bach L2 nghi dung >lon ; lon OR buon di
+@ lon ->R1 buon di >bach
+sfx P155*.4 P002*.3
+! two bach lon
+BACH vong: Hợi. Lợn. Đứng thứ mười hai.
+BACH: Chân ngươi có ngắn đâu, sao bây giờ mới tới?
+LON: Dọc đường nhiều người chưa ăn quá ạ.
+~ .8
+LON buon: Con tới muộn thế này, chắc mọi người ăn xong cả rồi.
+~ .8
+LON: Con ngồi ngoài này cũng được ạ. Con quen rồi.
+~ 1.4
+! mcu bach
+BACH hien: Ngươi vào mà xem.
+~ 1
+== Tiệc trên trời, đủ chỗ | lt:K10 | night | O50 | 5
+p L121@0,.5*1.3
+@ khi L3 vui ngoi >lon ; ho XR nghiem ngoi ts=vuong:1,sang:0 >lon ; trau XL nghiem nam >lon ; cho R3 nghiem ngoi >lon ; lon FC ngac dung
+sfx P093*.5
+! group
+~ 1.4
+! cu lon
+N: Mười món, chưa ai động đũa. Nến đã cháy tới chân. Và quanh mâm có mười một kẻ đang nhìn nó.
+~ 2.4
+LON nghen: Mọi người… ăn chưa?
+~ 1.2
+! mcu ho
+HO: Chưa. Đợi ngươi.
+~ 2
+! full lon
+N: Con lợn cúi mặt xuống đất. Nó đứng thế một lúc lâu.
+~ 1.4
+! mcu trau
+TRAU: Ngồi xuống đi chứ. Nguội hết cả rồi.
+! group
+N: Người mình có lệ, một mâm sáu người. Mười hai con là vừa khít hai mâm. Thiếu nó thì mâm nào cũng lệch.
+~ 1
+@ lon nghi dung >khi
+! two khi lon
+LON: Tôi xin gói một phần đem về được không?
+KHI: Cho ai?
+HO: Để nó nói.
+KHI: Thì tôi hỏi thế thôi mà. Gói thì gói, cỗ còn đầy —
+LON: Có một người khách. Hôm ấy tôi để người ta đi bộ bốn hôm, mà chẳng mời được miếng nào.
+~ 1.6
+## Mời vú
+== Chuồng lợn lúc khuya | lt:J21+I16 | night | O40 | 3
+p L10@-1.4,.2 L53@.05,.45*1.5
+@ vu L2 ngac ngoi >lon ; lon R1 vui dung >vu
+sfx P030*.5
+! two vu lon
+VU: Úi, ở đâu ra lắm món thế này hả con?
+LON: Vú ăn chưa?
+sfx P155*.5
+~ 1.4
+! cu vu
+N: Bà vú chỉ nghe thấy ụt ịt. Nhưng lần này hình như bà hiểu. Bà đặt củ khoai đang bóc dở xuống.
+~ 1.2
+VU nghen: Chưa. Vú chưa ăn, con ạ.
+~ 1.6
+@ vu hien ngoi ; lon vui ancam
+! two vu lon
+N: Hai người ngồi hai bên một cái mâm. Chẳng ai phải ăn sau ai.
+~ 1.6
+== Sân nhà lúc lên đèn | lt:I16+J21 | dusk | O42 | 3
+@ lon C vui lonton
+! full lon
+N: Người ta hay bảo lợn chỉ biết có ăn. Cũng đúng. Nhưng nó mà ăn một mình thì chẳng thấy ngon đâu.
+~ .8
+N: Tối nay trước khi cầm đũa, bạn thử ngó quanh mâm một lượt xem. Đã đủ người chưa?
+~ 1.4

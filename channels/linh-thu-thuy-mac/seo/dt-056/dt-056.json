@@ -1,0 +1,149 @@
+{
+ "id": "DT-056",
+ "film": "Tý: vì sao Chuột bé nhất lại đứng đầu?",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "hoan-tat",
+ "title": "Chuột đứng đầu 12 con giáp nhờ một cái chuông bỏ quên?",
+ "title_alternatives": [
+  "Năm Tý: Chuột ngồi lưng Trâu, còn Mèo thì ngủ quên",
+  "Đêm đua lên cổng trời, có kẻ không gọi bạn dậy"
+ ],
+ "description": "Vì sao chuột đứng đầu 12 con giáp, dù nó bé nhất trong tất cả?\nĐêm trước cuộc đua lên cổng trời, Mèo buộc cho Chuột một cái chuông và dặn nhớ gọi mình dậy.\n\nChuột và Mèo ở chung một kho thóc đã ba mùa. Trời gọi muôn loài đi thi, Mèo ngủ say vì tin bạn. Chuột ra bờ sông, thấy có kẻ đã đi từ canh hai. Trước mặt nó là dòng nước xiết, sau lưng là cái chuông chưa rung.\n\nSách cổ và dân gian ghi gì: Chuyện Chuột ngồi lưng Trâu qua sông là chuyện truyền miệng, mỗi nơi kể một khác. Có bản nói Chuột đẩy Mèo xuống nước, có bản nói nó quên gọi.\n\nPhần kênh sáng tác: Cái chuông, con rồng nước và câu hỏi ở cổng trời do kênh kể thêm.\n\nChương:\n0:00 Bàn chân trên sừng\n0:31 Hạt sáng rơi\n2:06 Chuyện người ta kể\n2:36 Kẻ đi từ canh hai\n3:49 Tiếng chuông\n4:22 Lối tắt của Hổ\n5:10 Bè gỗ\n6:00 Rồng nước\n6:53 Mèo dậy\n8:03 Vạch đích\n9:34 Rung khẽ\n11:44 Đêm có tiếng chuông\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamTy #ConChuot #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "chuột đứng đầu 12 con giáp",
+ "secondary_keywords": [
+  "sự tích con chuột",
+  "năm tý",
+  "chuột và mèo",
+  "chuột cưỡi trâu",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "vì sao chuột đứng đầu 12 con giáp",
+  "vì sao mèo ghét chuột",
+  "chuột ngồi trên lưng trâu",
+  "sự tích 12 con giáp con chuột"
+ ],
+ "tags": [
+  "chuột đứng đầu 12 con giáp",
+  "sự tích con chuột",
+  "năm tý",
+  "chuột và mèo",
+  "vì sao mèo ghét chuột",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamTy",
+  "#ConChuot",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "quên gọi bạn",
+ "thumbnail_text_options": [
+  "quên gọi bạn",
+  "ai rung chuông?",
+  "bé mà nhất"
+ ],
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 15,
+ "duration_seconds": 807.12,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Bàn chân trên sừng"
+  },
+  {
+   "start": 31,
+   "time": "0:31",
+   "title": "Hạt sáng rơi"
+  },
+  {
+   "start": 126,
+   "time": "2:06",
+   "title": "Chuyện người ta kể"
+  },
+  {
+   "start": 156,
+   "time": "2:36",
+   "title": "Kẻ đi từ canh hai"
+  },
+  {
+   "start": 229,
+   "time": "3:49",
+   "title": "Tiếng chuông"
+  },
+  {
+   "start": 262,
+   "time": "4:22",
+   "title": "Lối tắt của Hổ"
+  },
+  {
+   "start": 310,
+   "time": "5:10",
+   "title": "Bè gỗ"
+  },
+  {
+   "start": 360,
+   "time": "6:00",
+   "title": "Rồng nước"
+  },
+  {
+   "start": 413,
+   "time": "6:53",
+   "title": "Mèo dậy"
+  },
+  {
+   "start": 483,
+   "time": "8:03",
+   "title": "Vạch đích"
+  },
+  {
+   "start": 574,
+   "time": "9:34",
+   "title": "Rung khẽ"
+  },
+  {
+   "start": 704,
+   "time": "11:44",
+   "title": "Đêm có tiếng chuông"
+  }
+ ],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-057",
+   "film": "Sửu: Trâu vốn là sứ giả nhà trời"
+  },
+  {
+   "id": "DT-059",
+   "film": "Mão: Việt Nam có Mèo, Trung Hoa có Thỏ"
+  }
+ ],
+ "pinned_comment": "Nếu là Chuột, bạn có quay về gọi Mèo dậy không, dù biết sẽ mất chỗ đầu tiên?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-056.mp4",
+  "subtitles": "dt-056.srt",
+  "thumbnail": "dt-056.jpg"
+ }
+}

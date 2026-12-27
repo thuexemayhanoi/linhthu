@@ -1,0 +1,464 @@
+title: Mùi|Con dê ngậm|năm hạt thóc
+slug: dt-067
+ma: DT-067
+phut: 14
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+de | lt:D62 | N30 | Dê,con dê | v.speed=.96
+na | ng:F28/G03/H05 | N19 | cái Na,con bé | o.s=.62
+nalon | ng:F32/G09/H06 | N14 | chị Na |
+cu | ng:F29/G04/H04 | N04 | cụ trưởng làng,ông cụ | o.s=.95
+gac | ng:F41/G17/H03 | N03 | bác Giữ Ruộng,bác lính gác |
+hoang | lt:E19 | N05 | Ngọc Hoàng |
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+cuu | lt:D62 | N12 | con dê con,dê con | o.s=.3
+trau | lt:D57 | N32 | Trâu,con trâu |
+chuot | lt:D56 | N31 | Chuột,con chuột | o.s=1.6
+lon | lt:D66 | N07 | Lợn,con lợn | v.speed=1.08 v.vang=.15
+== @intro | lt:I12 | dawn | O42 | 2
+@ de C nghiem ngamlua
+# Hồi một · Cỏ của ai
+## Cả làng ăn cỏ
+== Làng đói | lt:I12+J01 | dawn | O01 | 4
+@ de OL nghiem dilua
+@ de ->C nghiem dilua t=6
+sfx P002*.5
+! full de
+N: Sương chưa tan. Một con dê trắng đi vào ngôi làng đói, miệng ngậm một bông lúa.
+~ .8
+N: Cả làng chạy ra xem. Không phải xem con dê. Người ta hỏi nhau cái thứ vàng vàng kia là cái gì.
+~ 1.2
+N: Vì hồi ấy dưới trần chưa ai biết hạt lúa.
+~ 1
+== Đồng cỏ cháy, một năm trước | lt:I12 | dusk | O17 | 2
+@ na R1 buon ngoi ; de L3 vui dung
+sfx P002*.5
+! full na
+N: Một năm trước, cũng ở chỗ này, có con bé tên Na ngồi nhổ cỏ. Nhổ được nắm nào, nó giũ đất rồi bỏ vào miệng.
+@ de ->L1 ngac di >na
+! two de na
+DE ngac: Này. Cô bé ăn cỏ đấy à?
+NA: Vâng.
+DE: Nhưng cỏ là món của ta cơ mà.
+~ .6
+NA lo: Thế ạ? Cháu xin lỗi. Cháu tưởng cỏ này không của ai.
+~ 1
+! mcu de
+N: Con dê ấy là dê nhà trời, xuống trần dạo chơi. Trên kia nó ăn cỏ mây, xưa nay chưa từng thấy ai đói.
+! two de na
+DE nghi: Thế người ta thường thì ăn cái gì?
+NA: Có gì ăn nấy ạ. Hôm nay có cỏ.
+DE: Hôm qua?
+NA: Hôm qua chưa có.
+~ 1.4
+@ na R1 hien quyviet >de
+N: Trong tay con bé còn đúng một nắm. Nó nhìn nắm cỏ, nhìn con dê, rồi bẻ đôi.
+~ .6
+NA vui: Đây ạ. Phần của bác. Cháu ăn nhầm của bác từ sáng tới giờ mà.
+~ 1.8
+! cu de
+N: Con dê nhà trời đứng nhai nửa nắm cỏ khô. Nhai mãi, mà không nuốt được.
+~ 1.4
+## Ruộng để ngắm
+== Điện trời | lt:K06 | day | O26 | 4
+@ hoang BC nghiem dung y=.55 >de ; de C lo dung >hoang ; bach R4 nghi dung >de
+sfx P112*.6 P143*.3
+! two hoang de
+DE: Tâu, con xin một ít hạt giống trong ruộng nhà trời, cho người dưới ấy.
+HOANG: Cho để làm gì?
+DE: Để họ ăn ạ. Họ đang ăn cỏ của con.
+HOANG nghi: Lúa của trẫm mà đem ăn à?
+~ .8
+DE: Thế lúa của bệ hạ trồng để làm gì ạ?
+HOANG: Để ngắm.
+~ 1.2
+! mcu bach
+BACH be: Tâu, mùa nào cũng gặt, gặt xong lại cất. Kho đầy từ đời nào rồi ạ —
+HOANG gian: Đầy thì cất kho khác. Xuống trần, chúng nó làm đổ, làm rơi, làm bẩn. Không cho.
+~ .8
+! full de
+N: Chuyện con dê nhà trời thương người, lấy trộm ngũ cốc trên trời đem xuống trần, dân gian Trung Hoa kể đã lâu.
+N: Chuyện cũ nói nó mò vào ruộng lúc nửa đêm, khi ông thần canh đang ngủ say. Còn ông thần ấy có ngủ thật không, là phần kênh Chuyện Linh Thú kể thêm.
+~ 1
+== Ngoài hành lang nhà trời | lt:I14+J13 | dusk | O36 | 3
+@ de L1 buon dung >bach ; bach R1 nghi dung >de
+sfx P002*.3
+! two de bach
+BACH: Ngươi đừng có nghĩ tới chuyện vào ruộng lấy trộm nhé.
+DE lo: Dạ, con có nghĩ đâu ạ.
+BACH: Lão dặn trước thế thôi. Ruộng ấy ở sau điện, rẽ trái, hàng rào hỏng một chỗ.
+~ .8
+DE ngac: Ơ…
+BACH: Có năm thứ giống. Lúa, kê, mì, đậu, vừng.
+BACH: Thiếu một thứ là người ta ăn không đủ bữa đâu. Nhưng mà ngươi đừng có lấy.
+DE: Vâng… Con không lấy ạ.
+BACH: Nhất là đừng lấy lúc nửa đêm. Lúc ấy lão ngủ rồi, có ai hỏi lão cũng chẳng biết đường nào mà thưa —
+~ 1
+# Hồi hai · Ngậm trong miệng
+## Năm hạt
+== Ruộng nhà trời lúc nửa đêm | lt:I16 | night | O19 | 4
+@ gac R3 buon nam ; de L3 lo rinh
+sfx P030*.4 P002*.3
+! two de gac
+N: Nửa đêm. Bác Giữ Ruộng nằm bên bờ, ngáy đều đều.
+@ de ->L1 lo rinh
+~ .8
+! full de
+N: Dê không có túi. Cũng không có tay. Nó chỉ có mỗi cái miệng.
+@ de lo reohat
+sfx P126*.3
+~ .8
+N: Một hạt lúa, để bên má trái. Một hạt kê, bên má phải. Hạt mì nhét dưới lưỡi. Hạt đậu thì to quá, phải ngậm ở giữa.
+~ .6
+! cu de
+N: Còn hạt vừng. Bé tí, mà cứ chạy lung tung.
+~ 1
+N: Nó đã nhịn được cơn đói, nhịn được cơn sợ. Bây giờ nó phải nhịn một cái hắt hơi.
+@ de so rinh
+sfx P076*.6
+~ 2
+! mcu gac
+N: Bác Giữ Ruộng trở mình một cái. Rồi lại ngáy.
+~ 1.2
+## Đau răng
+== Cổng trời ban đêm | lt:I14+J13 | night | O20 | 7
+@ gac R1 nghiem dung >de ; de OL lo di
+@ de ->L1 lo di >gac
+sfx P066*.4
+! two de gac
+N: Ra tới cổng thì có người đứng đó. Là bác Giữ Ruộng. Không hiểu bác dậy từ lúc nào.
+~ .8
+GAC: Đêm hôm khuya khoắt, đi đâu đấy?
+~ .8
+! mcu de
+N: Trong miệng Dê đang có năm hạt. Mở ra là rơi.
+sfx P156*.5
+~ .8
+N: Nó kêu be một tiếng, môi vẫn mím chặt.
+~ .6
+! two de gac
+GAC: Ta hỏi đi đâu cơ mà?
+sfx P156*.5
+~ 1
+GAC nghi: Hay là đau răng?
+@ de lo cui
+~ .4
+N: Con dê gật lấy gật để.
+~ .8
+GAC: Khổ. Đau răng thì khó chịu lắm đấy.
+@ gac ->C hien dung >de
+~ .6
+! mcu gac
+N: Bác cúi xuống nhìn. Nhìn hơi lâu. Rồi bác thò tay, nhặt trong chòm râu dê ra một cái vỏ trấu.
+~ 1.8
+N: Bác thổi phù cái vỏ trấu đi.
+sfx P004*.3
+~ 1.2
+@ gac ->R3 buon dung
+! two de gac
+GAC: Ta buồn ngủ quá. Đêm nay trời tối, chẳng nhìn thấy gì sất.
+~ 1
+GAC: Đi khám răng thì đi cho nhanh.
+~ 1.4
+## Ướt hết rồi
+== Bậc mây xuống trần | lt:I14 | dawn | O33 | 4
+@ de C lo di
+fx M27@de
+sfx P143*.4 P002*.4
+! full de
+N: Mây xếp thành từng bậc dưới chân nó. Nó đi suốt đêm, không dám ngáp, không dám ho, không dám cả nuốt nước bọt.
+~ 1
+== Đầu làng lúc rạng sáng | lt:I12+J01 | dawn | O44 | 4
+@ na R1 nghi quyviet >de ; de L1 nghiem dung >na
+! two de na
+NA: Bác Dê! Miệng bác sưng à?
+~ .6
+@ de vui cui
+sfx P126*.5
+N: Dê cúi xuống, nhả vào lòng bàn tay con bé. Năm hạt, còn ấm.
+~ 1
+NA: Eo ôi. Ướt hết rồi.
+DE cuoi: Ta ngậm cả đêm đấy. Đừng có chê.
+~ .8
+NA vui: Để cháu ăn!
+DE het: Khoan! Khoan đã —
+@ na ngac scared >de
+~ .8
+! mcu de
+DE: Không được ăn. Ăn thì no được một buổi sáng. Cháu vùi nó xuống đất cho ta.
+! mcu na
+NA ngac: Vùi đồ ăn đi ạ?
+~ 1
+NA: Cả làng cháu đang đói, mà bác bảo đem chôn?
+~ 1.4
+# Hồi ba · Đừng ai ăn hạt giống
+## Người canh ruộng
+== Mảnh ruộng khô | lt:I12 | night | O08 | 2
+@ na C nghiem ngoi ; cu L4 buon dung
+sfx P030*.4 P078*.3
+! full na
+N: Con bé vùi năm hạt xuống, rồi ngồi canh. Đêm đầu tiên, có người mò ra tới bờ ruộng.
+@ cu ->L1 buon dung >na
+! two cu na
+CU: Na à. Cho cụ xin một hạt thôi.
+NA: Không được đâu cụ. Bác Dê dặn rồi.
+CU nghen: Thằng cháu nhà cụ, từ hôm kia tới giờ đã được ăn gì đâu.
+~ 1.6
+! cu na
+N: Na biết thằng bé ấy. Nó hay chơi với Na.
+~ 1.2
+NA run: Cụ ơi. Cháu cũng muốn đào lên lắm.
+~ 1.4
+NA: Cụ ngồi canh với cháu đi. Có hai người thì đỡ muốn đào hơn.
+~ 1.8
+@ cu buon ngoi >na
+! two cu na
+N: Ông cụ đứng một lúc, rồi ngồi xuống. Đêm sau có thêm người nữa ra. Rồi cả làng ra ngồi quanh mảnh ruộng.
+CU: Na này. Nhỡ nó không mọc thì sao?
+NA: Thì mai mình lại đợi tiếp ạ.
+N: Người nào cũng đói. Người nào cũng ngồi giữ cho người khác đừng ăn.
+~ 1.6
+## Mưa sáng
+== Đồng khô trổ bông | lt:I16 | night | O37 | 8
+@ na R1 ngac dung ; cu R3 ngac dung ; de L2 hien dung >na
+fx M38
+sfx P126*.7 P006*.4
+! est
+N: Tới đêm thứ bảy thì có mưa. Mưa ấy lạ lắm, hạt nào cũng sáng. Rơi tới đâu, lúa trổ bông tới đấy.
+~ 2
+! two de na
+NA vui: Bác Dê ơi! Năm hạt mà được cả cánh đồng!
+DE: Cháu nhớ này. Gặt xong, việc đầu tiên là để riêng hạt giống. Rồi mới được ăn.
+NA: Lỡ quên thì sao ạ?
+DE: Thì lại về ăn cỏ của ta.
+~ 1.2
+== Sân làng, bữa cơm đầu tiên | lt:I16+J01 | dusk | O35 | 6
+@ na R1 vui dung ; cu L1 vui dung >na ; de L4 hien dung >na
+p L53@.1,.7*1.6
+sfx P021*.4 P085*.4
+! two cu na
+N: Nồi cơm đầu tiên dưới trần thổi hơi bị khê. Không ai chê một câu.
+CU cuoi: Khê mà thơm. Các cháu ngửi xem, thơm chưa này!
+! mcu na
+NA: Cụ ơi, mình phải cảm ơn bác Dê.
+! mcu cu
+CU vui: Phải cảm ơn! Cảm ơn thật to vào, cho trên trời cũng nghe thấy!
+~ .8
+@ de so dung >cu
+! mcu de
+DE so: Ấy, đừng. Đừng to thế —
+sfx P110 P112*.8
+~ .6
+sfx P111*.6
+N: Muộn rồi. Trống chiêng cả làng đã nổi lên.
+~ 1.4
+# Hồi bốn · Không nói
+## Ai cho ngươi qua
+== Điện trời | lt:K06 | night | O28 | 4
+@ hoang BC nghiem dung y=.55 >de ; de L1 nghiem dung >hoang ; gac R3 lo dung >de
+sfx P112*.8 P110*.5
+! full hoang
+HOANG vong: Dưới kia gõ trống cảm ơn ai thế?
+~ .8
+! two hoang de
+DE: Tâu, cảm ơn con ạ. Con lấy năm hạt giống của bệ hạ.
+HOANG gian: Lấy? Trẫm đã bảo là không cho!
+DE: Vâng. Thế nên con mới phải lấy trộm.
+~ 1
+HOANG: Ruộng có người canh. Cổng có người gác. Ai cho ngươi đi qua?
+~ 1
+! mcu gac
+N: Bác Giữ Ruộng đứng cuối điện, tay nắm chặt cán giáo.
+~ 1.4
+! cu de
+N: Con dê ngậm miệng lại.
+~ 1
+sfx P156*.6
+~ 1.2
+! two hoang de
+HOANG gian: Trẫm hỏi ngươi!
+sfx P156*.6
+~ 1
+N: Hỏi ba lần, nó kêu be ba lần. Hỏi tội mình thì nó khai hết. Hỏi tới người khác thì trong miệng nó như đang ngậm hạt.
+~ 1.6
+! full hoang
+HOANG vong: Được. Thương người trần thế, thì trẫm cho về hẳn với họ.
+HOANG: Truyền xuống dưới. Ngày mai, chính tay chúng nó phải làm thịt con dê này mà ăn.
+sfx P165 P135*.6
+~ 2
+## Trên gò
+== Gò đất đầu làng | lt:I16 | dawn | O39 | 3
+@ de C hien dung >na ; na R1 buon quyviet >de ; cu R4 buon cui
+sfx P002*.5
+! two de na
+N: Sáng ra, cả làng đứng dưới chân gò. Không ai chịu mang dao.
+CU nghen: Cơm ấy tôi ăn hai bát. Có tội thì bắt tôi đây này!
+DE: Cụ ăn có hai bát thôi à? Gầy thế kia thì phải ăn ba.
+~ 1
+NA nghen: Bác chạy đi! Bác chạy đi mà!
+DE: Ta mà chạy thì trời không mưa nữa. Cả làng lại đói.
+~ 1
+NA nghen: Thế thì cháu ăn cỏ. Cháu ăn cỏ được mà!
+~ 1.6
+! cu de
+DE hien: Cỏ là của ta. Đừng có giành.
+~ 2
+! two de na
+DE: Hạt giống để riêng chưa?
+NA nghen: Rồi ạ.
+DE: Giỏi. Thế là ta no rồi.
+~ 1.8
+! full de
+N: Chuyện cũ kể tới đây thì buồn. Kênh chỉ kể rằng, chưa ai kịp chạm vào nó.
+@ de hien chiutoi
+fx M16@de*.6
+sfx P126*.6 P143*.5
+~ 1.4
+N: Con dê cúi đầu một cái, như chào. Rồi bộ lông trắng cứ sáng dần lên, tan ra thành bụi.
+@ -de
+fx M33@0,.3
+sfx P128*.6
+~ 2.4
+! cu na
+N: Bụi sáng rơi xuống gò đất. Na lấy hai tay che lại, sợ gió bay mất.
+~ 2.4
+## Mọc lên
+== Gò đất mùa xuân | lt:I16 | dawn | O44 | 3
+@ na R1 ngac quyviet
+sfx P055*.6 P126*.4
+! full na
+N: Mùa xuân năm sau, đúng chỗ ấy mọc lên một đám cỏ. Xanh lắm. Sáng nào Na cũng ra ngồi.
+N: Một hôm, đám cỏ hắt hơi.
+~ 1
+@ cuu L1 nghi dung >na
+fx! M17@cuu
+sfx P127*.6
+~ 1.2
+sfx P156*.7
+! two cuu na
+NA ngac: Bác Dê?
+CUU: Bác nào ạ?
+~ 1.2
+! mcu na
+N: Nó bé bằng cái rổ. Nó chẳng nhớ gì cả.
+~ 1.2
+! two cuu na
+NA buon: Không. Không có gì. Em có đói không?
+N: Na nhổ cho nó một nắm cỏ. Con dê con ngửi ngửi. Rồi nó lấy mũi đẩy một nửa về phía Na.
+~ 1.8
+CUU vui: Của chị đấy.
+~ 2
+! cu na
+N: Con bé ôm lấy cổ nó, khóc như chưa được khóc bao giờ.
+~ 1.6
+== Mảnh ruộng nhà Na | lt:I16 | day | O36 | 4
+@ na R1 vui quyviet >cuu ; cuu L1 vui dung >na
+sfx P055*.5
+! two cuu na
+N: Từ đấy Na đi gieo mạ, nó lũn cũn theo sau.
+CUU: Hạt này ăn được không chị?
+NA: Không. Hạt này để gieo.
+CUU: Thế hạt kia?
+NA: Hạt kia cũng để gieo.
+CUU nghi: Thế em ngậm một tí thôi, không nuốt, có được không?
+~ 1.6
+! mcu na
+NA nghen: Cái đó thì được.
+~ 1.6
+# Hồi năm · Trả
+## Lại đau răng
+== Ngõ nhà Na, nhiều năm sau | lt:I16+J01 | dawn | O42 | 6
+@ nalon R1 vui dung >de ; de L1 nghiem dung >nalon
+sfx P110*.5 P055*.4
+! two de nalon
+N: Dê lớn, Na cũng lớn. Tối nào chị cũng kể cho nó nghe chuyện bác dê ngày xưa. Rồi nhà trời gõ trống gọi muôn loài đi thi.
+NALON: Đi thi mà ngậm cái gì trong miệng thế?
+sfx P156*.5
+~ .8
+NALON cuoi: Hỏi thì không nói. Giống hệt.
+~ 1.2
+== Cổng trời | lt:I14+J13 | day | O10 | 7
+@ gac R1 nghiem dung >de ; bach R4 nghi dung >de ; de OL nghiem di
+@ de ->L1 nghiem di >gac
+sfx P143*.4
+! two de gac
+N: Bác Giữ Ruộng bây giờ ra gác cổng. Bao nhiêu năm rồi, bác vẫn không ngủ được đêm nào cho ra ngủ.
+~ .6
+GAC ngac: Lại đau răng à?
+~ 1.4
+@ de vui cui >gac
+sfx P126*.5
+N: Con dê cúi xuống, nhả vào tay bác năm hạt. Lúa, kê, mì, đậu, vừng.
+~ 1
+DE: Chị cháu bảo, vay thì phải trả ạ.
+~ 2
+! cu gac
+GAC nghen: Ướt hết rồi.
+~ 1.6
+! mcu bach
+BACH vong: Mùi. Dê. Đứng thứ tám.
+~ 1
+## Bát cơm
+== Điện trời | lt:K06 | day | O36 | 4
+@ hoang BC nghi dung y=.55 >de ; de L1 vui dung >hoang ; gac R3 lo dung >hoang
+p L52@.5,.9*1.6
+! two hoang de
+HOANG: Cái gì trong bát kia?
+DE: Dạ, cơm ạ. Lúa của bệ hạ nấu lên đấy.
+HOANG ngac: Nấu lên?
+~ .8
+! full hoang
+N: Ngọc Hoàng có lúa đã một vạn năm. Đây là lần đầu tiên có người mời Ngọc Hoàng ăn cơm.
+~ 2
+HOANG nghi: Sao lại hơi mặn?
+DE: Dạ, mồ hôi người ta đấy ạ.
+~ 2.2
+! two hoang de
+HOANG: Trẫm hỏi lại một câu. Đêm ấy, ai cho con dê đi qua cổng?
+~ .8
+! cu de
+N: Dê thì có biết đâu. Nhưng nó thấy bác lính gác cúi mặt. Thế là nó ngậm miệng lại.
+sfx P156*.5
+~ 1.2
+@ gac ->R1 nghiem dung >hoang
+! two hoang gac
+GAC: Tâu, thần ạ. Đêm ấy thần có nhìn thấy.
+~ 1.4
+HOANG: Trẫm biết.
+@ gac ngac dung >hoang
+HOANG: Ngươi canh cho trẫm một vạn năm, đã ngủ gật bao giờ đâu.
+~ 1.8
+GAC: Sao bệ hạ không hỏi tội thần?
+HOANG buon: Trẫm hỏi rồi. Hỏi ba lần. Nó có chịu nói đâu.
+~ 2
+! full hoang
+N: Ngọc Hoàng ăn hết bát cơm, không để sót một hạt. Rồi từ hôm ấy, ruộng nhà trời thôi không trồng để ngắm nữa.
+~ 1.4
+## Đủ mười hai
+== Bảng vàng | lt:I14+J13 | dawn | O25 | 7
+p L124@0,-2.4
+@ trau L3 vui dung ; chuot L1 vui dung >de ; de R2 vui dung >chuot ; lon R4 vui dung
+sfx P112*.6 P130*.4
+! est
+N: Tý, Sửu, Dần, Mão. Thìn, Tỵ, Ngọ, Mùi. Thân, Dậu, Tuất, Hợi. Mười hai cái tên, mười hai chuyện, kênh kể tới đây là đủ.
+~ 1.2
+! two chuot de
+CHUOT: Này, trong miệng cậu còn hạt nào không?
+DE cuoi: Hết rồi. Trả rồi.
+~ .8
+== Sân đình mùng một Tết | lt:J20 | day | O41 | 8
+p L123@-3.4,-1
+@ de C vui di
+fx M20
+sfx P159*.7 P125*.4
+! est
+N: Mùng một Tết Đinh Mùi. Năm nay tới lượt Dê.
+~ .8
+! full de
+N: Trên mâm cơm đầu năm, bạn thử nhìn hạt cơm một chút. Hạt nào cũng từng có người đói mà không dám ăn, để dành đem gieo.
+~ 1.4
+N: Kênh Chuyện Linh Thú chúc cả nhà một năm no đủ. Ăn cơm đi, kẻo nguội.
+~ 1.6

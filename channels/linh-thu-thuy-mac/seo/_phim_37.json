@@ -1,0 +1,335 @@
+{
+ "dt-056": {
+  "id": "DT-056",
+  "mua": "12 con giáp",
+  "ten": "Tý: vì sao Chuột bé nhất lại đứng đầu?",
+  "phut": 15,
+  "tu_khoa": "chuột đứng đầu 12 con giáp",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-057": {
+  "id": "DT-057",
+  "mua": "12 con giáp",
+  "ten": "Sửu: Trâu vốn là sứ giả nhà trời",
+  "phut": 12,
+  "tu_khoa": "sự tích con trâu",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-058": {
+  "id": "DT-058",
+  "mua": "12 con giáp",
+  "ten": "Dần: ai khắc chữ Vương lên trán Hổ?",
+  "phut": 13,
+  "tu_khoa": "sự tích con hổ",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-059": {
+  "id": "DT-059",
+  "mua": "12 con giáp",
+  "ten": "Mão: Việt Nam có Mèo, Trung Hoa có Thỏ",
+  "phut": 14,
+  "tu_khoa": "vì sao việt nam có mèo",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-060": {
+  "id": "DT-060",
+  "mua": "12 con giáp",
+  "ten": "Thìn: Rồng mượn sừng Gà Trống rồi không trả",
+  "phut": 14,
+  "tu_khoa": "rồng mượn sừng gà",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-061": {
+  "id": "DT-061",
+  "mua": "12 con giáp",
+  "ten": "Tỵ: Rắn từng có bốn chân",
+  "phut": 13,
+  "tu_khoa": "sự tích con rắn",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-062": {
+  "id": "DT-062",
+  "mua": "12 con giáp",
+  "ten": "Ngọ: con Ngựa bị mất đôi cánh",
+  "phut": 13,
+  "tu_khoa": "sự tích con ngựa",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-063": {
+  "id": "DT-063",
+  "mua": "12 con giáp",
+  "ten": "Thân: Khỉ cứu Hổ khỏi lưới thợ săn",
+  "phut": 12,
+  "tu_khoa": "sự tích con khỉ",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-064": {
+  "id": "DT-064",
+  "mua": "12 con giáp",
+  "ten": "Dậu: Gà Trống gọi mặt trời",
+  "phut": 12,
+  "tu_khoa": "sự tích con gà trống",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-065": {
+  "id": "DT-065",
+  "mua": "12 con giáp",
+  "ten": "Tuất: vụ kiện giữa Chó và Mèo",
+  "phut": 12,
+  "tu_khoa": "chó kiện mèo",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-066": {
+  "id": "DT-066",
+  "mua": "12 con giáp",
+  "ten": "Hợi: Lợn từng là cậu ấm nhà giàu",
+  "phut": 12,
+  "tu_khoa": "sự tích con lợn",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-067": {
+  "id": "DT-067",
+  "mua": "12 con giáp",
+  "ten": "Mùi: con Dê mang hạt lúa xuống trần",
+  "phut": 14,
+  "tu_khoa": "sự tích con dê",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-068": {
+  "id": "DT-068",
+  "mua": "Liêu Trai",
+  "ten": "Nhiếp Tiểu Thiến và đêm ở chùa Lan Nhược",
+  "phut": 42,
+  "tu_khoa": "nhiếp tiểu thiến",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-069": {
+  "id": "DT-069",
+  "mua": "Liêu Trai",
+  "ten": "Anh Ninh, nàng hồ ly không biết khóc",
+  "phut": 38,
+  "tu_khoa": "anh ninh liêu trai",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-070": {
+  "id": "DT-070",
+  "mua": "Liêu Trai",
+  "ten": "Chợ biển La Sát: xứ sở coi xấu là đẹp",
+  "phut": 40,
+  "tu_khoa": "la sát hải thị",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-071": {
+  "id": "DT-071",
+  "mua": "Liêu Trai",
+  "ten": "Bạch Thu Luyện, nàng cá sống bằng thơ",
+  "phut": 36,
+  "tu_khoa": "bạch thu luyện",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-072": {
+  "id": "DT-072",
+  "mua": "Liêu Trai",
+  "ten": "Hoa Cô Tử và món nợ của con hươu xạ",
+  "phut": 32,
+  "tu_khoa": "hoa cô tử",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-073": {
+  "id": "DT-073",
+  "mua": "Liêu Trai",
+  "ten": "Chàng thư sinh hóa thành quạ",
+  "phut": 30,
+  "tu_khoa": "trúc thanh liêu trai",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-074": {
+  "id": "DT-074",
+  "mua": "Liêu Trai",
+  "ten": "Con dế nhỏ mang hồn một đứa trẻ",
+  "phut": 28,
+  "tu_khoa": "xúc chức liêu trai",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-075": {
+  "id": "DT-075",
+  "mua": "Liêu Trai",
+  "ten": "Con hổ ra công đường nhận tội",
+  "phut": 24,
+  "tu_khoa": "triệu thành hổ",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-076": {
+  "id": "DT-076",
+  "mua": "Liêu Trai",
+  "ten": "Đạo sĩ núi Lao và bức tường biết mở",
+  "phut": 24,
+  "tu_khoa": "đạo sĩ núi lao",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-077": {
+  "id": "DT-077",
+  "mua": "Liêu Trai",
+  "ten": "Cô gái áo xanh và con ong trong nghiên mực",
+  "phut": 20,
+  "tu_khoa": "lục y nữ",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-078": {
+  "id": "DT-078",
+  "mua": "Tây Du Ký",
+  "ten": "Sư Đà Lĩnh: con đại bàng nuốt cả một vương quốc",
+  "phut": 45,
+  "tu_khoa": "sư đà lĩnh",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-079": {
+  "id": "DT-079",
+  "mua": "Tây Du Ký",
+  "ten": "Lục Nhĩ Mỹ Hầu: con khỉ thứ hai là ai?",
+  "phut": 36,
+  "tu_khoa": "lục nhĩ mỹ hầu",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-080": {
+  "id": "DT-080",
+  "mua": "Tây Du Ký",
+  "ten": "Hồng Hài Nhi và ngọn lửa không dập được",
+  "phut": 34,
+  "tu_khoa": "hồng hài nhi",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-081": {
+  "id": "DT-081",
+  "mua": "Tây Du Ký",
+  "ten": "Bọ cạp tinh ở Nữ Nhi Quốc: vết đốt khiến Phật cũng đau",
+  "phut": 34,
+  "tu_khoa": "bọ cạp tinh",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-082": {
+  "id": "DT-082",
+  "mua": "Tây Du Ký",
+  "ten": "Con trâu xanh trốn khỏi cung Lão Quân",
+  "phut": 32,
+  "tu_khoa": "thanh ngưu tinh",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-083": {
+  "id": "DT-083",
+  "mua": "Tây Du Ký",
+  "ten": "Bảy yêu nhện và con rết nghìn mắt",
+  "phut": 32,
+  "tu_khoa": "nhện tinh bàn tơ động",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-084": {
+  "id": "DT-084",
+  "mua": "Tây Du Ký",
+  "ten": "Kim Mao Hống, thú cưỡi của Quan Âm bỏ trốn",
+  "phut": 30,
+  "tu_khoa": "kim mao hống",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-085": {
+  "id": "DT-085",
+  "mua": "Tây Du Ký",
+  "ten": "Chuột tinh ở động Không Đáy",
+  "phut": 30,
+  "tu_khoa": "chuột tinh động không đáy",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-086": {
+  "id": "DT-086",
+  "mua": "Tây Du Ký",
+  "ten": "Thiên Bồng Nguyên Soái: trước khi là con lợn",
+  "phut": 28,
+  "tu_khoa": "thiên bồng nguyên soái",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-087": {
+  "id": "DT-087",
+  "mua": "Tây Du Ký",
+  "ten": "Con chồn vàng thổi mù mắt Tôn Ngộ Không",
+  "phut": 24,
+  "tu_khoa": "hoàng phong quái",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-088": {
+  "id": "DT-088",
+  "mua": "Cõi Âm",
+  "ten": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?",
+  "phut": 15,
+  "tu_khoa": "cấp bậc âm phủ",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-089": {
+  "id": "DT-089",
+  "mua": "Cõi Âm",
+  "ten": "Vì sao có tới mười Diêm Vương?",
+  "phut": 15,
+  "tu_khoa": "thập điện diêm vương",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-090": {
+  "id": "DT-090",
+  "mua": "Cõi Âm",
+  "ten": "Bát canh Mạnh Bà: người duy nhất không chịu uống",
+  "phut": 14,
+  "tu_khoa": "canh mạnh bà",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-091": {
+  "id": "DT-091",
+  "mua": "Cõi Âm",
+  "ten": "Đường tới cầu Nại Hà phải qua núi chó dữ",
+  "phut": 13,
+  "tu_khoa": "cầu nại hà",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ },
+ "dt-092": {
+  "id": "DT-092",
+  "mua": "Cõi Âm",
+  "ten": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục",
+  "phut": 13,
+  "tu_khoa": "đầu trâu mặt ngựa",
+  "nguon": "DG",
+  "su_that": "xem co_van trong _chu.json"
+ }
+}

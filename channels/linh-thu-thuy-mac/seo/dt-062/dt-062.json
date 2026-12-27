@@ -1,0 +1,87 @@
+{
+ "id": "DT-062",
+ "film": "Ngọ: con Ngựa bị mất đôi cánh",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con ngựa: thiên mã mất đôi cánh vì một cánh cửa",
+ "title_alternatives": [
+  "Năm Ngọ: con Ngựa không bao giờ chịu gõ cửa",
+  "Hai chiếc lông trắng rơi xuống mặt biển"
+ ],
+ "description": "Sự tích con ngựa kể từ ngày nó còn có cánh và chưa có cánh cửa nào cản nổi.\nỞ cổng Long Cung, một ông rùa già hỏi nó một câu rất lễ phép: ngài có hẹn trước không ạ?\n\nNgựa trời bay nhanh nhất, chạy cũng nhanh nhất, và biết rõ cả hai điều ấy. Nó đá cổng Long Cung rồi bay đi, chẳng ngoái lại. Một chiếc lông rơi xuống. Có người nhặt lên, lau khô, và định bụng đem trả.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể ngựa trời xông vào Long Cung, bị cắt cánh rồi đè dưới núi Côn Lôn.\n\nPhần kênh sáng tác: Trong chuyện cũ con rùa chết. Kênh kể khác đi: chiếc lông và cuộc gặp dưới chân núi là phần sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamNgo #ThienMa #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con ngựa",
+ "secondary_keywords": [
+  "năm ngọ",
+  "thiên mã",
+  "ngựa có cánh",
+  "sự tích con ngựa 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "vì sao ngựa mất cánh",
+  "ngựa trời thiên mã",
+  "sự tích con ngựa 12 con giáp",
+  "vì sao ngựa ngủ đứng"
+ ],
+ "tags": [
+  "sự tích con ngựa",
+  "năm ngọ",
+  "thiên mã",
+  "vì sao ngựa mất cánh",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamNgo",
+  "#ThienMa",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "có hẹn không ạ?",
+ "thumbnail_text_options": [
+  "có hẹn không ạ?",
+  "mất đôi cánh",
+  "chưa gõ cửa"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-061",
+   "film": "Tỵ: Rắn từng có bốn chân"
+  },
+  {
+   "id": "DT-060",
+   "film": "Thìn: Rồng mượn sừng Gà Trống rồi không trả"
+  }
+ ],
+ "pinned_comment": "Có ai từng tốt với bạn hơn mức bạn đáng được nhận không?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-062.mp4",
+  "subtitles": "dt-062.srt",
+  "thumbnail": "dt-062.jpg"
+ }
+}

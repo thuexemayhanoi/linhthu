@@ -1,0 +1,87 @@
+{
+ "id": "DT-057",
+ "film": "Sửu: Trâu vốn là sứ giả nhà trời",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con trâu: sứ giả nhà trời nói sai một câu",
+ "title_alternatives": [
+  "Năm Sửu: vì một nắm rơm mà có sừng",
+  "Ăn ba bữa một ngày, lời nhắn làm đổi cả nhà trời"
+ ],
+ "description": "Sự tích con trâu bắt đầu từ một người đưa tin của nhà trời, chưa từng quên câu nào.\nAnh mang lời dặn xuống trần, gặp một con bé đang nhai rơm, rồi đọc sai đúng một chữ.\n\nTrên trời dặn sao, anh sứ giả chỉ việc đọc lại y như thế. Nhưng người đầu tiên anh gặp dưới trần là một đứa trẻ đang đói. Cổng trời đóng lại sau lưng anh. Giữa ruộng nứt, anh cúi nhìn đôi tay mình, và chúng không còn là tay nữa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa có truyện kể vị thần trên trời đưa nhầm lời về số bữa ăn của người trần, nên phải xuống làm trâu cày ruộng.\n\nPhần kênh sáng tác: Con bé, nắm rơm và đôi tay giấu trong ống áo do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamSuu #ConTrau #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con trâu",
+ "secondary_keywords": [
+  "năm sửu",
+  "sự tích con trâu 12 con giáp",
+  "trâu cày ruộng",
+  "con trâu nhà trời",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "sự tích con trâu cày ruộng",
+  "vì sao trâu phải đi cày",
+  "sự tích con trâu 12 con giáp",
+  "vì sao ăn ngày ba bữa"
+ ],
+ "tags": [
+  "sự tích con trâu",
+  "năm sửu",
+  "vì sao trâu phải đi cày",
+  "con trâu nhà trời",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamSuu",
+  "#ConTrau",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "sai một chữ",
+ "thumbnail_text_options": [
+  "sai một chữ",
+  "nắm rơm ấy",
+  "mất đôi tay"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-056",
+   "film": "Tý: vì sao Chuột bé nhất lại đứng đầu?"
+  },
+  {
+   "id": "DT-058",
+   "film": "Dần: ai khắc chữ Vương lên trán Hổ?"
+  }
+ ],
+ "pinned_comment": "Nếu biết nói đúng thì con bé vẫn đói, bạn có đọc sai câu ấy không?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-057.mp4",
+  "subtitles": "dt-057.srt",
+  "thumbnail": "dt-057.jpg"
+ }
+}

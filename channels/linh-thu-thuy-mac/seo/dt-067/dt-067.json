@@ -1,0 +1,88 @@
+{
+ "id": "DT-067",
+ "film": "Mùi: con Dê mang hạt lúa xuống trần",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con dê ngậm năm hạt thóc của nhà trời",
+ "title_alternatives": [
+  "Năm Đinh Mùi: vì sao Dê chỉ kêu be be?",
+  "Con Dê không chịu nói ai mở cổng cho mình"
+ ],
+ "description": "Sự tích con dê nhà trời, kẻ đi qua cổng gác mà không dám mở miệng.\nHồi ấy dưới trần chưa ai biết hạt lúa. Một con bé chia cho con dê nửa nắm cỏ, bữa tối của mình.\n\nTrong ruộng nhà trời có đủ lúa, kê, mì, đậu, vừng, trồng chỉ để ngắm. Nửa đêm, con dê không có túi cũng không có tay. Nó chỉ có mỗi cái miệng. Ra tới cổng thì có người lính gác đứng đó, và bác ấy hỏi nó đi đâu.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể con dê nhà trời thương người, nửa đêm lấy trộm ngũ cốc trong ruộng trời, ngậm trong miệng đem xuống trần, rồi bị Ngọc Hoàng trị tội.\n\nPhần kênh sáng tác: Con bé Na, bác Giữ Ruộng và chuyện trả lại năm hạt do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DinhMui #NamConDe #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con dê",
+ "secondary_keywords": [
+  "năm mùi",
+  "năm đinh mùi",
+  "năm con dê",
+  "sự tích con dê 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "sự tích con dê năm đinh mùi",
+  "sự tích con dê 12 con giáp",
+  "dê lấy trộm ngũ cốc",
+  "năm đinh mùi là năm con gì"
+ ],
+ "tags": [
+  "sự tích con dê",
+  "năm đinh mùi",
+  "năm con dê",
+  "tết đinh mùi",
+  "năm mùi",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DinhMui",
+  "#NamConDe",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đau răng à?",
+ "thumbnail_text_options": [
+  "đau răng à?",
+  "ngậm cái gì?",
+  "đừng ăn vội"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-066",
+   "film": "Hợi: Lợn từng là cậu ấm nhà giàu"
+  },
+  {
+   "id": "DT-057",
+   "film": "Sửu: Trâu vốn là sứ giả nhà trời"
+  }
+ ],
+ "pinned_comment": "Mùng một nhà bạn ăn bữa cơm đầu tiên với những ai? Mình chúc cả nhà một năm no đủ nhé.",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-067.mp4",
+  "subtitles": "dt-067.srt",
+  "thumbnail": "dt-067.jpg"
+ }
+}

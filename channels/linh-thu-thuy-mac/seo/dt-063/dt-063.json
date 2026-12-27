@@ -1,0 +1,87 @@
+{
+ "id": "DT-063",
+ "film": "Thân: Khỉ cứu Hổ khỏi lưới thợ săn",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con khỉ: rừng không có Hổ, Khỉ ra làm vua",
+ "title_alternatives": [
+  "Năm Thân: đêm Khỉ giả tiếng gầm của Hổ",
+  "Ngọn đèn thứ mười ở giữa rừng không có nhà ai"
+ ],
+ "description": "Sự tích con khỉ đứng trong mười hai con giáp bắt đầu từ một ông vua bị treo ngược.\nHổ mắc lưới giữa đêm. Khỉ ngồi trên cành từ chập tối, thấy cả, mà không kêu một tiếng.\n\nMiệng lưới buộc ba lá bùa. Bùa ấy ăn bóng: ai gỡ một lá thì phải để lại một cái bóng. Rừng đêm nay vắng vua, thợ săn thì sắp tới. Con khỉ hay đùa leo lên mỏm đá, ngồi vào đúng chỗ con hổ vẫn ngồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể hổ mắc lưới, khỉ gỡ ra, về sau hổ mang ơn mà xin cho khỉ một chỗ trong mười hai con giáp.\n\nPhần kênh sáng tác: Ngọn đèn thứ mười, ba lá bùa và mấy cái bóng do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThan #ConKhi #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con khỉ",
+ "secondary_keywords": [
+  "năm thân",
+  "khỉ cứu hổ",
+  "khỉ và hổ",
+  "sự tích con khỉ 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "rừng không có hổ khỉ làm vua",
+  "khỉ cứu hổ mắc lưới",
+  "sự tích con khỉ 12 con giáp",
+  "chuyện khỉ và hổ"
+ ],
+ "tags": [
+  "sự tích con khỉ",
+  "năm thân",
+  "khỉ cứu hổ",
+  "khỉ và hổ",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamThan",
+  "#ConKhi",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "vua bị treo",
+ "thumbnail_text_options": [
+  "vua bị treo",
+  "bùa ăn bóng",
+  "ai đang gầm?"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-058",
+   "film": "Dần: ai khắc chữ Vương lên trán Hổ?"
+  },
+  {
+   "id": "DT-064",
+   "film": "Dậu: Gà Trống gọi mặt trời"
+  }
+ ],
+ "pinned_comment": "Nếu gỡ một lá bùa là mất cái bóng của mình, bạn có gỡ không?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-063.mp4",
+  "subtitles": "dt-063.srt",
+  "thumbnail": "dt-063.jpg"
+ }
+}

@@ -1,0 +1,989 @@
+title: Nhiếp Tiểu Thiến|Đừng mời cô ấy|vào phòng
+slug: dt-068
+ma: DT-068
+phut: 32
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+thien | lt:E30 | N13 | Tiểu Thiến,cô gái |
+ninh | ng:F06/G01/H02 | N09 | Ninh Thái Thần,anh Ninh | v.speed=.97
+yen | lt:E43 | N06 | Yến Xích Hà,ông khách râu | v.speed=.96
+tram | ng:F33/G11/H08 | N35 | mụ Trâm Bạc | v.vang=.3
+khe | ng:F06/G09/H03 | N02 | cậu Lan Khê |
+me | ng:F30/G14/H08 | N15 | mẹ Ninh,bà cụ |
+vo | ng:F32/G02/H06 | N14 | chị Ninh,người vợ |
+lao | lt:D74 | N24 | Lão Lão,con Dạ Xoa |
+lai | ng:F34/G08/H04 | N11 | ông lái đò |
+be | ng:F28/G03/H05 | N19 | con bé | o.s=.62
+== @intro | lt:J17 | night | O49 | 3
+@ thien C buon vay
+fx M21@thien*.4
+# Hồi một · Ba tiếng gõ
+## Cửa không cài
+== Phòng trọ trong chùa hoang | lt:K03 | night | O18 | 4
+p L10@-.9,.5
+@ ninh L1 nghi ngoi ; thien OR nghiem dung
+sfx P003*.6 P030*.3
+! full ninh
+N: Nửa đêm, có người gõ cửa.
+sfx P094
+~ 1.4
+N: Ba tiếng, rất khẽ. Ngôi chùa này bỏ hoang đã mười năm.
+~ .8
+! mcu ninh
+THIEN thitham: Anh Ninh ơi.
+~ 1.2
+N: Người gõ cửa gọi đúng họ của anh. Mà anh mới tới đây lúc chiều, chưa nói tên với ai.
+~ 1.4
+NINH: Ai đấy?
+! mcu ninh
+THIEN thitham: Trăng sáng quá, em không ngủ được. Anh cho em vào ngồi một lát.
+~ 1
+! cu ninh
+N: Cửa không cài then. Người ngoài kia chỉ cần đẩy nhẹ là vào. Nhưng cô ấy không đẩy. Cô ấy đứng yên, đợi.
+~ 1
+N: Về sau anh Ninh mới biết, cô ấy phải đợi được mời.
+~ 1.6
+== Trước cổng chùa lúc xế chiều | lt:J17 | dusk | O20 | 3
+@ ninh OL nghiem dung
+@ ninh ->L1 nghiem t=5
+sfx P005*.5 P057*.4
+! track ninh
+N: Chiều hôm ấy, anh học trò Ninh Thái Thần đi ngang phủ Kim Hoa, hết tiền trọ, mới rẽ vào chùa này.
+~ .4
+! est
+N: Tháp cao, điện rộng, mà cỏ mọc lút đầu người. Hai dãy phòng đóng cửa im ỉm. Chỉ riêng một phòng phía nam là khóa mới tinh.
+~ .8
+@ yen R1 nghiem dung >ninh ; ninh nghi dung >yen
+! two ninh yen
+NINH: Chào bác. Chùa này còn sư không ạ?
+YEN: Không.
+NINH: Thế cháu xin trọ thì hỏi ai?
+YEN: Hỏi gió.
+~ .6
+! mcu yen
+YEN: Phòng nào mở được thì ở. Ta họ Yến, ở phòng có khóa. Đêm đừng gọi ta, ta ngủ say lắm.
+! two ninh yen
+NINH: Vâng. Cháu cũng ngủ say.
+YEN nghi: Ngươi có cầm theo nhiều tiền không?
+NINH cuoi: Bác nhìn đế giày cháu thì biết.
+~ .6
+YEN: Ngươi có vợ chưa?
+NINH ngac: Rồi ạ. Vợ cháu đang ốm ở nhà. Sao bác lại hỏi?
+~ .8
+! mcu yen
+YEN: Tham tiền với tham sắc, dính một thứ là không ngủ yên ở đây được đâu.
+~ .6
+N: Nói xong ông vào phòng. Một lát sau, tiếng ngáy vang lên, rung cả song cửa.
+sfx P042*.5
+~ 1.2
+## Chuyện bên kia tường
+== Sau dãy phòng phía bắc | lt:J17 | night | O49 | 5
+@ tram L1 gian dung >thien ; thien R1 buon dung >tram
+fx M23
+sfx P030*.4 P058*.4
+! two tram thien
+N: Đêm ấy trăng sáng. Anh Ninh nằm trong phòng, nghe bên kia tường có tiếng đàn bà nói chuyện.
+TRAM: Sao giờ này mới ra? Lão Lão đợi từ chập tối.
+THIEN: Con chải tóc.
+TRAM gian: Chải cho đẹp vào. Đêm nay có hai mối. Một thằng họ Ninh, một thằng mới tới ở Lan Khê.
+~ .6
+THIEN: Tên đầy đủ là gì ạ?
+TRAM: Hỏi tên làm gì? Gõ cửa, gọi họ, nó mời thì vào. Trước giờ có đứa nào cần ngươi biết tên đâu.
+~ .8
+! mcu thien
+THIEN be: Cũng chẳng có ai hỏi tên con.
+~ 1.4
+! two tram thien
+TRAM: Ngươi bảo gì?
+THIEN: Dạ không. Con đi đây.
+~ .8
+== Trước cửa phòng Ninh | lt:J17 | night | O49 | 5
+@ thien C nghiem dung ; ninh OR nghiem dung
+fx M21@thien*.6
+sfx P003*.4
+! full thien
+N: Vì thế mà có ba tiếng gõ cửa.
+~ .8
+! mcu thien
+THIEN: Anh Ninh ơi. Ngoài này lạnh lắm.
+! cu thien
+NINH vong: Lạnh thì cô về phòng cô đi.
+~ 1
+N: Mười năm nay, chưa có ai trả lời cô như thế.
+~ .8
+THIEN ngac: Em… Đêm hôm có ai thấy đâu mà anh sợ.
+! cu thien
+NINH vong: Tôi thấy. Cô cũng thấy. Thế là hai người thấy rồi.
+~ 1.2
+! cu thien
+THIEN: Em chỉ xin ngồi một lát —
+! mcu thien
+NINH vong gian: Cô không đi thì tôi gọi ông khách phòng nam dậy đấy!
+~ .6
+N: Nghe tới phòng nam, cô gái lùi lại một bước.
+@ thien so dung
+~ 1.2
+== Phòng trọ của Ninh | lt:K03 | night | O49 | 4
+p L10@-.9,.5
+@ ninh L1 nghiem dung ; thien OR nghiem dung
+sfx P094*.7
+! full ninh
+N: Một lúc sau lại có tiếng gõ. Có vật gì đặt xuống ngưỡng cửa, nặng trịch.
+sfx P120*.7
+~ .6
+! mcu ninh
+THIEN thitham: Anh không thích người thì anh nhận cái này. Coi như em xin lỗi.
+~ .8
+N: Anh nhìn qua khe cửa. Một thỏi vàng, to bằng nắm tay.
+~ 1.4
+! mcu ninh
+N: Ở nhà vợ anh đang ốm. Thang thuốc hôm trước anh còn khất tiền.
+~ 1.6
+@ ninh gian aim
+NINH gian: Của không rõ ở đâu ra, đem để bẩn túi tôi!
+sfx P072*.8 P120*.6
+~ .8
+N: Anh nhặt thỏi vàng, ném vèo ra ngoài sân.
+~ 1
+! mcu ninh
+THIEN vong: Người đâu mà như sắt như đá.
+~ 1.2
+N: Tiếng bước chân đi xa dần. Thật ra không hẳn là tiếng bước chân. Nghe giống tiếng váy quệt trên cỏ hơn.
+~ 1.6
+## Cậu Lan Khê
+== Sân chùa buổi sáng | lt:J17 | day | O36 | 3
+@ khe R1 vui dung >ninh ; ninh L1 vui dung >khe
+sfx P055*.5
+! two khe ninh
+KHE vui: Chào huynh! Tôi ở Lan Khê ra, đi thi. Đêm qua huynh có ngủ được không?
+NINH: Cũng tạm. Có người gõ cửa.
+KHE ngac: Ô, cũng gõ cửa huynh à? Con gái phải không? Đẹp phải không?
+~ .6
+NINH: Tôi có mở đâu mà biết đẹp hay xấu.
+KHE cuoi: Huynh dại quá! Đêm nay mà gõ cửa tôi thì tôi pha trà mời vào ngay.
+~ .8
+NINH lo: Này, tôi khuyên thật. Chùa hoang, nửa đêm, lại gọi đúng tên mình. Cậu không thấy lạ à?
+KHE: Lạ thì có lạ. Nhưng mà —
+KHE vui: Đời tôi đã có ai gõ cửa bao giờ đâu.
+~ 1.4
+! full ninh
+N: Câu ấy anh Ninh nhớ mãi.
+~ 1.4
+== Phòng cậu Lan Khê | lt:K03 | dawn | O18 | 6
+p L54@.1,.6*1.4 L52@-.3,.7*1.3 L52@.5,.7*1.3
+@ khe C buon nam
+sfx P003*.6 P136*.4
+! full khe
+N: Sáng hôm sau, cậu Lan Khê nằm trong phòng, lạnh ngắt. Trên chiếu bày một ấm trà với hai cái chén.
+~ 1.4
+@ ninh L2 so dung >khe ; yen R2 nghiem dung >khe
+! two ninh yen
+NINH run: Hôm qua cậu ấy còn khỏe mạnh…
+YEN: Xem lòng bàn chân.
+~ .8
+N: Giữa lòng bàn chân có một cái lỗ, bé bằng mũi dùi. Quanh lỗ chỉ rỉ ra một tí máu. Bao nhiêu máu khác đi đâu cả rồi.
+~ 1.6
+! mcu yen
+YEN: Người hầu của cậu ta nằm phòng bên. Cũng y như thế.
+~ 1
+NINH gian: Bác biết trước, sao bác không nói?
+~ 1
+! two ninh yen
+YEN: Ta nói rồi. Ta nói với từng đứa một, mười năm nay. Tham tiền, tham sắc, thì đừng ngủ ở đây.
+YEN: Đứa nào cũng gật. Đứa nào cũng mở cửa.
+~ 1.8
+# Hồi hai · Tên cô là gì
+## Trong sách có chép
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ ninh L2 nghi dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện này nằm trong bộ Liêu Trai chí dị của Bồ Tùng Linh, viết từ đời Thanh.
+N: Chùa hoang ở Kim Hoa, anh học trò họ Ninh ném vàng ra cửa, cái lỗ trong lòng bàn chân, với ông khách họ Yến. Mấy điều ấy sách đều có chép.
+N: Còn vì sao cô gái cứ phải đứng ngoài cửa mà đợi, là phần kênh Chuyện Linh Thú kể thêm.
+~ 1
+## Gõ cửa lần thứ hai
+== Trước cửa phòng Ninh | lt:J17 | night | O49 | 5
+@ thien C lo dung ; ninh OR nghiem dung
+fx M21@thien*.6
+sfx P094 P003*.4
+! full thien
+N: Đêm thứ ba. Lại ba tiếng gõ.
+~ 1
+! mcu thien
+NINH vong: Lại cô đấy à.
+THIEN: Vâng.
+! cu thien
+NINH vong: Hôm nay cô mang gì tới?
+~ .8
+! mcu thien
+THIEN: Em không mang gì cả.
+~ 1.6
+THIEN: Em tới để bảo anh đi đi. Đi ngay sáng mai, đừng ở lại.
+~ 1.4
+== Trong phòng, bên cánh cửa | lt:K03 | night | O49 | 4
+p L10@-.9,.5
+@ ninh R1 nghi dung ; thien OL buon dung
+! full ninh
+N: Anh Ninh cầm cây đèn, đứng sát cánh cửa.
+NINH: Cậu Lan Khê là do cô?
+~ 1.6
+! mcu ninh
+THIEN thitham: Vâng.
+~ 1.4
+N: Anh đã nghĩ sẵn một câu thật nặng để mắng. Nghĩ từ sáng. Tới lúc ấy thì lại hỏi câu khác.
+~ .8
+! mcu ninh
+NINH: Cô tên gì?
+~ 2.4
+== Ngoài cửa | lt:J17 | night | O50 | 5
+@ thien C ngac dung ; ninh OR nghiem dung
+fx M21@thien*.5
+sfx P003*.3
+! cu thien
+N: Ngoài kia im lặng rất lâu. Anh tưởng cô đi rồi.
+~ 2
+THIEN run: Anh hỏi… em ấy ạ?
+! mcu thien
+NINH vong: Ở đây còn ai nữa đâu.
+~ 1.6
+THIEN nghen: Em họ Nhiếp. Tên là Tiểu Thiến.
+~ 1.2
+N: Đã lâu lắm rồi cô không nói cái tên ấy. Nói xong cô phải nhẩm lại, xem có đúng không.
+~ 2
+! full thien
+THIEN: Em chết năm mười tám tuổi, chôn ở cạnh chùa này. Có một thứ ở dưới gốc cây già, chúng em gọi là Lão Lão.
+THIEN: Nó giữ nắm xương của em. Nó sai gì, em phải làm nấy.
+~ 1
+THIEN: Ai mời em vào thì em lấy dùi chích vào gan bàn chân. Máu là để cho nó uống.
+! cu thien
+NINH vong: Còn thỏi vàng?
+THIEN: Không phải vàng đâu anh. Là xương quỷ. Giữ trong nhà một đêm là nó moi mất tim.
+~ 1.6
+! mcu thien
+THIEN: Em gõ cửa không biết bao nhiêu người. Có mỗi anh là không mở, với không lấy.
+~ 1
+! mcu thien
+NINH vong: Thế sao cô không bỏ đi?
+THIEN: Xương ở đâu thì em ở đấy. Em có chân đâu mà đi.
+~ 1.8
+## Hỏi mượn một cái cuốc
+== Trong phòng, bên cánh cửa | lt:K03 | night | O49 | 4
+p L10@-.9,.5
+@ ninh R1 nghiem dung ; thien OL buon dung
+! full ninh
+THIEN thitham: Đêm mai Lão Lão tự tới. Em không gõ được cửa anh, nên nó giận.
+~ .8
+NINH lo: Nó có phải đợi mời không?
+! mcu ninh
+THIEN thitham: Không. Chỉ có bọn em mới phải đợi mời.
+~ 1.2
+NINH so: Thế thì tôi chết à?
+! mcu ninh
+THIEN thitham: Anh sang ngủ phòng ông khách râu. Cả chùa này, nó chỉ sợ mỗi ông ấy.
+~ 1
+! mcu ninh
+N: Anh Ninh nghĩ một lúc.
+NINH: Xương của cô chôn chỗ nào?
+~ 1.4
+! cu ninh
+THIEN thitham: Dưới cây bạch dương, trên ngọn có tổ quạ.
+NINH: Mai tôi qua đấy.
+~ .8
+! cu ninh
+THIEN thitham: Anh qua đấy làm gì?
+NINH: Tôi về quê. Tiện đường thì đưa cô về luôn.
+~ 2.4
+! cu ninh
+N: Anh đợi mãi không thấy cô trả lời. Mở cửa ra nhìn thì ngoài hiên chẳng còn ai. Chỉ có ngưỡng cửa ướt một khoảng, bằng hai bàn tay.
+~ 2
+## Ông khách ngáy to
+== Trước phòng phía nam | lt:J17 | dusk | O36 | 3
+@ ninh L1 lo dung >yen ; yen R1 nghiem dung >ninh
+sfx P005*.4
+! two ninh yen
+NINH: Bác Yến ơi. Đêm nay cháu xin sang ngủ nhờ.
+YEN: Không.
+NINH: Cháu nằm đất cũng được.
+YEN: Ta ngáy.
+NINH: Cháu biết ạ. Cả chùa đều biết.
+~ .6
+YEN: Ta khó tính.
+NINH: Cái ấy cháu cũng biết ạ.
+~ 1
+! mcu yen
+YEN nghi: Đứa nào mách ngươi sang đây?
+~ .8
+! two ninh yen
+NINH: Cô gõ cửa ạ.
+~ 1.4
+YEN ngac: Nó mách ngươi?
+~ .6
+YEN: Mười năm ta ở đây, chưa thấy nó mách ai bao giờ. Ngươi đã làm gì nó?
+NINH: Cháu hỏi tên cô ấy.
+~ 1.8
+! mcu yen
+N: Ông khách râu nhìn anh Ninh từ đầu xuống chân. Rồi ông tránh sang một bên, mở rộng cánh cửa.
+YEN: Vào đi. Đừng có đụng vào cái hộp.
+~ 1.2
+== Phòng Yến Xích Hà | lt:K03 | night | O05 | 8
+p L105@.1,-.4*1.2
+@ yen R2 nghiem nam ; ninh L2 lo ngoi
+sfx P042*.5
+! two ninh yen
+N: Trên bệ cửa sổ có một cái hộp gỗ dài. Ông Yến đặt lưng xuống là ngáy. Ngáy như người ta kéo gỗ.
+~ 1
+! ins L105
+N: Hộp không khóa. Nhưng anh Ninh để ý, khe nắp hộp thỉnh thoảng lại sáng lên một cái, đúng nhịp ngáy.
+~ 1.4
+! mcu ninh
+N: Hết canh một thì gió ngừng. Dế cũng ngừng.
+sfx P149*.4
+~ 1.6
+== Ngoài cửa sổ | lt:J17 | night | O31 | 5
+@ lao OL gian khom
+@ lao ->C gian rinhcua t=5
+fx M04
+sfx P144*.6 P051*.5
+! full lao
+N: Có vật gì đi trên cỏ. Nó cao hơn mái hiên. Tới sát cửa sổ thì hai con mắt nó sáng lên.
+~ 1.4
+! mcu lao
+LAO vong: Họ Ninh… Ngươi hỏi tên nó làm gì?
+~ 1.4
+== Phòng Yến Xích Hà | lt:K03 | night | O28 | 8
+p L105@.1,-.4*1.2
+@ yen R2 nghiem nam ; ninh L2 so ngoi
+sfx P077*.7
+! mcu ninh
+N: Anh Ninh há miệng định gọi. Không ra tiếng.
+~ .8
+! ins L105
+N: Cái hộp tự mở.
+sfx P098 P126*.5
+fx M30
+~ 1.4
+== Ngoài cửa sổ | lt:J17 | night | O28 | 5
+@ lao C so vay
+fx M32
+sfx P100 P134*.8 P049*.7
+! full lao
+N: Một dải sáng trắng phóng vọt qua song cửa, chém xuống, rồi vụt về. Tất cả chỉ bằng một cái chớp mắt.
+~ 1
+LAO het: Áaaa —
+@ lao ->OL so lao
+~ 1.6
+== Phòng Yến Xích Hà | lt:K03 | night | O49 | 8
+p L105@.1,-.4*1.2
+@ yen R1 nghi ngoi >ninh ; ninh L1 so ngoi >yen
+! two ninh yen
+N: Nắp hộp khép lại. Tiếng ngáy ngừng.
+YEN nghi: Có khách à?
+NINH run: Bác… bác ơi… cái hộp…
+YEN: Ta đã bảo đừng đụng vào.
+NINH run: Cháu có đụng đâu!
+~ .8
+@ yen nghiem dung
+! mcu yen
+N: Ông Yến lấy trong hộp ra một thanh kiếm. Nó dài có hai đốt ngón tay, mỏng như lá hẹ.
+YEN: Vướng cái song đá. Không thì nó chết rồi. Giờ nó chỉ bị thương thôi.
+~ .8
+NINH: Bác là kiếm tiên ạ?
+YEN: Ta là người khó ngủ.
+~ 1.6
+! two ninh yen
+YEN: Trời sắp sáng. Nó còn đau, chưa ra ngay được đâu. Ngươi muốn đào gì thì đào cho nhanh.
+NINH ngac: Sao bác biết cháu định đào?
+YEN: Ngươi mượn ta cái cuốc từ chiều.
+~ 1.4
+# Hồi ba · Chờ với
+## Dưới tổ quạ
+== Gốc cây bạch dương | lt:I03+J17 | dawn | O17 | 4
+p L126@.3,-1.2*.8
+@ ninh L1 nghiem dung ; yen R3 nghiem dung >ninh
+sfx P057*.6 P003*.4
+! est
+N: Cây bạch dương đứng một mình sau chùa. Trên ngọn đúng là có một cái tổ quạ.
+~ 1
+! full ninh
+N: Mộ không có bia. Anh Ninh đào bằng cuốc, rồi đào bằng tay, vì sợ làm vỡ.
+~ 1
+N: Đất bết vào từng ngón. Anh cứ đào được một ít lại dừng, phủi cho sạch, xếp vào cái hũ.
+~ 1.2
+! two ninh yen
+YEN: Ngươi có biết đem nó về nhà thì sao không?
+NINH: Cháu biết. Lão Lão sẽ đi tìm.
+YEN: Thế mà vẫn đem?
+~ .8
+NINH: Bác ơi, cô ấy ở đây mười năm. Bác cũng ở đây mười năm.
+NINH: Hai bên tường sát nhau, mà chẳng ai hỏi ai câu nào.
+~ 2
+! mcu yen
+N: Ông Yến quay đi, giả vờ nhìn tổ quạ.
+~ 1.6
+@ yen ->R1 nghiem dung >ninh
+! two ninh yen
+YEN: Cầm lấy cái này.
+NINH: Túi gì mà rách thế ạ?
+YEN: Túi đựng kiếm của ta. Xưa nay nó nuốt mấy cái đầu yêu quái rồi. Rách, nhưng vẫn còn đói.
+~ 1
+NINH: Bác cho cháu thật ạ? Thế bác lấy gì đựng kiếm?
+YEN: Ta có hộp.
+~ .8
+YEN: Đi đi. Người ngay thẳng thì ít bệnh. Với cả, về nhớ rửa tay.
+~ 1.4
+== Chùa hoang chiều hôm ấy | lt:J17 | dusk | O50 | 5
+@ yen L1 nghi dung ; tram R2 buon dung
+sfx P057*.4 P005*.4
+! two yen tram
+N: Chiều hôm ấy, trong chùa còn lại hai người ở hai bên một bức tường.
+~ 1
+YEN: Này. Bà bên kia.
+~ 1
+TRAM ngac: Ông gọi ai?
+YEN: Ở đây còn ai nữa đâu. Bà tên gì?
+~ 2.2
+! mcu tram
+TRAM: Lâu quá rồi. Tôi… tôi quên mất rồi.
+~ 1.6
+! two yen tram
+YEN: Thế thì ngồi đấy mà nghĩ. Ta có vội đi đâu đâu.
+~ 1
+N: Đêm ấy ông Yến không ngáy.
+~ 2
+## Che cho người không thấy
+== Đường về quê | lt:I16 | day | O21 | 6
+p L104@.5,.3*.8
+@ ninh C nghiem dung
+sfx P002*.4 P055*.3
+! full ninh
+N: Anh Ninh thuê thuyền, rồi đi bộ. Trời nắng to. Anh có mỗi cái ô giấy, đem che cho cái hũ.
+~ 1
+N: Người đi đường cười. Có người hỏi trong hũ có gì. Anh bảo, có khách.
+~ 1.6
+== Trên con đò ngang | lt:I06 | day | O22 | 5
+p L104@.1,.4*.8
+@ ninh L1 nghiem ngoi >lai ; lai R1 vui dung >ninh
+sfx P121*.6 P013*.3
+! two lai ninh
+LAI: Cậu học trò mang mắm về cho vợ à?
+NINH: Dạ không, không phải mắm.
+LAI: Thế dưa muối?
+NINH: Bác chèo nhẹ tay cho cháu với. Khách cháu say sóng.
+~ .8
+! mcu lai
+LAI ngac: Khách nào?
+~ 1
+N: Ông lái đò nhìn cái hũ. Nhìn cái ô che trên hũ. Rồi ông chèo nhẹ hẳn đi, và từ đấy tới bờ không hỏi thêm câu nào.
+~ .8
+! two lai ninh
+N: Lúc lên bến anh trả hai suất tiền. Ông cầm một suất.
+LAI: Khách ngồi yên thế thì lấy tiền làm gì.
+~ 1.6
+== Bên cửa thư phòng nhà Ninh | lt:I16+J01 | dusk | O49 | 6
+p L126@1.1,-.9*.7
+@ ninh L1 buon dung
+sfx P061*.3
+! full ninh
+N: Anh chôn hũ xương ngay cạnh cửa sổ thư phòng, cho cô khỏi vắng. Anh rót một chén rượu xuống đất.
+~ .8
+! mcu ninh
+NINH: Cô Thiến này. Nhà tôi bé, rượu lại nhạt.
+NINH: Thôi thì từ nay cô nghe tôi đọc sách cho đỡ buồn. Đọc sai cô cũng đừng cười.
+~ 1.8
+N: Khấn xong anh quay về. Đi được mấy bước thì nghe sau lưng có người gọi.
+~ 1
+@ thien R2 vui dung >ninh
+fx M21@thien*.4
+THIEN: Chờ em với!
+~ 1.4
+@ ninh ngac dung >thien
+! two ninh thien
+N: Lần này không có cánh cửa nào ở giữa.
+~ 1.6
+NINH ngac: Ban ngày mà cô…
+THIEN vui: Chiều rồi ạ. Nắng nhạt thì em chịu được.
+THIEN vui: Với lại suốt dọc đường anh che ô cho em, em có bị nắng tí nào đâu.
+~ 1.4
+! mcu thien
+THIEN: Anh cho em vào nhà lạy mẹ. Em xin làm con hầu trong nhà, trả ơn anh.
+~ .8
+NINH lo: Cô… đứng đợi tôi một lát. Để tôi vào thưa trước đã.
+~ .8
+THIEN cuoi: Vâng. Đứng đợi thì em quen.
+~ 1.8
+# Hồi bốn · Ngưỡng cửa
+## Nhà này không có chỗ
+== Gian nhà của mẹ | lt:K04 | dusk | O36 | 4
+p L10@-1,.4
+@ me L1 lo ngoi >ninh ; ninh R1 lo dung >me
+sfx P021*.3
+! two me ninh
+ME so: Con đem cái gì về?
+NINH: Dạ, một cô ạ.
+ME: Một cô gì?
+~ .6
+NINH: Một cô… ma.
+~ 1.6
+! mcu me
+ME: Vợ con đang ốm nằm trong kia. Con đi thi. Rồi con đem về cho mẹ một con ma.
+~ 1
+NINH: Con có đỗ đâu mẹ. Nên cũng không gọi là đi thi được.
+ME gian: Còn đùa!
+~ .8
+! two me ninh
+NINH: Mẹ ơi, cô ấy cứu con. Đêm ấy không có cô ấy bảo thì con chết ở Kim Hoa rồi.
+~ 1.2
+== Ngoài sân nhà Ninh | lt:I16+J01 | dusk | O49 | 6
+@ thien R1 lo quaylung ; me L2 lo dung >thien
+sfx P061*.3
+! two me thien
+N: Bà cụ ra tới cửa thì đứng lại. Bà nhìn thấy một cô gái quét sân. Sân sạch bong. Cô quét mà không có tiếng chổi.
+~ 1
+@ thien lo dung >me
+THIEN: Con chào mẹ ạ.
+ME so: Đừng! Đừng có gọi thế!
+~ 1
+THIEN: Vâng… Con chào bà ạ.
+~ 1.2
+! mcu me
+ME: Cô cứu con tôi, tôi biết ơn. Nhưng nhà này có mỗi một thằng con. Tôi già rồi, tôi sợ.
+~ .8
+THIEN: Con hiểu ạ.
+ME: Cô muốn gì thì tôi cúng. Còn cửa thì —
+~ 1
+! two me thien
+THIEN: Con đứng ngoài cửa cũng được, bà ạ. Con không vào đâu.
+~ 1.8
+! mcu me
+N: Cô nói rất nhẹ, không có ý trách. Bà cụ quay vào, cài then. Cài xong bà đứng tựa vào cửa một lúc, không hiểu sao thấy trong bụng khó chịu.
+~ 2
+## Người mở cửa
+== Buồng chị Ninh | lt:K04 | night | O49 | 7
+p L10@-1,.4
+@ vo L1 buon ngoi ; thien OR lo dung
+sfx P078*.6 P006*.5
+! full vo
+N: Đêm mưa. Chị Ninh ốm đã lâu, ngủ được một chốc lại ho.
+~ .8
+N: Chị nghe ngoài hiên có người đang hứng nước dột. Có người xếp lại đống củi cho khỏi ướt. Có người đứng.
+~ 1
+VO: Ai ngoài ấy?
+! cu vo
+THIEN thitham: Con… Em ạ. Em làm chị thức à?
+~ 1.2
+! mcu vo
+VO nghi: Cô Thiến phải không? Anh ấy kể với tôi rồi.
+~ .8
+VO: Trời đất. Mưa to thế này mà cô đứng mãi ngoài hiên à?
+! mcu vo
+THIEN thitham: Em không biết lạnh đâu chị.
+~ 1.4
+VO: Nhưng tôi biết. Tôi nằm trong này nhìn ra, tôi thấy lạnh.
+~ 1.6
+N: Chị vịn vào tường, đi từng bước ra tới cửa. Then cửa nặng quá, chị phải kéo hai lần.
+sfx P095
+~ 1
+@ vo ->C hien dung
+sfx P091*.6
+VO: Vào đi.
+~ 2.4
+== Ngưỡng cửa | lt:K04 | night | O50 | 7
+p L10@-1,.4
+@ vo L1 hien dung >thien ; thien R1 ngac dung >vo
+! two vo thien
+N: Tiểu Thiến đứng trước ngưỡng cửa. Mười năm nay cô được mời vào rất nhiều phòng. Lần nào cô cũng giấu một cái dùi trong tay áo.
+~ 1.4
+! cu thien
+N: Đêm ấy tay cô không cầm gì cả. Thành ra cô không biết để tay vào đâu.
+~ 2
+! two vo thien
+VO cuoi: Cô vào nhanh lên. Tôi đứng nữa là tôi ngã đấy.
+@ thien ->.35,.2 lo dung >vo
+~ .6
+N: Cô vội chạy vào đỡ.
+~ 1.4
+VO: Tay cô lạnh thật.
+THIEN: Em xin lỗi chị.
+VO hien: Không. Tôi đang sốt. Mát lắm.
+~ 2.4
+## Việc nhà của một con ma
+== Bếp nhà Ninh | lt:K02 | dawn | O35 | 3
+p L10@-1.2,.4
+@ thien L1 vui dung >me ; me R1 nghi dung >thien
+sfx P021*.5 P153*.3
+! two thien me
+N: Sáng ra, bà cụ xuống bếp thì cơm đã chín, nước đã đun, bát đã úp. Chỉ thiếu mỗi muối.
+ME nghi: Cô nấu mà cô không nếm à?
+THIEN: Con không ăn được ạ. Con ngửi thôi.
+~ .6
+ME: Ngửi mà biết chín?
+THIEN: Vâng. Cơm chín thì mùi nó ấm.
+~ 1.4
+! mcu me
+N: Bà cụ định nói gì đấy, rồi thôi. Bà lẳng lặng bỏ muối vào nồi canh.
+~ 1.2
+== Thư phòng ban đêm | lt:K01 | night | O49 | 5
+p L10@.2,.4
+@ ninh L1 nghiem ngoi ; thien R2 lo dung >ninh
+sfx P113*.4
+! two ninh thien
+N: Tối nào cô cũng sang thư phòng nghe anh Ninh đọc sách. Có điều cô đứng tận ngoài cửa.
+NINH: Sao cô không vào? Có ai cấm đâu.
+~ .8
+THIEN so: Trong ấy có cái gì… nó đang nhìn em.
+~ 1
+NINH nghi: À. Cái túi của bác Yến.
+~ .6
+! mcu ninh
+N: Anh đem cái túi rách cất vào hòm. Lúc ấy cô mới bước qua ngưỡng cửa.
+~ 1
+@ thien ->R1 vui dung >ninh
+! two ninh thien
+THIEN: Hồi nhỏ em thuộc kinh Lăng Nghiêm. Giờ quên quá nửa rồi. Anh dạy lại cho em được không?
+NINH ngac: Ma mà cũng học kinh à?
+THIEN: Ma thì mới cần chứ anh.
+~ 1.6
+N: Đọc tới canh ba, anh Ninh buồn ngủ díp mắt. Cô thì chưa muốn về.
+~ .8
+NINH: Khuya rồi, cô về nghỉ đi.
+~ 1.4
+! cu thien
+THIEN be: Mộ mới ở chỗ lạ. Em hơi sợ.
+~ 1.4
+N: Con ma ấy sợ ngủ một mình.
+~ 2
+! two ninh thien
+NINH: Nhà không còn giường nào. Với lại mẹ…
+THIEN cuoi: Vâng, em biết rồi mà. Em về mộ em đây.
+@ thien ->OR buon di
+~ .8
+N: Cô đi ra tới cửa thì chân cứ ríu lại. Qua khỏi bậc thềm là không thấy đâu nữa.
+~ 2
+## Bát cháo loãng
+== Buồng chị Ninh | lt:K04 | dusk | O35 | 7
+p L10@-1,.4
+@ vo L1 hien ngoi >thien ; thien R1 lo ngoi >vo
+sfx P021*.4
+! two vo thien
+N: Nửa năm. Tiểu Thiến sắc thuốc, giặt áo, chải đầu cho chị Ninh. Chị Ninh thì cứ tới bữa lại hỏi một câu.
+VO: Hôm nay cô ăn thử chưa?
+THIEN: Em chưa ạ.
+VO: Một thìa thôi. Cháo loãng tôi nấu đấy.
+~ .8
+THIEN lo: Chị ơi, em mà ăn vào thì nó rơi ra mất.
+VO cuoi: Rơi thì tôi lau.
+~ 1.4
+! mcu thien
+N: Cô cầm cái thìa. Nhắm mắt. Nuốt.
+~ 2
+THIEN ngac: Ơ…
+VO lo: Sao? Khó chịu à?
+~ 1.4
+! cu thien
+THIEN nghen: Nó nóng, chị ạ.
+~ 1.8
+THIEN nghen: Em quên mất là nó nóng.
+~ 2.6
+! full vo
+N: Cô ngồi khóc một lúc lâu, tay vẫn giữ khư khư cái thìa. Từ hôm ấy, mỗi ngày cô ăn được một thìa.
+~ 2
+== Trước gương nhà chị Ninh | lt:K04 | dusk | O49 | 7
+p L75@.1,.5*1.2
+@ vo L1 vui ngoi >thien ; thien R1 lo ngoi >vo
+! two vo thien
+N: Có hôm chị Ninh khỏe hơn một chút, chị kéo cô ngồi xuống trước gương.
+VO: Để tôi vấn tóc cho. Tóc đẹp thế này mà ngày nào cũng xõa.
+THIEN lo: Chị ơi, em không soi gương được đâu.
+~ .8
+! mcu vo
+N: Chị Ninh nhìn vào gương. Trong gương chỉ có mỗi mình chị, với một cái trâm lơ lửng.
+~ 1.2
+VO cuoi: Càng hay. Thế thì tôi khen, cô phải tin.
+~ .8
+! two vo thien
+THIEN cuoi: Vâng ạ. Chị đã bảo đẹp thì chắc là em đẹp thật.
+VO: Sau này có bóng rồi, nhớ soi lại. Xem tôi nói có đúng không.
+~ 2
+# Hồi năm · Giữ lửa hộ tôi
+## Đừng về vội
+== Gian nhà của mẹ | lt:K04 | night | O36 | 4
+p L10@-1,.4
+@ me L1 nghi ngoi >thien ; thien R1 hien dung >me
+sfx P009*.5 P007*.5
+! two me thien
+N: Bà cụ có một lệ. Cứ hết canh một là bà bảo cô về. Đêm nào cũng thế, không sai đêm nào.
+~ .6
+N: Đêm ấy mưa to. Nước ngoài đồng dâng lên trắng xóa.
+THIEN: Khuya rồi. Con xin phép bà con về ạ.
+~ 1
+! mcu me
+N: Về đâu thì bà cụ biết. Về cái hố cạnh cửa sổ thư phòng. Đêm nay chắc trong ấy toàn nước.
+~ 2
+ME: Cô này.
+THIEN: Dạ?
+~ 1
+ME: Cái áo của tôi rách chỗ nách. Cô khâu hộ tôi.
+THIEN: Vâng, mai con khâu —
+ME gian: Khâu ngay bây giờ. Khâu cho kỹ. Khâu tới sáng cũng được.
+~ 2.4
+! cu thien
+N: Cô nhìn cái áo. Nó chỉ bung có hai mũi chỉ.
+~ 1.8
+THIEN nghen: Vâng ạ.
+~ 2.4
+## Cây đèn của chị
+== Buồng chị Ninh | lt:K04 | night | O50 | 7
+p L10@.1,.5
+@ vo L1 buon ngoi >thien ; thien R1 buon quyviet >vo
+sfx P003*.3
+! two vo thien
+N: Mùa đông năm ấy, chị Ninh yếu hẳn. Một đêm chị gọi cô lại gần.
+VO: Cô Thiến. Tôi hỏi thật. Chết có đau không?
+~ 2
+THIEN: Lúc ấy thì không chị ạ.
+~ .8
+THIEN: Sau đấy mới đau. Đau vì chẳng ai gọi mình nữa.
+~ 2.4
+! mcu vo
+VO hien: Thế thì cô gọi tôi nhé. Thỉnh thoảng thôi.
+~ 2
+! two vo thien
+THIEN nghen: Chị đừng nói thế. Em đi tìm thuốc cho chị. Em đi được ban đêm, em đi xa lắm —
+VO: Ngồi xuống đây.
+~ 1.2
+VO: Cô nhìn cây đèn kia. Từ ngày về nhà này tôi thắp nó. Anh ấy đọc sách, mẹ khâu áo, đều nhờ nó cả.
+VO: Tôi mệt rồi. Cô giữ lửa hộ tôi.
+~ 2.6
+! cu thien
+THIEN nghen: Ma thì giữ lửa làm sao được hả chị?
+~ 1.6
+VO hien: Thì cô cứ thử. Cháo cô còn ăn được cơ mà.
+~ 3
+== Buồng trống | lt:K04 | dawn | O50 | 7
+p L10@.1,.5
+@ thien C buon ngoi
+sfx P055*.2
+! full thien
+N: Sáng hôm sau, người trong nhà vào thì chị Ninh đi rồi. Đi rất nhẹ.
+~ 1.4
+N: Tiểu Thiến ngồi bên giường, hai tay che quanh cây đèn. Cô che suốt đêm. Lửa vẫn cháy.
+~ 2.8
+## Tới lượt bà cụ
+== Hiên nhà, một năm sau | lt:I16+J01 | dusk | O49 | 6
+@ me L1 buon dung >thien ; thien R1 hien dung >me
+sfx P061*.3
+! two me thien
+N: Một năm trôi qua. Tối nào cô cũng thắp đèn. Tối nào cô cũng đứng ở hiên, gọi khẽ một tiếng, chị ơi.
+~ 1.4
+ME: Cô ăn được mấy thìa rồi?
+THIEN: Dạ, một bát ạ.
+ME ngac: Một bát cơ à?
+~ .8
+ME nghi: Thế ban ngày?
+THIEN: Ban ngày con ra được tới giếng rồi ạ. Bà có thấy con có bóng không?
+~ 1.4
+! mcu me
+N: Bà cụ nhìn xuống sân. Dưới chân cô có một cái bóng. Mờ thôi, nhưng có.
+~ 2
+ME: Cô Thiến. Tôi hỏi cái này, cô đừng giận.
+ME: Con ma với con người… có sinh con được không?
+~ 1.8
+! two me thien
+THIEN lo: Con không giấu bà. Con đã xuống xem sổ.
+THIEN lo: Sổ ghi anh Ninh có ba người con, đều đỗ đạt. Lấy vợ là ma cũng không gạch được.
+~ 1.4
+ME: Cô đã xuống tận dưới ấy mà xem à?
+THIEN: Vâng.
+~ .8
+ME: Tức là cô cũng nghĩ tới rồi.
+~ 1.6
+! cu thien
+N: Người ta bảo ma thì không đỏ mặt được. Chuyện ấy không đúng.
+~ 2.6
+== Ngày cưới | lt:K10 | night | O25 | 5
+p L08@-1.6,.2 L08@1.6,.2
+@ ninh L1 vui dung >thien ; thien R1 vui dung >ninh ; me R3 vui dung >thien ; khe OL
+sfx P085*.4 P093*.3
+! two ninh thien
+N: Đám cưới nhà Ninh đông nghịt. Cả họ kéo tới xem mặt con ma. Ai cũng thủ sẵn một nắm gạo với muối trong túi áo.
+~ 1
+! full thien
+N: Cô dâu ra chào. Cả nhà im phăng phắc.
+~ 1.4
+N: Trước lúc ra, cô có soi gương. Trong gương có người thật. Cô nhìn rất lâu, rồi nói khẽ, chị nói đúng.
+~ 1.4
+N: Có bà thím đánh rơi nắm muối. Bà bảo, ma gì mà ma, tiên đấy chứ.
+~ 1.6
+! two ninh thien
+NINH vui: Cô có run không?
+THIEN cuoi: Có. Từ hồi sống tới giờ mới lại run thế này.
+~ 2.4
+# Hồi sáu · Gõ cửa lần cuối
+## Nó đang đi tới
+== Thư phòng cuối thu | lt:K01 | night | O49 | 5
+p L10@.2,.4
+@ thien L1 so dung ; ninh R1 nghi ngoi >thien
+sfx P003*.5
+! two ninh thien
+N: Sống như thế được ba năm. Rồi một tối cuối thu, Tiểu Thiến đang vẽ hoa mai thì dừng bút.
+THIEN: Cái túi của bác Yến đâu rồi anh?
+NINH: Vẫn trong hòm. Em sợ nó lắm cơ mà.
+~ .8
+THIEN: Giờ em ăn cơm người đã lâu, em không sợ nữa. Anh treo nó lên đầu giường đi.
+~ 1
+NINH lo: Có chuyện gì?
+~ 1.2
+! cu thien
+THIEN: Ba hôm nay tim em cứ đập thình thịch. Mà em thì mới có lại tim.
+~ 1.4
+THIEN so: Vết thương của Lão Lão lành rồi. Nó đang đi từ Kim Hoa về đây.
+~ 2
+== Buồng ngủ canh khuya | lt:K04 | night | O31 | 4
+p L10@.1,.5
+@ thien L1 so ngoi ; ninh R1 lo ngoi >thien ; lao OR gian dung
+sfx P144*.4
+! two thien ninh
+N: Túi treo trước cửa. Hai vợ chồng thức. Canh một qua. Canh hai qua. Dế ngừng kêu.
+~ 1.8
+sfx P094
+N: Ba tiếng gõ cửa.
+~ 1.6
+! mcu thien
+LAO thitham: Tiểu Thiến ơi.
+~ 1.8
+N: Lần đầu tiên trong đời, cô là người ngồi bên trong.
+~ 2
+## Giọng của mẹ
+== Ngoài cửa buồng | lt:I16+J01 | night | O31 | 6
+@ lao C gian rinhcua
+fx M04
+sfx P051*.5
+! full lao
+LAO vong: Ngươi quên ai cho ngươi ăn, ai cho ngươi áo đẹp rồi à?
+~ 1.2
+LAO vong: Nhà người ta tử tế với ngươi là vì chưa biết.
+LAO vong: Ta kể cho bà già kia nghe nhé? Kể từng cái gan bàn chân một —
+~ 1.6
+== Buồng ngủ canh khuya | lt:K04 | night | O31 | 4
+p L10@.1,.5
+@ thien L1 buon ngoi ; ninh R1 gian dung >thien ; me OR lo dung
+! mcu thien
+N: Tiểu Thiến bịt tai lại.
+~ 1.4
+! two thien ninh
+NINH: Em đừng nghe nó.
+THIEN nghen: Nhưng nó nói thật mà anh. Cậu Lan Khê bày sẵn hai cái chén. Cậu ấy còn rót trà cho em.
+~ 2.4
+N: Bên ngoài im. Im lâu lắm. Rồi có tiếng khác.
+~ 1.4
+! mcu thien
+ME thitham: Thiến ơi. Mở cửa cho mẹ. Mẹ ngã ngoài sân rồi.
+~ 1.8
+@ thien ngac dung
+! full thien
+N: Đúng là giọng bà cụ. Đúng cả tiếng run. Tiểu Thiến chạy ra tới cửa, tay đã đặt lên then.
+~ 1.6
+! cu thien
+N: Rồi cô dừng lại.
+~ 1.2
+N: Ba năm nay bà cụ thương cô, ai cũng biết. Nhưng bà chưa một lần nào xưng mẹ.
+~ 2.4
+== Gian ngoài | lt:K04 | night | O50 | 4
+p L10@-1,.4
+@ me L1 lo dung >thien ; thien R1 ngac dung >me
+sfx P077*.5
+! two me thien
+N: Từ buồng trong, có người đi ra. Tóc bạc xõa xuống vai, chân không kịp xỏ guốc.
+~ 1
+ME: Con đừng mở!
+~ 1.6
+@ thien khoc >me
+! cu thien
+N: Con. Bà vừa gọi cô là con.
+~ 2.4
+! two me thien
+ME: Mẹ đây. Mẹ ở trong này. Cái đứa ngoài kia nó nói gì, mẹ nghe cả rồi.
+~ 1.4
+THIEN nghen: Mẹ… nghe cả rồi ạ?
+ME: Ngày trước người ta cầm tay con mà bắt làm.
+ME: Bây giờ thì tay con làm gì, mẹ nhìn thấy hết. Ba năm nay ngày nào mẹ cũng nhìn.
+~ 2.6
+## Cái túi còn đói
+== Ngoài cửa buồng | lt:I16+J01 | night | O28 | 6
+@ lao C gian dam
+fx M04
+sfx P137*.8 P092
+! full lao
+LAO het: Không mở thì ta vào!
+~ 1
+sfx P135
+== Buồng ngủ canh khuya | lt:K04 | night | O28 | 4
+@ lao R1 gian voi >thien ; thien L1 so dung ; ninh L3 gian dung >lao
+sfx P134*.6
+! two lao thien
+N: Cánh cửa bật tung. Hai mắt sáng rực, lưỡi đỏ, móng dài. Nó thò tay về phía Tiểu Thiến.
+~ 1
+! mcu lao
+N: Rồi nó trông thấy cái túi rách treo trước cửa. Nó khựng lại. Nó nhớ mùi thanh kiếm.
+~ 1.2
+LAO gian: Túi rỗng. Túi rỗng thì làm gì được ta!
+sfx P116*.8
+N: Nó giật cái túi xuống, định xé.
+~ 1
+! full lao
+fx M30@lao
+sfx P139 P133*.8
+N: Cái túi phồng lên, to bằng cái bồ thóc. Trong miệng túi, có một cánh tay thò ra, túm lấy cổ con Dạ Xoa.
+~ .8
+@ lao so vay
+LAO het: Bỏ ra! Bỏ ta —
+sfx P049*.7 P138
+~ .6
+@ -lao
+fx M32
+sfx P135*.7
+~ 1.6
+! two thien ninh
+N: Im bặt. Cái túi rơi xuống đất, xẹp lép như cũ.
+~ 1.6
+@ ninh ->R1 lo dung >thien
+NINH run: Xong… xong rồi à?
+~ 1
+N: Anh Ninh nhặt túi, dốc ngược. Chảy ra mấy đấu nước trong.
+sfx P117*.8
+~ 1.4
+N: Mười năm, bao nhiêu người, bao nhiêu máu. Cuối cùng dốc ra chỉ có thế.
+~ 2.4
+## Cháu tên gì
+== Hiên nhà Ninh, đêm mưa | lt:I16+J01 | night | O49 | 6
+p L10@-.6,.3
+@ thien L1 hien dung
+sfx P006*.6
+! full thien
+N: Về sau anh Ninh thi đỗ. Nhà có ba đứa con, đúng như trong sổ. Sách chép tới đấy là hết.
+~ 1.2
+N: Kênh kể thêm một chuyện nhỏ. Nhà ấy có một lệ lạ, đêm nào mưa cũng để một cây đèn ngoài hiên.
+~ 1.6
+sfx P094*.6
+~ 1.4
+@ be R1 lo dung >thien
+fx M21@be*.5
+! two thien be
+N: Ngoài mưa có một đứa bé đứng. Áo nó không ướt.
+~ 1.4
+BE run: Cô ơi… Cháu thấy có đèn. Cháu đứng đây một lát có được không ạ?
+~ 1.6
+@ thien hien quyviet >be
+! mcu thien
+N: Tiểu Thiến ngồi xuống cho ngang tầm mắt nó. Cô hỏi đúng cái câu mà ngày xưa có người đã hỏi cô.
+~ 1.4
+THIEN hien: Cháu tên gì?
+~ 2.6
+! est
+N: Rồi cô mở rộng cánh cửa.
+~ 2.4

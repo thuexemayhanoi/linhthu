@@ -1,0 +1,87 @@
+{
+ "id": "DT-061",
+ "film": "Tỵ: Rắn từng có bốn chân",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sự tích con rắn: ngày trước Rắn từng có bốn chân",
+ "title_alternatives": [
+  "Năm Tỵ: hàng dấu chân dừng lại giữa bờ ao",
+  "Con Ếch có chân mới, con Rắn thì mất"
+ ],
+ "description": "Sự tích con rắn mở ra bằng một hàng dấu chân dừng lại ngay giữa bờ ao.\nẾch bỗng có bốn cái chân mới tinh, Rắn thì vừa mất bốn cái. Cả đầm đoán ngay ra kẻ trộm, và đoán sai.\n\nRắn từng chạy nhanh nhất vùng. Nó biết thế, nên việc gì cũng để mai. Chỉ có một thằng bé ở nhà giữ đê là tin nó. Rồi một đêm nước lên, từ đê sang làng phải qua ba quả đồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể rắn vốn có chân, vì lười nên chân về tay ếch. Chuyện ấy dùng để cắt nghĩa vì sao rắn đứng thứ sáu.\n\nPhần kênh sáng tác: Đêm nước lên và chuyện ba quả đồi do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ConRan #NamConRan #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "sự tích con rắn",
+ "secondary_keywords": [
+  "năm tỵ",
+  "rắn có chân",
+  "rắn và ếch",
+  "sự tích con rắn 12 con giáp",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "vì sao rắn không có chân",
+  "ngày xưa rắn có chân",
+  "sự tích con rắn 12 con giáp",
+  "rắn và ếch truyện dân gian"
+ ],
+ "tags": [
+  "sự tích con rắn",
+  "năm tỵ",
+  "vì sao rắn không có chân",
+  "rắn và ếch",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ConRan",
+  "#NamConRan",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai lấy chân?",
+ "thumbnail_text_options": [
+  "ai lấy chân?",
+  "để mai nhé",
+  "mất bốn chân"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-062",
+   "film": "Ngọ: con Ngựa bị mất đôi cánh"
+  },
+  {
+   "id": "DT-060",
+   "film": "Thìn: Rồng mượn sừng Gà Trống rồi không trả"
+  }
+ ],
+ "pinned_comment": "Có việc nào bạn cứ để mai, rồi có hôm thấy tiếc không?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-061.mp4",
+  "subtitles": "dt-061.srt",
+  "thumbnail": "dt-061.jpg"
+ }
+}

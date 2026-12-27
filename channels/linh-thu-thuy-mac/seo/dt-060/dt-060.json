@@ -1,0 +1,88 @@
+{
+ "id": "DT-060",
+ "film": "Thìn: Rồng mượn sừng Gà Trống rồi không trả",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Rồng mượn sừng Gà rồi không trả, chuyện năm Thìn",
+ "title_alternatives": [
+  "Năm Thìn: con Rồng điếc và đôi sừng của người khác",
+  "Sáng nào Gà cũng gáy ra biển để đòi nợ"
+ ],
+ "description": "Rồng mượn sừng Gà để lên trời, hẹn một hôm, rồi lặn xuống biển không trả.\nTừ đó sáng nào con gà trống cũng quay mặt ra biển mà gọi. Vì sao Rồng im lặng?\n\nNgày ấy trên đầu gà trống có một đôi sừng rất đẹp. Còn con Rồng thì dài hơn nếp nhà mà đầu trống trơn, tai lại điếc. Rết đứng ra bảo lãnh, Gà cho mượn đúng một hôm. Đeo sừng vào, lần đầu tiên Rồng nghe được tiếng người ta gọi mưa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể truyền miệng chuyện rồng mượn sừng của gà rồi không trả. Bản thảo cương mục chép tai rồng nghe kém, và trên đầu rồng có vật gọi là xích mộc, thiếu nó thì rồng không lên trời được.\n\nPhần kênh sáng tác: Lý do Rồng không trả và những gì nó nghe thấy do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp; Bản thảo cương mục, mục Long.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamThin #ConRong #12ConGiap #ChuyenLinhThu",
+ "primary_keyword": "rồng mượn sừng gà",
+ "secondary_keywords": [
+  "năm thìn",
+  "sự tích con rồng",
+  "sừng rồng",
+  "gà trống đòi sừng",
+  "12 con giáp"
+ ],
+ "long_tail_keywords": [
+  "rồng mượn sừng gà trống",
+  "vì sao gà gáy buổi sáng",
+  "vì sao gà ăn rết",
+  "sự tích con rồng 12 con giáp"
+ ],
+ "tags": [
+  "rồng mượn sừng gà",
+  "năm thìn",
+  "sự tích con rồng",
+  "vì sao gà ăn rết",
+  "12 con giáp",
+  "truyền thuyết 12 con giáp",
+  "hoạt hình 12 con giáp",
+  "truyện dân gian",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#NamThin",
+  "#ConRong",
+  "#12ConGiap",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "trả sừng đây!",
+ "thumbnail_text_options": [
+  "trả sừng đây!",
+  "ai đứng bảo lãnh",
+  "rồng bị điếc"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "12 con giáp",
+ "end_screen": [
+  {
+   "id": "DT-064",
+   "film": "Dậu: Gà Trống gọi mặt trời"
+  },
+  {
+   "id": "DT-061",
+   "film": "Tỵ: Rắn từng có bốn chân"
+  }
+ ],
+ "pinned_comment": "Mượn đồ của bạn rồi mới biết nó cứu được nhiều người, bạn sẽ làm gì khi tới hạn trả?",
+ "sources": [
+  "Truyện dân gian về mười hai con giáp",
+  "Bản thảo cương mục, mục Long"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-060.mp4",
+  "subtitles": "dt-060.srt",
+  "thumbnail": "dt-060.jpg"
+ }
+}

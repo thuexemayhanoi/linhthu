@@ -45,7 +45,7 @@ def mot(k, F):
     if not 3 <= len(d['hashtags']) <= 5 or any(not re.fullmatch(r'#\w+', h) or h not in m for h in d['hashtags']): E.append('hashtag sai')
     if not 2 <= len(d['thumbnail_text'].split()) <= 5: E.append('chữ thumbnail phải 2–5 từ')
     if d['target_minutes'] != F['phut'] or d['playlist'] != F['mua']: E.append('phút hoặc mùa lệch Matrix')
-    if any(e['id'].lower() == k or not re.fullmatch(r'DT-0[0-5]\d', e['id']) for e in d['end_screen']) or not d['end_screen']: E.append('màn hình kết sai')
+    if any(e['id'].lower() == k or not re.fullmatch(r'DT-0\d\d', e['id']) for e in d['end_screen']) or not d['end_screen']: E.append('màn hình kết sai')
     if d.get('ai_voice') is not True: E.append('thiếu ai_voice')
     het = json.dumps(d, ensure_ascii=False).lower(); E += ['LỘ tên giọng máy'] * any(x in het for x in TEN_CAM)
     if os.path.exists(p + '.jpg'):
