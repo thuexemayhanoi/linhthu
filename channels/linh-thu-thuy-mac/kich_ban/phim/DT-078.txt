@@ -1,0 +1,667 @@
+title: Sư Đà Lĩnh|Thành phố|không ai có bóng
+slug: dt-078
+ma: DT-078
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới,chú Lợn |
+sa | lt:E09 | N29 | Sa Tăng |
+bang | lt:D77 | N06 | Đại Bàng,con đại bàng | o.s=1.2
+su | lt:D78 | N21 | Thanh Sư,con sư tử |
+voi | lt:D79 | N32 | Bạch Tượng,con voi |
+be | ng:F32/G04/H01 | N19 | con bé bán đèn | o.s=.6
+toan | lt:D84 | N22 | tiểu yêu,lính chồn | o.s=.8
+gia | lt:D84 | N27 | Ngộ Không giả lính | o.s=.8
+kim | lt:E46 | N38 | ông lão tóc bạc,Thái Bạch Kim Tinh | v.vang=.2
+phat | lt:E35 | N08 | Phật Như Lai |
+== @intro | lt:J02+I04 | night | O28 | 5
+@ bang C nghiem xoecanh
+# Hồi một · Phố đèn
+## Mua đèn không, chú khỉ?
+== Phố đêm trong thành | lt:J07+I04 | night | O28 | 6
+@ ngo C nghi dung ; be OR vui dung hold=L09 ; bang XL nghiem dau
+sfx P001*.3 P107*.4
+! full ngo
+N: Nửa đêm, cả thành phố còn sáng đèn. Có người đi, có người bán hàng. Tôn Ngộ Không đứng giữa phố, nhìn xuống đất.
+~ 1
+@ be ->R2 vui t=3
+! two ngo be
+BE: Chú khỉ ơi, mua đèn không?
+NGO: Này. Bóng của cháu đâu?
+~ 1.2
+! mcu be
+BE: Bóng gì ạ?
+~ 1
+! ms bang
+N: Đèn sáng như thế. Mà dưới chân cả nghìn người ở đây, không ai có bóng.
+~ 2.2
+== Chân núi Sư Đà, ba ngày trước | lt:I04 | day | O41 | 6
+@ thay C lo dung ; ngo L2 vui vacgay ; bat R2 lo chongcao ; sa R4 nghiem ganh ; kim OL lo dung
+sfx P001*.4 P039*.4
+! two thay ngo
+N: Ba ngày trước, thầy trò Đường Tăng đi lấy kinh, tới chân một ngọn núi rất cao.
+@ kim ->L4 lo t=2.5
+KIM: Mấy vị ơi! Đừng đi đường này!
+~ .6
+! two kim ngo
+NGO: Sao thế cụ?
+KIM: Trên núi có ba đại vương. Dưới tay có bốn vạn tám nghìn lính. Có tên có tuổi, chưa kể lũ lặt vặt.
+~ .8
+! mcu bat
+BAT: Thầy ơi, con đau bụng.
+~ .6
+! mcu ngo
+NGO cuoi: Cụ đếm nhầm rồi. Từ mai chỉ còn ba tên thôi!
+~ 1.4
+! two kim ngo
+KIM: Tên thứ ba không giống hai tên kia. Bốn mươi vạn dặm, nó vỗ cánh hai cái là tới.
+~ .8
+N: Ngộ Không vẫn cười. Nhưng anh nhìn ông cụ kỹ hơn. Ông cụ có một sợi râu quên không hóa phép, sáng như sao.
+~ 1
+NGO: Cảm ơn ông Kim Tinh nhé.
+~ 2
+== Dưới gốc cây | lt:I04 | dusk | O36 | 6
+@ ngo L1 vui dung >bat ; bat R1 lo ngoi >ngo ; sa R3 nghiem dungsan ; thay L3 lo ngoi
+sfx P021*.4
+! two ngo bat
+NGO: Chú Lợn lên núi dò đường nhé.
+BAT: Em? Em nặng, đi kêu lắm.
+NGO: Thế chú Sa.
+BAT: Chú ấy còn phải trông hành lý. Mà hành lý có đồ ăn, em phải trông chú ấy.
+~ 1
+! mcu sa
+SA: Nhị sư huynh nói phải.
+~ .8
+! mcu ngo
+NGO: Chú nào cũng bảo ai nói cũng phải, thì lão Tôn đi!
+~ .8
+! mcu thay
+THAY: Ngộ Không. Đi rồi về. Đừng gây sự.
+NGO: Con có bao giờ gây sự đâu ạ?
+~ 1.4
+! group
+N: Không ai trả lời câu ấy.
+~ 1.8
+## Lính tuần núi
+== Đường tuần tra | lt:I04 | dusk | O31 | 7
+@ toan L2 vui dung ; ngo R3 vui dung >toan
+sfx P109*.5 P066*.3
+! full toan
+N: Trên núi có một anh lính chồn đi tuần, vừa gõ mõ vừa hát.
+TOAN: Ai đi tuần, coi chừng ruồi! Tôn Ngộ Không biết hóa ruồi đấy!
+~ .8
+! full ngo
+N: Con ruồi đậu trên mũ anh ta, nghe vậy thì giật mình.
+~ .8
+@ ngo vui dung
+fx! M17@ngo
+sfx P127*.8
+N: Nó bay xuống đất, xoay một vòng.
+@ -ngo
+@ gia R3 vui dung >toan
+~ 1.2
+! two toan gia
+GIA: Ê! Đợi với! Tôi cũng đi tuần đây!
+TOAN nghi: Anh ở tổ nào? Tôi chưa gặp anh bao giờ.
+GIA: Tôi ở bếp. Đại vương khen tôi nhóm lửa khéo, cho lên làm lính.
+TOAN: Thế thẻ bài đâu?
+~ .6
+! mcu gia
+GIA: Thẻ bài… anh đưa của anh ra trước đi.
+~ 1
+! mcu toan
+N: Anh lính thật thà, rút thẻ ra. Ngộ Không liếc một cái, sờ vào đuôi, cũng rút ra một cái y hệt.
+~ 1.8
+== Tảng đá nghỉ chân | lt:I04 | dusk | O36 | 8
+@ gia L1 vui dung >toan ; toan R1 vui dung >gia
+sfx P021*.4
+! two gia toan
+GIA: Này, ba đại vương nhà mình giỏi nhất cái gì? Để tôi còn khoe với vợ.
+TOAN: Đại đại vương há miệng một cái, nuốt mười vạn lính nhà trời.
+GIA: Ghê! Còn ông hai?
+TOAN: Ông hai có cái vòi. Cuốn ai là người ấy xong.
+~ .6
+GIA: Ông ba thì sao?
+~ 1.2
+! mcu toan
+TOAN thitham: Ông ba có cái bình. Ai bị hút vào, một giờ ba khắc là tan ra nước.
+~ 1
+! mcu gia
+GIA: Bé thế nào?
+TOAN: Bằng chừng này. Nhưng phải ba mươi sáu người khênh.
+~ 1.4
+N: Ngộ Không sờ cái gáy. Tự nhiên thấy lạnh.
+~ 2
+# Hồi hai · Bình âm dương
+## Cái đuôi
+== Trong động Sư Đà | lt:K19 | night | O28 | 5
+@ su L2 nghiem ngoi ; voi R3 nghiem ngoi ; bang BC nghiem dau ; gia C vui dung
+sfx P173*.7 P022*.3
+! two su voi
+N: Trong động có ba cái ghế. Con sư tử lông xanh. Con voi trắng. Ghế thứ ba để hơi khuất, trên lưng ghế có con đại bàng đậu.
+~ .8
+! two gia su
+SU: Mày đi tuần, có gặp Tôn Ngộ Không không?
+GIA: Dạ có! Hắn đang ngồi bên suối, mài gậy. Hắn bảo mài xong thì đập ba đại vương trước.
+~ .6
+! mcu voi
+VOI so: Đập… đập cả tôi à?
+GIA: Đập ông trước ạ. Vì ông to, dễ trúng.
+~ 1
+! ms bang
+N: Con đại bàng từ nãy vẫn im. Nó nghiêng đầu nhìn.
+BANG: Mày quay lưng lại xem nào.
+~ 1.4
+! mcu gia
+GIA: Dạ… lưng con có gì đâu ạ —
+BANG het: Đuôi khỉ!
+~ 1.6
+== Bình báu | lt:K19 | night | O28 | 6
+p L113@1.5,.3*1.1
+@ bang BC gian xoecanh ; ngo L1 so dung ; su L4 gian gam
+sfx P172*.9
+! two bang ngo
+N: Phép biến hình tan ra. Ngộ Không chưa kịp giơ gậy.
+BANG: Mở nắp!
+~ .4
+fx M30@L113
+sfx P133*1 P139*.8
+! full ngo
+@ ngo ->1.3,.2 so t=2
+NGO het: Khoan đã! Chưa đánh mà —
+~ .6
+@ -ngo
+sfx P148*1
+~ 1.2
+! full bang
+BANG: Đậy lại. Một giờ ba khắc nữa, mở ra lấy nước.
+~ 2.2
+== Trong bình | lt:K09 | night | O31 | 6
+@ ngo C nghi ngoi
+sfx P019*.5
+! full ngo
+N: Trong bình tối om và mát. Ngộ Không ngồi xếp bằng, gãi tai.
+NGO cuoi: Tưởng gì. Ở đây bảy tám năm cũng được!
+~ 1.4
+fx M06@-1.6,-.4 M06@1.6,-.4
+sfx P022*1.1
+@ ngo so dung
+~ .6
+N: Cái bình ấy có một luật. Người bên trong im thì nó mát. Người bên trong mở miệng, thì nó cháy.
+~ 1
+! mcu ngo
+NGO: Sao không ai nói trước —
+sfx P022*1.2
+~ 1.4
+N: Mắt cá chân anh bắt đầu mềm ra. Lần đầu tiên từ lúc xuống núi, Tôn Ngộ Không không cười.
+~ 1.8
+== Ba sợi lông | lt:K09 | night | O49 | 7
+fx M06@-1.6,-.4 M06@1.6,-.4
+@ ngo C lo ngoi
+sfx P022*.8 P077*.6
+! mcu ngo
+N: Anh sờ khắp người. Lông sau gáy có ba sợi cứng như kim. Ba sợi ấy Quan Âm cho từ lâu, dặn lúc nguy nhất mới dùng.
+~ 1.2
+NGO thitham: Con giữ hoài. Cứ nghĩ là không bao giờ cần.
+~ 1
+fx! M16@ngo
+sfx P146*.8
+! full ngo
+N: Một sợi thành mũi khoan, một sợi thành thanh tre, một sợi thành sợi dây. Anh ngồi khoan. Đáy bình thủng một lỗ, bằng hạt vừng.
+sfx P124*.6
+~ 1
+N: Khí âm khí dương xì ra hết. Có một con ruồi bay theo.
+~ 2
+== Mở nắp bình | lt:K19 | night | O36 | 6
+p L113@.2,.4*1.1
+@ su L2 vui ngoi >voi ; voi R3 vui dung >su ; bang BC nghiem dau
+sfx P117*.6
+! two su voi
+SU: Đủ giờ rồi. Mở ra! Lấy cái bát.
+VOI: Lấy bát to hay bát bé hả anh?
+SU: Bát to!
+~ .8
+sfx P124*.7
+N: Ba mươi sáu người khênh cái bình lên, dốc ngược. Không có giọt nào.
+~ 1
+! mcu voi
+VOI: Hay là nó bốc hơi?
+~ .8
+! ms bang
+N: Con đại bàng thò mỏ vào miệng bình. Nó nhìn thấy trời. Bình mà nhìn thấy trời, nghĩa là bình có đáy bị thủng.
+~ 1.2
+@ bang gian xoecanh
+BANG: Cái bình này theo ta từ lúc ta mới mọc lông.
+~ 1
+! mcu su
+SU be: Để anh đền cái khác…
+BANG het: Đền bằng gì!
+~ 2
+# Hồi ba · Lời mời
+## Trong bụng sư tử
+== Trước cửa động | lt:I04 | dawn | O28 | 7
+@ su R2 gian gam >ngo ; ngo L2 vui vacgay >su
+sfx P173*1
+! two su ngo
+N: Hôm sau anh ra trước cửa động gọi. Con sư tử bước ra, không nói câu nào, há miệng.
+SU: Vào đây.
+~ .6
+NGO vui: Rộng nhỉ!
+@ ngo ->1.4,0 vui chay t=1.6
+~ .8
+@ -ngo
+sfx P089*1
+! full su
+N: Nó nuốt chửng.
+@ ngo OL vui dung
+~ 1.6
+SU: Xong. Tôn Ngộ Không là cái gì!
+~ 1
+! mcu su
+NGO vong: Ông anh ơi! Trong này ấm quá! Tôi ở lại qua đông nhé!
+~ 1.2
+@ su so dung
+SU: Mày… mày ra đi!
+NGO vong: Để tôi dựng cái bếp đã. Phổi nướng, gan nướng —
+SU het: Ta nói là ra đi!
+~ 1.8
+== Khiêng qua núi | lt:I04 | day | O41 | 6
+@ su L2 dau nam >ngo ; voi R4 lo dung ; ngo C vui vacgay
+sfx P055*.3
+! two ngo su
+N: Ngộ Không nhảy ra ngoài, tay vẫn cầm một sợi dây. Đầu kia buộc vào tim sư tử.
+SU run: Tha cho tôi. Ba anh em tôi xin khênh thầy ông qua núi.
+~ .6
+! mcu voi
+VOI: Có kiệu. Có cả trà ạ.
+~ .8
+! mcu ngo
+NGO nghi: Thật không?
+~ .8
+! ms su
+SU: Thật! Tôi thề!
+~ 1
+! full ngo
+N: Anh thu dây. Anh quên một chuyện. Thề là hai con. Mà trên núi có ba.
+~ 2.2
+== Con voi và cái vòi | lt:I04 | day | O28 | 8
+@ voi R2 gian cuonvoi >ngo ; ngo L1 vui muagay >voi ; bat L4 so dung
+sfx P171*.9 P104*.6
+! two voi ngo
+N: Con voi không chịu. Nó bảo anh cả bị lừa vì há miệng, còn nó đánh bằng vòi. Nó cuốn ngang lưng Ngộ Không, nhấc bổng lên.
+~ .8
+! mcu bat
+BAT: Anh ơi! Nó quên trói tay anh kìa!
+~ .6
+! mcu ngo
+NGO: Chú nói nhỏ thôi —
+~ .4
+! ms voi
+N: Ngộ Không nhìn cái gậy. Rồi nhìn hai cái lỗ mũi trước mặt.
+~ 1.2
+VOI so: Đừng. Đừng mà. Tôi hay bị nhột —
+sfx P171*1
+@ voi dau cui
+~ 1.4
+! two ngo voi
+N: Thế là từ trên núi xuống, một con khỉ đi trước, tay dắt cái vòi. Con voi đi sau, khóc.
+~ 2
+## Mười sáu người khênh kiệu
+== Đỉnh núi | lt:J12+I04 | dusk | O31 | 6
+@ bang C nghiem dau ; su L3 lo ngoi >bang ; voi R4 lo ngoi >bang
+sfx P060*.7 P001*.4
+! full bang
+BANG: Các anh muốn khênh thì cứ khênh.
+~ .8
+! two su bang
+SU: Chú ba, thằng khỉ ấy nó ở trong bụng tôi rồi. Tôi không muốn nữa.
+BANG: Tôi có bảo anh đánh nó đâu.
+~ 1
+! mcu bang
+BANG: Đi hết bốn trăm dặm là tới nhà tôi. Từ đây tới đấy, cứ cho họ ăn ngon. Ngủ ngon. Khen nhiều vào.
+~ 1
+! mcu voi
+VOI: Rồi sao nữa chú?
+~ 1.2
+! full bang
+@ bang xoecanh
+sfx P053*.8
+BANG: Rồi thì tôi bật đèn.
+~ 2.4
+== Trên đường khênh kiệu | lt:I02 | day | O41 | 7
+p L93@0,-.6
+@ thay L2 vui dung ; ngo R1 nghi vacgay ; bat R3 vui xoabung ; sa L4 nghiem ganh
+sfx P055*.4 P118*.3
+! two thay ngo
+THAY: Ngộ Không, con xem. Người ta đã bỏ dữ làm lành, một ngày ba bữa cơm chay.
+NGO: Tử tế quá, con không quen.
+~ .6
+! two bat ngo
+BAT vui: Anh cứ nghi. Sáng nay họ cho em hai mươi cái bánh!
+NGO: Chú ăn hết rồi à?
+BAT: Em ăn để thử xem có độc không.
+~ .8
+NGO: Thử tới cái thứ hai mươi?
+~ 1
+! mcu bat
+BAT: Độc nó hay nằm ở cái cuối.
+~ 2
+== Trại nghỉ đêm | lt:I02 | night | O49 | 8
+fx M06@0,.6*.6
+@ sa L1 nghi ngoi >ngo ; ngo R1 nghi ngoi >sa ; bat R4 vui nam
+sfx P021*.5 P030*.3
+! two sa ngo
+SA: Đại sư huynh. Mười sáu người khênh kiệu cả ngày.
+NGO: Ừ.
+SA: Không ai đổ mồ hôi.
+~ 1.2
+! mcu ngo
+NGO: Chú thấy từ lúc nào?
+SA: Từ sáng.
+NGO: Sao giờ chú mới nói?
+~ .8
+! mcu sa
+SA: Tôi đợi có người hỏi.
+~ 1.6
+! two sa ngo
+NGO thitham: Từ mai chú đi sát thầy.
+~ .8
+SA: Còn nhị sư huynh?
+~ .8
+! mcu bat
+N: Bát Giới đang ngủ, tay vẫn cầm bánh.
+~ 2
+# Hồi bốn · Thành không bóng
+## Cổng mở
+== Cổng thành Sư Đà | lt:J02+I04 | dusk | O31 | 5
+@ thay L2 vui dung ; ngo L1 so dung ; bat R1 lo dung ; sa R3 nghiem dungsan ; bang XR nghiem dau
+sfx P093*.8 P084*.3
+! est
+N: Hết bốn trăm dặm, trước mặt là một tòa thành lớn. Trời vừa tối thì đèn bật lên, cùng một lúc.
+~ 1.4
+! mcu ngo
+N: Đôi mắt lửa của Ngộ Không nhìn vào trong thành. Rồi anh lùi lại một bước. Anh chưa lùi bao giờ.
+~ 1.2
+THAY: Con thấy gì?
+~ .8
+NGO: Con chẳng thấy ai cả, thầy ạ.
+~ 1.2
+! mcu bat
+BAT: Đông thế kia mà anh bảo không có ai?
+~ 1
+! two thay ngo
+NGO: Thì thế mới sợ.
+~ 2.2
+== Trận trước cổng thành | lt:J02+I04 | night | O28 | 6
+@ bang R2 gian chemay ; ngo L1 gian muagay ; su XL gian gam ; voi XR gian cuonvoi
+sfx P172*1 P104*.8
+! two ngo bang
+N: Ba con cùng xông ra. Ngộ Không đánh tới khi trời tối hẳn. Bát Giới bị cái vòi cuốn mất. Sa Tăng bị sư tử tha đi.
+~ .8
+@ ngo ->OL lo t=2.5
+fx M27@ngo
+sfx P140*.8
+! track ngo
+N: Anh nhảy lên mây. Một cú nhảy của anh, mười vạn tám nghìn dặm.
+~ 1
+@ bang gian bay
+fx M34@bang*.6
+sfx P053*1 P172*.8
+! full bang
+N: Con đại bàng vỗ cánh một cái, là chín vạn dặm. Nó vỗ hai cái.
+~ 1.6
+BANG: Ngươi chạy đi đâu?
+~ 2.4
+== Lồng hấp bốn tầng | lt:K02 | night | O36 | 6
+p L99@0,-.6
+@ bat C lo ngoi ; ngo L2 vui dung ; sa R2 nghiem cuidau
+sfx P163*.7 P022*.4
+! two bat ngo
+N: Trong bếp thành Sư Đà có một cái lồng hấp bốn tầng. Bát Giới được xếp tầng dưới cùng.
+BAT: Sao lại là em ở dưới?
+NGO: Họ bảo chú dày, lâu chín.
+~ 1
+! mcu bat
+BAT khoc: Hấp thì hấp, mà không cho em ăn no trước à?
+~ .8
+! mcu ngo
+N: Ngộ Không đã gọi Long Vương tới, cuốn một luồng khí lạnh quanh đáy nồi. Lửa cháy cả canh giờ mà trong lồng mát rượi.
+~ .8
+! two bat ngo
+BAT: Anh ơi, em thấy lạnh. Hay họ quên nhóm lửa?
+NGO: Chú im đi thì tốt.
+BAT het: Này! Nhà bếp ơi! Thêm củi —
+~ .8
+! mcu sa
+SA: Nhị sư huynh nói sai rồi.
+~ 2
+== Kho kín | lt:K07 | night | O31 | 7
+@ thay L1 nghiem ngoi >bang ; bang R2 nghiem dau >thay
+sfx P148*.6
+! two thay bang
+N: Ba người học trò chạy thoát được. Thầy thì không. Con đại bàng tự tay giấu ông trong một cái kho kín.
+BANG: Ăn một miếng thịt ngươi, sống mãi không già.
+THAY: Đại vương sống lâu lắm rồi. Có vui không?
+~ 1.6
+! mcu bang
+BANG: Hỏi làm gì?
+THAY: Ta hỏi thật.
+~ 1
+! two thay bang
+N: Con chim không đáp. Ở ngoài kia, cả một thành phố sáng đèn, mà chưa ai hỏi nó câu nào.
+~ 1.2
+BANG: Từ mai ta cho loan tin ngươi bị ăn rồi. Con khỉ sẽ bỏ về.
+~ .8
+! mcu thay
+THAY: Nó không về đâu. Nó hay cãi lắm.
+~ 2.2
+## Con bé bán đèn
+== Phố đêm trong thành | lt:J07+I04 | night | O49 | 6
+@ ngo L1 dau dung >be ; be R1 vui dung hold=L09 >ngo
+sfx P107*.4 P083*.3
+! two ngo be
+N: Thế là nửa đêm ấy, Ngộ Không đứng giữa phố tìm thầy, và hỏi con bé về cái bóng.
+BE: Bóng gì ạ?
+~ 1
+NGO: Cháu bán đèn ở đây lâu chưa?
+BE: Lâu rồi ạ. Từ hôm con chim to bay tới.
+~ 1.2
+! mcu ngo
+NGO: Hôm ấy là hôm nào?
+~ .8
+! mcu be
+BE: Mẹ cháu bảo là năm trăm năm.
+~ 2.2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ bang L3 nghiem dau
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Trong Tây Du Ký, tòa thành này tên là Sư Đà Quốc. Sách chép rằng năm trăm năm trước, con đại bàng đã ăn hết vua quan và dân cả thành, rồi cho yêu quái vào ở.
+N: Con bé bán đèn thì sách không có. Kênh Chuyện Linh Thú đặt nó vào, vì thành đông thế, chắc phải có một đứa trẻ.
+~ 1.6
+== Dưới mái hiên phố | lt:J07+I04 | night | O50 | 7
+@ be L1 vui ngoi >ngo ; ngo R1 buon ngoi >be
+p L09@-1.6,.2
+sfx P107*.3
+! two be ngo
+NGO: Thế sao đêm nào cháu cũng thắp?
+BE: Ông chim bắt phải thắp. Để người đi đường tưởng có người ở.
+~ .8
+NGO: Còn cháu thì thắp để làm gì?
+~ 1
+! mcu be
+BE thitham: Để người đi đường nhìn xuống đất.
+~ 2
+! mcu ngo
+N: Năm trăm năm. Người vào thành cứ mải nhìn đèn. Chỉ có một con khỉ là nhìn xuống chân.
+~ 1.4
+NGO: Cháu có thấy thầy của chú không? Đầu trọc, trắng trẻo, hay nói lắm.
+BE: Người ta bảo ông chim ăn rồi.
+~ 2.6
+## Khóc trên mây
+== Trên mây | lt:I14 | night | O50 | 5
+@ ngo C khoc ngoi
+fx M27@ngo
+sfx P001*.4
+! full ngo
+N: Tôn Ngộ Không đã đánh nhau với cả thiên đình. Bị đè dưới núi năm trăm năm. Chưa ai thấy anh khóc.
+~ 1.6
+! mcu ngo
+NGO nghen: Thầy ơi. Con chỉ sang đường xem cái cổng có một lát.
+~ 2
+N: Anh ngồi đấy tới gần sáng. Rồi anh lau mặt, đứng dậy, đi về phía tây một mình.
+~ 2.2
+== Trong kho kín | lt:K07 | night | O49 | 7
+@ be OL vui dung hold=L09 ; thay R1 nghiem niemkinh
+@ be ->L1 vui t=2.5 >thay
+sfx P107*.4 P109*.3
+! two be thay
+BE: Ông ơi, cháu có nước.
+THAY: Cháu vào bằng lối nào?
+BE: Cháu đi qua tường ạ. Ai ở đây cũng đi được.
+~ 1.2
+! mcu thay
+N: Đường Tăng nhìn xuống chân con bé. Ông không hỏi gì thêm. Ông nhận bát nước bằng cả hai tay.
+~ .8
+THAY: Ngoài kia có con khỉ nào không?
+~ .8
+! mcu be
+BE: Có ạ. Chú ấy khóc to lắm. Cháu gọi mà chú ấy bay mất rồi.
+~ 1.2
+! mcu thay
+THAY: Nó khóc à?
+~ 1.4
+N: Ông cúi xuống, đọc kinh tiếp. Đọc sai mất một câu.
+~ 2.4
+# Hồi năm · Người nhà của Phật
+## Linh Sơn
+== Linh Sơn | lt:J19+I14 | dawn | O24 | 5
+@ phat BC nghiem ngoi ; ngo C khoc quyviet >phat
+sfx P105*.6 P143*.4
+! two phat ngo
+NGO khoc: Thầy con chết rồi. Kinh không lấy nữa. Ngài tháo cái vòng trên đầu con ra, cho con về núi.
+~ 1.4
+! mcu phat
+PHAT: Ai bảo với con là thầy con chết?
+NGO: Cả thành họ nói.
+PHAT: Cả thành ấy, có ai nói thật bao giờ?
+~ 1.6
+! mcu ngo
+N: Ngộ Không ngẩng lên. Nước mắt còn dính trên lông.
+~ 1
+NGO: Ngài biết con chim ấy?
+~ 1
+! mcu phat
+PHAT: Biết. Nói ra thì, ta với nó là chỗ họ hàng.
+~ 1.8
+== Chỗ họ hàng | lt:J19+I14 | dawn | O41 | 6
+@ phat R1 vui dung >ngo ; ngo L1 ngac dung >phat
+sfx P143*.4
+! two ngo phat
+PHAT: Phượng hoàng sinh ra khổng tước, với đại bàng.
+PHAT: Con khổng tước ngày trước nuốt ta vào bụng. Ta ra được, nhận nó làm mẹ.
+~ 1
+! mcu ngo
+N: Ngộ Không đếm trên đầu ngón tay.
+NGO: Khoan. Thế con đại bàng là em của mẹ ngài.
+~ .8
+NGO cuoi: Vậy ngài phải gọi nó bằng cậu!
+~ 1.2
+! mcu phat
+PHAT: Chính vì thế mà phải ta đi mới được.
+~ 2.2
+## Thịt trên đầu Phật
+== Trên trời thành Sư Đà | lt:J02+I04 | dawn | O28 | 5
+@ ngo L1 vui vacgay ; bang R3 gian bay ; su L4 gian gam ; voi XR gian dung
+sfx P172*1 P173*.7 P171*.6
+! two ngo bang
+N: Ngộ Không quay lại, đứng trước cổng thành, chửi rất to. Rồi anh thua. Lần này là thua giả.
+BANG: Vẫn còn dám về?
+NGO: Tôi để quên ông thầy!
+~ .8
+@ ngo ->OL vui t=2.4
+sfx P140*.7
+! full bang
+N: Con đại bàng đuổi theo. Nó nhìn thấy trước mặt có một vầng sáng, trên vầng sáng có miếng thịt tươi.
+~ 1.6
+== Hai con thú về nhà | lt:J19+I14 | dawn | O24 | 7
+@ su L2 lo cui ; voi R3 lo cui ; phat BC nghiem ngoi
+sfx P105*.5
+! two su voi
+N: Con sư tử với con voi thì không cần đánh. Chủ của chúng là Văn Thù và Phổ Hiền, chỉ gọi một tiếng là chúng cúi đầu.
+~ .8
+SU: Tôi đã bảo là tôi không muốn nữa mà.
+VOI: Tôi cũng nói thế. Tôi nói nhỏ quá, không ai nghe.
+~ 2
+== Trên đỉnh đầu | lt:J19+I14 | day | O24 | 5
+@ phat C nghiem ngoi ; bang R2 gian xoecanh >phat
+fx M31@bang
+sfx P172*.9 P131*.8
+! two phat bang
+N: Con đại bàng quắp xuống, rồi không bay lên được nữa. Hai cánh nặng như núi.
+BANG gian: Thả ta ra! Ở chỗ ngài ăn chay, ta chết đói mất!
+PHAT: Bốn châu thiên hạ thờ ta. Có gì cúng, ta bảo họ đưa cho cậu trước.
+~ 1.4
+! mcu bang
+N: Nó nghĩ rất lâu. Chưa ai gọi nó là cậu.
+~ 1.2
+BANG: Trước cả ngài?
+PHAT: Trước cả ta.
+~ 2.4
+## Tắt đèn
+== Kho kín trong cung | lt:K07 | day | O50 | 7
+@ be L2 vui dung hold=L09 ; ngo OR lo dung ; thay R3 vui ngoi
+@ ngo ->C lo t=2
+sfx P091*.7
+! two be ngo
+N: Con bé bán đèn đứng chờ ở cửa kho. Nó giơ đèn lên, chỉ vào trong góc.
+~ .8
+@ ngo khoc quyviet >thay
+! two ngo thay
+THAY: Ngộ Không đấy à? Ta ngồi đây niệm kinh được hai trăm lượt rồi. Con đi đâu mà lâu thế?
+~ 1.4
+! mcu ngo
+N: Anh há miệng định trả lời. Rồi anh quay mặt vào tường, gãi tai một lúc rất lâu.
+~ 1
+NGO: Con đi… mua đèn.
+~ 2.2
+== Phố buổi sáng | lt:J07+I04 | dawn | O41 | 6
+@ be R1 vui dung hold=L09 >ngo ; ngo L1 vui dung >be ; bat L4 vui xoabung ; thay L3 nghiem niemkinh
+sfx P153*.4 P153*.3 P109*.4
+! two ngo be
+N: Trời sáng. Năm trăm năm, lần đầu tiên thành này không cần thắp đèn.
+BE: Chú ơi, thế cháu đi được chưa?
+~ 1
+NGO: Đi đâu?
+BE: Mẹ cháu gọi. Mọi người đi hết rồi ạ.
+~ 1.4
+! mcu ngo
+N: Thầy Đường Tăng đứng giữa phố, đọc kinh. Đọc cho từng nhà một.
+~ 1.2
+NGO: Đưa đèn đây. Chú cầm cho.
+~ 1.6
+fx M33@be
+@ be vui dung hold=-
+sfx P143*.6
+! full be
+N: Con bé đưa cái đèn, chạy đi. Chạy được mấy bước, nó dừng lại, nhìn xuống đất rồi reo lên.
+~ 1
+BE vui: Chú khỉ ơi! Cháu có bóng này!
+~ 2.6
+== Con đường đi về phía tây | lt:I04 | day | O41 | 6
+@ ngo C vui vacgay ; bat R2 vui dung ; thay L2 vui dung ; sa L4 nghiem ganh
+sfx P055*.4
+! two bat ngo
+BAT: Anh cầm cái đèn làm gì? Trời đang sáng mà.
+NGO: Để nhìn đường.
+BAT: Đường thì nhìn đằng trước chứ, sao anh cứ nhìn xuống chân?
+~ 1.2
+! est
+N: Lần tới vào chỗ nào đèn sáng quá, khen nhiều quá, bạn cũng thử nhìn xuống đất một cái nhé.
+~ 2.6

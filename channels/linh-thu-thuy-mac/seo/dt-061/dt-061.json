@@ -3,13 +3,13 @@
  "film": "Tỵ: Rắn từng có bốn chân",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con rắn: ngày trước Rắn từng có bốn chân",
  "title_alternatives": [
   "Năm Tỵ: hàng dấu chân dừng lại giữa bờ ao",
   "Con Ếch có chân mới, con Rắn thì mất"
  ],
- "description": "Sự tích con rắn mở ra bằng một hàng dấu chân dừng lại ngay giữa bờ ao.\nẾch bỗng có bốn cái chân mới tinh, Rắn thì vừa mất bốn cái. Cả đầm đoán ngay ra kẻ trộm, và đoán sai.\n\nRắn từng chạy nhanh nhất vùng. Nó biết thế, nên việc gì cũng để mai. Chỉ có một thằng bé ở nhà giữ đê là tin nó. Rồi một đêm nước lên, từ đê sang làng phải qua ba quả đồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể rắn vốn có chân, vì lười nên chân về tay ếch. Chuyện ấy dùng để cắt nghĩa vì sao rắn đứng thứ sáu.\n\nPhần kênh sáng tác: Đêm nước lên và chuyện ba quả đồi do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ConRan #NamConRan #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con rắn mở ra bằng một hàng dấu chân dừng lại ngay giữa bờ ao.\nẾch bỗng có bốn cái chân mới tinh, Rắn thì vừa mất bốn cái. Cả đầm đoán ngay ra kẻ trộm, và đoán sai.\n\nRắn từng chạy nhanh nhất vùng. Nó biết thế, nên việc gì cũng để mai. Chỉ có một thằng bé ở nhà giữ đê là tin nó. Rồi một đêm nước lên, từ đê sang làng phải qua ba quả đồi.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể rắn vốn có chân, vì lười nên chân về tay ếch. Chuyện ấy dùng để cắt nghĩa vì sao rắn đứng thứ sáu.\n\nPhần kênh sáng tác: Đêm nước lên và chuyện ba quả đồi do kênh kể thêm.\n\nChương:\n0:00 Tới giữa bờ thì hết\n0:42 Cứ để mai\n2:36 Ba quả đồi\n3:36 Đi bằng bụng\n4:37 Bốn dải khí\n5:48 Đi xin chân\n6:38 Học đi\n7:17 Lớp da cũ\n8:35 Lỗ mối\n10:06 Câu trả lời\n11:29 Ếch nhảy cho ai xem\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ConRan #NamConRan #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con rắn",
  "secondary_keywords": [
   "năm tỵ",
@@ -49,8 +49,8 @@
   "để mai nhé",
   "mất bốn chân"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,64 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 748.83,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tới giữa bờ thì hết"
+  },
+  {
+   "start": 42,
+   "time": "0:42",
+   "title": "Cứ để mai"
+  },
+  {
+   "start": 156,
+   "time": "2:36",
+   "title": "Ba quả đồi"
+  },
+  {
+   "start": 216,
+   "time": "3:36",
+   "title": "Đi bằng bụng"
+  },
+  {
+   "start": 277,
+   "time": "4:37",
+   "title": "Bốn dải khí"
+  },
+  {
+   "start": 348,
+   "time": "5:48",
+   "title": "Đi xin chân"
+  },
+  {
+   "start": 398,
+   "time": "6:38",
+   "title": "Học đi"
+  },
+  {
+   "start": 437,
+   "time": "7:17",
+   "title": "Lớp da cũ"
+  },
+  {
+   "start": 515,
+   "time": "8:35",
+   "title": "Lỗ mối"
+  },
+  {
+   "start": 606,
+   "time": "10:06",
+   "title": "Câu trả lời"
+  },
+  {
+   "start": 689,
+   "time": "11:29",
+   "title": "Ếch nhảy cho ai xem"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
