@@ -3,13 +3,13 @@
  "film": "Con dế nhỏ mang hồn một đứa trẻ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Xúc Chức Liêu Trai: một con dế đáng giá mấy mạng người?",
  "title_alternatives": [
   "Con dế nhỏ mang hồn một đứa trẻ",
   "Cha dặn không được mở nắp, thằng bé đã mở"
  ],
- "description": "Xúc Chức trong Liêu Trai kể về một con dế, và một đứa bé trót mở nắp cái chậu đất.\nCả nhà sống hay chết đều trông vào cái chậu ấy. Tiếng dế trong lòng bàn tay nó vừa tắt.\n\nNhà vua mê chọi dế, quan bắt làng nộp dế, làng lùi lại một bước, thành ra bác Thành đứng đầu hàng. Bác bị đánh tới không ngồi được. Đêm mưa hôm ấy, có tiếng dế gáy ngoài cửa. Một con dế bé tí, và nó không chịu bỏ đi.\n\nSách cổ và dân gian ghi gì: Vua ham dế, cả nước đi bắt dế, tờ giấy vẽ con cóc và đứa trẻ hóa dế đều có trong truyện Xúc Chức của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Điệu huýt sáo của người cha là phần kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#XucChuc #LieuTrai #ChuyenLinhThu",
+ "description": "Xúc Chức trong Liêu Trai kể về một con dế, và một đứa bé trót mở nắp cái chậu đất.\nCả nhà sống hay chết đều trông vào cái chậu ấy. Tiếng dế trong lòng bàn tay nó vừa tắt.\n\nNhà vua mê chọi dế, quan bắt làng nộp dế, làng lùi lại một bước, thành ra bác Thành đứng đầu hàng. Bác bị đánh tới không ngồi được. Đêm mưa hôm ấy, có tiếng dế gáy ngoài cửa. Một con dế bé tí, và nó không chịu bỏ đi.\n\nSách cổ và dân gian ghi gì: Vua ham dế, cả nước đi bắt dế, tờ giấy vẽ con cóc và đứa trẻ hóa dế đều có trong truyện Xúc Chức của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Điệu huýt sáo của người cha là phần kênh thêm vào.\n\nChương:\n0:00 Cái nắp chậu\n1:13 Mười ngày một con\n2:47 Bức vẽ không chữ\n4:40 Cha về thì biết\n6:47 Đốm sáng\n8:29 Trên tay áo\n9:00 Chọi với Cua Xanh\n11:35 Điệu nhảy của con dế\n13:39 Ba tiếng lên, hai tiếng xuống\n14:36 Đáng giá bao nhiêu\n15:34 Vua chán rồi\n16:52 Con mơ thấy\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#XucChuc #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "xúc chức liêu trai",
  "secondary_keywords": [
   "con dế liêu trai",
@@ -47,8 +47,8 @@
   "tiếng dế tắt",
   "bé mà không thua"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,69 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1129.54,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cái nắp chậu"
+  },
+  {
+   "start": 73,
+   "time": "1:13",
+   "title": "Mười ngày một con"
+  },
+  {
+   "start": 167,
+   "time": "2:47",
+   "title": "Bức vẽ không chữ"
+  },
+  {
+   "start": 280,
+   "time": "4:40",
+   "title": "Cha về thì biết"
+  },
+  {
+   "start": 407,
+   "time": "6:47",
+   "title": "Đốm sáng"
+  },
+  {
+   "start": 509,
+   "time": "8:29",
+   "title": "Trên tay áo"
+  },
+  {
+   "start": 540,
+   "time": "9:00",
+   "title": "Chọi với Cua Xanh"
+  },
+  {
+   "start": 695,
+   "time": "11:35",
+   "title": "Điệu nhảy của con dế"
+  },
+  {
+   "start": 819,
+   "time": "13:39",
+   "title": "Ba tiếng lên, hai tiếng xuống"
+  },
+  {
+   "start": 876,
+   "time": "14:36",
+   "title": "Đáng giá bao nhiêu"
+  },
+  {
+   "start": 934,
+   "time": "15:34",
+   "title": "Vua chán rồi"
+  },
+  {
+   "start": 1012,
+   "time": "16:52",
+   "title": "Con mơ thấy"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
