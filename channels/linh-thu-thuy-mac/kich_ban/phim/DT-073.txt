@@ -1,0 +1,629 @@
+title: Chàng thư sinh hóa quạ|Đói thì|phải kêu lên
+slug: dt-073
+ma: DT-073
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+dung | ng:F06/G01/H02 | N09 | Ngư Dung,anh Dung |
+dungq | lt:D70 | N09 | Ngư Dung,con quạ mới | o.s=1.25
+thanh | lt:D70 | N17 | Trúc Thanh,con quạ mái | o.s=1.15
+thanhn | ng:F38/G02/H06 | N17 | Trúc Thanh,cô gái áo đen |
+doi | lt:D70 | N22 | ông Đội,con quạ già | o.s=1.3
+vuong | ng:F10/G06/H03 | N05 | Ngô Vương,vị thần áo giáp |
+me | ng:F30/G14/H08 | N15 | mẹ Ngư Dung,bà cụ |
+tu | ng:F29/G04/H04 | N04 | ông từ giữ miếu |
+linh | ng:F09/G13/H12 | N28 | anh lính |
+lai | ng:F20/G09/H03 | N10 | ông lái buôn |
+ban | ng:F20/G01/H02 | N27 | anh bạn cùng trường | v.speed=.95
+san | ng:F27/G01/H01 | N12 | bé Hán Sản | o.s=.6
+tro | ng:F06/G09/H09 | N02 | cậu học trò gầy |
+== @intro | lt:J05+I20 | dusk | O49 | 4
+@ dungq C nghiem xoe
+# Hồi một · Tượng thần không trả lời
+## Chiếc áo đen
+== Trong miếu, trước tượng thần | lt:J05+I20 | night | O49 | 4
+@ dung C ngac dung
+sfx P003*.5 P057*.4
+! full dung
+N: Có người khoác lên vai anh một chiếc áo đen. Áo nhẹ, ấm, may toàn bằng lông.
+~ .8
+! mcu dung
+N: Anh thò tay ra để cài khuy. Anh không thấy tay mình đâu cả.
+~ .6
+fx! M17@dung
+sfx P127*.9 P053*.8
+@ -dung
+@ dungq C ngac xoe
+~ 1
+! full dungq
+N: Chỉ thấy một cái cánh.
+~ 2
+== Trước bảng vàng, bốn hôm trước | lt:J02+I06 | day | O36 | 5
+@ dung C buon dung ; ban R2 vui dung >dung
+sfx P084*.7 P112*.5
+! full dung
+N: Chuyện là thế này. Bốn hôm trước, anh học trò tên Ngư Dung đứng dò tên mình trên bảng vàng. Dò từ trên xuống. Rồi dò từ dưới lên.
+~ 1.2
+! two ban dung
+BAN vui: Đỗ rồi! Tôi đỗ rồi! Huynh thì sao?
+DUNG: Tôi… Tôi cũng tàm tạm.
+BAN: Tốt quá! Tối nay đi ăn mừng, tôi mời!
+~ .6
+! mcu dung
+DUNG: Thôi, huynh cứ đi đi. Tôi có hẹn với người ta rồi.
+~ 1
+N: Tối ấy anh hẹn với một gốc cây ngoài cổng thành.
+~ 1.8
+== Bến thuyền ba hôm trước | lt:J11+I06 | dusk | O50 | 4
+@ dung R1 buon dung ; lai L1 vui dung >dung
+sfx P084*.4 P122*.4
+! two lai dung
+N: Từ trường thi về tới Hồ Nam xa lắm. Đi được một ngày thì anh hết sạch tiền.
+LAI: Cậu ăn gì chưa? Mặt xanh như tàu lá thế kia.
+DUNG: Dạ, cháu ăn rồi ạ.
+sfx P089*.8
+~ .8
+! mcu dung
+N: Bụng anh kêu to tới mức ông lái buôn nghe thấy. Con chó nằm cạnh cột buồm cũng nghe thấy, nó còn vểnh tai lên.
+LAI: Ăn gì mà nó còn kêu?
+DUNG: Dạ… Cháu ăn nhiều quá, nó kêu đầy.
+~ 1.4
+! two lai dung
+LAI cuoi: Ừ. Thế thôi vậy.
+@ lai ->OL vui
+~ 1
+! full dung
+N: Ông lái buôn đi mất, tay còn cầm nửa cái bánh. Ngư Dung nhìn theo cái bánh ấy rất lâu.
+~ 1.8
+== Trước cửa miếu Ngô Vương | lt:J05+I20 | dusk | O50 | 4
+@ dung L1 buon dung >tu ; tu R1 nghi dung >dung
+sfx P015*.3 P057*.5
+! two tu dung
+N: Bên hồ có cái miếu thờ Ngô Vương. Trên mái, trên cây, chỗ nào cũng đen đặc những quạ.
+TU: Cậu vào xin lộc à? Đói thì cứ nói, trong bếp còn nồi cháo.
+DUNG: Dạ không, cháu chỉ xin thắp hương thôi.
+~ .8
+! mcu tu
+N: Ông từ nhìn anh. Rồi ông lẳng lặng đi xuống bếp, húp cháo thật to, cố tình cho người ta nghe thấy.
+~ 1.8
+## Mắng thần
+== Trong miếu, trước tượng thần | lt:J05+I20 | night | O31 | 4
+@ dung C gian dung
+sfx P003*.5
+! full dung
+N: Miếu vắng. Ngư Dung đứng trước tượng thần. Lúc nãy không dám nói với người, bây giờ anh nói với gỗ.
+DUNG gian: Ngài ngồi cao như thế, có trông thấy tôi không?
+~ .8
+DUNG: Mười năm tôi đọc sách. Người ta bảo cứ học là có ăn. Tôi học rồi! Ăn đâu?
+~ .8
+! mcu dung
+DUNG gian: Tôi thấy lũ quạ nhà ngài còn sướng hơn tôi! Kêu một tiếng là có người ném thịt cho!
+~ 1.4
+! full dung
+N: Tượng thần không trả lời. Mắng xong, anh mệt quá, nằm lăn ra dưới chân tượng mà ngủ.
+@ dung buon nam
+~ 1.8
+== Trong mơ | lt:K10 | night | O24 | 5
+@ vuong BC nghiem dung >dung ; dung L1 lo quyviet >vuong ; doi R2 nghi dau >vuong
+sfx P112*.6 P143*.4
+! two vuong dung
+N: Có người dắt anh đi. Trước mặt là một vị thần mặc giáp, mặt mũi giống hệt pho tượng.
+VUONG: Lúc nãy ngươi bảo quạ sướng hơn người?
+DUNG so: Dạ… Con trót miệng ạ.
+~ .8
+DOI: Bẩm, đội áo đen đang khuyết một chân.
+~ .6
+VUONG: Cho nó áo.
+~ 1.4
+! mcu dung
+N: Đấy là lúc chiếc áo đen khoác lên vai anh.
+~ 1.8
+# Hồi hai · Đội áo đen
+## Kêu đi
+== Trên mái miếu | lt:J05+I20 | dawn | O36 | 4
+@ dungq L1 lo dau >doi ; doi R1 gian dau >dungq
+sfx P169*.7 P055*.4
+! two doi dungq
+DOI: Tên gì?
+DUNGQ: Dạ, Ngư Dung, tự là Khách —
+DOI: Dài. Gọi là Mới. Biết bay chưa?
+DUNGQ: Dạ chưa… Tôi có biết làm thơ. Thơ bảy chữ ạ.
+~ .8
+DOI: Thơ có ăn được không?
+DUNGQ: Dạ, tới giờ thì chưa ạ.
+~ 1
+! mcu doi
+DOI: Thế thì bay.
+sfx P072*.8
+~ .6
+@ dungq ->OL so mo
+N: Ông Đội đạp cho anh một phát.
+~ 1.8
+== Sân miếu, buổi học đầu tiên | lt:J05+I20 | day | O36 | 4
+@ doi C gian dau >dungq ; dungq L2 lo dau >doi ; thanh R2 vui dau >dungq
+sfx P169*.5
+! two doi dungq
+N: Đội áo đen của Ngô Vương có ba điều lệ. Ông Đội đọc, đàn quạ đọc theo.
+DOI: Điều một. Đói thì kêu.
+DOI: Điều hai. Có mồi thì gọi cả đàn. Đứa nào ăn vụng một mình, nhổ hết lông đuôi.
+~ .8
+DUNGQ: Thưa, thế còn điều ba?
+~ .6
+! mcu doi
+N: Ông Đội không đọc ngay. Ông nhìn quanh một lượt, như đang đếm xem có đủ không.
+DOI: Điều ba. Một con bị đau thì cả đàn phải biết.
+~ 1.4
+! two dungq thanh
+DUNGQ be: Điều ba nghe hay nhất.
+THANH: Điều một khó nhất. Rồi anh xem.
+~ 1.6
+== Mặt hồ, thuyền khách qua lại | lt:I20 | day | O22 | 5
+p L91@0,-3*.9
+@ doi XC vui vongtren ; thanh R2 vui bay ; dungq L2 lo bay
+sfx P053*.7 P169*.8 P015*.4
+! est
+N: Người đi thuyền qua miếu Ngô Vương có cái lệ, ném thịt lên trời cho quạ. Quạ thần đón được thì chuyến đi bình yên.
+~ 1
+! full dungq
+N: Cả đàn sà xuống, kêu inh ỏi, đớp trúng từng miếng. Chỉ có mỗi con quạ mới là bay vòng vòng bên ngoài, mỏ ngậm chặt.
+~ 1.4
+@ thanh ->L1 nghi bay >dungq
+! two thanh dungq
+THANH: Này. Sao không xuống?
+DUNGQ: Tôi ăn rồi.
+~ .8
+THANH: Ăn gì?
+DUNGQ: Ăn… hôm kia.
+~ 1.4
+! mcu thanh
+THANH cuoi: Ngày trước là người phải không?
+~ .8
+DUNGQ ngac: Sao cô biết?
+THANH: Chỉ có người mới nói thế thôi. Quạ đói thì quạ kêu.
+~ 1.8
+== Cành cây bên miếu | lt:J05+I20 | dusk | O49 | 6
+p L127@-1.9,-2.1
+@ thanh -.55,-2.1 vui dau y=2.42 >dungq ; dungq .4,-2.1 buon dau y=2.42
+sfx P005*.4
+! two thanh dungq
+THANH: Kêu thử xem.
+DUNGQ: Kêu gì?
+THANH: Đói.
+~ 1
+DUNGQ be: Đ… đói.
+THANH: To lên. Người ta ngồi thuyền, sóng nó át mất.
+~ .6
+DUNGQ: Ngày trước ở bến, có người hỏi tôi ăn chưa. Tôi bảo rồi. Tôi sợ người ta khinh.
+~ 1.2
+! mcu thanh
+THANH: Thế người ta có khinh không?
+~ 1.4
+DUNGQ: Tôi không biết. Người ta đi mất.
+~ 1.4
+THANH: Đấy. Người ta tưởng anh no.
+~ 2
+! mcu dungq
+N: Con quạ mới ngồi im một lúc. Rồi nó há mỏ, kêu một tiếng to nhất từ khi sinh ra tới giờ.
+DUNGQ het: Đói quá!
+sfx P057*1.2
+~ 1.2
+! est
+N: Từ trong bếp miếu, có miếng đậu bay vèo ra, trúng ngay giữa trán nó. Ông từ thò đầu ra cửa, cười móm mém.
+~ 2
+## Nửa cái bánh
+== Thuyền ông lái buôn | lt:I20 | day | O49 | 5
+p L90@-.8,-.6*1.5
+@ lai L1 buon ngoi >dungq ; dungq R1 nghi dau >lai
+sfx P121*.4 P015*.3
+! two lai dungq
+N: Mấy hôm sau, có chiếc thuyền quen đi ngang. Con quạ mới đậu xuống mũi thuyền. Nó nhận ra ông lái buôn.
+LAI: Mày đói à? Đây, còn nửa cái bánh.
+~ .8
+! mcu lai
+N: Vẫn là nửa cái bánh hôm nọ. Ông chưa ăn.
+LAI: Hôm kia tao gặp một cậu học trò, bụng kêu ùng ục mà cứ bảo ăn rồi.
+LAI: Tao ngại, không dám đưa. Đưa sợ người ta tự ái.
+~ 1.4
+LAI: Về thuyền tao nuốt không trôi. Đáng lẽ tao phải hỏi thêm một câu.
+~ 2
+! mcu dungq
+N: Con quạ đứng nhìn nửa cái bánh. Hóa ra hôm ấy có hai người đói.
+~ 1.4
+! two lai dungq
+DUNGQ het: Cảm ơn bác!
+sfx P057*1
+LAI cuoi: Kêu to nhỉ! Ừ, ăn đi. Ăn cho tao nhẹ bụng.
+~ 2
+## Trong sách có chép
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ thanh L2 nghiem dau
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện anh học trò hóa quạ có trong Liêu Trai chí dị của Bồ Tùng Linh, ở truyện Trúc Thanh. Cái miếu bên hồ, đội áo đen, chuyện khách ném thịt lên trời, đều là của sách.
+N: Còn chuyện vì sao anh không chịu kêu đói, là phần kênh Chuyện Linh Thú nghĩ thêm.
+~ 1.2
+# Hồi ba · Một mũi tên
+## Bay thấp quá
+== Mặt hồ buổi sớm | lt:I20 | dawn | O22 | 5
+@ dungq L1 vui bay >thanh ; thanh R1 vui bay >dungq
+sfx P053*.5 P055*.5
+! two dungq thanh
+N: Ngô Vương thấy anh có một mình, bèn gả Trúc Thanh cho. Quạ lấy nhau không cần sính lễ. Chỉ cần đậu cùng một cành.
+DUNGQ vui: Trúc Thanh ơi, trên này đẹp quá! Ngày trước tôi tả mây trong thơ, tôi có biết gì đâu!
+THANH: Anh bay cao lên. Dưới kia có thuyền lính.
+~ .8
+! mcu dungq
+DUNGQ cuoi: Thuyền thì càng tốt. Lính cũng có thịt chứ!
+~ .6
+THANH lo: Lính không ném thịt đâu —
+~ .8
+== Thuyền lính | lt:I20 | day | O30 | 6
+p L91@0,-3*.9
+@ linh L2 ranh aim >dungq ; dungq R1 vui bay >linh
+sfx P084*.3
+! two linh dungq
+DUNGQ vui: Đói quá! Đói quá!
+~ .6
+LINH cuoi: Con này bạo ghê. Xem ta bắn này!
+sfx P102*.9
+~ .6
+@ dungq dau lao
+sfx P073*.6
+! full dungq
+N: Mũi tên trúng ngực.
+~ 1.4
+@ thanh OR gian lao
+@ thanh ->R1 gian lao t=1.5
+! full thanh
+N: Trúc Thanh lao xuống, quắp lấy anh trước khi anh chạm nước.
+~ 1.8
+== Sóng trên mặt hồ | lt:I20 | storm | O28 | 6
+p L91@0,-3*.9
+@ doi XC gian danbay ; linh L2 so dung
+fx M08
+sfx P169*1.2 P017*.7 P053*1
+! est
+N: Cả đàn quạ bay lên, đen kín trời. Hàng nghìn đôi cánh cùng quạt xuống mặt hồ một lúc.
+~ 1
+! mcu linh
+LINH so: Quạ thần! Bắn trúng quạ thần rồi! Quay thuyền —
+sfx P016*.9
+~ .8
+N: Sóng dựng lên, thuyền lính lật úp. Không ai chết, nhưng từ đấy ai qua hồ cũng cất cung đi.
+~ 2
+## Miếng mồi trong mỏ
+== Trong tổ trên ngọn cây | lt:J05+I20 | night | O50 | 6
+p L127@-1.9,-2.1
+@ dungq -.55,-2.1 buon dau y=2.42 ; thanh .4,-2.1 khoc dau y=2.42 >dungq
+sfx P003*.4
+! two thanh dungq
+N: Trúc Thanh tha mồi về, mớm cho anh từng tí một. Anh không nuốt được nữa.
+THANH nghen: Anh kêu đi. Đau thì phải kêu lên chứ!
+~ 1.4
+DUNGQ thitham: Đau.
+~ 1.2
+! mcu dungq
+DUNGQ thitham: Trúc Thanh ơi. Tôi học mười năm sách, chưa ai dạy tôi cái câu ấy.
+~ 1.8
+THANH nghen: Câu nào?
+DUNGQ thitham: Câu nào mà nói ra… là có người chạy tới.
+~ 2.4
+! est
+N: Gần sáng thì gió ngừng. Trên cành chỉ còn một con quạ.
+~ 2.6
+== Trong miếu, trước tượng thần | lt:J05+I20 | dawn | O36 | 4
+@ dung C ngac nam ; tu L1 lo ngoi >dung
+sfx P153*.5
+! two tu dung
+TU: Tỉnh rồi! Trời ơi, cậu nằm thế này ba hôm rồi. Tôi sờ thấy ngực còn ấm nên không dám chôn!
+@ dung ngac ngoi
+~ 1
+! mcu dung
+N: Anh sờ lên ngực. Không có mũi tên. Có hai bàn tay, mười ngón.
+~ 1.2
+TU: Cậu có đói không?
+~ 1.8
+! cu dung
+DUNG nghen: Có ạ.
+~ 1.2
+DUNG khoc: Cháu đói lắm.
+~ 1.4
+! two tu dung
+N: Ông từ cười. Ông chạy xuống bếp, lần này không húp một mình nữa.
+~ 2.4
+== Bếp nhà ông từ | lt:K03 | day | O35 | 5
+p L99@.9,-.4*.5
+@ dung L1 vui ngoi >tu ; tu R1 vui dung >dung ; lai R3 vui dung >dung
+sfx P163*.4 P118*.4
+! two tu dung
+N: Anh ăn hết ba bát cháo. Tới bát thứ tư thì trong bếp đã chật người. Cả xóm chài kéo tới xem người chết ba ngày sống lại.
+TU: Đây, bà con góp cho cậu ít tiền đi đường.
+~ .8
+! mcu dung
+N: Tay anh đã giơ lên, định xua. Miệng anh đã há ra, định bảo, cháu có rồi.
+~ 1.4
+DUNG: Cháu xin ạ. Cháu cảm ơn bà con.
+~ 1
+! two dung tu
+N: Có một người đứng cuối bếp thở phào một cái. Là ông lái buôn.
+LAI vui: Cậu này lạ nhỉ! Hôm nọ gặp ở bến, cậu bảo cậu ăn rồi cơ mà?
+DUNG cuoi: Hôm nọ cháu nói dối bác. Cháu xin lỗi. Bánh của bác ngon lắm.
+~ 1
+LAI ngac: Cậu đã ăn bao giờ đâu mà biết ngon?
+~ 2
+# Hồi bốn · Gọi tên trên hồ
+## Ba năm
+== Bên hồ, ba năm sau | lt:J05+I20 | day | O50 | 4
+p L53@.1,.6*1.4
+@ dung L1 buon dung ; doi R2 nghi dandau >dung
+sfx P169*.6
+! full dung
+N: Ba năm sau, Ngư Dung quay lại. Anh mua một mâm thịt, bày ra trước miếu. Quạ sà xuống đen cả sân.
+DUNG: Trong các bạn, ai là Trúc Thanh thì ăn xong ở lại với tôi.
+~ 1.6
+! est
+N: Ăn xong, cả đàn vỗ cánh bay đi hết.
+@ doi ->OR bay
+sfx P054*.9
+~ 2
+! mcu dung
+N: Anh nhặt cái mâm không lên. Anh đứng giữa sân, và lần này anh không giả vờ là mình đang vui.
+DUNG het: Trúc Thanh ơi! Tôi nhớ cô!
+~ 1.4
+! full dung
+N: Mấy người đi lễ quay lại nhìn. Ngày trước mà bị người ta nhìn thế thì anh đã chui xuống đất. Bây giờ anh cũng mặc kệ.
+~ 2.2
+== Bậc cửa miếu | lt:J05+I20 | dusk | O50 | 4
+@ linh R1 buon dung >dung ; dung L1 nghi dung >linh
+sfx P105*.4
+! two linh dung
+N: Trong đám người đi lễ có một anh lính già, chống nạng. Anh ta bày ra một mâm thịt, còn to hơn mâm của Ngư Dung.
+LINH: Ba năm nay năm nào tôi cũng tới. Ngày trước tôi bắn chết một con quạ ở đây. Bắn chơi thôi.
+~ 1.4
+! mcu linh
+LINH: Lúc nó rơi, nó kêu một tiếng. Tôi nghe rõ ràng là tiếng người. Nó kêu đau.
+~ 2
+! mcu dung
+N: Ngư Dung đưa tay lên ngực. Ở đấy có một vết sẹo, trở trời vẫn nhức.
+~ 1.4
+! two linh dung
+DUNG: Anh bỏ cung rồi à?
+LINH: Bỏ ngay hôm ấy.
+DUNG hien: Thế thì chắc nó cũng hết đau rồi.
+~ 2.2
+== Quán trọ bên hồ đêm ấy | lt:K04 | night | O49 | 5
+p L10@-1,.4
+@ dung L1 nghi ngoi
+@ thanhn OR vui dung
+sfx P053*.5 P091*.4
+! full dung
+N: Đêm ấy anh thắp đèn ngồi một mình. Có tiếng cánh đập ngoài cửa sổ.
+@ thanhn ->R1 vui >dung
+~ 1
+! two dung thanhn
+THANHN: Anh có khỏe không?
+~ .8
+DUNG: Cô là…
+THANHN cuoi: Hồi chiều anh gọi to quá, tận bên sông Hán tôi còn nghe thấy.
+~ 1.4
+! mcu dung
+DUNG khoc: Trúc Thanh!
+~ 1
+! two dung thanhn
+DUNG: Lúc chiều sao cô không ở lại?
+THANHN: Tôi có ở đấy đâu. Giờ tôi coi cả khúc sông Hán, ít khi về miếu.
+THANHN: Cái mâm thịt ấy, ông Đội ăn hết một nửa.
+~ 1.8
+## Về nhà ai
+== Thuyền trên sông Hán | lt:I06 | dawn | O49 | 6
+p L90@0,-.9*1.4
+@ dung L1 vui ngoi >thanhn ; thanhn R1 vui ngoi >dung
+sfx P013*.3 P055*.5
+! two dung thanhn
+DUNG: Về Hồ Nam với tôi nhé. Nhà tôi nghèo, nhưng có vườn.
+THANHN: Về sông Hán với tôi đi. Nhà tôi rộng, nhưng toàn nước.
+DUNG: Thôi, để mai ta bàn.
+~ 1
+! mcu dung
+N: Anh ngủ dậy thì thấy mình đã ở Hán Dương rồi, cách nhà ngàn dặm. Trúc Thanh đang ngồi cười.
+DUNG ngac: Cô bảo để mai bàn mà!
+THANHN cuoi: Thì mai rồi đấy. Bàn đi.
+~ 1.8
+== Nhà bên sông Hán | lt:J11+I06 | dusk | O50 | 6
+@ dung L1 buon dung ; thanhn R1 hien dung >dung
+sfx P013*.4 P057*.3
+! two dung thanhn
+N: Ở được mấy tháng, cứ chiều xuống là anh nhìn về phía nam. Trúc Thanh hỏi, anh bảo không sao.
+THANHN: Anh lại thế rồi.
+~ .8
+DUNG: Thế nào?
+THANHN: Lại ăn rồi.
+~ 1.8
+! mcu dung
+N: Anh bật cười, rồi thở dài.
+DUNG: Tôi nhớ nhà. Mẹ tôi già. Mà tôi đi thì tôi lại nhớ cô.
+~ 1.2
+! two dung thanhn
+THANHN hien: Nói ra thế có phải dễ hơn không. Đợi tôi một tí.
+~ 1
+N: Cô vào buồng, mở hòm, lấy ra một chiếc áo đen. Trên ngực áo có một chỗ vá.
+~ 1.8
+THANHN: Áo cũ của anh đấy. Tôi giữ. Nhớ tôi thì mặc vào. Nhớ mẹ thì cũng mặc vào. Bay một ngày là tới.
+~ 2.4
+## Lúc cánh, lúc tay
+== Trời giữa hai nhà | lt:I14 | day | O22 | 5
+@ dungq OL vui bay
+@ dungq ->OR vui bay t=6
+sfx P053*.6 P002*.4
+! track dungq
+N: Từ đấy có một con quạ, tháng nào cũng bay đi bay về giữa hai con sông. Tới nơi nó đậu xuống, rũ lông, thành một anh học trò áo vá.
+~ 1.8
+== Sân nhà mẹ Ngư Dung | lt:I16+J01 | dusk | O35 | 6
+@ dungq C vui dau
+fx! M17@dungq
+sfx P127*.6
+~ .8
+@ -dungq
+@ dung C vui dung
+@ me R1 vui dung >dung
+! two me dung
+ME: Con về lúc nào mà chó không sủa?
+DUNG: Con về đường tắt mẹ ạ.
+ME: Sao tóc con dính cái lông gì đen đen thế này?
+DUNG: Dạ, gối nhà trọ nó bục ra đấy mẹ.
+~ 1
+! mcu dung
+N: Anh nhìn xuống bếp. Bếp nguội. Trong nồi còn đúng một vét cơm.
+DUNG: Mẹ ăn gì chưa?
+ME: Mẹ ăn rồi.
+~ 1.6
+! two me dung
+N: Câu ấy anh nghe lạ tai lắm. Trước giờ anh cứ tưởng chỉ có mình anh hay nói.
+~ 1.2
+DUNG hien: Mẹ ơi. Ăn gì ạ?
+~ 1.8
+! mcu me
+ME: Ăn… hôm qua.
+~ 1.4
+ME nghen: Mẹ sợ con lo.
+~ 1.4
+! two me dung
+DUNG: Mẹ kêu lên thì con mới biết đường mà về chứ. Nhà mình cách nhau có một ngày bay thôi mà.
+ME ngac: Một ngày gì cơ?
+DUNG cuoi: Một ngày… bay nhảy ấy mà.
+~ 2
+== Cành cây bên sông Hán | lt:J11+I06 | dusk | O50 | 6
+@ thanhn R1 buon dung ; dung L1 vui dung >thanhn
+sfx P013*.4 P053*.4
+! two dung thanhn
+N: Có lần anh bay về sớm hơn hẹn. Anh thấy Trúc Thanh đứng một mình ngoài bến, tay cầm cái áo chưa vá xong.
+DUNG: Ở nhà một mình có buồn không?
+THANHN vui: Không. Tôi bận lắm. Tôi quen rồi.
+~ 1.6
+! mcu dung
+DUNG: Trúc Thanh.
+~ .8
+DUNG: Điều một là gì?
+~ 2
+! mcu thanhn
+N: Cô thần sông Hán, coi ba trăm dặm nước, đứng im một lúc lâu.
+~ 1.4
+THANHN nghen: Buồn.
+~ 1
+THANHN nghen: Buồn lắm. Hôm nào anh bay đi, tôi cũng ngồi đếm xem còn mấy hôm.
+~ 1.6
+! two dung thanhn
+DUNG hien: Thế thì từ nay tôi bay nhanh hơn.
+~ 2.4
+== Nhà bên sông Hán, năm sau | lt:K04 | night | O43 | 7
+@ thanhn R1 vui ngoi >dung ; dung L1 ngac ngoi >thanhn
+p L49@.05,.5*.9
+sfx P079*.4
+! two dung thanhn
+N: Năm sau Trúc Thanh sinh con. Sách chép đứa bé nằm trong một cái bọc dày, tròn như quả trứng.
+DUNG ngac: Con là người, hay là… quạ?
+THANHN cuoi: Đợi nó nở thì biết.
+~ 1
+N: Cái bọc nứt ra. Bên trong là một thằng bé, có tay có chân đàng hoàng. Nó há miệng ngay.
+sfx P057*.5 P081*.6
+~ .8
+! mcu dung
+DUNG vui: Nó kêu rồi! Nó kêu đói!
+~ 1
+! mcu thanhn
+THANHN hien: Ừ. Thằng này khôn hơn bố nó.
+~ 2
+== Bữa tiệc của các bà thần sông | lt:J06+I13 | night | O25 | 6
+@ thanhn C vui dung >dung ; dung L2 vui dung ; doi R2 vui dau >thanhn
+sfx P084*.4 P118*.4
+! two dung thanhn
+N: Các bà thần sông khắp nơi tới chúc mừng, bà nào cũng nhéo mũi thằng bé một cái. Tên nó là Hán Sản, nghĩa là đẻ ở sông Hán.
+~ .8
+! two doi thanhn
+DOI: Đội áo đen có quà.
+THANHN: Quà gì thế ông Đội?
+~ .8
+! mcu doi
+N: Ông Đội nhả xuống một miếng thịt khô, đen sì, chẳng biết để dành từ đời nào.
+DOI: Điều hai. Có mồi thì gọi cả đàn.
+~ 1
+DOI be: Giờ nhà mày cũng là đàn.
+~ 2.4
+== Sân nhà ở Hồ Nam | lt:I16+J01 | day | O41 | 6
+@ me L1 vui dung >thanhn ; thanhn R1 lo dung >me ; dung R3 vui dung
+sfx P153*.4 P055*.4
+! two me thanhn
+N: Năm Hán Sản biết đi, Trúc Thanh theo chồng về Hồ Nam ra mắt mẹ. Cả đêm trước cô rỉa lại tóc tới bốn lần.
+ME vui: Con dâu mẹ đây à? Con ở nhà làm nghề gì?
+THANHN: Dạ… Con coi nước ạ.
+ME: Coi nước ruộng à? Ruộng có rộng không?
+THANHN: Dạ, độ ba trăm dặm ạ.
+~ 1.2
+! mcu me
+ME: Tội nghiệp. Thế thì con vất vả quá. Con ăn gì chưa?
+~ 1.4
+! two dung thanhn
+N: Trúc Thanh liếc sang chồng. Ngư Dung gật đầu.
+THANHN vui: Dạ chưa ạ! Con đói lắm rồi mẹ ơi!
+~ 2.2
+== Trên bờ sông Hán | lt:J11+I06 | dawn | O22 | 6
+@ san R1 lo dung >dungq ; dungq L1 vui dau >san ; doi BR3 gian dau >san
+sfx P055*.5 P053*.4
+! two san dungq
+N: Tám tuổi thì Hán Sản được may áo. Áo đen, bé tí. Bố dạy nó bay.
+SAN lo: Cao lắm bố ơi!
+DUNGQ: Con sợ à?
+SAN: Con không sợ!
+~ .8
+! mcu dungq
+DUNGQ: Hồi mới tập bay, bố sợ gần chết. Bị ông Đội đạp cho một phát mới chịu bay.
+~ 1
+! mcu san
+SAN be: Thế thì… con cũng sợ. Sợ lắm.
+~ 1
+! two san dungq
+DUNGQ hien: Giỏi. Biết sợ mà kêu lên được thì bay được. Nào, bố bay ở ngay dưới con đây.
+~ 1
+! ms doi
+DOI: Nói nhiều quá. Để ta đạp cho nhanh.
+~ 2
+# Hồi năm · Ném lên trời
+## Cậu học trò gầy
+== Mặt hồ, nhiều năm sau | lt:J11+I20 | dusk | O49 | 4
+@ dung L1 vui dung >tro ; tro R2 buon ngoi
+sfx P015*.4 P169*.5
+! two dung tro
+N: Nhiều năm sau, Ngư Dung đi thuyền ngang miếu Ngô Vương. Trên bến có cậu học trò gầy nhom, ngồi ôm bọc sách.
+DUNG: Cậu ăn gì chưa?
+TRO: Dạ, cháu ăn rồi ạ.
+sfx P089*.9
+~ 1.6
+! mcu dung
+N: Ngư Dung nghe cái bụng cậu ta kêu. Tiếng ấy anh thuộc lắm.
+~ 1
+! two dung tro
+N: Anh không nói gì thêm. Anh bẻ cái bánh, tung nửa cái lên trời.
+~ 1
+@ tro ngac dung
+N: Cậu học trò theo phản xạ đứng bật dậy, chụp lấy.
+~ 1.4
+DUNG cuoi: Đón được rồi. Theo lệ ở đây thì chuyến này tôi đi bình yên. Cảm ơn cậu nhé.
+~ 1.6
+! mcu tro
+TRO nghen: Cháu… Thật ra là cháu đói lắm, bác ạ.
+~ 1.4
+DUNG hien: Tôi biết. Tôi còn nửa nữa đây.
+~ 2.4
+== Trên mái miếu | lt:J05+I20 | dusk | O49 | 4
+@ thanh L1 vui dau ; dungq R1 vui dau >thanh ; doi XC vui vongtren
+sfx P169*.6
+! two thanh dungq
+N: Chiều ấy trên mái miếu có hai con quạ đậu cạnh nhau. Một con trên ngực có mảng lông vá.
+~ 1.4
+! est
+N: Hôm nay có ai hỏi bạn ăn chưa, mà bạn thật sự chưa ăn, thì cứ nói là chưa nhé.
+~ 2.6

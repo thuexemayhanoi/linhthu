@@ -1,7 +1,7 @@
 title: Bạch Thu Luyện|Nàng cá chết|nửa câu thơ
 slug: dt-071
 ma: DT-071
-phut: 19
+phut: 20.9
 look: silver-bw
 nguoi: 2
 thoai: 2

@@ -1,0 +1,579 @@
+title: Con hổ ra công đường|Hổ ăn thịt người|rồi tự đi nộp mình
+slug: dt-075
+ma: DT-075
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ho | lt:D58 | N21 | con hổ |
+ba | ng:F30/G14/H08 | N15 | bà cụ Triệu,bà cụ |
+quan | ng:F07/G05/H04 | N34 | quan huyện,ông quan |
+nang | ng:F09/G13/H03 | N10 | Lý Năng,chú lính lệ |
+san | ng:F03/G12/H12 | N28 | bác thợ săn |
+tu | ng:F04/G09/H02 | N02 | anh Tư,con trai bà cụ |
+be | ng:F28/G03/H05 | N19 | cái Mít,con bé hàng xóm | o.s=.6
+hang | ng:F33/G14/H07 | N14 | mẹ cái Mít,chị hàng xóm |
+== @intro | lt:I04 | night | O49 | 2
+@ ho C nghiem di
+# Hồi một · Đơn kiện một con hổ
+## Bước vào giữa ban ngày
+== Cổng huyện Triệu Thành | lt:J02+I06 | dawn | O31 | 5
+@ ho OL buon di
+@ ho ->C buon di t=6
+@ nang L3 so dung >ho
+sfx P084*.5 P032*.6
+! full ho
+N: Sáng sớm, cổng huyện vừa mở. Có một con hổ đi vào.
+~ 1
+! mcu ho
+N: Nó không gầm, không chạy. Tai cụp, đầu cúi. Cổ nó có buộc một sợi dây thừng, dây rất mảnh, kéo nhẹ là đứt.
+~ 1.2
+! two nang ho
+N: Đầu dây bên kia là một chú lính lệ, đi trước, hai chân run lập cập.
+~ .8
+NANG run: Tránh… tránh đường cho phạm nhân!
+~ 1.8
+== Công đường, một tháng trước | lt:K06 | day | O26 | 5
+@ quan BC nghiem dung y=.55 >ba ; ba L1 khoc quyviet >quan ; nang R3 ngu dung
+sfx P112*.6 P081*.5
+! two quan ba
+N: Một tháng trước, có bà cụ hơn bảy mươi tuổi chống gậy lên huyện, quỳ giữa sân.
+BA: Bẩm quan, con kiện.
+QUAN: Bà kiện ai?
+BA: Con kiện con hổ ở núi Đông.
+~ 1.4
+! mcu quan
+N: Cả công đường cười ồ. Ông quan cũng cười.
+QUAN cuoi: Hổ thì làm sao mà bắt ra tòa được hả bà?
+~ 1
+! mcu ba
+BA nghen: Nó ăn thịt thằng Tư nhà con. Nhà con có mỗi mình nó.
+~ 2
+! full quan
+N: Không ai cười nữa.
+~ 1.8
+## Tờ trát trong tay người say
+== Công đường | lt:K06 | dusk | O36 | 5
+@ quan BC lo dung y=.55 >ba ; ba L1 nghiem ngoi >quan ; nang R2 ngu dung >quan
+! two quan ba
+N: Bà cụ ngồi từ sáng tới chiều, không khóc, cũng không về.
+QUAN: Bà về đi. Ta cho bà ít gạo.
+BA: Con không xin gạo. Con xin công bằng.
+~ .8
+QUAN: Công bằng thì phải có bên bị. Ta gọi nó, nó có tới không?
+BA: Quan chưa gọi, sao quan biết nó không tới?
+~ 1.4
+! mcu quan
+N: Ông quan há miệng, rồi ngậm lại. Để bà cụ chịu về, ông đành viết một tờ trát.
+QUAN: Thôi được! Đứa nào nhận trát đi bắt hổ?
+~ .8
+! mcu nang
+N: Trưa hôm ấy lính lệ Lý Năng uống hơi nhiều. Chú bước lên, ưỡn ngực.
+NANG vui: Bẩm, có con đây! Con bắt cho! Hổ chứ rồng con cũng —
+~ 1.6
+== Nhà lính lệ, sáng hôm sau | lt:K03 | dawn | O36 | 6
+@ nang C ngac ngoi
+sfx P153*.6
+! full nang
+N: Sáng hôm sau Lý Năng tỉnh rượu, thấy trong tay có tờ giấy. Chú đọc một lượt. Chú đọc lại lượt nữa.
+NANG so: Đứa nào viết thế này? Bắt… bắt cái gì cơ?
+~ 1.4
+== Công đường sáng hôm ấy | lt:K06 | day | O36 | 5
+@ quan BC nghiem dung y=.55 >nang ; nang L1 so quyviet >quan
+! two quan nang
+NANG: Bẩm quan, hôm qua quan nói đùa cho bà cụ về, phải không ạ? Con trả lại trát.
+QUAN: Hôm qua ta cũng tưởng là đùa.
+~ 1
+QUAN: Đêm qua ta không ngủ được. Bà ấy hỏi, quan chưa gọi sao quan biết nó không tới.
+QUAN: Ta làm quan ba mươi năm, câu ấy ta chưa trả lời được.
+~ 1.4
+! mcu nang
+NANG so: Thế con đi gọi thật ạ?
+QUAN: Đi gọi thật.
+~ 2
+== Quán nước cổng huyện | lt:J08+I06 | day | O36 | 7
+@ nang L1 lo ngoi >san ; san R1 vui dung >nang
+sfx P117*.5 P084*.3
+! two nang san
+SAN: Nghe nói chú nhận trát bắt hổ?
+NANG: Ừ.
+SAN: Chú tỉnh hay say?
+NANG: Lúc nhận thì say.
+SAN: Thế bây giờ?
+NANG buon: Bây giờ thì tỉnh quá.
+~ 1.2
+! mcu san
+SAN: Tôi săn ba mươi năm, chưa thấy con hổ nào đọc được trát.
+~ .8
+! mcu nang
+NANG: Thì tôi đọc cho nó nghe.
+~ 1.8
+# Hồi hai · Miếu Đông Nhạc
+## Một tháng roi
+== Núi Đông | lt:I04 | day | O30 | 2
+@ nang L1 lo dung ; san R1 nghiem dung >nang
+sfx P001*.4 P026*.3
+! two nang san
+N: Lý Năng gọi hết thợ săn trong huyện, ngày đêm nằm rình.
+SAN: Bẫy đặt mười bảy cái rồi. Được hai con thỏ, một con nhím.
+NANG: Nhím có nhận tội được không?
+SAN: Chú hỏi nó xem.
+~ 1
+! mcu nang
+N: Cứ năm ngày một lần, không bắt được thì chú bị đánh đòn. Một tháng là mấy trăm roi. Chú không ngồi được, toàn phải đứng ăn cơm.
+~ 1.8
+== Nhà bà cụ Triệu | lt:K03 | dusk | O50 | 7
+p L52@.3,.6*1.4 L52@-.3,.6*1.4
+@ ba R1 buon ngoi >nang ; nang L1 buon dung >ba
+sfx P021*.3
+! two ba nang
+N: Có hôm bị đánh xong, Lý Năng ghé qua nhà bà cụ, định cáu cho bõ tức.
+NANG gian: Bà ơi là bà! Tại bà mà cháu nát cả —
+~ .8
+N: Chú khựng lại. Trên chiếu bày hai cái bát. Một bát của bà. Một bát cơm đầy, không ai ăn, đã khô cứng.
+~ 1.6
+! mcu ba
+BA: Chú ngồi đi. Bát kia của thằng Tư. Nó đi vắng, chú ăn hộ nó.
+~ 1.6
+! mcu nang
+NANG be: Cháu… cháu đứng ăn cũng được ạ.
+~ 2.4
+## Khách trong miếu
+== Miếu Đông Nhạc | lt:J05+I02 | night | O31 | 5
+@ nang C khoc quyviet
+sfx P003*.5 P058*.4
+! full nang
+N: Hết cách, Lý Năng trèo lên miếu Đông Nhạc, quỳ trước tượng thần mà khóc.
+NANG khoc: Thần ơi, con say rượu con nhận bừa. Nhưng bà cụ thì không say. Thần bảo nó ra cho con với.
+~ 1.4
+@ ho WC nghiem di
+@ ho ->BR2 nghiem di t=4 >nang
+sfx P032*.8
+! full ho
+N: Gió ngừng thổi. Sương ngoài cửa miếu tự rẽ ra làm hai. Có con hổ đi vào giữa.
+fx M04
+~ 1.6
+@ nang so quyviet >ho
+! two nang ho
+N: Lý Năng tưởng nó vào ăn thịt mình. Nhưng nó chỉ ngồi xuống giữa cửa, không nhìn đi đâu cả.
+~ 1.6
+! mcu nang
+NANG run: Có… có phải ông ăn thịt thằng Tư nhà bà Triệu không?
+~ 1.4
+! mcu ho
+N: Con hổ cụp tai xuống.
+~ 1.6
+! two nang ho
+NANG run: Nếu phải… thì ông cúi đầu, để tôi buộc cái dây.
+~ 1.2
+@ ho buon quyxuong
+~ 1.4
+N: Nó cúi đầu.
+~ 2.4
+== Đường xuống núi | lt:I04 | dawn | O49 | 2
+@ nang L1 so dung ; ho R2 buon di >nang
+sfx P066*.4 P055*.3
+! two nang ho
+N: Một người một hổ đi bộ suốt đêm. Không ai dám nói gì. Tới lưng dốc thì Lý Năng không chịu nổi nữa.
+NANG run: Ông… ông có đói không?
+~ .8
+N: Con hổ quay sang nhìn.
+NANG so: Thôi! Tôi hỏi thế thôi! Ông đừng trả lời!
+~ 1.4
+! mcu nang
+N: Đi thêm một quãng, chú lại hỏi.
+NANG: Dây có chặt quá không?
+~ 1.2
+! full ho
+N: Con hổ dừng lại. Sợi dây tuột từ bao giờ, rơi dưới đất. Nó cúi xuống, ngậm đầu dây lên, đưa cho chú.
+~ 2.2
+== Nhà lao huyện | lt:K09 | night | O50 | 4
+p L10@-.9,.5
+@ ho C buon nam ; nang L2 lo ngoi >ho
+sfx P020*.4
+! two nang ho
+N: Tới huyện thì chưa mở cửa công đường. Nhà lao không có cái gông nào vừa cổ nó. Lý Năng đành ngồi canh.
+~ .8
+NANG: Tôi có nắm cơm. Ông có ăn cơm không?
+~ 1
+@ ho nghi cui
+! mcu nang
+N: Nó ăn. Ăn từng hạt một, rất chậm. Lý Năng nhìn, tự nhiên thấy bớt sợ.
+NANG: Này. Ông mà không gật đầu, thì có trời mới biết. Sao ông lại gật?
+~ 1.8
+! mcu ho
+N: Con hổ ngừng ăn. Nó gác đầu lên chân, nhìn ra phía nhà bà cụ. Đêm khuya, cả huyện tắt đèn. Chỉ nhà ấy còn sáng.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ ho L2 nghiem ngoi
+p L21@.8,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện con hổ ra công đường nhận tội có trong Liêu Trai chí dị của Bồ Tùng Linh, tên là Con hổ ở Triệu Thành. Bà cụ đi kiện, chú lính say rượu nhận trát, cái dây thừng, đều chép ở đó.
+N: Còn vì sao con hổ chịu đi theo, sách không nói. Kênh Chuyện Linh Thú đoán thử.
+~ 1.2
+# Hồi ba · Bản án
+## Phạm nhân bốn chân
+== Công đường | lt:K06 | day | O28 | 5
+@ quan BC nghiem dung y=.55 >ho ; ho L1 buon ngoi >quan ; ba R2 nghiem dung >ho ; nang L4 lo dung
+sfx P112*.8 P084*.5
+! two quan ho
+N: Quan hỏi cung. Có lẽ từ xưa tới nay mới có một lần như thế.
+QUAN: Ngươi có ăn thịt con trai bà cụ này không?
+~ 1.4
+@ ho buon cui
+! mcu ho
+N: Con hổ gật đầu.
+~ 1.6
+! full ba
+N: Bà cụ đứng cách nó năm bước. Ba tháng nay đêm nào bà cũng tập trước những câu sẽ mắng nó. Bây giờ bà nhìn nó, thấy nó gầy trơ cả xương.
+~ 1.8
+! two quan ho
+QUAN: Giết người thì phải đền mạng. Luật xưa nay vẫn thế.
+~ .8
+! mcu quan
+N: Con hổ nằm xuống, duỗi cổ ra. Ông quan cầm cái thẻ lệnh, định ném. Rồi ông không ném.
+@ ho buon nam
+~ 1.4
+QUAN: Bà cụ có mỗi một người con. Ta chém ngươi, thì mai ai gánh nước cho bà ấy?
+~ 2
+! two quan ho
+QUAN: Ta hỏi ngươi. Ngươi có làm con bà ấy được không?
+~ 1.2
+! mcu ba
+BA ngac: Quan nói cái gì cơ?
+~ 1
+@ ho nghi cui
+! cu ho
+N: Con hổ ngẩng đầu lên. Nó nhìn bà cụ. Rồi nó gật.
+~ 2.4
+## Không phải con tôi
+== Ngoài cổng huyện | lt:J02+I06 | dusk | O50 | 5
+@ ba L1 gian dung >quan ; quan R1 lo dung >ba ; ho R4 buon ngoi
+sfx P084*.3
+! two ba quan
+BA gian: Tôi đi kiện để đòi mạng cho con! Quan lại tha nó về làm con tôi à?
+QUAN: Bà cụ ạ…
+BA gian: Nó không phải con tôi! Nó đến gần nhà tôi, tôi lấy gậy tôi đánh!
+~ 1.4
+! mcu quan
+QUAN buon: Ta biết. Bà cứ đánh.
+~ 1
+QUAN: Ta chỉ sợ bà về nhà mà không còn ai để đánh.
+~ 2.4
+== Công đường lúc tối | lt:K06 | night | O50 | 5
+@ quan L1 buon ngoi >nang ; nang R1 nghi dung >quan
+sfx P003*.3
+! two quan nang
+NANG: Bẩm quan, xử thế có đúng luật không ạ?
+QUAN: Không.
+NANG ngac: Thế sao quan lại xử?
+~ 1
+! mcu quan
+QUAN: Ta giở hết sách luật rồi. Giết người thì đền mạng, trộm bò thì đền bò.
+QUAN: Không có dòng nào viết, bà cụ mất con thì đền cái gì.
+~ 1.4
+! two quan nang
+NANG: Thế nhỡ… nó ăn luôn bà cụ thì sao?
+~ .8
+QUAN: Thì mai chú lại đi bắt.
+NANG so: Quan ơi!
+~ 1
+QUAN: Ta đùa đấy. Đêm nay hai ta ra bìa rừng, ngồi canh.
+~ 2.2
+# Hồi bốn · Ngoài hiên
+## Con hươu trước cửa
+== Trước cửa nhà bà cụ | lt:I16+J01 | dawn | O22 | 6
+@ ba L1 ngac dung ; ho WR buon ngoi >ba
+sfx P153*.5 P055*.4
+! full ba
+N: Sáng hôm sau bà mở cửa thì vấp phải một con hươu. Con hươu chết, đặt ngay ngắn trên bậc thềm.
+~ 1
+! two ba ho
+N: Tít ngoài bìa rừng, có con hổ ngồi, giả vờ nhìn đi chỗ khác.
+~ .8
+BA gian: Mang về đi! Tao không cần!
+sfx P073*.4
+~ 1
+! mcu ba
+N: Bà ném cái chổi. Bà già rồi, cái chổi rơi ngay dưới chân.
+~ 1.6
+== Trước cửa nhà bà cụ, bảy hôm sau | lt:I16+J01 | dawn | O36 | 6
+@ ba R1 gian dung >hang ; hang L1 vui dung >ba ; be L2 vui dung
+sfx P055*.4
+! two hang ba
+N: Hôm sau có con lợn rừng. Hôm sau nữa có bó củi, trên củi hằn rõ mấy vết răng.
+HANG: Cụ ơi, thịt đem bán được khối tiền đấy. Cụ không ăn thì cũng phải thuốc thang chứ.
+BA gian: Tiền của nó, tôi không thèm.
+~ .8
+BE: Bà ơi, sao củi lại ướt thế?
+~ .8
+! mcu hang
+HANG: Nó tha bằng miệng mà con. Nước dãi đấy.
+~ 1
+! mcu ba
+N: Bà cụ mím môi. Lâu lắm rồi bà mới phải nhịn cười, thành ra nhịn không quen.
+~ 2
+== Chợ huyện | lt:J08+I06 | day | O36 | 7
+@ hang L1 vui dung >san ; san R1 nghi dung >hang ; ba L3 gian dung
+sfx P084*.6
+! two hang san
+N: Rốt cuộc bà cũng phải bán. Bà bảo bán để lấy tiền kiện tiếp.
+HANG: Thịt hươu đây! Hươu mới đây!
+SAN: Ai săn mà khéo thế? Không có vết tên nào cả.
+HANG: Hổ săn đấy.
+~ .8
+SAN ngac: Hổ… hổ nào?
+! mcu ba
+BA gian: Hổ nhà tôi!
+~ 1.4
+N: Nói xong bà cụ sững lại. Bà nhìn quanh, xem có ai nghe thấy không.
+~ 2
+## Đêm mưa đầu tiên
+== Trong nhà bà cụ, đêm mưa | lt:K03 | night | O50 | 7
+p L10@-.9,.5
+@ ba C lo ngoi
+sfx P007*.7 P078*.6
+! full ba
+N: Mùa mưa tới. Mái nhà dột. Bà cụ ho rũ rượi, ngồi nghe tiếng nước nhỏ vào chum.
+~ 1
+sfx P032*.5
+N: Ngoài hiên có tiếng thở. Tiếng thở rất to, mà cố nén cho nhỏ.
+~ 1.6
+! mcu ba
+BA: Ai cho mày nằm đấy?
+~ 1.4
+N: Tiếng thở nín bặt.
+~ 1.6
+== Hiên nhà bà cụ | lt:I16+J01 | storm | O50 | 6
+@ ho R1 buon nam ; ba L2 gian dung >ho
+fx M02
+sfx P007*.7
+! two ba ho
+N: Bà mở cửa, tay cầm gậy. Con hổ nằm ép sát vào vách, ướt sũng, mắt nhắm tịt, đợi đánh.
+~ 1.4
+N: Bà giơ gậy lên.
+~ 1.6
+! mcu ho
+N: Trên vai nó có một vết sẹo dài. Vết ấy bà nhận ra. Cái rìu của thằng Tư bị mẻ một góc, chém vào đâu cũng để lại một cái khía.
+~ 2
+! mcu ba
+BA nghen: Mày đau không?
+~ 2.4
+! two ba ho
+N: Bà không biết mình hỏi con hổ, hay hỏi ai.
+~ 1.8
+N: Rồi bà bỏ gậy xuống, vào nhà lấy ra một cái chiếu rách, đắp lên lưng nó. Đắp xong bà lại cáu.
+BA gian: Sáng mai cuộn vào cho tao!
+~ 2.4
+# Hồi năm · Cái bóng trên vách
+## Chùi chân
+== Hiên nhà bà cụ, mùa xuân | lt:I16+J01 | day | O36 | 6
+@ ba L1 gian dung >ho ; ho R1 lo ngoi >ba ; be L3 vui dung >ho
+sfx P055*.5
+! two ba ho
+N: Từ hôm ấy nó nằm ở hiên. Bà không gọi nó là con. Bà gọi nó là mày.
+BA gian: Mày! Vào nhà phải chùi chân!
+@ ho lo cui
+~ .8
+! mcu ho
+N: Con hổ nặng ba tạ, chùi từng cái chân một lên cỏ.
+~ 1.2
+! two be ho
+BE vui: Bà ơi, cho cháu cưỡi nó nhé?
+BA: Hỏi nó ấy, hỏi tao làm gì.
+BE: Bác Hổ ơi, cháu nhẹ lắm, cho cháu cưỡi một vòng nhé?
+@ ho hien nam
+~ 1.2
+! full ho
+~ .8
+== Hàng cá ở chợ huyện | lt:J08+I06 | day | O36 | 7
+@ be L1 vui dung >san ; ho BL2 hien di ; san R1 lo dung >ho
+sfx P084*.5
+! two be san
+BE: Bác ơi, con cá này bao nhiêu?
+SAN: Năm đồng.
+~ .6
+sfx P032*.5
+SAN so: Ba đồng! Hai! Thôi, cháu cứ cầm lấy!
+BE: Không được. Bà cháu bảo mua gì cũng phải trả tiền.
+~ .8
+BE vui: Với cả bác Hổ chỉ hắt hơi thôi mà!
+~ 1.4
+! full ho
+N: Cả huyện có mỗi con bé ấy đi chợ là không bao giờ bị cân thiếu.
+~ 2
+== Hiên nhà bà cụ, đêm hè | lt:I16+J01 | night | O49 | 6
+@ ba L1 vui ngoi >ho ; ho R1 hien nam >ba
+sfx P030*.5 P061*.3
+! two ba ho
+N: Đêm hè nóng, bà cụ ra hiên ngồi quạt. Quạt cho mình một cái, lại quạt sang bên kia một cái.
+BA: Hồi bé thằng Tư sợ sấm. Cứ sấm là nó chui vào gầm chõng. Mày có sợ sấm không?
+~ 1
+sfx P010*.6
+~ .6
+@ ho lo cui
+! mcu ho
+N: Trời ầm một tiếng. Con hổ nặng ba tạ chui đầu xuống gầm chõng. Chỉ chui lọt có cái đầu.
+~ 1.4
+! mcu ba
+BA cuoi: Trời ơi, y hệt!
+~ 1.6
+N: Cười xong bà lặng đi. Rồi bà lại quạt tiếp, quạt lâu hơn mọi hôm.
+~ 2.2
+== Trước hiên, một buổi chiều | lt:I16+J01 | dusk | O30 | 6
+@ san R2 gian aim >ho ; ba C gian dung >san ; ho L3 lo nam
+sfx P102*.4
+! two ba san
+N: Có hôm bác thợ săn đi ngang, thấy con hổ nằm ngủ thì giương nỏ.
+SAN: Cụ tránh ra! Bộ da ấy trăm lạng bạc!
+BA: Không tránh!
+SAN: Nó ăn thịt con cụ cơ mà!
+~ 1.4
+! mcu ba
+BA: Phải.
+~ 1
+BA gian: Nó có án rồi. Quan xử rồi. Chú muốn bắn thì lên huyện mà xin trát!
+~ 1.2
+! mcu ho
+N: Con hổ không ngủ. Nó hé một mắt, nhìn cái lưng còng của bà cụ đang đứng chắn trước mặt nó.
+~ 2.4
+## Hai cái bát
+== Trong nhà bà cụ, đêm đông | lt:K03 | night | O49 | 7
+p L10@-.9,.5 L52@.2,.7*1.4
+@ ba L1 buon ngoi >ho ; ho R2 buon nam
+fx M18@ho
+sfx P021*.4 P003*.3
+! two ba ho
+N: Đêm ấy là giỗ thằng Tư. Bà cụ bày hai cái bát. Con hổ nằm ngoài cửa, thấy hai cái bát thì quay mặt đi.
+~ 1.2
+BA: Mày vào đây.
+~ 1.4
+! mcu ba
+BA: Tao hỏi mày một câu. Hôm ấy nó có nói gì không?
+~ 2
+! mcu ho
+N: Con hổ không biết nói. Nó chỉ nhìn lên vách.
+~ 1.6
+== Rừng núi Đông ngày ấy | lt:I02 | dusk | O50 | 6
+@ tu L1 lo dung hold=L57 ; ho R2 gian dung >tu
+sfx P001*.5 P078*.4
+! full tu
+N: Trên vách, cái bóng con hổ cứ mờ đi, rồi thành bóng một người. Một anh con trai đeo gùi, đang bới lá tìm rễ cây.
+~ 1
+TU: Thêm một nắm nữa thôi. Mẹ ho cả tháng rồi.
+~ 1.4
+! full ho
+N: Mùa đông năm ấy núi Đông không còn con hươu nào. Con hổ đói mười một ngày.
+~ 1
+! two tu ho
+N: Anh con trai chém được một nhát. Chỉ một nhát thôi.
+~ 1
+! mcu tu
+TU nghen: Mẹ tao… còn ở nhà —
+~ 2.6
+== Trong nhà bà cụ, đêm đông | lt:K03 | night | O50 | 7
+p L10@-.9,.5 L52@.2,.7*1.4
+@ ba L1 khoc ngoi >ho ; ho R1 buon quyxuong >ba
+sfx P081*.4
+! full ba
+N: Bà cụ ngồi nhìn bức vách rất lâu.
+~ 1.8
+BA nghen: Nó vào núi là vì tao ho.
+~ 2
+BA nghen: Bao nhiêu lâu nay tao đi kiện mày. Có ai kiện tao đâu.
+~ 2.6
+! cu ho
+N: Con hổ bò lại gần, đặt cái đầu to tướng xuống đất, ngay cạnh chân bà.
+~ 1.8
+! two ba ho
+N: Bà đẩy cái bát thứ hai sang phía nó.
+BA: Ăn đi. Nguội rồi.
+~ 3
+== Trước cửa nhà bà cụ, sáng hôm sau | lt:I16+J01 | dawn | O49 | 6
+p L49@.1,.4
+@ ba L1 ngac dung ; ho R3 buon nam ; be L3 vui dung >ba
+sfx P153*.5
+! two ba be
+N: Sáng ra trên bậc cửa có một đống rễ cây, còn dính đất. Con hổ nằm ngủ mê mệt, móng chân sứt cả, toàn bùn.
+BE: Bà ơi, cỏ gì thế ạ?
+~ 1
+! mcu ba
+N: Bà cụ nhặt một cái rễ, đưa lên mũi. Đấy là thứ rễ chữa ho. Thứ mà thằng Tư đi tìm hôm ấy.
+~ 1.8
+BA nghen: Anh Tư nhà bà gửi về đấy cháu ạ.
+~ 2.6
+# Hồi sáu · Gọi tên
+## Gánh nước
+== Đường làng | lt:I16+J01 | dusk | O49 | 8
+@ ba L1 vui dung ; ho R1 vui di >ba ; nang L4 vui dung
+sfx P055*.4 P061*.3
+! two ba ho
+N: Mấy năm sau, ở Triệu Thành có một cảnh ai đi qua cũng dừng lại xem. Một bà cụ lưng còng đi trước, một con hổ đi sau, trên lưng thồ hai thùng nước.
+~ 1
+! two nang ba
+NANG vui: Bà ơi! Nó có ngoan không?
+BA: Ngoan cái gì! Hôm qua nó làm đổ nửa thùng!
+~ .8
+NANG: Thế cháu đem nó về huyện xử lại nhé?
+~ .6
+BA gian: Chú đụng vào nó xem!
+~ 1.4
+! mcu nang
+N: Lý Năng cười. Chú bỏ rượu lâu rồi. Ngồi ăn cơm cũng không đau nữa.
+~ 2
+## Lần cuối
+== Trong nhà bà cụ | lt:K03 | night | O50 | 7
+p L10@-.9,.5
+@ ba C buon nam ; ho R1 buon ngoi >ba ; hang L3 khoc dung
+sfx P078*.4
+! two ba ho
+N: Rồi bà cụ yếu. Bà nằm, tay thò ra khỏi chiếu, đặt lên đầu con hổ.
+BA be: Tiền bán thịt tao để dành trong chum. Đủ lo cho tao rồi. Còn thừa thì mua cho cái Mít tấm áo.
+~ 1.4
+! mcu ba
+BA be: Hôm nay mày chùi chân chưa?
+~ 1.4
+! mcu ho
+N: Con hổ dụi đầu vào tay bà.
+~ 1.4
+! cu ba
+BA be: Tư ơi. Khuya rồi. Đóng cửa đi con.
+~ 2.6
+! full ho
+N: Con hổ đứng dậy. Nó đi ra, lấy đầu đẩy cánh cửa khép lại. Rồi nó quay vào, nằm xuống, canh cho tới sáng.
+sfx P091*.5
+~ 3
+== Bên mộ bà cụ | lt:I03 | dusk | O50 | 5
+p L126@.6,-1.4*.8
+@ ho C buon quyxuong ; nang L4 buon dung ; quan R4 buon dung
+sfx P003*.4
+! est
+N: Hôm đưa bà ra đồng, họ hàng kéo tới đông. Đất vừa lấp xong thì con hổ chạy từ trên núi xuống. Khách bỏ chạy hết.
+~ 1.2
+! full ho
+N: Nó phục trước mộ, gầm lên. Tiếng gầm rung cả cánh đồng. Ai nghe thấy cũng hiểu đấy không phải tiếng dọa người.
+sfx P031*1.1
+~ 2.4
+! two nang quan
+NANG nghen: Bẩm quan. Nó khóc mẹ.
+~ 1.6
+QUAN nghen: Ừ.
+~ 2
+! mcu quan
+QUAN: Án này… bây giờ mới xong.
+~ 2.6
+== Miếu nhỏ ngoài cửa đông | lt:J05+I02 | dawn | O49 | 6
+@ be L1 vui dung ; ho WR nghiem dung >be
+sfx P055*.5 P105*.3
+! full be
+N: Sách chép người ta lập ở cửa đông thành một cái miếu nhỏ, thờ con hổ có nghĩa.
+~ 1
+! two be ho
+N: Cái Mít hay ra quét sân miếu. Trước bậc cửa lúc nào nó cũng để một nắm cỏ khô, để ai vào thì chùi chân.
+~ 1.8
+! est
+N: Có hôm sáng ra, nắm cỏ bị giẫm nát, in dấu một bàn chân rất to.
+~ 2.8

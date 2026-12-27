@@ -1,0 +1,616 @@
+title: Đạo sĩ núi Lao|Anh học trò|đâm đầu vào tường
+slug: dt-076
+ma: DT-076
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+sinh | ng:F06/G01/H02 | N02 | Vương Sinh,anh Bảy |
+dao | ng:F14/G10/H04 | N08 | ông đạo sĩ,ông thầy | v.vang=.3
+luc | ng:F04/G09/H03 | N28 | anh cả Lực,người đồng môn |
+xam | ng:F29/G04/H04 | N04 | ông khách áo xám |
+den | ng:F20/G09/H10 | N10 | ông khách béo |
+nga | lt:E10 | N16 | tiên nữ,cô tiên trong trăng | v.vang=.4
+tho | lt:D33 | N31 | thỏ ngọc,con thỏ | o.s=.9
+vo | ng:F33/G02/H06 | N13 | vợ anh Bảy,người vợ |
+bom | ng:F27/G01/H01 | N12 | thằng Bờm,thằng bé | o.s=.6
+hang | ng:F32/G14/H07 | N14 | mẹ thằng Bờm |
+== @intro | lt:J12+I04 | night | O32 | 5
+@ tho C nghiem dunghai
+# Hồi một · Lên núi tìm tiên
+## Đầu trước, chân sau
+== Trước bức tường trắng | lt:I16+J01 | day | O36 | 9
+@ sinh L2 nghiem dung ; vo R3 lo dung >sinh ; hang R4 vui dung
+sfx P084*.5
+! full sinh
+N: Có một người đang đứng trước bức tường nhà mình. Anh ta lùi lại bảy bước, xắn tay áo, cúi đầu xuống.
+~ 1
+VO lo: Mình ơi, hay là thôi —
+SINH: Xem đây này!
+~ .6
+@ sinh ->R1 nghiem chay
+sfx P070*.7
+! track sinh
+N: Anh chạy. Chạy thẳng vào tường, đầu đi trước.
+~ .8
+N: Cả xóm nín thở. Bởi vì ba tháng trước, ở trên núi Lao, chính anh này đã đi xuyên qua một bức tường thật.
+~ 2
+== Nhà họ Vương, bốn tháng trước | lt:K04 | day | O36 | 8
+p L53@.1,.6*1.4
+@ sinh L1 vui nam ; vo R1 lo dung >sinh
+sfx P118*.4
+! two vo sinh
+N: Anh tên là Vương Sinh, con thứ bảy, nhà khá giả. Việc nặng nhất anh từng làm là tự mở nắp hộp trà.
+VO: Mình dậy ăn cơm đi. Trưa rồi.
+SINH: Tôi đang nghĩ việc lớn.
+VO: Việc gì?
+@ sinh vui ngoi
+SINH vui: Tôi đi tu tiên!
+~ 1
+! mcu vo
+VO: Tu tiên có phải dậy sớm không?
+~ 1.4
+! mcu sinh
+N: Anh chưa nghĩ tới chỗ ấy.
+~ 1.4
+SINH: Nghe nói trên núi Lao nhiều tiên lắm. Tôi học lấy vài phép, về nhà khỏi phải làm gì nữa.
+~ .8
+VO cuoi: Bây giờ mình có phải làm gì đâu?
+~ 1.6
+== Trước cổng nhà, sáng sớm | lt:I16+J01 | dawn | O36 | 8
+@ sinh L1 vui dung >vo ; vo R1 lo dung >sinh
+sfx P084*.4
+! two sinh vo
+VO: Mình mang những gì đấy?
+SINH: Gối này. Chăn này. Ấm trà này.
+VO: Lên núi tu mà mang cả gối à?
+SINH: Không có nó thì tôi biết ngủ bằng gì?
+~ 1
+VO: Thế bao giờ mình về?
+SINH vui: Chừng nào biết bay!
+~ .8
+! mcu vo
+N: Đi được một quãng, anh quay lại. Chị vợ tưởng chồng đổi ý.
+~ .8
+! two sinh vo
+SINH: Mình ơi, núi Lao đi đường nào?
+~ 2
+## Sợ anh không chịu được khổ
+== Đỉnh núi Lao | lt:J12+I04 | dawn | O14 | 5
+@ dao R1 nghiem ngoi ; sinh OL lo dung
+@ sinh ->L1 lo quyviet >dao
+sfx P001*.5 P105*.3
+! two dao sinh
+N: Trên đỉnh núi có ông đạo sĩ ngồi thiền. Tóc trắng xõa xuống gáy, hai mắt sáng. Vương Sinh lạy ba lạy.
+SINH: Thầy ơi, con xin học đạo!
+DAO: Ta sợ anh không chịu được khổ.
+SINH: Con chịu được ạ!
+~ .8
+! mcu dao
+N: Ông thầy nhìn hai bàn tay anh. Trắng muốt, mềm như bánh dày.
+~ 1
+DAO: Được. Sáng mai bắt đầu.
+~ 1.2
+! mcu sinh
+N: Đêm ấy Vương Sinh không ngủ, nằm đoán xem ngày đầu tiên thầy dạy phép gì. Bay, hay là tàng hình.
+~ 1.4
+== Sân chùa trên núi | lt:J12+I04 | dawn | O36 | 5
+@ dao L1 nghiem dung >sinh ; sinh R1 vui dung >dao ; luc R3 vui dung hold=L57
+sfx P153*.6
+! two dao sinh
+SINH vui: Thầy ơi, hôm nay học phép gì ạ?
+~ .6
+N: Ông thầy đưa cho anh một cái rìu.
+~ 1.2
+SINH: Đây là… pháp bảo ạ?
+DAO: Đây là cái rìu.
+~ .8
+DAO: Đi theo anh cả Lực. Chặt củi.
+~ 1.8
+== Nhát rìu đầu tiên | lt:I02 | day | O36 | 6
+@ sinh L1 lo dung hold=L57 >luc ; luc R1 vui dung hold=L57 >sinh
+sfx P005*.4 P065*.4
+! two sinh luc
+N: Nhát rìu thứ nhất, trượt. Nhát thứ hai, trúng hòn đá. Nhát thứ ba, cái rìu bay lên cây.
+LUC: Chú nhìn cái gì lúc bổ đấy?
+SINH: Nhìn cái rìu.
+LUC: Đừng nhìn rìu. Nhìn thớ gỗ.
+~ .8
+SINH: Tôi sợ nó bổ vào chân.
+LUC cuoi: Cứ nghĩ tới chân là nó vào chân đấy!
+~ 1.4
+! mcu sinh
+N: Câu ấy là một bài học quý. Vương Sinh nghe xong thì hỏi mấy giờ ăn cơm.
+~ 1.8
+== Gian nhà học trò, đêm đầu | lt:K03 | night | O49 | 7
+@ sinh L1 buon ngoi >luc ; luc R1 vui ngoi >sinh
+p L53@-2.6,-.8
+sfx P030*.4
+! two sinh luc
+SINH: Anh Lực ơi. Anh ngủ chưa?
+LUC: Rồi.
+SINH: Cơm ở đây hôm nào cũng thế à? Rau, với cả… rau?
+LUC: Không. Mùa đông thì không có rau.
+~ 1.2
+SINH: Thầy có biết phép thật không anh?
+~ .8
+! mcu luc
+LUC: Tôi không biết. Tôi chỉ thấy có hôm trời mưa, thầy đi từ ngoài vào mà áo không ướt.
+~ .6
+SINH ngac: Thế sao anh không hỏi?
+LUC: Hôm ấy tôi còn bận đun nước.
+~ 2
+# Hồi hai · Trăng giấy
+## Một tháng củi
+== Rừng củi | lt:I02 | day | O36 | 7
+@ luc R1 vui dung hold=L57 ; sinh L1 buon ngoi hold=L57 >luc
+sfx P005*.4 P104*.4
+! two luc sinh
+N: Một ngày. Mười ngày. Một tháng. Ngày nào cũng củi.
+SINH: Anh Lực. Anh ở đây bao lâu rồi?
+LUC: Mười hai năm.
+SINH ngac: Thế anh học được phép gì rồi?
+LUC: Chặt củi.
+~ 1.4
+! mcu sinh
+N: Vương Sinh nhìn hai bàn tay mình. Phồng rộp, rồi vỡ, rồi chai. Đêm nằm anh nhớ cái chăn bông ở nhà tới phát khóc.
+~ .8
+SINH be: Mai tôi về.
+~ 1.6
+## Ba người uống rượu
+== Gian nhà trên núi | lt:K03 | night | O36 | 8
+@ dao BC nghiem ngoi ; xam L2 vui ngoi >dao ; den R2 vui ngoi >dao ; sinh L4 nghi dung >dao
+sfx P117*.5 P118*.4
+! two dao xam
+N: Tối hôm ấy thầy có hai ông khách. Ba người ngồi uống rượu, trời tối om mà không ai thắp đèn.
+DEN: Ông anh ơi, tối thế này rượu nó chui vào mũi mất.
+DAO: Để ta treo cái trăng.
+~ .8
+! full dao
+N: Ông thầy lấy tờ giấy, cắt một hình tròn, dán lên vách.
+sfx P116*.7
+~ 1
+fx M41
+sfx P126*.8 P130*.5
+! est
+N: Tờ giấy sáng lên. Sáng tới mức thấy rõ từng sợi tóc trên đầu anh cả Lực.
+~ 2
+! mcu sinh
+N: Vương Sinh dụi mắt. Chuyện về nhà, anh quên sạch.
+~ 1.4
+== Trong ánh trăng giấy | lt:K03 | night | O32 | 8
+@ dao BC vui ngoi ; xam L2 vui ngoi >dao ; den R2 vui ngoi >dao ; sinh L4 ngac dung
+fx M41
+sfx P118*.4
+! two xam den
+XAM: Đêm vui thế này phải cho học trò uống cùng chứ!
+~ .8
+N: Thầy đưa ra một bình rượu bé bằng nắm tay. Bảy tám người học trò tranh nhau rót. Rót mãi, bình vẫn đầy.
+~ 1
+DEN: Có trăng có rượu, sao không có ai múa?
+XAM: Gọi cô Hằng xuống đi!
+~ .8
+! mcu dao
+N: Ông thầy cầm một chiếc đũa, ném thẳng vào mặt trăng.
+sfx P072*.8
+~ 1.4
+@ nga C hien mua
+fx! M17@nga
+sfx P143*.8
+! full nga
+N: Từ trong trăng có một cô gái bước ra. Lúc đầu bé chưa đầy một thước. Chân chạm đất thì cao bằng người thường.
+~ 1.2
+@ tho BR3 ngac dunghai >nga
+! two nga tho
+N: Theo sau cô có một con thỏ trắng. Hình như nó đi nhầm.
+~ 1.8
+! mcu nga
+NGA: Tiên ơi, tiên ơi. Có về được không, hay là nhốt ta mãi trên cung Quảng Hàn?
+sfx P143*.6
+~ 1.6
+! full nga
+N: Hát hết bài, cô xoay một vòng, nhảy lên bàn.
+@ -nga
+sfx P120*.4
+~ .6
+N: Lạch cạch. Trên bàn chỉ còn một chiếc đũa.
+~ 2
+== Trên vách | lt:K03 | night | O32 | 8
+@ tho R1 lo dunghai ; sinh L1 ngac dung >tho
+fx M41
+sfx P106*.3
+! two sinh tho
+N: Ba ông già khênh cả mâm rượu, đi vào trong mặt trăng ngồi uống tiếp. Người bên ngoài nhìn vào, thấy rõ cả râu.
+~ 1
+THO: Này. Cho tôi về với. Cửa ở đâu?
+SINH ngac: Ở trên vách. Nhưng mà —
+THO: Cao thế. Bế tôi lên.
+~ 1.2
+! mcu tho
+THO: Tay anh sao ráp thế?
+SINH: Tại chặt củi.
+THO: Tay này được đấy. Tay chị Hằng mềm quá, bế tôi toàn rơi.
+~ 1.6
+! full sinh
+N: Anh nhấc con thỏ lên. Nó nhảy tót vào trăng. Trăng tối dần. Lúc thắp đèn lên thì chỉ còn ông thầy ngồi một mình. Trên vách dán một tờ giấy tròn.
+~ 2.4
+== Rừng củi, sáng hôm sau | lt:I02 | dawn | O36 | 7
+@ sinh L1 vui dung hold=L57 >luc ; luc R1 vui dung hold=L57 >sinh
+sfx P005*.4 P104*.4
+! two sinh luc
+SINH vui: Anh Lực! Hôm qua anh có thấy không? Mặt trăng ấy!
+LUC: Thấy.
+SINH: Cả cô tiên nữa!
+LUC: Thấy.
+SINH ngac: Thế sao anh không nói gì?
+~ .8
+LUC: Sáng nay còn sáu mươi bó củi.
+~ 1.2
+! mcu sinh
+N: Hôm ấy Vương Sinh bổ củi nhanh gấp đôi. Vừa bổ, anh vừa tính. Học được phép treo trăng, về nhà khỏi mua dầu đèn.
+~ 1
+SINH: Mỗi tháng đỡ được mấy hào đấy anh ạ.
+~ .8
+LUC cuoi: Chú tính giỏi thế, sao không đếm hộ tôi bó củi này?
+~ 2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ tho L2 nghiem dunghai
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Chuyện này tên là Đạo sĩ núi Lao, trong Liêu Trai chí dị của Bồ Tùng Linh. Mặt trăng cắt bằng giấy, chiếc đũa thành cô tiên, đều có trong sách.
+N: Con thỏ đi nhầm, với đoạn cuối phim, là kênh Chuyện Linh Thú vẽ thêm.
+~ 1.2
+# Hồi ba · Cúi đầu mà chạy
+## Xin một phép nhỏ
+== Sân chùa trên núi | lt:J12+I04 | dawn | O36 | 5
+@ sinh L1 buon quyviet >dao ; dao R1 nghiem dung >sinh ; luc R3 nghi dung
+sfx P055*.4
+! two sinh dao
+N: Vương Sinh cố thêm được một tháng nữa. Rồi thêm nửa tháng. Rồi hết cố được.
+SINH: Thầy ơi, con đi mấy trăm dặm tới đây.
+SINH: Ba tháng rồi, sáng đi chặt củi, tối về ngủ. Ở nhà con chưa khổ thế bao giờ.
+DAO cuoi: Ta đã bảo anh không chịu được khổ mà.
+~ .8
+SINH: Thầy cho con một phép nho nhỏ thôi, cho bõ công.
+DAO: Phép gì?
+~ .8
+! mcu sinh
+SINH: Con thấy thầy đi đâu cũng không cần cửa. Thầy dạy con đi xuyên tường!
+~ 1.4
+== Trước vách đá trên núi | lt:J12+I04 | day | O28 | 5
+@ sinh L1 lo dung ; dao R3 nghiem dung >sinh ; luc L4 vui dung >sinh
+sfx P001*.3
+! two dao sinh
+DAO: Đọc theo ta. Rồi bước vào.
+~ .8
+N: Vương Sinh đọc chú. Tới sát tường thì anh đứng lại.
+SINH so: Thầy ơi, tường này… đá thật ạ?
+DAO: Đá thật.
+SINH: Thế con đi từ từ được không ạ?
+~ .8
+N: Anh rón rén bước tới. Mũi chạm vào đá, lạnh toát.
+SINH: Nó không cho vào thầy ạ.
+~ 1
+! mcu dao
+DAO: Đừng có hỏi cái tường. Cúi đầu, chạy thẳng vào. Đừng nghĩ tới anh. Đừng nghĩ tới cái trán.
+~ 1.6
+! full sinh
+N: Vương Sinh lùi lại bảy bước. Anh nhắm mắt, cúi đầu, chạy.
+@ sinh ->BC nghiem chay
+fx M24
+sfx P139*.7 P126*.6
+~ 1.4
+! est
+N: Trước mặt anh không có gì cả. Lúc quay lại nhìn thì bức tường đã ở sau lưng.
+~ 1.6
+@ sinh vui nhay
+SINH vui het: Được rồi! Con qua được rồi!
+~ 1.4
+== Cổng núi lúc chia tay | lt:J12+I04 | dusk | O50 | 5
+@ dao L1 nghiem dung >sinh ; sinh R1 vui dung >dao ; luc R3 buon dung >sinh
+sfx P001*.3
+! two dao sinh
+DAO: Về nhà giữ lòng cho sạch. Không thì phép không linh đâu.
+SINH vui: Vâng vâng! Con nhớ rồi ạ!
+~ .8
+! mcu luc
+LUC: Chú Bảy này. Cầm lấy.
+~ .6
+N: Anh cả Lực dúi vào tay anh một bọc lá. Bên trong có hai củ khoai, với một tờ giấy cắt hình tròn.
+LUC: Thầy vứt đi, tôi nhặt lại. Đêm nào nhớ nhà tôi hay lấy ra xem.
+~ 1.2
+! mcu sinh
+SINH: Nó có sáng nữa không anh?
+LUC: Không. Nhưng mà tròn.
+~ 2
+== Quán nước dưới chân núi | lt:I02 | day | O41 | 8
+@ sinh L1 vui ngoi >hang ; hang R1 nghi ngoi >sinh
+p L53@0,.3*1.2
+sfx P117*.4 P005*.3
+! two sinh hang
+N: Dọc đường về, Vương Sinh ghé quán nước. Ở đấy anh gặp người cùng làng đi chợ xa.
+HANG ngac: Ô, cậu Bảy! Sao gầy thế này?
+SINH: Tôi tu thành rồi chị ạ!
+HANG: Thành gì?
+~ .8
+SINH be: Tôi đi xuyên được qua tường.
+~ 1
+! mcu hang
+HANG: Thế thì cậu đi cổng làm gì cho mất công, nhỉ?
+~ .8
+! mcu sinh
+N: Anh gật gù. Càng nghĩ càng thấy đúng. Ba tháng củi mà đổi được cả thiên hạ không cửa, thế là lãi to.
+~ 1.4
+N: Lời thầy dặn, giữ lòng cho sạch, anh để quên ở quán nước. Cùng với cái gối.
+~ 2.2
+# Hồi bốn · Cái trán
+## Về nhà khoe
+== Cổng nhà họ Vương | lt:I16+J01 | day | O41 | 9
+@ sinh C vui dung ; vo R2 vui dung >sinh ; hang L3 nghi dung >sinh ; bom L2 vui dung >sinh
+sfx P084*.5
+! full sinh
+N: Về tới đầu ngõ là anh khoe. Khoe với ông bán đậu, khoe với con chó nhà bên.
+SINH vui: Tôi gặp tiên rồi! Từ nay tường nào tôi cũng đi qua được hết!
+~ .6
+! two hang sinh
+HANG: Thật không cậu Bảy? Thế cậu qua tường nhà kho lấy hộ tôi cái chìa khóa, tôi khóa nhầm bên trong.
+SINH: Việc bé thế mà cũng gọi tới phép tiên à?
+~ .8
+BOM vui: Chú Bảy ơi, chú qua tường nhà ông Cả xem ông ấy giấu kẹo ở đâu!
+~ .8
+! mcu sinh
+N: Vương Sinh cười. Trong đầu anh đã thấy nào kho bạc, nào hầm rượu. Từ nay chẳng có cái cửa nào ngăn được anh.
+~ 1.8
+== Trước bức tường trắng | lt:I16+J01 | day | O36 | 9
+@ sinh L2 vui dung ; vo R3 lo dung >sinh ; hang R4 vui dung ; bom L4 vui dung >sinh
+sfx P084*.6
+! two vo sinh
+VO: Mình ơi, hay là thôi. Mình về là tôi mừng rồi.
+SINH: Mình cứ đứng xem. Xong tôi qua tường nhà ông Cả, lấy cho mình cái vòng ngọc.
+VO ngac: Vòng nhà người ta mà! Mình ơi —
+~ 1
+! full sinh
+N: Anh lùi lại bảy bước. Anh nghĩ tới cái vòng. Anh nghĩ tới mặt mấy bà hàng xóm. Rồi anh cúi đầu, chạy.
+@ sinh ->R1 nghiem chay
+sfx P070*.8
+~ .8
+sfx P135*1.2 P073*.9
+@ sinh dau nam
+~ 1.4
+! full sinh
+N: Bức tường vẫn là bức tường.
+~ 2
+== Trong buồng | lt:K04 | dusk | O36 | 8
+@ sinh L1 dau ngoi >vo ; vo R1 cuoi ngoi >sinh
+sfx P078*.3
+! two vo sinh
+N: Trên trán anh mọc lên một cục u, to bằng quả trứng gà.
+VO cuoi: Đây là phép gì hả mình?
+SINH gian: Lão đạo sĩ lừa đảo! Ba tháng củi! Ba tháng!
+VO: Lúc ở trên núi mình có qua được thật không?
+SINH: Thật! Tôi thề!
+~ 1
+! mcu vo
+VO: Thế lúc ấy mình nghĩ gì?
+~ 1.6
+! mcu sinh
+SINH: Tôi có nghĩ gì đâu. Tôi sợ quá, tôi chỉ chạy thôi.
+~ 1.4
+! two vo sinh
+N: Người vợ không cười nữa. Chị lấy khăn ấm chườm lên cái trán cho anh.
+~ 2.2
+== Sân sau, nửa đêm | lt:I16+J01 | night | O36 | 10
+@ sinh L3 lo dung ; vo OR buon ngoi
+sfx P030*.5
+! full sinh
+N: Đêm ấy, đợi vợ ngủ say, Vương Sinh lẻn ra sân. Không có ai xem, chắc là được.
+~ .8
+@ sinh ->R1 nghiem chay
+sfx P070*.6
+~ .8
+sfx P135*.9
+@ sinh dau ngoi
+~ .8
+VO vong: Một.
+~ 1.2
+! mcu sinh
+N: Anh đổi chỗ khác. Lần này đọc chú to hơn.
+sfx P135*1
+~ .6
+VO vong: Hai.
+~ 1.2
+! full sinh
+N: Lần thứ ba anh nghĩ ra một mẹo. Anh chạy giật lùi.
+sfx P135*1.1 P073*.5
+~ .8
+VO vong: Ba. Mình ơi, sáng mai hãy đâm tiếp, để hàng xóm người ta ngủ.
+~ 2.2
+## Củi
+== Sân sau nhà họ Vương | lt:I16+J01 | day | O50 | 10
+@ sinh C buon dung hold=L57 ; vo R3 ngac dung >sinh
+sfx P104*.5
+! two vo sinh
+N: Cả làng cười anh hết mùa hè. Trẻ con thấy anh là cúi đầu chạy vòng quanh, kêu bốp một cái.
+~ .8
+N: Vương Sinh không ra khỏi cửa nữa. Buồn tay, anh ra sân sau, nhặt cái rìu.
+~ 1
+VO ngac: Mình làm gì đấy?
+SINH: Chặt củi.
+VO: Nhà mình có người chặt rồi mà.
+SINH: Tôi biết. Nhưng tay tôi nó quen rồi.
+~ 1.4
+! mcu vo
+N: Chị đứng nhìn chồng chặt củi, đều đặn, từng nhát một. Bốn tháng trước, người này còn không tự mở được nắp hộp trà.
+~ 2
+== Dạy bổ củi | lt:I16+J01 | day | O36 | 9
+@ sinh L1 vui dung hold=L57 >bom ; bom R1 vui dung >sinh
+sfx P104*.4 P084*.4
+! two sinh bom
+BOM: Chú Bảy ơi, chú dạy cháu đi xuyên tường đi!
+SINH: Chú quên mất rồi.
+BOM buon: Thế chú còn nhớ cái gì?
+~ .8
+SINH: Bổ củi.
+BOM: Thế thì dạy bổ củi!
+~ 1
+! mcu sinh
+SINH: Đừng nhìn rìu. Nhìn thớ gỗ.
+~ .6
+N: Nói xong, anh đứng ngẩn ra một lúc. Hình như câu này, đã có người nói với anh rồi.
+~ 1
+! two sinh bom
+BOM: Sao chú lại đứng im thế?
+SINH: Chú vừa hiểu ra một câu. Hơi muộn, có bốn tháng thôi.
+~ 2
+== Kho rơm mẹ thằng Bờm | lt:I16+J01 | dusk | O41 | 9
+@ sinh L1 vui dung >hang ; hang R1 nghi dung >sinh
+sfx P084*.4
+! two sinh hang
+SINH: Củi nhà chị đây. Tôi bổ thừa.
+HANG: Bao nhiêu tiền?
+SINH: Không lấy tiền.
+HANG nghi: Cậu định qua tường nhà tôi à?
+~ 1
+SINH cuoi: Không! Tôi đi cổng.
+~ 1
+! mcu hang
+N: Từ hôm ấy, nhà nào neo người là sáng ra thấy có bó củi trước cửa. Không ai hỏi, anh cũng không khoe.
+~ 1.2
+! mcu sinh
+N: Lạ thật. Có mỗi chuyện đáng khoe thì anh lại quên.
+~ 2
+== Ngoài hiên đêm rằm | lt:I16+J01 | night | O32 | 9
+@ sinh L1 vui ngoi >bom ; bom R1 vui ngoi >sinh
+sfx P030*.4
+! two sinh bom
+N: Trong xóm chỉ còn thằng Bờm là vẫn tin anh.
+BOM: Chú Bảy ơi, mặt trăng giấy trông thế nào?
+N: Anh lấy trong áo ra tờ giấy tròn, đã nhàu.
+BOM: Nó có sáng đâu ạ?
+~ 1
+SINH: Ừ. Nhưng mà tròn.
+~ 1.4
+! mcu bom
+BOM: Cháu thấy nó sáng một tí rồi đấy chú.
+~ 2
+# Hồi năm · Bảy bước
+## Bên kia bức tường
+== Kho nhà thằng Bờm | lt:I16+J01 | night | O30 | 9
+@ hang L1 khoc dung >sinh ; vo R3 so dung ; sinh OL lo dung ; bom OR khoc ngoi
+fx M06@1.6,-1.6*1.3
+sfx P022*1 P084*.7
+! full hang
+N: Mùa hanh. Nửa đêm, kho rơm nhà thằng Bờm bốc cháy. Xà nhà sập xuống, bịt kín cửa ra vào.
+HANG khoc: Con tôi! Con tôi ở trong kia! Nó vào tìm con mèo!
+~ .8
+@ sinh ->L3 so >hang
+! two hang sinh
+SINH: Cửa đâu?
+HANG khoc: Cháy hết rồi! Chỉ còn bức tường thôi!
+~ .8
+BOM vong: Chú Bảy ơi!
+~ 1.2
+! cu sinh
+N: Tiếng thằng bé vọng ra từ bên kia bức tường gạch.
+~ 1
+N: Vương Sinh không lùi đủ bảy bước. Anh cũng không đọc chú. Anh quên mất là mình có trán.
+~ .8
+@ sinh ->1.2,-.6 nghiem chay
+fx! M24
+sfx P070*1 P139*.9
+! full sinh
+N: Anh cúi đầu, chạy.
+~ 2.6
+== Bên trong kho cháy | lt:K03 | night | O28 | 9
+@ bom R1 khoc ngoi ; sinh OL lo dung
+fx M06@-1.6,-1*1.2
+sfx P022*1.1
+@ sinh ->L1 lo >bom
+! two sinh bom
+BOM khoc: Chú Bảy! Chú vào bằng đường nào thế?
+SINH: Chú không biết. Ôm chặt cổ chú!
+BOM: Cả con mèo nữa!
+SINH: Ừ, cả mèo! Nhắm mắt lại!
+~ 1.2
+== Trước kho cháy | lt:I16+J01 | night | O49 | 9
+@ sinh C ngac dung ; bom R1 khoc ngoi ; hang L1 khoc quyviet >bom ; vo R3 khoc dung >sinh
+fx M06@2,-2*.8
+sfx P022*.6 P152*.6
+! est
+N: Cả xóm nhìn thấy. Từ giữa bức tường gạch, một người đàn ông bước ra. Trên lưng có thằng bé. Trên đầu thằng bé có con mèo.
+~ 2.4
+! mcu sinh
+SINH: Ơ…
+~ .8
+N: Anh sờ lên trán. Không u.
+~ 1.4
+! two vo sinh
+VO khoc: Mình… mình qua được thật rồi.
+SINH: Thế à? Tôi có để ý đâu.
+~ 2.4
+## Trăng trên vách
+== Sân nhà thằng Bờm | lt:I16+J01 | dawn | O36 | 9
+@ hang L1 khoc cui >sinh ; sinh R1 lo dung >hang ; bom L3 vui dung
+sfx P153*.4
+! two hang sinh
+HANG: Cậu Bảy ơi, cả làng xin lỗi cậu. Cậu biểu diễn lại cho mọi người xem đi!
+~ .8
+N: Vương Sinh nhìn bức tường. Anh giơ tay đẩy thử. Cứng ngắc.
+~ 1
+SINH cuoi: Thôi. Nó cho qua có lúc thôi.
+~ 1
+HANG: Thế bao giờ thì nó cho?
+~ 1.2
+! mcu sinh
+SINH: Lúc nào mình quên mất nó.
+~ 2
+== Bữa cơm hôm ấy | lt:K04 | dusk | O41 | 8
+p L53@.1,.6*1.4
+@ sinh L1 vui ngoi >vo ; vo R1 vui ngoi >sinh
+sfx P118*.4
+! two vo sinh
+VO: Mình ăn thêm đi. Cả ngày chưa có gì vào bụng.
+SINH: Này, vợ ơi.
+VO: Gì ạ?
+~ .8
+SINH: Cái vòng ngọc nhà ông Cả ấy —
+VO nghi: Mình lại định…
+SINH: Không! Bó củi nặng nhất làng này tôi vác được rồi. Bán một năm là đủ mua vòng.
+~ 1.2
+! mcu vo
+N: Chị cúi xuống gắp rau, gắp mãi không được miếng nào.
+~ .8
+VO: Thôi. Mua cho tôi cái chảo.
+~ 2
+== Buồng nhà họ Vương | lt:K04 | night | O32 | 8
+@ sinh L1 vui ngoi ; vo R1 vui ngoi >sinh
+fx M41
+sfx P106*.3
+! two vo sinh
+N: Tối ấy chị vợ dán tờ giấy tròn lên vách. Hai vợ chồng ngồi nhìn.
+VO: Nó có sáng đâu mình.
+~ .6
+SINH: Đợi tí.
+~ 2.4
+@ tho BC vui dunghai
+! full tho
+N: Gần nửa đêm, tờ giấy sáng lên. Trong trăng có con thỏ thò đầu ra.
+THO: Này, tay ráp. Chị Hằng hỏi có ai rảnh không, trên này đang hết củi.
+~ 2.4
+== Bậc đá núi Lao | lt:J12+I04 | dawn | O14 | 5
+@ dao R1 vui ngoi ; luc L1 nghi dung hold=L57 >dao
+sfx P001*.3 P055*.4
+! two luc dao
+LUC: Thầy ơi, sao thầy không nói thẳng cho chú ấy từ đầu?
+~ .8
+DAO: Nói gì?
+LUC: Là phải quên mình đi thì mới qua được.
+~ 1.2
+DAO cuoi: Ta nói rồi. Nó đang bận nghĩ tới cái trán.
+~ 2
+! est
+N: Có những bức tường, càng lấy đà để khoe thì càng cứng. Nhưng nếu bên kia có người đang gọi, thì bạn cứ thử xem.
+~ 2.6

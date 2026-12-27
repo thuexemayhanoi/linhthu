@@ -1,7 +1,7 @@
 title: Hoa Cô Tử|Món nợ|của con hươu xạ
 slug: dt-072
 ma: DT-072
-phut: 20
+phut: 20.9
 look: silver-bw
 nguoi: 2
 thoai: 2

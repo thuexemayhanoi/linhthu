@@ -3,13 +3,13 @@
  "film": "Dần: ai khắc chữ Vương lên trán Hổ?",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con hổ: ai khắc chữ Vương lên trán chúa rừng?",
  "title_alternatives": [
   "Năm Dần: con Hổ sợ tối và chín ngọn đèn",
   "Thầy Mèo dạy Hổ, giấu lại đúng một ngón"
  ],
- "description": "Sự tích con hổ với chữ Vương trên trán, bắt đầu từ ba vệt cào còn dính nhựa cây.\nCon hổ này sợ tối. Đêm nào nó cũng đếm đủ chín ngọn đèn dưới làng rồi mới ngủ.\n\nMèo nhận dạy Hổ nghề săn mồi, nhưng có một điều thầy không nói với trò. Dưới núi, những ngọn đèn của chín nhà đang tắt dần. Hổ chỉ có ba vạch trên trán, và chữ Vương thì còn thiếu một nét.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa và Việt Nam đều kể chuyện mèo dạy hổ mà giấu nghề leo cây. Truyện con giáp thì kể hổ thắng nhiều trận, được khắc chữ Vương lên trán.\n\nPhần kênh sáng tác: Vết nhựa cây trên đá, chín ngọn đèn và điều Mèo đang giấu do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamDan #ConHo #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con hổ với chữ Vương trên trán, bắt đầu từ ba vệt cào còn dính nhựa cây.\nCon hổ này sợ tối. Đêm nào nó cũng đếm đủ chín ngọn đèn dưới làng rồi mới ngủ.\n\nMèo nhận dạy Hổ nghề săn mồi, nhưng có một điều thầy không nói với trò. Dưới núi, những ngọn đèn của chín nhà đang tắt dần. Hổ chỉ có ba vạch trên trán, và chữ Vương thì còn thiếu một nét.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa và Việt Nam đều kể chuyện mèo dạy hổ mà giấu nghề leo cây. Truyện con giáp thì kể hổ thắng nhiều trận, được khắc chữ Vương lên trán.\n\nPhần kênh sáng tác: Vết nhựa cây trên đá, chín ngọn đèn và điều Mèo đang giấu do kênh kể thêm.\n\nChương:\n0:00 Nhựa cây trên vách đá\n1:12 Thầy Mèo dạy nghề\n2:31 Vạch thứ nhất\n3:46 Vạch thứ hai\n5:22 Chuyện ông bà kể\n6:12 Kẻ trèo cây\n8:53 Chín ngọn đèn\n9:37 Thiếu một nét\n10:56 Người khắc nét thứ tư\n11:55 Đếm lại\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamDan #ConHo #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con hổ",
  "secondary_keywords": [
   "năm dần",
@@ -49,8 +49,8 @@
   "hổ sợ tối?",
   "thầy giấu nghề"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,59 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 749.21,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Nhựa cây trên vách đá"
+  },
+  {
+   "start": 72,
+   "time": "1:12",
+   "title": "Thầy Mèo dạy nghề"
+  },
+  {
+   "start": 151,
+   "time": "2:31",
+   "title": "Vạch thứ nhất"
+  },
+  {
+   "start": 226,
+   "time": "3:46",
+   "title": "Vạch thứ hai"
+  },
+  {
+   "start": 322,
+   "time": "5:22",
+   "title": "Chuyện ông bà kể"
+  },
+  {
+   "start": 372,
+   "time": "6:12",
+   "title": "Kẻ trèo cây"
+  },
+  {
+   "start": 533,
+   "time": "8:53",
+   "title": "Chín ngọn đèn"
+  },
+  {
+   "start": 577,
+   "time": "9:37",
+   "title": "Thiếu một nét"
+  },
+  {
+   "start": 656,
+   "time": "10:56",
+   "title": "Người khắc nét thứ tư"
+  },
+  {
+   "start": 715,
+   "time": "11:55",
+   "title": "Đếm lại"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {

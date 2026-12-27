@@ -1,0 +1,596 @@
+title: Con dế nhỏ|Một con dế|đáng giá mấy người?
+slug: dt-074
+ma: DT-074
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+thanh | ng:F04/G09/H03 | N03 | bác Thành,người cha |
+co | ng:F27/G01/H01 | N12 | thằng Cỏ,thằng bé | o.s=.62
+me | ng:F32/G09/H07 | N14 | mẹ thằng Cỏ,người mẹ |
+de | lt:D71 | N12 | con dế nhỏ,dế nhỏ |
+trum | lt:D71 | N21 | con Cua Xanh,dế Cua Xanh | o.s=1.3
+ga | lt:D64 | N10 | con gà trống |
+dong | ng:F30/G14/H08 | N35 | bà đồng gù | v.vang=.2 o.s=.9
+le | ng:F09/G13/H12 | N28 | chú lính lệ |
+quan | ng:F07/G05/H04 | N34 | quan huyện |
+trai | ng:F05/G01/H02 | N27 | cậu Mười,tay chọi dế | v.speed=.9
+vua | ng:F10/G06/H02 | N05 | nhà vua |
+giam | ng:F13/G05/H10 | N31 | ông thái giám | v.speed=.88
+== @intro | lt:I16+J01 | night | O49 | 6
+@ de C nghiem gay
+# Hồi một · Vua thích chọi dế
+## Cái nắp chậu
+== Góc nhà lúc chiều | lt:K03 | dusk | O31 | 5
+p L103@.1,.6*1.2
+@ co C nghi quyviet
+sfx P166*.6
+! full co
+N: Trong góc nhà có một cái chậu đất. Cha dặn không được mở. Cả nhà sống hay chết đều trông vào cái chậu ấy.
+~ .8
+! mcu co
+N: Trong chậu có tiếng kêu.
+sfx P166*.8
+~ 1
+CO be: Tao chỉ nhìn một tí thôi.
+~ .8
+@ co ngac cui
+sfx P091*.4
+! full co
+N: Thằng bé hé nắp. Một cái bóng đen vọt ra. Nó vội chụp lấy. Chụp mạnh quá.
+~ 1.6
+! cu co
+N: Lúc nó mở bàn tay ra, tiếng kêu đã tắt.
+~ 2
+== Sân đình ba tháng trước | lt:J05+I16 | day | O36 | 5
+@ quan R1 nghiem dung >thanh ; thanh L1 lo dung >quan ; le R3 gian dung >thanh
+sfx P112*.6 P084*.4
+! two quan thanh
+N: Chuyện bắt đầu ở tận kinh thành. Năm ấy nhà vua thích chọi dế.
+QUAN: Vua thích dế thì tỉnh phải nộp dế. Tỉnh bắt huyện. Huyện bắt xã. Xã thì bắt ai?
+LE: Bẩm, bắt lý trưởng ạ.
+QUAN: Lý trưởng đâu?
+~ .8
+! mcu thanh
+N: Cả làng cùng lùi lại một bước. Bác Thành chậm chân, thành ra đứng đầu hàng.
+~ 1.2
+! two quan thanh
+THANH: Bẩm quan, con là nhà nho nghèo. Con thi mười năm chưa đỗ, con không biết bắt dế ạ.
+QUAN vui: Càng tốt. Người có học thì bắt con dế cũng phải có văn hóa hơn.
+~ 1.4
+## Mười ngày một con
+== Chợ dế | lt:J08+I06 | day | O36 | 4
+p L102@-.4,.5*1.2 L102@.3,.5*1.2 L102@1,.5*1.2
+@ trai R1 vui dung >thanh ; thanh L1 lo dung >trai
+sfx P166*.7 P084*.5
+! two trai thanh
+N: Bọn trai làng đua nhau đi bắt dế, nuôi trong lồng, đợi giá lên.
+THANH: Con này bao nhiêu?
+TRAI: Con này mười quan.
+THANH ngac: Mười quan? Tôi bán nhà cũng chưa được mười quan!
+TRAI cuoi: Nhà bác có chọi được đâu mà đắt?
+~ 1
+! mcu thanh
+N: Lý trưởng khác thì đi thu tiền của dân mà mua. Bác Thành đứng trước cửa từng nhà, giơ tay lên định gõ, rồi lại bỏ xuống.
+~ 1.4
+== Sân huyện đường | lt:K06 | day | O28 | 5
+@ quan BC gian dung y=.55 >thanh ; thanh L1 buon quyviet >quan ; le R2 gian dung >thanh
+sfx P165*.7
+! two quan thanh
+QUAN: Hẹn mười ngày. Dế đâu?
+THANH: Bẩm, con bắt được ba con. Mà con nào cũng… cũng gầy ạ.
+QUAN gian: Ngươi định dâng vua ba con dế gầy à? Đánh!
+sfx P104*.8 P104*.8
+~ 1
+! mcu thanh
+N: Bác Thành bị đánh tới không ngồi được. Người ta khiêng về, bác nằm sấp trên chõng, mắt nhìn xuống đất.
+~ 1
+N: Dưới đất có một hàng kiến bò. Bác nghĩ, giá vua thích kiến.
+~ 2
+== Bên chõng của bác Thành | lt:K03 | night | O50 | 5
+p L10@-.9,.5
+@ thanh C buon nam ; me L2 lo ngoi >thanh ; co R2 lo quyviet >thanh
+sfx P078*.4
+! two me thanh
+ME: Mình đau lắm không?
+THANH: Không đau. Chỉ nhức thôi.
+ME: Bà cụ Tư sang cho con gà. Ông Sáu cho mười đồng. Bảo là góp vào mua dế.
+~ .8
+THANH: Trả lại đi mình. Nhà cụ Tư có mỗi con gà ấy.
+~ 1
+! mcu co
+CO: Cha ơi, sao vua không tự đi mà bắt?
+~ .8
+! two me co
+ME so: Suỵt! Nói thế người ta bắt cả nhà bây giờ!
+CO be: Vua có chân mà mẹ.
+~ 1.6
+! mcu thanh
+N: Bác Thành đang đau mà phải quay mặt đi, vì buồn cười.
+~ 1.8
+# Hồi hai · Tờ giấy của bà đồng
+## Bức vẽ không chữ
+== Nhà bà đồng gù | lt:K05 | night | O31 | 7
+@ dong R1 nghiem ngoi >me ; me L1 lo quyviet >dong
+fx M05
+sfx P109*.5 P083*.3
+! two dong me
+N: Người vợ gom hết tiền trong nhà, đi hỏi bà đồng gù ở cuối làng.
+DONG: Hỏi gì? Hỏi con? Hỏi của?
+ME: Con hỏi… dế ạ.
+~ 1
+! mcu dong
+DONG ngac: Ba mươi năm nay người ta tới hỏi người chết, hỏi vàng chôn.
+DONG ngac: Năm nay cả huyện tới hỏi dế. Thần linh trên kia người ta cười cho.
+~ 1
+! two dong me
+sfx P116*.6
+N: Từ sau rèm bay ra một tờ giấy. Trên giấy không có chữ. Chỉ vẽ ngôi chùa, mỏm đá, bụi gai, với một con cóc.
+~ 1.6
+== Sau chùa Đại Phật | lt:J04+I04 | dawn | O22 | 5
+@ thanh L1 lo dung ; co R1 vui dung >thanh
+sfx P055*.4 P166*.5
+! two thanh co
+N: Bác Thành chống gậy đi, thằng con chín tuổi đi theo đỡ. Tên nó là Cỏ.
+CO: Cha ơi! Mỏm đá giống trong tranh kìa! Bụi gai này! Con cóc kia!
+THANH: Suỵt. Khẽ thôi con.
+~ .8
+@ trum FC nghiem gay
+! full trum
+N: Trong khe đá có một con dế. Mình dài, cánh vàng, cổ xanh. Hai cha con nín thở.
+~ .8
+THANH thitham: Con lấy cọng cỏ chọc nhẹ vào. Cha úp lưới.
+~ 1
+! mcu co
+CO thitham: Cha huýt sáo đi. Hôm nọ cha huýt sáo, dế trong vườn nó im hết.
+~ 1.2
+! two thanh co
+N: Bác Thành huýt sáo một điệu ru cũ. Ba tiếng lên, hai tiếng xuống. Con dế đứng im nghe. Lưới úp xuống.
+~ .8
+CO vui: Được rồi! Cha giỏi quá!
+~ 1.4
+== Nhà bác Thành | lt:K03 | dusk | O35 | 5
+p L103@.1,.6*1.2
+@ thanh L1 vui ngoi >co ; me R3 vui dung ; co R1 vui ngoi >thanh
+sfx P166*.6 P021*.3
+! two thanh co
+N: Cả nhà quây quanh cái chậu. Hôm ấy nhà ăn cơm nguội, còn con dế ăn hạt dẻ với cua đồng.
+CO: Cha ơi, con dế này đáng giá bao nhiêu?
+THANH: Bằng cả nhà mình.
+~ 1.2
+! mcu co
+CO nghi: Thế con đáng giá bao nhiêu?
+~ 1.4
+! two thanh co
+N: Bác Thành đang mải nhìn con dế.
+THANH: Hả? Ừ. Con đi lấy thêm cho nó tí nước.
+~ 2.4
+# Hồi ba · Đêm mưa
+## Cha về thì biết
+== Góc nhà lúc chiều | lt:K03 | dusk | O50 | 5
+p L103@.1,.6*1.2
+@ co C so dung ; me L2 ngac dung >co
+sfx P119*.4
+! two me co
+N: Hôm sau bác Thành đi báo quan. Ở nhà, thằng Cỏ mở nắp chậu. Phần sau thì các bạn biết rồi.
+~ .8
+@ co so quyviet
+CO nghen: Mẹ ơi… Con lỡ tay…
+~ 1.4
+! mcu me
+N: Người mẹ nhìn vào bàn tay con. Mặt chị trắng bệch.
+~ .8
+ME so: Trời ơi là trời! Con giết cả nhà rồi con ơi! Cha con về thì… cha con về thì biết tay!
+~ 1.6
+! cu co
+N: Chị nói lúc hoảng. Người lớn lúc hoảng hay nói những câu như thế. Trẻ con thì nhớ hết.
+~ 2.4
+== Nhà bác Thành, chập tối | lt:K03 | night | O50 | 5
+p L103@.1,.6*1.2
+@ thanh L1 gian dung ; me R1 khoc dung >thanh
+sfx P007*.5 P010*.5
+! two thanh me
+THANH gian: Nó đâu? Thằng Cỏ đâu?
+ME khoc: Nó sợ quá, nó chạy ra ngoài rồi. Từ chiều.
+~ .8
+THANH gian: Để tôi tìm thấy nó, tôi —
+sfx P009*.8
+~ 1.2
+! mcu thanh
+N: Bác nhìn ra ngoài. Mưa trắng trời. Cái nón lá bé tí của nó vẫn treo trên vách.
+~ 1.4
+THANH lo: Nó đi mà không đội nón.
+~ 2
+== Bãi hoang trong mưa | lt:I04 | storm | O31 | 5
+@ co OL lo dung
+@ co ->C lo t=5
+fx M02
+sfx P007*.8 P009*.5
+! track co
+N: Thằng bé soi từng hốc đá. Nó tìm một con dế khác, giống hệt con kia. Phải tìm được thì mới dám về.
+~ 1
+CO run: Dế ơi. Ra đây với tao. Mày ra đây một hôm thôi.
+~ 1.4
+! full co
+N: Đêm ấy không có con dế nào kêu.
+~ 1
+@ co buon nam
+sfx P073*.6
+N: Nó ướt, nó đói, nó trượt chân, ngã xuống bên một bức tường đổ. Nó định nghỉ một tí thôi.
+~ 2.4
+== Đầu làng trong mưa | lt:I04+J01 | storm | O30 | 5
+@ thanh C lo dung hold=L68 ; me L2 khoc dung ; trai R2 lo dung hold=L68
+fx M02
+sfx P007*.8 P084*.4
+! two thanh me
+THANH het: Cỏ ơi!
+ME het: Cỏ ơi! Về đi con!
+~ 1.2
+@ trai ->R1 lo >thanh
+! two trai thanh
+N: Cả làng đốt đuốc đi tìm. Đi đầu là cậu Mười, cái cậu nuôi dế.
+TRAI: Bác, để tôi tìm bên bãi đá.
+THANH: Cậu cũng đi à?
+TRAI: Vâng. Nó hay sang xem dế nhà tôi.
+~ .8
+TRAI be: Tôi đuổi nó mấy lần.
+~ 1.6
+! full thanh
+THANH het: Cỏ ơi! Cha đây!
+sfx P009*.7
+~ 2
+## Đốm sáng
+== Bãi hoang lúc rạng sáng | lt:I04 | dawn | O50 | 5
+@ co C buon nam ; thanh L2 khoc quyviet >co ; me R2 khoc quyviet >co
+sfx P081*.6 P055*.2
+! two thanh me
+N: Sáng ra hai vợ chồng tìm thấy con. Người nó lạnh ngắt, hơi thở mỏng như sợi chỉ. Gọi mãi không thưa.
+~ 1.4
+! mcu thanh
+N: Từ đêm qua tới giờ, bác Thành không nghĩ tới con dế thêm một lần nào nữa.
+~ 1.6
+THANH nghen: Cỏ ơi. Cha không mắng đâu. Con về nhà đi.
+~ 2.4
+== Gian nhà của ba người | lt:K03 | night | O50 | 5
+p L10@-.9,.5
+@ co C buon nam ; thanh L2 buon ngoi >co
+fx M33@co
+sfx P126*.6
+! full co
+N: Nó nằm đấy, mắt mở mà không nhìn ai. Đêm ấy có một đốm sáng bằng hạt gạo, từ giữa trán nó bay ra.
+~ 1.4
+! est
+N: Đốm sáng lượn quanh nhà một vòng, rồi chui qua khe cửa ra ngoài vườn.
+~ 2.4
+== Vườn sau, giữa đám cỏ | lt:I16 | night | O49 | 5
+@ de C ngac dung
+sfx P166*.4 P005*.4
+! full de
+DE ngac: Ơ. Sao ngọn cỏ to thế này?
+~ .8
+! mcu de
+DE: Ơ, chân mình đâu? Một, hai, ba… sáu cái!
+~ .6
+@ de vui nhay
+DE vui: Nhảy được này! Nhảy qua cả cái vại nước!
+~ 1.4
+! full de
+N: Thằng bé nhảy thêm ba cái nữa, thích quá, quên cả sợ. Rồi nó nhớ ra vì sao mình ở đây.
+@ de lo dung
+~ 1.4
+DE: Khoan đã. Mình là dế.
+~ 1
+DE thitham: Mình là dế thì cha có dế rồi.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ de C nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Đây là truyện Xúc Chức trong Liêu Trai chí dị của Bồ Tùng Linh. Vua ham dế, cả nước đi bắt dế, tờ giấy vẽ con cóc, và một đứa trẻ hóa thành dế, đều có trong sách.
+N: Điệu huýt sáo của người cha là phần kênh Chuyện Linh Thú thêm vào.
+~ 1.2
+# Hồi bốn · Dế nhỏ
+## Trên tay áo
+== Trước cửa nhà bác Thành | lt:I16+J01 | dawn | O22 | 6
+@ thanh L1 buon ngoi ; de R1 vui gay >thanh
+sfx P166*1
+! two thanh de
+N: Tờ mờ sáng, có tiếng dế gáy ngay trước cửa. Bác Thành ngẩng lên. Hạn nộp dế là hôm nay.
+~ .8
+! mcu de
+N: Một con dế đen nhỏ xíu, đầu vuông, chân dài. Bác chê nó bé. Nó nhảy phắt lên tay áo bác.
+@ de ->.1,.3 vui nhay
+~ 1.2
+! two thanh de
+THANH ngac: Ơ, mày không sợ người à?
+~ .8
+DE thitham: Cha ơi. Con đây mà.
+sfx P166*.8
+~ 1.4
+! mcu thanh
+N: Bác chỉ nghe thấy tiếng dế kêu.
+~ 2
+## Chọi với Cua Xanh
+== Sới dế trong làng | lt:J08+I06 | day | O28 | 6
+@ trum L1 gian thechoi >de ; de R1 lo dung >trum ; trai L3 vui dung ; thanh R3 lo dung >de
+sfx P084*.6 P167*.5
+! two trum de
+N: Trong làng có cậu Mười nuôi con dế vô địch, tên là Cua Xanh. Cậu nhìn con dế nhỏ, bụm miệng cười.
+TRAI cuoi: Bác đem con kiến tới đấy à?
+THANH: Thì… thử một tí thôi. Đừng cho nó cắn đau.
+~ .8
+! mcu trum
+N: Cua Xanh gầm gừ. Dế nhỏ đứng đực ra, không nhúc nhích. Cậu Mười lấy cái lông lợn ngoáy vào râu nó.
+~ 1
+@ de gian thechoi >trum
+fx M32
+sfx P167*1.2 P135*.7
+! full de
+N: Ngoáy tới lần thứ ba thì nó lao thẳng lên, giương râu, cắn đúng cổ con Cua Xanh.
+~ .8
+@ trum so chay
+! two trum de
+TRAI het: Thôi! Thôi! Gỡ ra, gỡ ra —
+~ .8
+@ de vui gay
+sfx P166*1.2
+N: Con dế nhỏ vểnh cánh lên gáy. Nó quay về phía bác Thành, như khoe.
+~ 1.8
+== Vẫn ở sới dế | lt:J08+I06 | day | O30 | 6
+@ ga L2 gian xoe >de ts=sung:0,mao:1 ; de R1 so dung >ga ; thanh R3 so dung
+sfx P153*.8
+! two ga de
+N: Đang vui thì có con gà trống nhảy tới, mổ xuống một nhát.
+~ .6
+THANH het: Tránh ra! Trời ơi, dế của tôi!
+sfx P073*.6
+~ .8
+@ de ->L1 gian nhay
+! mcu ga
+N: Mổ trượt. Gà mổ nhát thứ hai thì không thấy con dế đâu nữa. Rồi con gà nhảy dựng lên, lắc đầu, chạy vòng quanh sân.
+~ 1
+GA het: Trên đầu ta! Nó ở trên đầu ta!
+~ 1.2
+! full de
+N: Dế nhỏ đang bám chặt lấy cái mào.
+~ 2
+== Cổng sới dế | lt:J08+I06 | dusk | O36 | 6
+@ trai R1 vui dung >thanh ; thanh L1 lo dung >trai ; trum R3 buon nam
+sfx P084*.3 P120*.5
+! two trai thanh
+TRAI: Bác bán cho tôi! Mười quan!
+THANH: Không bán được cậu ạ.
+TRAI: Năm mươi! Một trăm! Tôi đổi thêm cả con Cua Xanh!
+~ .8
+THANH: Con này phải nộp quan. Không có nó là họ đánh chết tôi.
+~ .8
+! mcu trai
+TRAI: Bác ngu lắm! Bán đi, bác cầm trăm quan bỏ trốn cả nhà cũng được!
+~ 1.4
+! mcu thanh
+N: Bác Thành nghĩ tới thằng con đang nằm ở nhà, mắt mở mà không nhìn ai. Trốn thì cõng nó đi đâu được.
+~ 1
+THANH: Nhà tôi có người ốm.
+~ 2
+== Bên ngọn đèn, đêm trước khi nộp | lt:K03 | night | O50 | 5
+p L10@-.9,.5 L103@.5,.5*1.1
+@ thanh L1 buon ngoi >de ; de R1 vui dung >thanh ; co BR3 buon nam
+sfx P166*.4
+! two thanh de
+THANH: Mai mày đi rồi. Ăn thêm hạt dẻ đi.
+DE thitham: Con không thích hạt dẻ. Con thích cơm cháy cơ.
+~ 1
+! mcu thanh
+THANH: Mày bé tí mà gan. Y như thằng Cỏ nhà tao ấy.
+THANH: Hồi năm tuổi nó đòi đi đánh nhau với con ngỗng nhà ông Sáu.
+~ .8
+! mcu de
+DE vui thitham: Con thắng mà cha!
+~ .8
+! two thanh de
+THANH: Nó thua. Nó khóc suốt buổi. Tối nó bảo tao là nó thắng.
+~ 1.4
+THANH nghen: Tao giả vờ tin.
+~ 2
+! cu de
+N: Con dế nhảy lên mu bàn tay bác, nằm xuống, thu sáu cái chân lại. Đêm ấy nó ngủ ở đấy.
+~ 2.4
+# Hồi năm · Trong cung vua
+## Điệu nhảy của con dế
+== Cung vua | lt:K10 | day | O24 | 5
+p L103@.1,.5*1.3
+@ vua BC vui ngoi >giam ; giam L1 vui dung >vua ; de FR1 nghiem thechoi
+sfx P112*.7 P084*.3
+! two vua giam
+N: Quan huyện dâng dế lên tỉnh, tỉnh dâng lên vua, đựng trong cái lồng vàng.
+GIAM: Tâu, con dế này đá thắng cả con Bọ Ngựa, con Bướm, con Trán Xanh của các tỉnh.
+VUA vui: Bé thế mà ghê nhỉ? Tấu nhạc lên cho trẫm!
+sfx P143*.6
+~ .8
+@ de vui nhay
+! full de
+N: Nghe tiếng đàn, con dế nhảy theo nhịp. Cả triều vỗ tay.
+sfx P085*.5
+~ 1.4
+! mcu de
+DE thitham: Nhảy thì được thưởng. Thưởng thì cha không bị đánh nữa.
+~ 2.4
+== Phòng để lồng trong cung | lt:K13 | night | O50 | 5
+p L102@-.7,.5*1.4 L102@.7,.5*1.4
+@ trum L1 buon nam >de ; de R1 lo dung >trum
+sfx P166*.3
+! two trum de
+N: Đêm trong cung, dế các tỉnh nhốt cạnh nhau. Có con dế già, gãy mất một bên râu.
+TRUM: Nhóc. Đá lắm thế làm gì?
+DE: Cháu phải đá cho đủ.
+TRUM: Đủ cái gì?
+DE: Cháu làm chết con dế của cha. Cháu đang đền.
+~ 1.4
+! mcu trum
+TRUM: Đá thắng thì mai lại đá. Đá thua thì thôi. Ở đây không có cái gì gọi là đủ đâu.
+~ 1.4
+! two trum de
+DE be: Thế bao giờ mới được về?
+~ 1.2
+TRUM: Có ai gọi tên thì về. Tao thì… tao chưa có tên.
+~ 1.8
+DE: Cháu gọi ông là ông Râu nhé.
+~ 1.4
+! mcu trum
+N: Con dế già cả đêm không nói gì nữa. Lâu lâu nó lại gáy một tiếng nhỏ, như thử lại cái tên.
+~ 2.4
+== Nhà bác Thành | lt:K03 | day | O50 | 5
+p L120@1.8,-.6*.8
+@ thanh L1 buon ngoi >co ; co C buon nam ; me R2 buon dung
+sfx P120*.8
+! full thanh
+N: Vua thưởng cho tỉnh một trăm phần. Tỉnh giữ chín mươi, thưởng cho huyện. Huyện giữ chín, thưởng cho bác Thành. Một phần còn lại ấy vẫn là ruộng trăm mẫu, trâu dê hai trăm con.
+~ 1
+! two thanh me
+ME: Mình ơi, người ta đem trâu tới, hỏi buộc vào đâu.
+THANH: Bảo buộc đâu thì buộc.
+~ 1.4
+! mcu thanh
+N: Gần một năm rồi, thằng Cỏ vẫn nằm đấy, mắt mở trừng trừng. Bác Thành ngày nào cũng huýt sáo cho nó nghe. Ba tiếng lên, hai tiếng xuống.
+~ 2.4
+## Ba tiếng lên, hai tiếng xuống
+== Cung vua, đêm chọi dế cuối năm | lt:K10 | night | O25 | 6
+p L103@.1,.5*1.3
+@ vua BC nghi ngoi ; giam L3 vui dung >vua ; thanh L1 lo quyviet >vua ; de FR1 buon dung
+sfx P084*.3
+! two vua thanh
+N: Cuối năm, bác Thành được gọi vào kinh, xem con dế quý đá trận lớn nhất.
+VUA: Ngươi nuôi nó kiểu gì mà nó giỏi thế?
+THANH: Tâu, con không nuôi. Nó tự tới ạ.
+~ 1
+! mcu de
+N: Trong chậu, dế nhỏ đứng đợi. Một năm đá hơn trăm trận, một cái chân của nó đã hơi khập khiễng.
+~ 1.6
+! mcu thanh
+N: Bác Thành thấy thương. Bác không nghĩ gì cả, chỉ quen miệng, huýt khẽ.
+~ 1
+N: Ba tiếng lên, hai tiếng xuống.
+~ 1.6
+@ de ngac dung >thanh
+! cu de
+N: Con dế quay phắt lại.
+~ 1.6
+! two thanh de
+N: Cả đời bác Thành chỉ huýt điệu ấy cho đúng một người nghe. Bác nhìn con dế. Đầu vuông, chân dài. Đứng thì hay nghiêng sang bên trái.
+~ 2
+! cu thanh
+THANH nghen: Cỏ?
+~ 2.6
+## Đáng giá bao nhiêu
+== Trước chậu dế | lt:K10 | night | O50 | 6
+p L103@.1,.5*1.3
+@ vua BC gian ngoi >thanh ; giam L3 so dung ; thanh L1 khoc quyviet >de ; de R1 buon dung >thanh
+sfx P077*.5
+! two thanh de
+DE thitham: Cha nghe thấy con à?
+~ 1.4
+THANH nghen: Con làm gì ở đây thế này?
+DE thitham: Con đền cha con dế kia. Con đá được trăm trận rồi. Đủ chưa hả cha?
+~ 2.4
+! cu thanh
+N: Hồi ấy, có đứa bé hỏi, con đáng giá bao nhiêu. Người cha đang mải nhìn chỗ khác.
+~ 1.8
+THANH khoc: Con nghe cha nói đây. Cả trăm mẫu ruộng cha không cần. Vua cha cũng không cần. Cha cần có mỗi mình con thôi.
+~ 2.4
+! two vua giam
+GIAM het: To gan! Dám nói thế trước mặt —
+~ .8
+THANH het: Về nhà đi con!
+~ 1
+fx M33@de
+sfx P126*.9 P139*.5
+! full de
+N: Từ con dế, một đốm sáng bằng hạt gạo bay lên. Nó lượn quanh người cha một vòng, rồi vụt qua cửa điện.
+~ 1
+@ de buon nam
+N: Trong chậu, con dế nhỏ nằm yên.
+~ 2.4
+## Vua chán rồi
+== Cung vua lúc khuya | lt:K10 | night | O36 | 6
+@ vua BC nghi ngoi >giam ; giam L1 so dung >vua ; thanh R1 buon quyviet
+sfx P149*.3
+! two vua giam
+GIAM so: Tâu, dế quý chết rồi. Có chém người này không ạ?
+~ 1.2
+! mcu vua
+N: Nhà vua chống cằm, ngáp một cái.
+VUA: Thôi. Trẫm cũng chán dế rồi. Hôm qua có người dâng con chim biết nói. Mai bảo các tỉnh nộp chim.
+~ 2
+! full thanh
+N: Bác Thành quỳ đấy, nghe rõ từng chữ. Bao nhiêu nhà bán ruộng, bao nhiêu người bị đánh, có đứa trẻ suýt không về nữa. Người ta thì chán rồi.
+~ 2.6
+== Cổng cung lúc gà gáy | lt:J02+I06 | dawn | O50 | 7
+@ giam R1 nghi dung >thanh ; thanh L1 buon dung >giam
+sfx P153*.5 P093*.4
+! two giam thanh
+GIAM: Vua tha rồi, sao ông còn chưa đi?
+THANH: Bẩm, cho con xin lại con dế.
+GIAM: Con dế chết rồi thì còn xin làm gì nữa? Bỏ rồi.
+~ .8
+THANH: Con xin nhặt.
+~ 1.4
+! mcu giam
+N: Ông thái giám nhìn bác một lúc. Ông mở tay áo ra. Con dế nhỏ nằm trong đó, gói bằng một miếng lụa vàng.
+~ 1.2
+GIAM be: Tôi cũng định đem chôn. Tôi có đứa em, hồi bé hay chơi dế với tôi.
+~ 1.4
+! two giam thanh
+GIAM: Đi nhanh lên. Kẻo ông ấy lại thích cái gì khác.
+~ 2.4
+# Hồi sáu · Mở nắp ra
+## Con mơ thấy
+== Nhà bác Thành | lt:K03 | dawn | O49 | 5
+@ co C ngac ngoi >me ; me L1 khoc ngoi >co ; thanh OR lo dung
+sfx P153*.5
+! two me co
+N: Bác Thành đi suốt ba ngày ba đêm. Về tới ngõ đã nghe tiếng vợ khóc. Bác chạy vào.
+@ thanh ->R1 khoc quyviet >co
+~ 1
+! two thanh co
+CO: Cha. Con mơ lạ lắm.
+~ .8
+THANH nghen: Con mơ thấy gì?
+CO: Con mơ con thành con dế. Con nhảy được lên đầu con gà!
+~ 1.4
+! mcu co
+CO: Con còn được đi kiệu vàng. Có ông vua, ông ấy cứ ngáp.
+~ 1.2
+! two thanh co
+THANH khoc: Ừ. Ông ấy ngáp thật.
+~ 1.8
+CO be: Cha ơi, thế… con dế kia, cha có còn giận con không?
+~ 2
+! cu thanh
+@ me ->L2 khoc >co
+! mcu me
+ME nghen: Mẹ cũng nói bậy. Hôm ấy mẹ sợ quá, mẹ nói bậy đấy. Mẹ xin lỗi con.
+~ 1.6
+! two thanh co
+N: Bác Thành ôm lấy con. Ôm chặt quá, thằng bé phải kêu lên. Bác vội nới tay ra.
+~ 1.4
+THANH: Hôm nọ con hỏi cha một câu, cha chưa trả lời.
+CO: Câu nào ạ?
+~ 1.4
+THANH nghen: Không có giá. Con không có giá, con hiểu không? Ai hỏi mua cũng không bán.
+~ 2.6
+== Bờ ruộng đêm rằm | lt:I16 | night | O49 | 7
+p L102@.1,.4*1.2
+@ co R1 vui ngoi >thanh ; thanh L1 vui ngoi >co ; de FC vui gay
+sfx P030*.5 P166*.8
+! two thanh co
+N: Nhà bác Thành giàu to, đúng như trong sách. Nhưng việc đầu tiên bác làm là đem hết lồng dế trong làng ra bờ ruộng, mở nắp.
+~ 1.2
+! full de
+N: Dế nhảy ra, gáy ran cả cánh đồng. Thằng Cỏ đặt tên cho từng con một. Hai cha con ngồi nghe. Rồi có hai người huýt sáo. Ba tiếng lên, hai tiếng xuống.
+~ 1.8
+! est
+N: Trẻ con hay hỏi những câu lúc mình đang bận. Tối nay nếu có đứa nào hỏi bạn một câu, thì bỏ cái đang cầm xuống, rồi trả lời nó nhé.
+~ 2.6
