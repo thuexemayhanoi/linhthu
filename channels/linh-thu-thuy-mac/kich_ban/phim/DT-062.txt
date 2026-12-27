@@ -1,0 +1,426 @@
+title: Ngọ|Con Ngựa bị mất|đôi cánh
+slug: dt-062
+ma: DT-062
+phut: 13
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ngua | lt:D61 | N02 | Ngựa,con ngựa | v.speed=1.05
+rua | lt:D86 | N08 | Rùa,con rùa | v.speed=.94
+nhi | lt:D86 | N19 | con rùa con | o.s=.34
+long | lt:E01 | N26 | Long Vương |
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+anh | ng:F01/G09/H02 | N03 | anh Mộc | v.speed=1.04
+me | ng:F30/G14/H08 | N15 | bà mẹ | o.s=.93
+trau | lt:D57 | N32 | Trâu,con trâu |
+ran | lt:D60 | N11 | Rắn,con rắn | v.speed=.93 o.s=1.15
+== @intro | lt:I14 | dawn | O09 | 1
+@ ngua C nghiem xoecanh
+# Hồi một · Cái cổng không mở
+## Hai chiếc lông
+== Mặt biển đang sôi | lt:I05 | storm | O29 | 4
+p L131@-.7,.2*1.1^1.5/25 L131@1.1,-.5^2.1/-40
+fx M03 M08
+sfx P017*.7 P009
+! ins L131
+N: Mặt biển đang sôi. Từ trên trời có hai chiếc lông trắng rơi xuống, chiếc nào cũng dài bằng cánh tay người lớn.
+~ 1
+@ ngua WC buon gam ts=matcanh:0
+! full ngua
+N: Một chiếc chìm mất. Còn một chiếc được ai đó vớt lên, lau khô, cất đi. Người ấy cất nó đúng ba trăm năm.
+~ 1.2
+## Chưa có cửa nào không vào được
+== Trên biển mây | lt:I14 | day | O33 | 1
+@ ngua C vui xoecanh ts=matcanh:0
+sfx P038*.7 P053*.6
+! full ngua
+N: Ngày ấy ngựa có cánh. Nó là ngựa của nhà trời, chạy nhanh nhất, bay cũng nhanh nhất, và biết rõ cả hai điều ấy.
+@ ngua vui rungcanh ts=matcanh:0
+@ ngua vui phi ->R2
+sfx P040*.8
+! track ngua
+N: Trên trời dưới đất chưa có cái cửa nào nó không vào được. Cửa nhà nào cũng in một vết móng. Ai hỏi thì nó bảo, ta gõ cửa đấy chứ.
+@ ngua nghi dung
+! mcu ngua
+NGUA: Còn chỗ nào ta chưa vào nhỉ?
+~ 1
+@ ngua ranh cui
+NGUA vui: À. Dưới nước.
+## Ngài có hẹn trước không
+== Cổng Long Cung | lt:I13+J06 | day | O25 | 3
+@ rua C nghiem dung ts=nut:0
+sfx P019*.5 P018*.5
+! full rua
+N: Cổng Long Cung có một con rùa già đứng gác. Nó gác tám trăm năm, chưa nghỉ buổi nào, cũng chưa to tiếng với ai bao giờ.
+@ ngua R3 vui dung >rua ts=matcanh:0 ; rua L1 nghiem dung >ngua
+! two rua ngua
+RUA: Thưa, ngài có hẹn trước không ạ?
+NGUA ngac: Hẹn á?
+RUA: Vâng. Khách vào thì phải có hẹn.
+NGUA: Ngươi không biết ta là ai à?
+RUA: Tên ngài thì tôi biết. Hẹn thì tôi không thấy ghi.
+! mcu ngua
+NGUA gian: Thế ghi đi! Ta muốn vào.
+@ rua nghiem gatdau
+! mcu rua
+RUA: Khách muốn vào. Có việc gì ạ?
+NGUA: Việc là ta chưa vào bao giờ!
+~ .8
+RUA: Thế thì mời ngài sáng mai. Bên trong có đám trẻ con vừa mới ngủ.
+! two rua ngua
+NGUA: Ta không biết đợi.
+RUA: Cái ấy tập được ạ.
+~ 1
+@ ngua gian cui
+NGUA gian: Ta đếm tới ba.
+RUA be: Vâng. Ngài đếm khẽ cho.
+NGUA gian: Một. Hai —
+@ ngua gian hivang
+sfx P038 P137*.6
+! thap ngua
+~ 1.2
+N: Nó không đếm tới ba.
+@ ngua gian vo ->C
+@ rua dau thut
+fx! M32@ngua
+sfx P135 P092 P134*.8
+! full ngua
+~ 1
+== Long Cung nghiêng | lt:I13+J06 | storm | O28 | 3
+@ rua C dau nam ts=nut:1 ; ngua BR3 ngac dung ts=matcanh:0 >WC
+p L131@.9,.7
+sfx P025*.8 P081*.7 P119*.5
+! full rua
+N: Cánh cổng đổ xuống. Long Cung nghiêng đi như cái thuyền mắc cạn, đèn rơi, trẻ con khóc. Trên bờ, dân chài thức dậy thì thuyền đã nằm trên nóc đình.
+~ .8
+! ms rua
+N: Con rùa già nằm dưới cánh cổng. Trên mai nó có một vết nứt, chạy từ đầu tới đuôi.
+~ 1
+RUA be: Ngài ơi… Ngài đánh rơi cái này.
+! full ngua
+N: Con ngựa không quay lại. Nó còn đang bận xem bên trong có gì. Bên trong chẳng có gì, chỉ có trẻ con khóc.
+## Có nghe
+== Điện trời | lt:I14+J03 | day | O26 | 5
+@ ngua R1 nghi dung >bach ts=matcanh:0 ; bach L1 nghiem dung >ngua ; long L4 gian dung >ngua
+sfx P112*.7
+! full long
+LONG gian vong: Cổng nhà ta tám trăm năm chưa ai đá! Thế mà nó —
+! mcu bach
+BACH: Ngài để tôi hỏi.
+~ .8
+! two bach ngua
+BACH: Sao ngươi lại đá?
+NGUA: Tại nó không mở.
+BACH: Nó có nói vì sao không mở không?
+~ .8
+NGUA lo: Có. Hình như có trẻ con ngủ.
+BACH: Hình như?
+~ 1.2
+! cu ngua
+NGUA: Con có nghe.
+~ 1.4
+! mcu bach
+BACH nghiem: Không nghe thì là vô ý. Nghe rồi mà vẫn đá, thì nặng hơn đấy.
+@ ngua buon rungcanh
+fx M16@ngua
+sfx P128 P126*.6
+! full ngua
+N: Đôi cánh tan ra thành lông sáng, rơi trắng cả mặt biển. Rồi núi Côn Lôn được nhấc lên, đặt xuống đúng chỗ nó đang đứng.
+@ ngua buon nam ts=matcanh:1
+fx -
+sfx P135 P026*.7
+~ .8
+BACH vong: Ba trăm năm. Nằm đấy mà tập đợi.
+== Dưới chân núi Côn Lôn | lt:I01+J12 | day | O14 | 6
+@ ngua C buon nam ts=matcanh:1
+sfx P001*.5
+! full ngua
+N: Chuyện ngựa trời xông vào Long Cung, bị cắt cánh rồi đè dưới núi Côn Lôn thì dân gian Trung Hoa kể đã lâu.
+! ms ngua
+N: Trong chuyện cũ, con rùa chết. Kênh Chuyện Linh Thú không nỡ, nên từ đây xin kể khác đi một đoạn.
+# Hồi hai · Ba trăm năm nằm
+## Tiếng bước chân
+== Dưới chân núi, năm đầu | lt:I04 | day | O19 | 6
+@ ngua C gian nam ts=matcanh:1
+sfx P038*.6 P039*.5
+! full ngua
+N: Năm đầu nó chửi. Chửi trời, chửi biển, chửi cả cái cổng. Năm thứ mười nó thôi, vì chẳng có ai nghe.
+== Dưới chân núi, năm thứ một trăm | lt:I04 | night | O19 | 6
+@ ngua C buon nam ts=matcanh:1
+sfx P030*.4 P066*.5
+! ms ngua
+N: Năm thứ một trăm, nó bắt đầu đếm tiếng bước chân ngoài đường. Tiếng nào cũng đi ngang qua.
+NGUA: Này! Có ai đấy không?
+~ 1.6
+@ ngua buon ngu
+! full ngua
+N: Năm thứ hai trăm, có đứa bé chăn trâu áp tai vào vách đá, nghe thấy tiếng thở, chạy về mách mẹ là quả núi biết ngáy.
+! ms ngua
+N: Nó nằm nghiêng, không trở mình được. Đêm nào nó cũng mơ đúng một giấc. Trong giấc mơ, nó đứng dậy.
+~ 1.2
+## Người khách đầu tiên
+== Dưới chân núi, sáng mùa đông | lt:I04 | dawn | O15 | 6
+@ ngua R1 nghi nam >WL ts=matcanh:1
+sfx P066*.5
+! full ngua
+N: Tới năm thứ hai trăm chín mươi chín thì có một tiếng bước chân không đi ngang qua. Tiếng ấy chậm lắm. Nó nghe thấy từ mùa xuân, mà mãi mùa đông người ta mới tới nơi.
+@ rua OL nghiem di ts=nut:1
+@ rua ->L2 nghiem di >ngua
+! full rua
+~ 1.6
+! two rua ngua
+RUA: Cho tôi hỏi thăm. Đây có phải chỗ ở của ngài Thiên Mã không ạ?
+NGUA nghi: Ngươi là ai?
+RUA: Tôi ở cổng Long Cung ạ.
+~ 1.8
+! cu ngua
+N: Con ngựa nhìn thấy vết nứt trên mai. Nó quay mặt vào vách đá.
+NGUA be: Ngươi tới đòi nợ hả?
+! mcu rua
+RUA: Không ạ. Hôm ấy ngài đánh rơi cái này ở cửa.
+p L131@-.1,.9
+sfx P126*.5
+~ .8
+! ins L131
+N: Một chiếc lông trắng, khô ráo, không gãy một sợi.
+! two rua ngua
+RUA: Đồ khách để quên thì người gác cổng phải đem trả. Lệ ở chỗ tôi là thế ạ.
+~ 1.8
+NGUA: Ngươi đi mất bao lâu?
+RUA: Tôi đi hơi chậm. Hai trăm chín mươi chín năm ạ.
+~ 2
+! cu ngua
+NGUA be: Dọc đường có ai nhắc tới ta không?
+! mcu rua
+RUA: Có một cụ già nhớ mang máng. Cụ bảo hồi xưa có con ngựa hay đá cửa.
+~ 1.4
+! cu ngua
+NGUA buon: Sao không vứt nó đi cho nhẹ?
+RUA ngac: Nó có phải của tôi đâu mà vứt.
+~ 1.6
+! full ngua
+N: Nằm đấy ba trăm năm, nó đã nghĩ sẵn rất nhiều câu để cãi. Không câu nào dùng được với con rùa này.
+! two rua ngua
+NGUA be: Cái mai… có đau không?
+RUA: Trở trời thì hơi đau ạ. Được cái ai nhìn cũng nhận ra tôi.
+RUA vui: Bọn cháu tôi thấy hay. Giờ đứa nào cũng tự vẽ một vết lên mai.
+~ 1
+NGUA buon: Ta xin lỗi.
+RUA: Vâng. Để tôi ghi vào sổ.
+~ 1
+RUA: Thôi, tôi xin phép về. Cổng không có ai gác.
+@ rua ->OL nghiem di
+! full rua
+N: Nó quay đầu, đi. Đường về cũng dài y như thế.
+~ 1.4
+# Hồi ba · Người cõng mẹ
+## Cây đào trên đỉnh núi
+== Dưới chân núi, năm thứ ba trăm | lt:I04 | day | O20 | 6
+@ ngua R1 nghi nam >anh ts=matcanh:1 ; me L2 dau ngoi ; anh L1 lo quyviet >me
+sfx P074*.5
+! two anh me
+ANH: Mẹ nghỉ một tí nhé. Qua quả núi này là tới nhà thầy lang rồi.
+ME: Ừ. Con đặt mẹ xuống, vai con chảy máu rồi kìa.
+! full ngua
+NGUA het: Này! Người kia! Cứu ta với!
+@ anh ngac dung >ngua
+ANH so: Ai nói đấy?
+NGUA: Dưới này. Dưới quả núi này.
+! two anh ngua
+ANH: Sao ngươi lại ở dưới ấy?
+NGUA: Ta đá cửa nhà người ta.
+ANH: Trong nhà có ai không?
+~ 1.2
+! cu ngua
+NGUA buon: Có. Có trẻ con đang ngủ.
+~ 1
+N: Ba trăm năm trước nó nói là hình như.
+! two anh ngua
+ANH: Ta vội lắm. Mẹ ta sốt ba hôm rồi.
+NGUA: Trên đỉnh có một cây đào. Nhổ nó lên thì núi nhẹ. Ta ra được, ta chở mẹ ngươi đi.
+ANH nghi: Ngươi chạy có nhanh không?
+NGUA: Ngày trước thì nhanh nhất.
+ANH: Còn bây giờ?
+NGUA buon: Bây giờ ta chưa thử.
+~ 1
+! cu me
+ME: Đi đi con. Người ta kêu thì phải nghe.
+@ anh ->OL nghiem chay
+! full anh
+N: Anh leo mất nửa ngày. Cây đào mọc một mình trên đỉnh, rễ cắm xuống tận tim núi. Ai mà vội thì chỉ cần một nhát rìu.
+== Trên đỉnh Côn Lôn | lt:I01 | day | O14 | 6
+@ anh C nghi dung
+sfx P001*.7
+! full anh
+ANH: Cây đang có quả. Chặt thì phí.
+~ .8
+@ anh nghiem cui+cuoc
+sfx P066*.6
+! ms anh
+N: Anh đào cả gốc, bó đất lại, ôm xuống núi. Đất dưới chân anh rùng mình một cái.
+sfx P025 P026
+~ 1
+## Đứng dậy
+== Chân núi nứt ra | lt:I04 | day | O24 | 6
+@ ngua C ngac nam ts=matcanh:1 ; me L3 ngac ngoi >ngua ; anh L2 ngac dung >ngua
+sfx P025*.8 P026*.7
+! full ngua
+~ .8
+@ ngua ngac dung
+N: Con ngựa đứng dậy. Đứng xong nó không làm gì cả. Nó cứ đứng thế, rất lâu.
+~ 2
+! two anh ngua
+ANH: Sao không chạy đi? Ngươi được thả rồi đấy.
+! cu ngua
+N: Nó ngẩng lên nhìn trời. Ngày trước nó chỉ cần nhún chân một cái.
+~ 1.4
+NGUA: Đỡ mẹ ngươi lên lưng ta.
+== Đường xuống núi | lt:I02 | dusk | O21 | 7
+@ ngua L2 nghiem dung ts=matcanh:1 ; me on=ngua vui
+@ ngua ->R2 nghiem di
+sfx P040*.5
+! track ngua
+N: Nó chạy êm tới mức bà cụ ngủ mất trên lưng. Cả đời nó chưa bao giờ chạy êm như thế, vì trước nay trên lưng nó có ai đâu.
+## Ngủ đứng
+== Sân nhà anh Mộc | lt:I16+J01 | night | O40 | 5
+@ ngua R1 nghi dung >anh ts=matcanh:1 ; anh L1 vui dung hold=L09 >ngua
+sfx P030*.5
+! two anh ngua
+N: Bà cụ khỏi bệnh. Cây đào được trồng ở góc sân. Quả chín đầu tiên, anh Mộc đem cho ngựa. Nó nhìn quả đào rất lâu.
+NGUA: Hóa ra ngươi chỉ nặng có thế này thôi à?
+~ 1.2
+ANH: Khuya rồi. Trong chuồng có rơm mới, sao không vào nằm mà ngủ?
+~ 1
+NGUA: Ta nằm ba trăm năm rồi.
+~ 1.4
+! full ngua
+N: Từ đấy ngựa ngủ đứng.
+~ 1
+# Hồi bốn · Vì sao về thứ bảy
+## Chạy ngược
+== Đường lên cổng trời | lt:I10 | day | O21 | 4
+@ ngua L3 nghiem phi ts=matcanh:1
+@ ngua ->R1 nghiem phi
+sfx P040 P002*.5
+! track ngua
+N: Ngày trời mở hội thi, chẳng ai nghĩ có con nào thắng được ngựa. Mất cánh rồi nó vẫn chạy nhanh nhất. Tới trưa, sau lưng nó không còn thấy đứa nào.
+@ rua R3 nghiem di ts=nut:1 >R4
+@ ngua ngac dung >rua
+! two ngua rua
+N: Rồi trên đường, nó thấy một cái mai rùa đang bò, có vết nứt từ đầu tới đuôi.
+@ rua nghiem dung >ngua
+RUA vui: Ơ, chào ngài.
+NGUA ngac: Ngươi vẫn chưa về tới nhà à?
+RUA: Sắp rồi ạ. Còn độ hai trăm chín mươi năm.
+~ 1.8
+! cu ngua
+N: Cổng trời ở phía trước. Biển ở phía sau.
+~ 1.2
+! mcu rua
+RUA: Ngài đang thi, ngài đi đi ạ. Kẻo lỡ mất —
+! two ngua rua
+NGUA nghiem: Lên đây.
+RUA: Ngài có hẹn với ai dưới ấy không ạ?
+NGUA: Có. Hẹn với cái cổng.
+== Đường ra biển | lt:I16 | dusk | O21 | 8
+@ ngua R3 nghiem phi ts=matcanh:1 ; rua on=ngua vui ts=nut:1 ; trau XL nghi dung >ngua
+@ ngua ->L2 nghiem phi
+sfx P040 P041*.5
+! track ngua
+N: Nó quay đầu, chạy ngược. Trâu đang đi lên thì gặp.
+! two trau ngua
+TRAU: Nhầm đường rồi.
+NGUA: Ta biết!
+@ ngua ->OL nghiem phi
+! full ngua
+RUA vong: Nhanh quá ngài ạ! Tôi chẳng kịp chào ai!
+~ .6
+## Gõ cửa
+== Cổng Long Cung | lt:I13+J06 | dusk | O50 | 3
+@ rua L1 vui dung >ngua ts=nut:1 ; ngua R3 nghi dung >rua ts=matcanh:1
+sfx P019*.5 P018*.4
+! full ngua
+N: Cái cổng đã lắp lại từ lâu. Trên cánh bên trái vẫn còn in một vết móng.
+! two rua ngua
+RUA: Để tôi mở. Mời ngài vào chơi ạ.
+NGUA: Khoan. Đứng tránh ra.
+~ 1
+@ ngua nghiem chom
+sfx P019*.4
+! thap ngua
+N: Con ngựa giơ chân trước lên. Con rùa rụt cổ lại.
+@ rua lo rutco
+~ 1.6
+@ ngua hien cui
+sfx P094*.7
+! cu ngua
+~ 2
+N: Ba tiếng, khẽ như mưa rơi trên lá sen. Cả đời nó, đấy là lần đầu tiên nó gõ cửa.
+@ nhi C ngac dung >ngua ts=nut:1
+sfx P093*.5
+! two nhi ngua
+NHI: Ông ơi, ông có hẹn trước không ạ?
+~ 1.4
+! mcu ngua
+NGUA vui: Có. Hẹn lâu lắm rồi.
+! two nhi ngua
+NHI: Thế ông vào đi! Nhưng ông nói khẽ thôi nhé. Các em cháu —
+NGUA be: Vừa mới ngủ. Ta biết.
+~ 1.6
+! full ngua
+N: Con rùa bé có một vết nứt trên mai, vẽ bằng mực, hơi lệch. Con ngựa nhìn vết ấy một lúc, rồi lùi ra, nhẹ hết sức.
+NGUA be: Để hôm khác ta vào. Ta đợi được.
+@ ngua ->OR nghiem di
+~ .8
+! mcu rua
+RUA: Ngài ơi! Ngài để quên cái lông!
+! full rua
+NGUA vong: Ta biết! Cứ giữ đấy!
+RUA lo: Đồ khách để quên thì tôi phải đem trả ạ —
+NGUA het: Đừng có đi! Ta tới lấy!
+~ 1.4
+## Thứ bảy
+== Bờ đê đêm trước hội | lt:I06 | night | O23 | 6
+@ ran C nghi truon ts=chan:0 ; ngua WL nghiem phi ts=matcanh:1
+@ ngua ->WR nghiem phi
+sfx P040
+! full ngua
+N: Nó chạy lên suốt đêm. Qua một con đê, nó mắng một con rắn cản đường. Về sau nó mới biết mình vừa mắng ai.
+~ .8
+== Cổng trời | lt:I14+J13 | day | O10 | 7
+@ bach L2 nghiem dung >ngua ; ngua R1 dau dung >bach ts=matcanh:1
+sfx P112*.7 P039*.6
+! full ngua
+BACH vong: Ngọ! Ngựa. Đứng thứ bảy.
+! two bach ngua
+BACH nghi: Ngươi chạy nhanh nhất cơ mà. Sao lại về thứ bảy?
+NGUA: Con rẽ qua nhà người quen ạ.
+BACH: Nhà nào?
+NGUA: Chỗ ngày trước con đá cổng.
+~ 1.2
+! mcu bach
+BACH: Lần này có hẹn trước không?
+NGUA vui: Có ạ.
+~ 1.2
+! two bach ngua
+BACH nghi: Hai cái sẹo trên vai kia, còn đau không?
+! cu ngua
+NGUA: Trở trời thì hơi đau ạ.
+~ 1
+NGUA vui: Được cái ai nhìn cũng nhận ra con.
+~ 1.4
+== Đồng cỏ đêm | lt:I16 | night | O40 | 8
+@ ngua C ngu dung ts=matcanh:1
+sfx P030*.5 P039*.4
+! full ngua
+N: Đi đường đêm mà gặp con ngựa đứng ngủ giữa đồng, bạn đừng bảo nó nằm xuống. Nó nằm đủ rồi.
+~ 1
+== Cổng Long Cung về đêm | lt:I13+J06 | night | O40 | 3
+@ rua C vui dung ts=nut:1
+p L131@.9,.6
+sfx P019*.4
+! full rua
+N: Còn chiếc lông thì vẫn ở chỗ người gác cổng. Lâu lâu lại có một vị khách ghé qua lấy, rồi lần nào cũng để quên.
+~ 1.4

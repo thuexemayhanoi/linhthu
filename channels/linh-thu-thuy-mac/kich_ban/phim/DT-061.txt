@@ -1,0 +1,455 @@
+title: Tỵ|Rắn từng có|bốn chân
+slug: dt-061
+ma: DT-061
+phut: 13
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ran | lt:D60 | N11 | Rắn,con rắn | v.speed=.93 o.s=1.15
+ech | lt:D68 | N36 | Ếch,con ếch | o.s=1.7
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+ba | ng:F30/G14/H08 | N15 | bà cụ giữ đê | o.s=.94
+cu | ng:F27/G01/H01 | N12 | thằng cháu | o.s=.66
+dan | ng:F01/G08/H03 | N03 | bác trương tuần |
+ngua | lt:D61 | N02 | Ngựa,con ngựa |
+ret | lt:D67 | N22 | Rết,con rết | v.speed=1.1
+== @intro | lt:I09 | dawn | O03 | 3
+@ ran C nghiem dung ts=chan:1 ; ech L2 nghi dung >ran ts=mocChan:1
+# Hồi một · Bốn dấu chân
+## Tới giữa bờ thì hết
+== Bờ ao sáng sớm | lt:I09 | dawn | O03 | 3
+p L130@0,.3
+@ ran XC nghiem truon ts=chan:0
+sfx P012*.3 P051*.5
+! ins L130
+N: Trên bờ ao có một hàng dấu chân. Bốn chân, móng dài, bước đều. Đi tới giữa bờ thì hết.
+~ 1
+! full ran
+N: Không có nước xô, không có cỏ nát. Từ chỗ ấy trở đi, trên bùn chỉ còn một vệt trơn, lượn sang trái rồi lượn sang phải.
+@ ech L2 ngac nhay >ran
+sfx P158
+! full ech
+ECH vui: Ai đi mà bỏ quên cả chân thế này?
+~ .8
+@ ran ->R1 gian ngocdau >ech
+sfx P050
+! two ran ech
+RAN: Của ta đấy.
+ECH so: Ơ, bác Rắn ạ —
+RAN gian: Trả đây.
+ECH: Cháu có lấy đâu! Cháu được cho!
+@ ech ->OL so nhay
+@ ran ->L2 gian truon
+sfx P051*.9
+! full ran
+N: Con ếch có bốn cái chân mới tinh. Con rắn thì vừa mất bốn cái. Cả đầm nhìn vào là đoán ra ngay đứa nào ăn trộm. Đoán thế là sai.
+## Cứ để mai
+== Cửa hang trên đồi | lt:I04 | day | O22 | 2
+@ ran C nghi luoi ts=chan:1
+sfx P055*.4
+! full ran
+N: Ngày trước rắn có chân thật. Chân nó khỏe, chạy một mạch là qua ba quả đồi. Nó biết thế, nên nó không chạy.
+! mcu ran
+RAN: Chạy làm gì. Để mai chạy cũng được.
+@ ech OL nghiem khongchan ts=mocChan:0
+@ ech ->L1 vui khongchan >ran
+! full ech
+N: Sáng nào cũng có con ếch đi qua cửa hang. Ếch dạo ấy không có chân. Nó lết bằng bụng từ ao ra ruộng, bắt sâu cho người ta.
+! two ech ran
+ECH vui: Cháu chào bác!
+RAN: Ừ. Lại bò à? Bò thế bao giờ tới?
+ECH: Dạ, trưa ạ! Còn bác, bao giờ bác đi?
+RAN: Mai.
+~ .8
+ECH nghi: Thế hôm nay bốn cái chân bác không dùng. Hay cho cháu mượn một cái?
+RAN ngac: Cho mượn thì ta què à?
+ECH: Bác có đi đâu mà què.
+~ 1.2
+! mcu ran
+RAN gian: Chuyện sừng con gà ngươi chưa nghe à? Cho mượn là mất!
+== Cửa hang, chiều hôm ấy | lt:I04 | dusk | O35 | 2
+@ ran C nghi nam ts=chan:1 ; cu L1 vui dung >ran
+sfx P079*.4
+! two cu ran
+N: Trong cả vùng chỉ có một người tin con rắn chạy nhanh. Đấy là thằng cháu bà cụ giữ đê.
+CU: Bác Rắn! Bác chạy một lần cho cháu xem đi!
+RAN: Mai.
+CU: Hôm qua bác cũng bảo mai.
+RAN nghi: Thì hôm nay là mai của hôm qua. Còn mai là mai của hôm nay.
+~ .8
+CU nghi: Thế bác chạy nhanh thật không?
+RAN: Nhanh lắm.
+CU: Ai thấy?
+RAN: Ta thấy.
+~ 1
+! ms cu
+CU vui: Vâng. Cháu kể với cả làng rồi đấy!
+~ .8
+== Ruộng lúa | lt:I16 | day | O37 | 2
+@ ech R1 vui khongchan >ba ; ba L1 vui cui >ech
+sfx P005*.4
+! two ba ech
+BA: Khổ, bò cả buổi sáng thì bắt được mấy con sâu?
+ECH vui: Dạ, ba con ạ! Hôm qua có mỗi hai!
+BA cuoi: Ừ. Thế là hơn hôm qua rồi.
+~ .8
+ECH: Giá cháu tới được sớm hơn, lúc chưa có nắng, thì cháu bắt được cả chục.
+@ -ba
+@ ech ->C nghiem khongchan
+! full ech
+N: Chuyện rắn có chân rồi mất chân về tay ếch thì dân gian Trung Hoa vẫn kể, để cắt nghĩa vì sao rắn đứng thứ sáu.
+! ms ech
+N: Còn cái đêm nước lên dưới đây là phần kênh Chuyện Linh Thú kể thêm.
+# Hồi hai · Đêm nước lên
+## Ba quả đồi
+== Chân đê | lt:I06 | storm | O29 | 6
+@ ba L1 so chitroi ; cu R1 so dung >ba
+fx M03 M02
+sfx P009 P007*.7 P013*.8
+! two ba cu
+BA het: Đê rỉ nước rồi! Có ai chạy sang làng gọi người không!
+CU: Để cháu chạy!
+BA: Ba quả đồi, cháu chạy tới sáng mai cũng chưa tới —
+CU: Thế thì cháu đi gọi bác Rắn!
+! full cu
+N: Từ đê sang làng phải qua ba quả đồi. Cả vùng ấy ai cũng biết, chạy nhanh nhất là con rắn.
+== Cửa hang trong mưa | lt:I04 | storm | O28 | 2
+@ ran C nghi luoi >cu ts=chan:1 ; cu L2 so chay >ran ; ech R1 lo khongchan >ran ts=mocChan:0
+fx M02
+sfx P007*.6 P074*.7
+! two cu ran
+CU het: Dậy đi bác Rắn ơi! Bác chạy sang làng gọi người hộ bà cháu với! Đê sắp vỡ rồi!
+RAN nghi: Bây giờ á?
+CU: Bây giờ ạ!
+~ .8
+! mcu ran
+RAN: Mưa to thế này. Đê nó vỡ làm sao ngay được. Đợi tạnh đã.
+! mcu cu
+CU khoc: Bác có bốn chân cơ mà!
+RAN: Thì chân ta cũng biết ướt chứ.
+~ 1.4
+! ms ech
+ECH: Để cháu đi.
+! two ran ech
+RAN ngac: Ngươi á? Ngươi lấy gì mà đi?
+ECH: Cháu lấy bụng.
+~ 1
+@ ech ->OR nghiem khongchan
+! full ech
+N: Nó đi thật. Con rắn nhìn theo một lúc, rồi trở mình, rồi trở mình lần nữa. Đêm ấy tự nhiên nó khó ngủ.
+## Đi bằng bụng
+== Đường đồi trong mưa | lt:I02 | storm | O23 | 5
+@ ech L2 dau khongchan
+fx M02
+sfx P008*.7 P010*.5
+! full ech
+N: Ba quả đồi ấy, con rắn chạy thì chưa cạn một ấm trà. Con ếch thì lết hết một đêm.
+@ ech ->C dau khongchan
+! mcu ech
+N: Tới quả đồi thứ nhất thì rách bụng. Tới quả đồi thứ hai thì nó không thấy đau nữa.
+~ 1
+ECH be: Một quả nữa thôi.
+@ ech ->R2 nghiem khongchan
+~ 1
+== Đầu làng rạng sáng | lt:I16+J01 | dawn | O24 | 5
+@ dan L1 ngac dung >ech ; ech R1 dau khongchan >dan
+sfx P154*.5
+! two dan ech
+DAN ngac: Con ếch nhà ai thế này? Sao mà bê bết thế?
+ECH be: Đê…
+~ 1.2
+! ms dan
+N: Nó chỉ nói được một chữ. Nhưng người làng nghe là hiểu.
+sfx P111*.6 P084*.7
+@ dan ngac chay ->OL
+DAN het: Đê vỡ! Ra đê!
+== Chân đê lúc sáng | lt:I06 | dawn | O49 | 6
+@ ba L1 buon ngoi ; cu R1 buon ngoi >ba
+sfx P013*.6
+! est
+N: Họ chạy tới nơi thì đê đã vỡ từ canh tư. Lúa của ba làng trôi sạch, cái nhà giữ đê cũng không còn.
+! two ba cu
+N: Hai bà cháu ngồi trên ngọn cây từ nửa đêm. Thằng cháu không khóc. Nó chỉ hỏi đúng một câu.
+CU be: Bác Rắn có đi không hả bà?
+~ 1.8
+! cu ba
+BA buon: Ngủ đi cháu.
+## Bốn dải khí
+== Bờ ao | lt:I09 | dawn | O26 | 3
+@ ran C lo dung >bach ts=chan:1 ; ech L2 dau khongchan >bach ts=mocChan:0 ; bach 1.6,-2.3 nghiem dung >ran
+sfx P112*.7 P143*.4
+! full bach
+BACH vong: Đêm qua trời nghe thấy hai tiếng động. Một tiếng bụng lết trên đá. Một tiếng ngáy.
+~ 1
+! mcu bach
+BACH nghiem: Chân sinh ra để đi. Ai đi thì được giữ.
+RAN: Khoan đã, ta có định đi —
+BACH: Định thì nhiều người định lắm.
+@ ran so matchan ts=chan:0
+fx M33@ran
+sfx P128 P139*.7
+! full ran
+N: Bốn cái chân của con rắn tan ra thành bốn dải khí, bay là là trên mặt ao, rồi nhập vào con ếch.
+fx M16@ech
+@ ech ngac thechan ts=mocChan:1
+sfx P127 P126
+! full ech
+~ 1.8
+fx -
+@ ech vui nhay
+ECH ngac: Ơ! Cháu… cháu đứng được này!
+! ms ran
+@ ran gian ngocdau >ech
+RAN gam: Chân ta đâu?
+BACH: Sang nhà người ta rồi.
+! full ran
+N: Lúc ấy con rắn đang ở giữa bờ ao, cách cửa hang của nó một quãng xa. Nó ra đấy làm gì thì không ai hỏi.
+~ .8
+RAN gian het: Trả ta!
+@ ran ->L1 gian truon
+@ ech ->-3,-2.6 so nhay
+sfx P050 P063*.7
+! full ech
+N: Nó lao tới. Đấy là lần đầu tiên con ếch nhảy. Nhảy một cái, qua luôn cả mặt ao.
+== Bên ao, nửa đêm | lt:I09 | night | O32 | 3
+@ ech L1 lo dung >bach ts=mocChan:1 ; bach R1 nghiem dung >ech
+sfx P061*.3 P030*.5
+! two bach ech
+ECH: Ông ơi, cháu không ngủ được. Bốn cái chân này nặng lắm.
+BACH: Chân ấy nhẹ nhất vùng đấy.
+~ .8
+ECH lo: Hay là chia đôi ạ? Cháu hai cái, bác Rắn hai cái.
+BACH cuoi: Thế thì cả hai đứa cùng ngã.
+~ 1
+! mcu bach
+BACH: Cứ dùng cho hết sức đi. Người ta có đòi thì cũng còn có cái mà trả.
+~ 1
+# Hồi ba · Uốn sang trái, uốn sang phải
+## Đi xin chân
+== Khe đá bên bờ biển | lt:I05 | dusk | O36 | 9
+@ ran L1 nghi truon >ret ts=chan:0 ; ret R2 so dung >ran
+sfx P051*.6
+! two ran ret
+N: Mất chân rồi rắn mới đi hỏi mượn. Nó nhớ ra trong khe đá có một con thừa rất nhiều chân.
+RAN: Này Rết. Ngươi có trăm cái chân. Cho ta mượn bốn cái thôi.
+RET so: Không! Không mượn, không trả, không bảo lãnh!
+RAN ngac: Ta đã nói gì đâu?
+RET: Ngoài kia có con gà nào không?
+RAN: Không.
+~ .8
+RET: Có cũng không cho!
+@ ret ->OR so di
+sfx P095*.6
+~ 1
+! ms ran
+N: Cửa đóng. Đấy là lần đầu con rắn nghe hai tiếng "không mượn" từ phía bên này.
+== Bến sông | lt:I06 | day | O19 | 6
+@ ran C buon truon >cu ts=chan:0 ; cu R3 buon dung >ran
+sfx P012*.4
+! full ran
+N: Trên đường về nó gặp thằng cu. Trẻ con trong làng thấy rắn thì ném đất. Thằng cu không ném.
+@ cu ->OR buon
+! ms ran
+N: Nó nhìn một cái, rồi quay đi. Con rắn thà bị ném đất.
+~ 1.2
+## Học đi
+== Bụi gai | lt:I02 | day | O36 | 5
+@ ran C gian truon ts=chan:0 ; ech BR3 lo dung >ran ts=mocChan:1
+sfx P005*.7 P073*.7
+! full ran
+N: Từ hôm ấy rắn đuổi ếch. Đuổi mãi không kịp, vì nó chưa biết đi thế nào khi không có chân. Nó ngã, nó lăn, nó húc vào gốc cây.
+! two ran ech
+ECH: Bác phải uốn! Uốn sang trái, rồi sang phải!
+RAN gian: Im! Ta không cần ngươi dạy!
+ECH: Cháu đi kiểu ấy cả đời rồi mà bác!
+~ .8
+ECH: Chỗ nào đau thì bác vòng qua. Đừng có húc!
+RAN gian: Ta thích húc!
+sfx P073*.6
+~ 1
+! ms ran
+@ ran nghi truon
+N: Nó đợi cho con ếch quay mặt đi. Rồi nó uốn sang trái. Rồi sang phải.
+@ ran ->R1 ngac truon
+~ .8
+RAN be: Ờ. Đi được.
+ECH vui het: Đấy! Cháu bảo mà!
+RAN gian: Ta có hỏi ngươi đâu!
+## Lớp da cũ
+== Cửa hang đêm trăng | lt:I04 | night | O19 | 2
+@ ran C dau cuon ts=chan:0
+sfx P030*.5
+! full ran
+N: Đi bằng bụng thì rách da. Nó đi thử một quả đồi, về rách ba chỗ. Đêm ấy nằm xuống chỗ nào cũng đau.
+~ 1
+! cu ran
+RAN be: Một quả đồi mà thế này.
+~ 1.6
+RAN be buon: Nó đi ba quả.
+~ 2
+fx! M17@ran
+fx M16@ran*.6
+sfx P127*.7 P126*.5
+! full ran
+N: Gần sáng, lớp da rách tuột ra như cái áo cũ, bên dưới là một lớp da mới. Từ đấy mỗi năm rắn lột da một lần, lần nào cũng nhớ lại ba quả đồi.
+fx -
+~ 1
+== Trước cửa hang sáng hôm sau | lt:I04 | dawn | O36 | 2
+@ ech L1 so dung ts=mocChan:1 ; ran R1 nghi truon >ech ts=chan:0
+sfx P055*.4
+! full ech
+N: Sáng ra con ếch đi ngang cửa hang. Nó thấy trên đất có mỗi tấm da rỗng, đủ đầu đủ đuôi.
+@ ech khoc keu
+sfx P081*.7
+! ms ech
+ECH khoc: Ối bác Rắn ơi! Sao bác lại chết! Bác còn chưa đuổi được cháu lần nào!
+~ 1
+@ ran nghi ngocdau >ech
+! ms ran
+RAN: Khóc to thế. Người ta lại tưởng ta chết thật.
+@ ech ngac nhay >ran
+ECH ngac: Bác sống lại ạ?
+RAN gian: Ta thay áo.
+~ 1
+== Cửa hang buổi trưa | lt:I04 | day | O22 | 2
+@ ran C nghi nam
+sfx P151*.4
+! mcu ran
+N: Không có chân thì cằm nằm sát đất. Mà nằm sát đất thì nghe được khối thứ: chuột đi trong hang, rễ cây hút nước, bước chân người từ ngoài đồng.
+RAN: Ồn thế này mà ngày trước ta ngủ được.
+# Hồi bốn · Lần này thì kịp
+## Lỗ mối
+== Bờ đê trước ngày thi | lt:I06 | night | O37 | 6
+@ ran L2 nghiem truon ts=chan:0
+@ ran ->C nghi truon
+sfx P013*.5 P030*.4
+! full ran
+N: Đêm trước ngày trời chọn mười hai con giáp, muôn loài kéo nhau lên đường. Rắn cũng đi.
+@ ngua WL nghiem chay ->WR ts=matcanh:1
+sfx P040 P039*.5
+! full ngua
+NGUA vong: Tránh ra, con giun!
+~ .8
+@ -ngua
+! ms ran
+N: Bụi tạt đầy mặt. Nó rũ bụi, đi tiếp được nửa con đê mới đắp thì dừng lại.
+@ ran nghi nam
+sfx P020*.8
+! mcu ran
+RAN: Tiếng gì thế nhỉ?
+~ 1
+N: Trong lòng đê có cái lỗ mối. Nước đang rỉ qua, mới nhỏ bằng sợi chỉ. Trên đê chẳng có ai, đêm ấy cả người canh cũng bỏ đi xem hội.
+@ ech R2 ngac dung >ran ts=mocChan:1
+! two ran ech
+ECH: Bác không đi thi ạ? Sắp sáng rồi đấy!
+RAN: Ngươi nhảy sang làng gọi người. Ngay.
+ECH lo: Còn bác?
+~ 1
+RAN nghiem: Cái lỗ này vừa đúng mình ta.
+ECH ngac: Nếu còn chân thì bác không chui lọt đâu —
+RAN: Biết rồi! Nhảy đi!
+@ ech ->OR nghiem nhay
+sfx P066*.6
+! full ech
+N: Con ếch nhảy qua ba quả đồi bằng bốn cái chân cũ của con rắn. Lần này thì chưa cạn một ấm trà.
+== Trong lòng đê | lt:K21 | night | O08 | 4
+@ ran C dau quan
+sfx P020 P013*.4
+! full ran
+N: Nước đè lên mình nó. Nó quấn lại cho thật chặt. Mỏi quá nó nới ra một chút, thế là nước ùa vào ngay chỗ ấy.
+sfx P013*.8 P063*.5
+~ 1
+@ ran dau cuon
+! mcu ran
+RAN dau: Mai… Không. Hôm nay.
+~ 1.4
+sfx P112*.35
+N: Xa xa có tiếng chiêng cổng trời gọi tên từng con. Gọi tới con thứ năm.
+~ 1
+! cu ran
+RAN be: Thôi. Để năm khác.
+~ 1
+N: Rồi nó nghe thấy tiếng rất nhiều bàn chân chạy trên mặt đất, mỗi lúc một gần.
+sfx P087*.6 P084*.5
+~ 1.2
+## Câu trả lời
+== Chân đê sáng ra | lt:I06 | dawn | O24 | 6
+@ cu L1 ngac dung >ran ; ba L2 ngac dung >ran ; ran C dau nam ; ech R1 lo dung >ran
+sfx P055*.5
+! est
+N: Nắng lên thì nước rút. Con đê vẫn còn nguyên, lúa của ba làng vẫn đứng.
+! two cu ran
+CU ngac: Bà ơi. Là bác Rắn.
+BA: Nó nằm trong ấy cả đêm hả cháu?
+ECH: Vâng ạ. Bác ấy bảo cái lỗ vừa đúng mình bác ấy.
+~ 1.2
+! mcu cu
+CU nghi: Bác Rắn. Cái hôm vỡ đê ấy, bác có đi không?
+~ 1.8
+! cu ran
+RAN: Có.
+~ 1
+RAN buon: Gần sáng ta mới đi. Đi tới giữa bờ ao thì hết chân.
+~ 2
+! two ran ech
+ECH: Sao bác không nói?
+RAN: Nói thì được gì. Đi muộn với không đi, nó giống nhau.
+~ 1.6
+@ bach -.4,-2.3 nghiem cuoimay >ran
+sfx P112*.6 P143*.5
+! full bach
+BACH vong: Tỵ! Rắn. Đứng thứ sáu.
+RAN ngac: Ta có lên cổng trời đâu?
+! mcu bach
+BACH: Cổng trời thì đông, thiếu một đứa cũng chẳng sao. Chỗ này đêm qua chỉ có một đứa. Hôm nay ngươi tới đúng lúc.
+~ 1.2
+! two bach ran
+BACH: Trời trả lại bốn cái chân đấy. Có lấy không?
+~ .8
+@ ech lo dung >ran
+! mcu ech
+N: Con ếch nhìn xuống bốn cái chân của nó. Nó khép lại một tí, thu xuống dưới bụng, cho đỡ lộ.
+~ 1.4
+! cu ran
+RAN: Thôi. Cho nó mượn.
+! two ran ech
+ECH vui: Bao giờ thì cháu phải trả ạ?
+RAN: Bao giờ ngươi không dùng nữa.
+~ 1.4
+@ dan L4 ngac dung >ran
+! two dan cu
+DAN ngac: Con gì mà không có cái chân nào thế kia?
+CU vui: Là bác Rắn đấy. Bác ấy chạy nhanh nhất vùng. Cháu kể với cả làng rồi cơ mà!
+~ 1.4
+## Ếch nhảy cho ai xem
+== Bờ ao mùa mưa | lt:I09 | dusk | O42 | 3
+@ ech L1 vui nhay >ran ; ran R1 nghi ngocdau >ech
+sfx P061*.6
+! full ech
+N: Từ đó ếch hễ thấy rắn là nhảy. Người ta bảo nó sợ. Cũng có hôm sợ thật, hôm con rắn đói.
+! two ran ech
+N: Còn những hôm khác là nó nhảy cho rắn xem, rằng bốn cái chân ấy vẫn có người dùng.
+ECH vui het: Bác xem này! Cao chưa!
+RAN gian: Đồ khoe khoang. Đứng lại đấy!
+@ ech ->OL vui nhay
+@ ran ->L1 vui truon
+sfx P063*.7
+~ 1
+== Cổng trời | lt:I14+J13 | day | O10 | 7
+@ ngua R1 gian dung >bach ts=matcanh:1 ; bach L2 nghiem dung >ngua
+sfx P039*.8
+! two ngua bach
+NGUA: Đứa thứ sáu đâu? Tên thì ghi đấy mà chẳng thấy con nào đứng đấy cả!
+BACH cuoi: Nó đang bận.
+~ .8
+! full ngua
+N: Con Ngựa tới thứ bảy, hai bên vai nó có hai vết sẹo dài. Vì sao có sẹo thì để chuyện sau.
+== Bờ ao trong đêm mưa | lt:I09 | night | O40 | 3
+@ ech L1 nghiem keu ; ran R1 nghiem truon
+fx M02
+sfx P061*.7 P006*.4
+! full ech
+N: Đêm nào mưa, nghe ếch kêu ngoài ao, bạn cứ ngủ cho ngon. Kêu thế là có đứa đang thức canh đê rồi đấy.
+~ 1.4

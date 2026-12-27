@@ -91,7 +91,7 @@ for n, raw in enumerate(src, 1):
     items.append(('line', n, idl, m[2].split(), m[3].strip()))
 LTF = bool(meta.get('ma') or meta.get('phut') or any(c.get('lt') or c.get('ng') for c in cast.values()) or any(s.get('lt') for s in scenes))   # phim dùng tài sản Linh Thú
 if meta.get('ma') and not re.fullmatch(r'[A-Z]{2,4}-\d{3}', meta['ma']): die(1, f"ma: '{meta['ma']}' sai dạng DT-001")
-if meta.get('phut') and not (re.fullmatch(r'[\d.]+', meta['phut']) and 12 <= float(meta['phut']) <= 40): die(1, f"phut: '{meta['phut']}' phải từ 12 đến 40")
+if meta.get('phut') and not (re.fullmatch(r'[\d.]+', meta['phut']) and 12 <= float(meta['phut']) <= 50): die(1, f"phut: '{meta['phut']}' phải từ 12 đến 50")
 if LTF:
     meta.setdefault('narrator', 'N01'); meta['narrator'] == 'N01' or die(1, 'narrator: người kể là N01'); meta.setdefault('kicker', 'Chuyện Linh Thú')
     for n, x in [(1, meta.get('title', '')), (1, meta.get('end') or '')] + [(it[1], it[4]) for it in items if it[0] == 'line']:
@@ -326,7 +326,8 @@ def add(scn, a, b, typ, subj=(), **kw):
     global lasttype, lastsub
     if typ in ('group', 'two') and len(subj) > 1:
         zz = [k['z'] for k in (xs(q, scn, (a + b) / 2) for q in subj) if k]
-        if zz and max(zz) - min(zz) > 2.6: typ, subj = 'est', ()
+        to_ = any((CT.get(cast[q].get('lt') or '', {}).get('co') or {}).get('cao', 0) > 2.8 for q in subj)   # rồng, thú khổng lồ đứng lùi sau vẫn quay chung được
+        if zz and max(zz) - min(zz) > (4.6 if to_ else 2.6): typ, subj = 'est', ()
     if typ == 'ots' and cast.get(kw.get('over'), {}).get('animal'): typ = 'mcu'; kw.pop('over')
     if b - a < .3: 
         if shots and shots[-1]['scene'] == scn: shots[-1]['t1'] = fr(b)

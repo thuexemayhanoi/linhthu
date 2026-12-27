@@ -490,6 +490,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - D83 Chuột tinh lông vàng
 - D84 Chồn vàng
 - D85 Rồng chưa có sừng
+- D86 Rùa già gác cổng
 
 **Thần thoại phụ (25)**
 - E22 Hắc Vô Thường
@@ -557,6 +558,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - K18 Cung Đâu Suất và lò bát quái
 - K19 Động Sư Đà
 - K20 Trong bụng yêu quái
+- K21 Lòng đê, hầm đất hẹp
 
 **Đạo cụ (33)**
 - L94 Bó lúa ngũ cốc
@@ -595,6 +597,8 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - L127 Cây cổ thụ có cành ngang
 - L128 Đôi sừng mượn
 - L129 Tảng đá giữa sông
+- L130 Dấu chân trên bùn
+- L131 Chiếc lông ngựa trời
 
 **Hiệu ứng (21)**
 - M21 Hồn người trong suốt

@@ -90,7 +90,7 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 - **Mặt người nói luôn thấy được**: ở khung `ms mcu cu ots low mat`, máy chọn phía thấy mặt; người nhìn ra sau chỉ xoay tới 3/4. Muốn quay lưng thật thì ghi `>away`. `yaw=` vẫn được giữ nguyên, thường không cần ghi.
 - **Lời dẫn nhắc tới linh thú đang có mặt** (tên vai, tên tài sản, hoặc "con thú, linh thú…" khi chỉ có một con) thì khung hình tự chọn con vật. Dòng `!` luôn được ưu tiên hơn.
 - **`@intro` có linh thú**: khung tên phim chỉ quay linh thú, tối đa hai con.
-- `! full|ms|…` quên ghi vai: máy lấy người đang nói, rồi con thú được nhắc, rồi mọi người có mặt. `! ins vai`: cận đôi tay và món đang cầm, khung luôn giữ cả khuôn mặt.
+- `! full|ms|…` quên ghi vai: máy lấy người đang nói, rồi con thú được nhắc, rồi mọi người có mặt. `! ins vai`: cận đôi tay và món đang cầm, khung luôn giữ cả khuôn mặt. `! ins L130`: cận một đạo cụ đã đặt bằng `p`.
 - Người còn đang bước trong lúc `! ins`: máy đi theo. `! ots` mà người tiền cảnh đứng cao hơn hẳn người được quay (quỳ, ngồi, trẻ con): máy tự lùi để lấy cả hai đầu.
 - Trong nhà: vai nói từ ngoài phòng (`OL`, `OR`) mà máy quay tới thì được đặt ở mép phòng. Linh thú không đứng trong bậc, bàn; bục lớn được tính là sàn.
 - `! nuoc vai` mà vai không ở dưới nước thì máy tự đổi thành góc `low`. `! thap thú` tự lùi để đủ cả đầu con thú. Cỡ cận thú có bám theo đầu khi thú gật, vươn cổ.

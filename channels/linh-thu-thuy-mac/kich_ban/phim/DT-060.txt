@@ -1,0 +1,542 @@
+title: Thìn|Rồng mượn sừng Gà|rồi không trả
+slug: dt-060
+ma: DT-060
+phut: 14
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+rong | lt:D23 | N20 | Rồng,con rồng | v.speed=.98
+rongt | lt:D85 | N20 | Rồng,con rồng | v.speed=1.02
+ga | lt:D64 | N10 | Gà Trống,con gà |
+ret | lt:D67 | N22 | Rết,con rết | v.speed=1.1
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+trau | lt:D57 | N32 | Trâu,con trâu |
+de | lt:D62 | N30 | Dê,con dê | v.speed=.96
+tho | lt:D33 | N09 | Thỏ,con thỏ | v.speed=1.05
+be | ng:F28/G03/H05 | N19 | con bé làng hạn | o.s=.68
+ong | ng:F02/G08/H04 | N04 | ông lão chài |
+chau | ng:F27/G01/H01 | N12 | thằng cháu | o.s=.66
+== @intro | lt:I05 | dawn | O09 | 1
+@ rong XC nghiem cuon ts=sao:0 ; ga R1 nghiem dau >rong ts=sung:0,mao:0
+# Hồi một · Món nợ trên đầu
+## Gọi ra biển
+== Mỏm đá trước bình minh | lt:I05 | dawn | O16 | 7
+@ ga R1 nghiem dau ; ong L3 nghi dung >ga ; chau L2 ngac dung >ga
+sfx P015*.5
+! full ga
+N: Trời còn tối đất. Con gà trống đã đứng ngoài mỏm đá, không quay vào làng mà quay mặt ra biển.
+@ ga gian gay
+sfx P153
+! thap ga
+GA het: Trả sừng cho ta!
+~ 1
+! two chau ong
+CHAU ngac: Ông ơi, nó gọi ai thế?
+ONG: Gọi con nợ.
+CHAU: Nợ gì cơ ạ?
+ONG: Đôi sừng.
+CHAU: Gà làm gì có sừng!
+ONG cuoi: Thì thế nó mới phải đòi.
+CHAU: Thế con nợ có nghe thấy không ạ?
+ONG: Cái ấy thì phải xuống biển mà hỏi.
+~ .8
+== Đáy biển | lt:I13 | dusk | O16 | 3
+@ rong C nghiem ngudong
+sfx P019*.5 P018*.5
+! full rong
+N: Dưới đáy biển có một con rồng nằm quấn quanh tảng đá, mắt nhắm nghiền. Tiếng gà vừa lọt xuống tới nơi thì đôi sừng trên đầu nó sáng lên.
+fx M16@rong*.6
+sfx P146*.7
+~ 1.2
+! cu rong
+RONG be: Nghe rồi.
+~ 1.2
+RONG be buon: Sáng nào mà chẳng nghe.
+! full rong
+N: Nói xong nó vùi đầu xuống. Nó không ngoi lên, cũng không trả lời con gà lấy một câu.
+## Ngày gà còn sừng
+== Sân làng của Gà | lt:I16+J01 | day | O36 | 5
+@ ga C vui dau ts=sung:1,mao:0
+sfx P084*.35
+! full ga
+N: Ngày ấy trên đầu gà trống có một đôi sừng thật. Sừng nhẵn bóng, nhiều nhánh, gió thổi qua thì ngân lên từng tiếng.
+@ ga vui xoe
+N: Đi đâu nó cũng ngẩng đầu cho người ta ngắm. Ngẩng nhiều quá thành ra không nhìn đường, ngày nào cũng vấp ngưỡng cửa.
+! mcu ga
+GA: Đừng khen nữa. Khen nữa ta lại phải đi soi nước bây giờ!
+== Chân thác | lt:I07 | day | O22 | 4
+@ rongt XC buon ngoc
+sfx P014*.6
+! full rongt
+N: Cách làng một ngày đường, dưới chân thác, có con rồng sống một mình. Nó dài hơn cả nếp nhà, mà trên đầu trống trơn.
+@ ret L1 vui dung >rongt ; rongt ngac cuon y=.95 >ret
+! two ret rongt
+RET het: Đại ca! Trên trời mở hội thi!
+RONGT het: Đi đâu?
+RET het: Thi!
+RONGT het: Thì ta đang hỏi đi đâu!
+~ .8
+! mcu rongt
+N: Con rồng này điếc. Nó nói rất to, vì nó tưởng ai nghe cũng khó như nó.
+RET het: Thi lấy mười hai con giáp! Đại ca phải lên trời!
+RONGT buon: Ta có lên được đâu.
+~ 1
+== Thử bay dưới trăng | lt:I07 | night | O34 | 4
+@ rongt XC lo luon y=1
+sfx P014*.4 P002*.5
+! full rongt
+N: Sách thuốc Bản thảo cương mục có chép hai điều về con rồng. Một là tai nó nghe rất kém.
+N: Hai là trên đầu nó phải có một vật tên là xích mộc. Thiếu cái ấy thì rồng không lên trời được.
+@ rongt buon cuon
+sfx P073*.6 P063*.6
+! ms rongt
+N: Còn chuyện rồng mượn sừng của gà thì dân gian Trung Hoa kể truyền miệng đã lâu. Vì sao nó không trả, là phần kênh Chuyện Linh Thú kể thêm.
+## Đi hỏi khắp nơi
+== Bãi cỏ ven đê | lt:I16 | day | O36 | 8
+@ ret C ranh dung >trau ; trau R2 nghi dung >ret ; de L2 nghi dung >ret ; rongt XC lo cuon
+sfx P042*.5 P044*.5
+! full ret
+N: Rết bảo không có thì đi mượn. Nó dẫn con rồng đi hỏi khắp những nhà có sừng.
+! two ret trau
+RET: Bác Trâu ơi, cho đại ca tôi mượn đôi sừng một hôm nhé!
+TRAU: Sừng này nó dính với đầu ta.
+RET vui: Thì bác cho mượn cả đầu?
+~ .8
+TRAU: Đầu ta mai phải đi thi.
+! two ret de
+RET: Thế còn bác Dê?
+DE: Tôi thì cho mượn được. Nhưng bác nhìn xem đã.
+@ rongt nghi nghienghe
+! full rongt
+N: Sừng dê đặt lên trán rồng, trông như hai hạt thóc dính trên cột đình.
+RONGT het: Có rồi à? Sao ta chẳng thấy gì?
+~ .8
+! mcu ret
+RET lo: Thôi. Còn đúng một nhà nữa.
+## Rết đứng ra bảo lãnh
+== Sân nhà Gà lúc chiều | lt:I16+J01 | dusk | O36 | 5
+@ ga R1 nghi dau >ret ; ret L1 ranh dung >ga ; rongt XC lo cuon >ga
+! two ret ga
+GA ngac: Mượn sừng? Sao không mượn luôn cái đầu ta cho tiện?
+RET: Bác nghĩ mà xem. Rồng đội sừng của bác lên giữa thiên đình. Ai cũng phải hỏi sừng này của ai.
+GA: Của ai?
+RET vui: Của bác chứ còn ai!
+~ .8
+! mcu ga
+GA vui: Ừ nhỉ.
+GA nghi: Thế mượn mấy hôm?
+! full rongt
+RONGT het: Mấy con tôm? Ta có ăn tôm đâu!
+! two ret ga
+RET: Một hôm thôi ạ! Thi xong là trả ngay.
+GA: Nó mà không trả?
+RET: Thì bác cứ mổ tôi. Một mỏ là xong đời con rết.
+GA: Thế ngươi chạy thì sao?
+RET cuoi: Chạy đi đâu ạ! Trăm cái chân thì đứng ra bảo lãnh mới vững chứ bác!
+~ 1
+! mcu ret
+N: Câu ấy nghe rất xuôi tai. Về sau nghĩ lại, con rết thấy cả đời mình chưa nói câu nào dại hơn.
+! mcu ga
+GA nghiem: Được. Trưa mai có mặt ở mỏm đá ngoài biển. Trễ một khắc là ta không chịu đâu đấy.
+p L128@1.5,-.5^1.2
+@ ga nghiem dau ts=sung:0,mao:0
+fx M30@L128
+sfx P126 P146
+! full ga
+N: Đôi sừng rời khỏi đầu con gà, xoay hai vòng trên mái nhà rồi bay thẳng về phía con rồng.
+p -L128
+@ -rongt
+@ rong XC ngac ngoc >ga
+fx! M17@rong
+fx M16@rong
+sfx P127 P135*.8
+! thap rong
+~ 2
+fx -
+## Tiếng đầu tiên
+sfx P020
+~ 1.2
+! mcu rong
+RONG het: Cái gì vừa kêu đấy?
+RET ngac: Dạ, giọt nước ạ. Trên mái rơi xuống.
+~ .8
+sfx P005*.9
+RONG het: Thế còn cái này?
+GA: Lá. Gió nó thổi lá.
+~ 1
+! cu rong
+RONG be ngac: Giọng ta to thế này à?
+GA: To lắm. Cả làng này nghe ngươi nói chuyện từ hồi nào tới giờ.
+RET het: Đại ca nghe rõ chưa!
+RONG be: Rõ rồi. Ngươi hét làm gì?
+~ .8
+RET cuoi: Dạ, em quen mồm.
+~ .8
+== Đêm ở đầu làng | lt:I16+J01 | night | O37 | 5
+@ rong XC thuong cuon ; ga L1 nghi dau >rong
+sfx P030*.6
+! full rong
+N: Đêm ấy con rồng không ngủ. Nó áp đầu xuống đất, nghe dế, nghe nước, nghe người trong làng gọi nhau về ăn cơm.
+! two ga rong
+RONG be: Họ gọi tên nhau suốt thế à?
+GA: Thì ngày nào chẳng gọi.
+~ 1.4
+! cu rong
+RONG be: Vậy mà ta cứ tưởng dưới này vắng lắm.
+# Hồi hai · Có người gọi
+## Quay đầu
+== Biển mây trước cổng trời | lt:I14 | dawn | O09 | 3
+@ rong C vui ngoc y=1.2 ; be OL
+fx M27@rong
+sfx P002*.6 P047*.5
+! full rong
+N: Có sừng rồi thì rồng lên trời được. Dưới kia Trâu mới xuống tới sông, mà cổng trời đã ở ngay trước mũi nó.
+sfx P161*.5
+BE vong: Mưa ơi!
+~ 1.2
+@ rong ngac gam
+! mcu rong
+RONG: Ai gọi?
+~ .8
+N: Tiếng gọi bé tí, từ dưới đất, xa lắm. Nếu là hôm qua, nó đã bay thẳng, và chẳng bao giờ biết có người vừa gọi.
+== Làng hạn | lt:I12+J01 | day | O49 | 6
+p L52@.6,.5
+@ be C buon quyviet
+sfx P003*.4
+! ms be
+BE: Mưa ơi, về đi. Bà cháu hết nước rồi.
+~ .8
+! full be
+N: Con bé gọi câu ấy đã ba tháng, sáng một lần, tối một lần. Nó cứ quay mặt về phía cái thác mà gọi, vì người ta bảo dưới ấy có rồng.
+~ 1
+== Biển mây trước cổng trời | lt:I14 | dawn | O09 | 3
+@ rong C lo ngoc y=1.2
+fx M27@rong
+! mcu rong
+RONG run: Dưới chân thác là nhà ta.
+~ 1.6
+RONG buon: Ba tháng nay ta nằm ngay đấy.
+~ 1
+@ rong ->R4 nghiem luon
+sfx P053*.7 P001*.5
+! track rong
+N: Nó nhìn cổng trời, gần lắm, chỉ một sải nữa. Rồi nó quay đầu.
+== Làng hạn | lt:I12+J01 | storm | O12 | 6
+@ be L1 ngac dung >rong ; rong XC nghiem gam y=3
+fx M03 M02 M27@rong
+sfx P009 P007*.7
+! full rong
+~ 1.6
+! ms be
+BE vui het: Bà ơi! Nó nghe thấy! Nó nghe thấy cháu rồi!
+~ 1.2
+! full rong
+N: Con rồng từng được khen là to, là dài. Chưa ai khen nó câu ấy bao giờ.
+## Một hơi nhẹ thôi
+== Tảng đá giữa sông | lt:I06 | dawn | O29 | 5
+p L129@0,-.1
+@ tho C y=.72 so dunghai ; rong XC nghi luon y=3 >tho
+sfx P013*.7
+! full tho
+THO so: Có ai không ạ?
+! full rong
+N: Lại có người gọi. Tiếng này run hơn, ở giữa dòng, bên cạnh nửa cái bè gãy.
+p L95@1.7,.1*.6
+@ tho ->1.7,.1 y=.2 lo nhaynho
+sfx P001*.8 P063*.5
+! full tho
+N: Rồng thổi một hơi, nhẹ thôi, sợ lật mất bè. Thỏ ngẩng lên định cảm ơn thì nó đã đi rồi.
+## Sừng này của ai
+== Cổng trời | lt:I14+J13 | day | O10 | 7
+@ bach L2 nghiem dung >rong ; rong XC nghi ngoc >bach
+sfx P112*.7
+! full bach
+BACH vong: Thìn! Rồng. Đứng thứ năm.
+~ .8
+@ rong nghi cuon >bach
+! two bach rong
+BACH nghi: Ngươi biết bay cơ mà. Con chuột bé bằng nắm tay nó còn tới trước ngươi.
+RONG: Dọc đường có người gọi ạ.
+BACH ngac: Ngươi điếc cơ mà?
+RONG vui: Hôm nay thì không.
+~ 1
+! mcu bach
+BACH: Sừng ấy ở đâu ra?
+RONG: Của Gà Trống. Con mượn. Trưa nay con trả.
+~ 1.2
+BACH: Ừ. Mượn thì phải trả.
+! cu bach
+BACH nghi: Thế trả rồi, mai có đứa gọi mưa thì ai nghe?
+~ 2
+! cu rong
+N: Con rồng há miệng, rồi ngậm lại. Cả đường bay lên đây, nó chưa nghĩ tới câu ấy.
+# Hồi ba · Đứa mắc nợ
+## Thử một lần
+== Đáy đầm dưới thác | lt:I13 | dusk | O08 | 4
+@ rong C lo cuon
+sfx P018*.5
+! full rong
+N: Nó về sớm, định tập trước cho quen. Nó nhắm mắt, gỡ đôi sừng ra, đặt xuống cạnh mình.
+@ -rong
+@ rongt C lo cuon
+p L128@1.7,.7
+fx! M17@rongt
+sfx P138*.6
+~ 1
+! ms rongt
+N: Thế gian tắt.
+~ 2.4
+N: Không nước chảy. Không ai gọi ai về ăn cơm. Nó đợi một lúc lâu, vẫn chẳng có gì.
+@ rongt so ngoc
+! full rongt
+RONGT het: Có ai không!
+~ 1.4
+! mcu rongt
+N: Nó hét rất to, mà nó không biết là mình đã hét.
+p -L128
+@ -rongt
+@ rong C so cuon
+fx! M17@rong
+sfx P127 P018*.8 P013*.4
+~ 1
+! cu rong
+RONG run: Từ từ. Từ từ đã.
+## Đúng hẹn
+== Mỏm đá giữa trưa | lt:I05 | day | O16 | 7
+@ ga L1 nghiem dau >rong ; ret L3 lo dung >rong ; rong XC buon cuon >ga
+sfx P016*.4
+! two ga rong
+N: Gà Trống ra đúng hẹn. Cả buổi sáng nó phải đội tạm cái lá môn, vì trẻ con trong làng cứ chỉ vào đầu nó mà cười.
+GA: Thi xong chưa?
+RONG: Xong rồi. Thứ năm.
+GA ngac: Đội sừng của ta mà về thứ năm? Thôi, trả đây.
+~ 1.2
+RONG: Cho ta mượn thêm —
+GA: Không.
+RONG: Một năm thôi.
+GA gian: Một buổi cũng không! Đầu ta đang lạnh đây này.
+! mcu rong
+RONG: Ta đổi. Ngọc này.
+GA: Ngọc thì ta đội lên đầu được à?
+RONG lo: Hay là chia đôi. Ngày chẵn ta đội, ngày lẻ ngươi đội.
+GA: Thế ngày lẻ có đứa gọi ngươi thì sao?
+~ 1.6
+! mcu ga
+GA gian: Mà việc gì đến ta! Trả đây!
+RONG buon: Sáng nay có đứa bé gọi mưa. Nó gọi ba tháng rồi. Bỏ đôi sừng ra là ta không nghe thấy nó nữa.
+! mcu ga
+GA: Đấy là việc của ngươi. Còn đây là sừng của ta. Mượn thì phải trả!
+~ 1.4
+! cu rong
+N: Con gà nói đúng. Con rồng biết là nó nói đúng, nên không dám nhìn vào mắt nó.
+! mcu ret
+RET lo: Đại ca ơi. Cái mạng em —
+~ 1.4
+! cu rong
+RONG buon: Ta xin lỗi.
+@ rong ->12,-3 buon luon
+sfx P053*.7 P013*.6
+! track rong
+N: Nó quay đầu lao thẳng ra biển.
+@ -rong
+fx M09@13,-2
+sfx P063 P013*.9
+! est
+N: Nước xoáy một vòng, hai vòng, rồi phẳng lì.
+~ 1.2
+fx -
+@ ga gian gay >WC
+sfx P153*.8
+! thap ga
+GA het: Trả sừng cho ta!
+~ 1.6
+@ ga gian dau >ret
+! two ga ret
+GA nghiem: Này. Ngươi bảo một mỏ là xong, phải không?
+RET so: Bác ơi, tôi nói thế là nói cho có lời —
+@ ret ->L4 so di
+@ ga ->L2 gian di >ret
+sfx P051*.9 P053*.5
+! full ret
+N: Con rết có trăm cái chân. Trưa hôm ấy nó dùng đủ cả trăm.
+## Nghe rất rõ
+== Đáy biển | lt:I13 | night | O19 | 3
+@ rong C buon ngudong
+fx M16@rong*.4
+sfx P153*.3 P019*.5
+! full rong
+N: Từ hôm ấy, sáng nào Gà Trống cũng ra mỏm đá. Nước biển che được con rồng, chứ không che được tiếng gà. Sừng tốt quá, nó nghe rõ từng chữ.
+~ 1
+! mcu rong
+N: Cũng nhờ đôi sừng ấy, nó nghe được đứa trẻ gọi mưa cách ba ngày đường. Nghe được thì nó dậy, nó đi. Đi xong lại về nằm, đợi sáng mai có người mắng.
+== Buồng nhỏ đêm mưa | lt:K04 | storm | O49 | 6
+@ be C so ngoi
+sfx P009*.7 P006*.5
+! ms be
+BE so: Ông rồng ơi! Ông đánh sấm khe khẽ thôi!
+~ 1
+== Đám mây trong đêm | lt:I14 | storm | O49 | 3
+@ rong C lo gam y=1.4
+fx M27@rong
+sfx P010*.7
+! full rong
+N: Từ hôm ấy, mỗi lần làm mưa con rồng đều nín thở mà đánh sấm. Tiếng sấm nào ì ầm mãi đằng xa không chịu nổ, là nó đang cố nhẹ tay đấy.
+## Trả lãi
+== Mỏm đá có viên ngọc | lt:I05 | dawn | O36 | 7
+p L74@.9,.5
+@ ga L1 ngac dau
+sfx P015*.4
+! full ga
+N: Rồi một sáng, trên mỏm đá có viên ngọc trai to bằng quả trứng. Sáng sau là một mẻ cá tươi. Sáng sau nữa lại ngọc.
+! mcu ga
+GA nghi: Cái gì đây? Trả lãi à?
+~ .8
+@ ga gian xoe >WC
+GA het: Ta không ăn ngọc! Trả sừng đây!
+p -L74
+sfx P063*.7
+! full ga
+N: Nó đá hết xuống biển. Được chừng một tháng thì nó vẫn đá, nhưng đá nhẹ chân hơn.
+@ ga ->L4 nghiem di
+@ ong R1 ngac dung hold=L48 >chau ; chau R3 vui dung >ong
+! two ong chau
+ONG: Quái lạ. Dạo này chẳng phải ra khơi, cá cứ dạt vào đúng chân mỏm đá.
+! ms chau
+CHAU: Con này có vết mỏ gà ông ạ!
+~ 1
+# Hồi bốn · Tiếng gáy khác mọi hôm
+## Giếng cạn
+== Làng của Gà mùa hạn | lt:I12+J01 | day | O49 | 8
+@ ga R1 lo dau ; chau L1 buon quyviet >ga ; ong L3 buon dung
+sfx P003*.4
+! est
+N: Ba năm sau, trời hạn đúng làng của Gà. Giếng cạn trơ đáy, thóc giống cũng phải đem ra rang ăn dần.
+! two chau ga
+CHAU: Gà ơi, mày có biết gọi mưa không?
+~ 1.2
+! mcu ga
+N: Con gà biết trên đời có một kẻ nghe được rất xa. Nghe được, vì kẻ ấy đang đội sừng của nó.
+GA be gian: Ta thà chết khát.
+~ 1
+! ms chau
+CHAU be: Ông ơi, cháu khát.
+~ 1.6
+! cu ga
+~ 1.2
+== Mỏm đá trước bình minh | lt:I05 | dawn | O16 | 7
+@ ga C lo dau
+sfx P015*.5
+! full ga
+N: Sáng hôm ấy nó vẫn ra mỏm đá, vẫn đứng đúng chỗ cũ. Nó há mỏ, rồi ngậm lại. Rồi há ra lần nữa.
+@ ga buon gay
+sfx P153
+! thap ga
+GA het: Mưa đi!
+~ 1.8
+== Đáy biển | lt:I13 | dusk | O16 | 3
+@ rong C ngu ngudong
+sfx P019*.5
+! cu rong
+N: Suốt ba năm, cứ tới giờ này là con rồng nhắm mắt lại chịu trận. Hôm nay nó mở mắt.
+@ rong ngac ngoc
+! mcu rong
+RONG: Nó vừa nói gì cơ?
+~ 1
+! full rong
+N: Nó nằm im, chờ nghe lại một lần nữa cho chắc. Đúng là giọng ấy. Chỉ khác là hôm nay không có chữ trả nào.
+! cu rong
+RONG run: Nó gọi ta.
+fx M16@rong
+sfx P146 P047*.7
+~ 1
+## Sao nhanh thế
+== Làng của Gà gặp mưa | lt:I12+J01 | storm | O12 | 8
+@ chau L1 vui haitay ; ong L3 vui dung ; rong XC nghiem gam y=3
+fx M03 M02 M27@rong
+sfx P009 P007*.7 P079*.6
+! full rong
+N: Mưa tới trước cả khi con gà kịp chạy về tới sân.
+! two chau ong
+CHAU vui het: Mưa! Ông ơi, mưa!
+~ 1
+== Mỏm đá trong mưa | lt:I05 | storm | O37 | 7
+@ ga L1 nghi dau >rong ; rong XC lo cuon >ga
+fx M02
+sfx P006*.5
+! two ga rong
+GA: Sao nhanh thế?
+RONG be: Ngươi gọi thì ta nghe ngay. Sừng của ngươi mà.
+~ 1.4
+GA: Thế ra sáng nào ngươi cũng nghe?
+RONG: Không sót buổi nào. Có hôm ngươi khản cổ, ta cũng biết là ngươi khản cổ.
+GA gian: Sao không trả lời?
+RONG buon: Ta có câu nào mà trả lời.
+~ 1.6
+! mcu ga
+GA nghi: Các làng khác gọi, ngươi cũng nghe à?
+! mcu rong
+RONG: Nghe. Có điều ta hay ngủ quên. Phải có ngươi đòi nợ, ta mới dậy.
+~ 1.8
+! cu ga
+GA: Vậy nếu mai ta thôi không đòi nữa?
+~ 1.6
+! cu rong
+RONG: Thì ta hết nợ.
+~ 1
+RONG buon: Rồi ta ngủ quên mất.
+~ 2
+! full ga
+N: Mưa rơi lên cái đầu trống trơn của con gà. Nó đứng yên một lúc lâu.
+! two ga rong
+GA nghiem: Nói cho ngươi biết, ta chưa tha đâu đấy. Mai ta lại ra.
+RONG vui: Ừ.
+~ 1
+! cu rong
+RONG be: Đừng tha nhé.
+~ 1
+## Kẻ được gọi trước
+== Mỏm đá một sáng khác | lt:I05 | dawn | O38 | 7
+@ ga R1 nghiem dau ; ong L3 vui dung >ga ; chau L2 vui dung >ga
+sfx P015*.4
+! full ga
+N: Người ta nghe gà gáy, cứ tưởng nó gọi mình dậy đi làm đồng. Thật ra nó gọi kẻ khác trước.
+@ ga nghiem gay
+sfx P153
+! thap ga
+GA het: Trả sừng cho ta!
+~ .8
+== Đáy biển | lt:I13 | dusk | O38 | 3
+@ rong C ngu ngudong
+fx M16@rong*.6
+sfx P146*.7
+! cu rong
+~ 1
+RONG be cuoi: Nghe rồi.
+@ rong vui luon
+sfx P047*.6 P018
+! full rong
+RONG vui: Dậy đây!
+~ 1.2
+== Khe đá bên bờ biển | lt:I05 | day | O42 | 9
+@ ret C lo dung
+sfx P051*.6
+! ms ret
+N: Còn con rết thì tới giờ vẫn chui trong khe đá. Gà Trống bảo chuyện sừng là một chuyện, chuyện đứng ra bảo lãnh lại là chuyện khác.
+RET nghi: Ba năm rồi còn gì. Có khi bác ấy quên rồi cũng nên.
+~ .8
+sfx P153*.7
+@ ret so cuon
+~ 1
+RET so: Thôi. Để mai hãy hay.
+~ .8
+== Mỏm đá có mây kéo về | lt:I05 | dawn | O38 | 7
+@ ga L1 nghiem dau >rong ; rong XR vui ngoc y=2.2
+fx M27@rong
+sfx P010*.4 P002*.4
+! full ga
+N: Cái đầu trống trơn của con gà, về sau nhà trời có đền cho một thứ. Chuyện ấy đợi tới lượt con Gà.
+! full rong
+N: Sáng mai nghe gà gáy, bạn thử nhìn ra ngoài xem. Nếu trời đang kéo mây, là có kẻ vừa ngủ dậy đấy.
+~ 1.4

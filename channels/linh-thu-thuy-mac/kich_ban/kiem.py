@@ -73,7 +73,8 @@ def soi(f, phut=None, rieng=None):
                     elif not r[0] <= x <= r[1]: E(n, f'{kv} ngoài khoảng {r[0]}..{r[1]}')
                     c['v'][k[2:]] = x
                 elif k == 'o.s':
-                    if not .6 <= x <= 1.3: E(n, 'o.s trong khoảng .6..1.3')
+                    tren = 2.2 if c.get('ma') and (DM.get(c['ma'], {}).get('co') or [0, 9])[1] < .6 else 1.3   # con vật bé (ếch, chuột) được phóng to cho dễ thấy
+                    if not .6 <= x <= tren: E(n, f'o.s trong khoảng .6..{tren}')
                 else: E(n, f'tuỳ chọn lạ {k}')
             if p[0] in cast: E(n, f'vai {p[0]} khai hai lần')
             cast[p[0]] = c; continue
@@ -118,7 +119,7 @@ def soi(f, phut=None, rieng=None):
             tk = s[1:].split()
             if not tk or tk[0] not in SHOT: E(n, f'dòng ! phải mở bằng một cỡ/góc: {" ".join(sorted(SHOT))}')
             for x in tk[1:]:
-                if x not in cast and x not in ('push', 'pull', 'pan', 'orbit', 'crane', 'up'): E(n, f'góc máy lạ {x} (sau cỡ cảnh chỉ là mã vai)')
+                if x not in cast and x not in ('push', 'pull', 'pan', 'orbit', 'crane', 'up') and not (s.split()[1] == 'ins' and x in DM and x[0] == 'L'): E(n, f'góc máy lạ {x} (sau cỡ cảnh chỉ là mã vai; riêng ins được ghi mã đạo cụ đã đặt)')
                 elif x in cast and x not in san: E(n, f'máy quay {x} nhưng vai chưa có mặt')
             continue
         if s[0] == '~':
