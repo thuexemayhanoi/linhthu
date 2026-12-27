@@ -3,13 +3,13 @@
  "film": "Hoa Cô Tử và món nợ của con hươu xạ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Hoa Cô Tử: con hươu xạ trả ơn suốt năm năm trời",
  "title_alternatives": [
   "Món nợ của con hươu xạ trên núi Hoa Sơn",
   "Nồi rượu trào và con búp bê bện dở"
  ],
- "description": "Hoa Cô Tử ngồi canh nồi rượu mà để rượu trào ra lửa, vì mải bện một con búp bê lõi ngô.\nNgười khách lạc đường ngửi thấy trên người cô một mùi thơm. Không phải mùi hoa, mà giống rừng sau mưa.\n\nNửa đêm trên núi, có hai đốm sáng nhìn anh An mà không chớp. Một ông lão chống gậy chặn ngang, kéo anh rẽ vào khe đá. Cả nhà ấy cứ nhìn anh mà cười. Họ biết anh là ai. Còn hai đốm sáng kia thì vẫn đợi ngoài đường.\n\nSách cổ và dân gian ghi gì: Con hươu xạ được thả, nồi rượu trào, con búp bê lõi ngô và thứ nằm đợi trong núi đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Vách đá đầy vạch và ông lão hay tính nợ là phần kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoaCoTu #LieuTrai #ChuyenLinhThu",
+ "description": "Hoa Cô Tử ngồi canh nồi rượu mà để rượu trào ra lửa, vì mải bện một con búp bê lõi ngô.\nNgười khách lạc đường ngửi thấy trên người cô một mùi thơm. Không phải mùi hoa, mà giống rừng sau mưa.\n\nNửa đêm trên núi, có hai đốm sáng nhìn anh An mà không chớp. Một ông lão chống gậy chặn ngang, kéo anh rẽ vào khe đá. Cả nhà ấy cứ nhìn anh mà cười. Họ biết anh là ai. Còn hai đốm sáng kia thì vẫn đợi ngoài đường.\n\nSách cổ và dân gian ghi gì: Con hươu xạ được thả, nồi rượu trào, con búp bê lõi ngô và thứ nằm đợi trong núi đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Vách đá đầy vạch và ông lão hay tính nợ là phần kênh thêm vào.\n\nChương:\n0:00 Phía trước có thứ đang chờ\n1:08 Nồi rượu trào\n2:29 Lời hỏi không thành\n3:14 Chuyện anh đã quên\n5:51 Trong sách có chép\n6:15 Người tới lúc nửa đêm\n7:23 Đôi tay không giữ được\n8:16 Căn nhà giống hệt\n10:14 Đừng đóng nắp\n12:59 Đổi\n14:41 Nói nốt kẻo quên\n15:37 Giờ Thân, trước cửa hang\n16:16 Đứa bé trong khe núi\n17:59 Vạch cuối cùng\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoaCoTu #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "hoa cô tử",
  "secondary_keywords": [
   "hươu xạ trả ơn",
@@ -47,8 +47,8 @@
   "món nợ của hươu",
   "đừng rẽ lối kia"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,79 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1180.42,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Phía trước có thứ đang chờ"
+  },
+  {
+   "start": 68,
+   "time": "1:08",
+   "title": "Nồi rượu trào"
+  },
+  {
+   "start": 149,
+   "time": "2:29",
+   "title": "Lời hỏi không thành"
+  },
+  {
+   "start": 194,
+   "time": "3:14",
+   "title": "Chuyện anh đã quên"
+  },
+  {
+   "start": 351,
+   "time": "5:51",
+   "title": "Trong sách có chép"
+  },
+  {
+   "start": 375,
+   "time": "6:15",
+   "title": "Người tới lúc nửa đêm"
+  },
+  {
+   "start": 443,
+   "time": "7:23",
+   "title": "Đôi tay không giữ được"
+  },
+  {
+   "start": 496,
+   "time": "8:16",
+   "title": "Căn nhà giống hệt"
+  },
+  {
+   "start": 614,
+   "time": "10:14",
+   "title": "Đừng đóng nắp"
+  },
+  {
+   "start": 779,
+   "time": "12:59",
+   "title": "Đổi"
+  },
+  {
+   "start": 881,
+   "time": "14:41",
+   "title": "Nói nốt kẻo quên"
+  },
+  {
+   "start": 937,
+   "time": "15:37",
+   "title": "Giờ Thân, trước cửa hang"
+  },
+  {
+   "start": 976,
+   "time": "16:16",
+   "title": "Đứa bé trong khe núi"
+  },
+  {
+   "start": 1079,
+   "time": "17:59",
+   "title": "Vạch cuối cùng"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {

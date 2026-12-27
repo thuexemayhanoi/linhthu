@@ -4,7 +4,7 @@ Repo này dựng 55 phim dài và 55 short trailer 3D của chúng. 30 short 2D 
 
 ## Đợt 37 phim (DT-056 … DT-092), chủ kênh giao 27/12/2026
 - Đủ 37 kịch bản ở `kich_ban/phim/`, đủ chữ SEO ở `seo/_chu.json` và `seo/_phim_37.json` (tên, từ khóa, số phút thật).
-- Phim 1–12 (DT-056 … DT-067) đã gửi MP4 trong khung chat, SEO đủ ba file. Gửi tiếp theo đúng thứ tự từ phim 13 (DT-068). DT-071 đã tải về, SEO xong, chờ tới lượt. DT-070 dựng lại ở lô p31 (vua, quan La Sát đứng một mình). Cả 37 kịch bản đã xếp hàng dựng, lô cuối p38 (DT-092).
+- Phim 1–12 (DT-056 … DT-067) đã gửi MP4 trong khung chat, SEO đủ ba file. Gửi tiếp theo đúng thứ tự từ phim 13 (DT-068). DT-071, DT-072 đã tải về, SEO xong, chờ tới lượt. DT-070 dựng lại ở lô p31 (vua, quan La Sát đứng một mình). Cả 37 kịch bản đã xếp hàng dựng, lô cuối p38 (DT-092).
 - Phim xếp hàng dựng trên GitHub bằng file lô `cine3d-cong-khai/pNN.json`. Lô mới nhất xem trong thư mục đó. Phim nào chưa có tên trong lô nào là chưa dựng: xem bảng phân cảnh trước, sửa, rồi mới xếp.
 - Lấy phim: `cd cine3d/opus3d; . ./env.sh; python3 cloud/ck_lay.py dt-0xx` (cần khoá riêng `~/.cine3d/ck_rieng.pem`, chỉ có trên máy của phiên đang làm). Xem tình trạng: `python3 cloud/ck_lay.py --tt`.
 - Mất khoá riêng: tạo cặp mới, thay `cine3d/opus3d/cloud/ck_khoa.pub`, dựng lại các phim chưa lấy về.
