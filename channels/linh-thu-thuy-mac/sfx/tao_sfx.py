@@ -1,4 +1,4 @@
-"""Tiếng động P001–P150: tổng hợp hoàn toàn bằng code (không bản ghi, không model, không cần giấy phép ngoài).
+"""Tiếng động P001–P174: tổng hợp hoàn toàn bằng code (không bản ghi, không model, không cần giấy phép ngoài).
 recipes.json là nguồn duy nhất: mỗi tiếng = nhiều lớp. Chạy:
   python3 tao_sfx.py tao [P001 P010-P020]   → sfx/mau/<mã>.mp3 (và .wav vào $SFX_OUT nếu đặt)
   python3 tao_sfx.py kiem                    → đo đỉnh, độ dài, mối nối vòng lặp, độ giống nhau
