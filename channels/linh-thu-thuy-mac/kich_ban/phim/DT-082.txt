@@ -1,0 +1,620 @@
+title: Con trâu xanh|Chiếc vòng|nuốt cả gậy Như Ý
+slug: dt-082
+ma: DT-082
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+trau | lt:D81 | N21 | trâu xanh,Độc Giác đại vương |
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+ly | lt:E39 | N05 | Lý Thiên Vương |
+na | lt:E40 | N36 | Na Tra |
+binh | ng:F41/G17/H03 | N10 | anh thiên binh |
+quan | lt:E36 | N38 | Lão Quân |
+dong | ng:F27/G01/H01 | N12 | chú bé chăn trâu,tiểu đồng | o.s=.65
+phat | lt:E35 | N08 | Phật Như Lai |
+toan | lt:D84 | N22 | lính chồn | o.s=.8
+== @intro | lt:J13+I14 | night | O28 | 5
+@ trau C nghiem dung
+# Hồi một · Vòng trắng
+## Cái gậy đâu rồi?
+== Trước động Kim Đâu | lt:I04 | day | O28 | 6
+@ trau R2 gian yeuvuong ; ngo L2 gian muagay >trau
+sfx P099*.8 P104*.8
+! two ngo trau
+N: Hai bên đánh nhau ba chục hiệp, chưa ai hơn ai. Con yêu quái lùi lại một bước, thò tay vào ống áo.
+~ .8
+@ trau nemvong
+fx M30@trau
+sfx P126*1 P139*.9
+! full trau
+N: Nó tung lên một chiếc vòng, trắng, bé bằng cái vòng tay. Chiếc vòng kêu một tiếng.
+~ 1
+@ ngo ngac dung
+! mcu ngo
+N: Tôn Ngộ Không nhìn xuống hai bàn tay mình. Không có gì cả.
+~ 1
+NGO: Gậy ta đâu?
+~ 2.2
+== Đường núi tuyết, hai hôm trước | lt:I01 | day | O31 | 6
+@ thay C lo dung ; ngo L2 nghi vacgay >thay ; bat R2 lo xoabung ; sa R4 nghiem ganh
+fx M01
+sfx P003*.6
+! two thay ngo
+N: Hai hôm trước, thầy trò đi trong tuyết, từ sáng chưa có gì vào bụng.
+THAY: Phía trước có mái nhà. Con vào xin bát cơm.
+NGO: Nhà ấy không vào được đâu thầy. Khói bếp mà bay ngang.
+~ .8
+BAT: Khói bay ngang thì cơm vẫn chín dọc —
+NGO: Chú im.
+~ .6
+! ms ngo
+N: Anh lấy gậy vạch một cái vòng tròn trên tuyết, rộng bằng cái chiếu.
+NGO: Mọi người ngồi trong này. Bước ra ngoài là con không chịu trách nhiệm.
+~ 1.4
+! full ngo
+@ ngo ->OL nghi vacgay t=2
+N: Anh đi. Đúng một canh giờ. Đủ để Bát Giới nghĩ ra lý do.
+~ 2
+== Trong cái vòng vạch | lt:I01 | day | O36 | 7
+@ bat C lo ngoi >thay ; thay L1 nghiem ngoi ; sa R2 nghiem ngoi
+fx M01
+sfx P003*.5
+! two bat thay
+BAT: Thầy ơi, cái vòng này có chắn được gió đâu.
+THAY: Ngộ Không dặn rồi.
+BAT: Anh ấy dặn đừng ra. Anh ấy có dặn đừng lạnh đâu.
+~ .8
+! mcu sa
+SA: Nhị sư huynh nói cũng phải.
+~ .8
+! mcu thay
+N: Đường Tăng nhìn cái vòng. Nó chỉ là một vệt trên tuyết. Ông nghĩ, vẽ xong mà cứ ngồi mãi trong đấy thì khác gì bị nhốt.
+~ 1.2
+THAY: Thôi. Ta đi trú một lát.
+~ 2
+== Bát cơm nguội | lt:I01 | dusk | O50 | 8
+@ ngo C lo dung hold=L52
+fx M01
+sfx P003*.6
+! full ngo
+N: Ngộ Không bưng bát cơm về. Cái vòng trên tuyết vẫn tròn. Bên trong không có ai.
+~ 1.4
+! mcu ngo
+N: Có mấy vết chân đi ra. Một vết to, giẫm đúng lên nét vẽ.
+~ .8
+NGO: Chú Lợn.
+~ 1.6
+## Ba cái áo bông
+== Lính chồn nhồi áo | lt:K03 | day | O36 | 8
+@ toan L1 vui dung >trau ; trau R2 nghiem yeuvuong >toan
+sfx P071*.5
+! two toan trau
+TOAN: Đại vương ơi, ba cái áo này để đâu ạ?
+TRAU: Để trên giường. Gấp cho phẳng.
+TOAN: Có phải giấu đi không ạ?
+TRAU: Không. Người đang rét thì tự tìm thấy.
+~ 1
+TOAN: Thế nhỡ họ không lấy?
+~ .8
+! mcu trau
+TRAU: Có người thấy cái áo mà không lấy. Ta chưa gặp bao giờ.
+~ 1.8
+== Ngôi nhà không người | lt:K03 | day | O31 | 7
+p L53@-1.6,-.4
+@ bat C vui dung ; thay L3 lo dung ; sa R2 nghiem dungsan
+sfx P091*.6
+! two bat sa
+N: Trong nhà không có ai. Trên giường có ba cái áo bông, xếp ngay ngắn.
+BAT vui: Ba cái! Vừa đẹp ba thầy trò!
+THAY: Của người ta. Đặt xuống.
+BAT: Con mặc cho nó ấm, rồi con trả.
+~ .8
+! mcu sa
+SA: Con… con cũng lạnh.
+~ .8
+sfx P139*.8 P064*.4
+! full bat
+@ bat so dung
+N: Hai người vừa cài khuy xong thì cái áo siết lại, thành sợi thừng.
+~ .6
+BAT: Ối! Nó mặc con!
+~ 1.6
+== Độc Giác đại vương | lt:K09 | dusk | O28 | 6
+@ trau BC nghiem yeuvuong ; thay L1 so ngoi >trau ; bat R2 so ngoi ; sa R4 buon ngoi ; toan L4 vui dung
+sfx P112*.5 P042*.5
+! two trau thay
+TRAU: Ai cho vào nhà ta?
+THAY: Bần tăng xin lỗi. Bần tăng có người học trò sẽ tới —
+TRAU: Tôn Ngộ Không chứ gì. Ta biết hắn.
+~ .8
+! mcu bat
+BAT: Ngài quen anh con ạ?
+~ .6
+! mcu trau
+TRAU: Hồi hắn quậy trên kia, ta ở gần đấy. Hắn đá đổ cái lò. Ta phải ngửi khói mất một tháng.
+~ 1.4
+! mcu thay
+N: Trên kia là trên nào thì nó không nói. Nó đưa tay lên mũi, xoa một cái, như người hay bị ngứa.
+~ 2.2
+== Cái áo không cởi được | lt:K09 | night | O36 | 8
+@ bat L1 buon ngoi ; sa R1 nghiem ngoi >bat
+sfx P020*.4
+! two bat sa
+BAT: Chú Sa, chú gãi hộ anh cái lưng.
+SA: Tay em cũng bị trói.
+BAT: Thế chú cọ vào.
+~ .8
+SA: Nhị sư huynh. Lúc mặc vào, sao mình không hỏi là áo của ai?
+~ 1
+! mcu bat
+BAT: Hỏi thì người ta trả lời mất.
+~ 1.8
+# Hồi hai · Đi mượn quân
+## Thiên đình mất đồ
+== Trước điện trời | lt:J13+I14 | day | O26 | 5
+@ ly BC nghiem trangiu ; ngo L1 gian dung >ly ; na R2 vui dung
+sfx P112*.5
+! two ngo ly
+N: Mất gậy, Ngộ Không chạy lên trời. Lần đầu tiên anh lên đây mà đi tay không.
+NGO: Trên này có ai trốn xuống không? Đếm lại đi!
+LY: Đếm rồi. Đủ cả.
+NGO: Đếm cả ngựa, cả chó chưa?
+~ .8
+LY: Đại Thánh. Chúng tôi chỉ đếm quan.
+~ 1
+! mcu ngo
+N: Câu ấy trôi qua, không ai để ý. Về sau nghĩ lại, ai cũng tiếc.
+~ 1
+! two na ngo
+NA vui: Cho cháu đi với! Cháu có sáu thứ binh khí!
+NGO: Mang ít thôi.
+NA: Sao ạ?
+~ .8
+NGO: Mang nhiều thì mất nhiều.
+~ 2
+== Điểm danh nhà trời | lt:J13+I14 | day | O36 | 7
+@ binh L1 nghiem dung >ngo ; ngo R1 nghi dung >binh ; na R3 vui dung
+sfx P114*.6
+! two binh ngo
+N: Để cho chắc, Ngộ Không bắt thiên binh đọc sổ lại từ đầu. Đọc từ sáng tới trưa.
+BINH: Hai mươi tám vì sao, đủ. Bốn ông sấm sét, đủ. Ông trông cửa, đủ.
+NGO: Người đun bếp?
+BINH: Đủ ạ. Người quét sân cũng đủ.
+~ .8
+NGO: Thế con khỉ ở đâu ra mà lấy được vòng xịn thế?
+BINH ngac: Ngài hỏi… con khỉ nào ạ?
+~ 1
+! mcu ngo
+NGO: À. Không phải khỉ. Ta quen miệng.
+~ 1.8
+== Na Tra ra trận | lt:I04 | day | O28 | 7
+p L108@-2,.4 L109@-3,.6
+@ na L1 vui xoaythuong >trau ; trau R2 nghiem yeuvuong >na ; ngo L4 lo dung
+sfx P111*.6 P100*.7
+! two na trau
+NA: Con trâu kia! Ăn thử của ta sáu món!
+~ .6
+@ trau nemvong
+fx M30@trau
+sfx P126*1 P139*.9
+! full trau
+N: Kiếm, đao, dây, chày, cầu lửa, bánh xe. Sáu thứ bay lên, chui vào một cái vòng bé tí.
+~ 1.2
+@ na ngac dung
+! mcu na
+NA: Bánh xe của cháu! Cháu đi về bằng gì?
+~ .8
+! mcu ngo
+NGO: Đi bộ. Như ta.
+~ 2
+== Đi bộ | lt:I04 | dusk | O41 | 7
+@ na L1 buon dung >ngo ; ngo R1 nghi dung >na
+sfx P066*.5
+! two na ngo
+NA: Chú ơi, đi bộ mỏi chân nhỉ.
+NGO: Cháu chưa đi bộ bao giờ à?
+NA: Từ hồi có bánh xe thì chưa.
+~ .8
+NGO: Thế thấy thế nào?
+~ .8
+! mcu na
+N: Na Tra cúi xuống nhìn. Hai bàn chân lấm bùn, lạ hoắc.
+~ .8
+NA: Đất nó mềm hơn cháu tưởng.
+~ 1.8
+== Đếm quân | lt:I14 | dusk | O36 | 8
+@ binh C lo dung >ly ; ly R2 lo trangiu ; ngo L2 buon ngoi
+sfx P084*.3
+! two binh ly
+BINH: Bẩm, hôm qua ta mang tới ba nghìn giáo.
+LY: Còn bao nhiêu?
+BINH: Còn ba nghìn người ạ.
+~ 1.2
+LY: Thần lửa đâu? Cho đốt đi!
+BINH: Bẩm, đốt rồi. Nó hút luôn cả lửa.
+~ .6
+LY: Thế thần nước?
+BINH: Nước thì nó đứng tránh sang một bên. Trôi hết ruộng của dân ạ.
+~ 1
+! mcu ly
+N: Thiên Vương ôm chặt cái tháp trong lòng. Cả đạo quân giờ chỉ còn mỗi cái này.
+~ 2.2
+## Kẻ đi ăn trộm
+== Đêm trong động | lt:K13 | night | O31 | 6
+@ trau R2 vui yeuvuong ; toan R4 vui dung ; ngo OL nghi dung
+sfx P168*.3 P118*.4
+@ ngo ->L3 nghi dung t=2
+! ms trau
+N: Đêm ấy Ngộ Không hóa thành con dế, bò vào. Trong động là cả một kho binh khí. Giáo xếp một hàng, đao xếp một hàng, bánh xe treo lên tường.
+~ .8
+! two toan trau
+TOAN: Đại vương lấy nhiều thế để làm gì ạ?
+TRAU: Chẳng để làm gì.
+TOAN: Có đánh được đâu, mỗi cái một kiểu.
+~ .8
+TRAU: Để nó ở nhà ta. Thế thôi.
+~ 1.2
+! mcu ngo
+N: Ngộ Không thấy cây gậy của mình, dựng ở góc. Anh suýt reo lên.
+~ 2
+== Cánh tay nó | lt:K13 | night | O49 | 7
+@ trau C nghi quy ; ngo L3 nghi dung >trau
+sfx P042*.4
+! ms trau
+N: Khuya, con yêu quái nằm xuống. Nó không cởi chiếc vòng. Nó lồng vào tận bắp tay, ép chặt vào ngực.
+~ 1
+! mcu trau
+N: Trong giấc ngủ, nó lại đưa tay lên mũi. Sống mũi nó có một vết sẹo tròn, đã cũ lắm.
+~ 1.4
+! mcu ngo
+NGO thitham: Yêu quái gì mà ngủ quỳ gối thế này?
+~ 1.8
+N: Anh cắn một cái vào cánh tay. Nó trở mình, ôm cái vòng chặt hơn.
+~ 1.4
+! full ngo
+N: Anh vác được cây gậy ra ngoài. Sáng hôm sau, cây gậy lại vào trong vòng. Thế là hòa.
+~ 2.4
+== Con trâu hỏi thầy tu | lt:K09 | night | O49 | 6
+p L10@.1,.5
+@ trau R2 nghi yeuvuong >thay ; thay L1 nghiem ngoi >trau
+sfx P042*.3 P020*.3
+! two trau thay
+TRAU: Hòa thượng. Trên đầu con khỉ nhà ông có cái vòng. Ai đeo cho nó?
+THAY: Bần tăng.
+~ 1.2
+TRAU: Nó có đau không?
+~ .8
+! mcu thay
+THAY: Lúc bần tăng đọc chú thì đau.
+~ .8
+TRAU: Lúc ông không đọc?
+~ 1.2
+THAY: Nó không nói. Bần tăng cũng chưa hỏi.
+~ 1.4
+! mcu trau
+TRAU gian: Các ông chưa ai hỏi bao giờ cả!
+~ 1
+! two trau thay
+N: Nó đi ra, đóng sập cửa. Lát sau có người đẩy vào một bó rơm khô, đủ cho ba người nằm.
+~ 2.4
+# Hồi ba · Cát vàng
+## Người biết mà không nói
+== Linh Sơn | lt:J19+I14 | dawn | O24 | 5
+@ phat BC nghiem ngoi ; ngo C lo quyviet >phat
+sfx P105*.5 P143*.4
+! two ngo phat
+NGO: Nó là con gì? Ngài nhìn thấy hết, ngài nói con nghe đi.
+PHAT: Ta biết. Mà nói ra thì con lại to tiếng.
+~ .8
+NGO: Con có bao giờ to tiếng đâu!
+~ 1.2
+! mcu phat
+N: Tiếng anh vọng quanh núi ba vòng.
+~ 1.2
+PHAT: Ta cho con mượn mười tám hạt cát vàng. Cát này cứ đổ xuống là ngập, không chạy được.
+~ .8
+NGO: Nó có hút được cát không ạ?
+~ 1.2
+! mcu phat
+PHAT: Con cứ thử.
+~ 2
+== Cát cũng mất | lt:I04 | day | O28 | 6
+@ trau R1 gian yeuvuong ; ngo L2 vui dung >trau ; ly L4 lo trangiu
+fx M11
+sfx P029*1
+! full trau
+N: Cát đổ xuống, ngập tới đầu gối con yêu quái. Nó hoảng, rút chân lên, dẫm một cái, lại ngập tiếp.
+~ .8
+@ trau nemvong
+fx M30@trau
+sfx P126*1 P139*1
+~ 1
+! two ngo ly
+N: Trời lại quang. Không còn hạt nào.
+NGO: Cát của Phật mà nó cũng lấy!
+~ 1
+LY: Đại Thánh à. Hay là… xin thôi?
+~ 2
+== Cái tháp cuối cùng | lt:I04 | dusk | O36 | 7
+@ toan R1 vui dung >ly ; ly L1 so trangiu >toan
+sfx P109*.4
+! two toan ly
+N: Lính chồn ra tận doanh trại nhà trời, chắp tay rất lễ phép.
+TOAN: Đại vương cháu hỏi, ông còn cái gì nữa không ạ?
+~ .8
+LY: Không! Hết rồi!
+TOAN: Thế cái trong lòng ông là cái gì?
+~ 1
+! mcu ly
+LY: Cái này… cái này là đèn ngủ.
+~ .8
+! mcu toan
+TOAN: Vâng. Ông ngủ ngon ạ.
+~ 2
+== Hai chữ trên đá | lt:I04 | dusk | O49 | 8
+@ sa OR nghiem dung ; ngo C buon ngoi ; na R1 lo ngoi >ngo
+sfx P003*.4
+! two na ngo
+NA: Phật có dặn thêm một câu. Bảo là mất cát rồi hẵng nói.
+NGO gian: Sao không nói trước?
+NA: Nói trước thì chú đánh nữa à?
+~ .8
+! mcu ngo
+NGO: Câu gì?
+~ .8
+! mcu na
+NA: Ngài hỏi, chú lên trời tìm người, thế đã nhìn vào chuồng chưa?
+~ 1.6
+! cu ngo
+N: Chúng tôi chỉ đếm quan. Câu của Thiên Vương bây giờ mới kêu lên trong đầu anh.
+~ 1.4
+NGO: Chuồng nhà ai?
+~ 2.2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ trau L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Tây Du Ký chép rõ, chiếc vòng này thu được gậy Như Ý, binh khí Na Tra, lửa của thần lửa và cả cát vàng. Ngôi nhà không người và ba cái áo cũng có trong sách.
+N: Còn vết sẹo trên mũi, và chuyện con trâu nghĩ gì trong chuồng, là kênh Chuyện Linh Thú kể thêm.
+~ 1.6
+# Hồi bốn · Cung Đâu Suất
+## Chuồng trâu bỏ trống
+== Cung Đâu Suất | lt:K18 | day | O33 | 5
+@ quan R1 nghiem luyendan ; ngo OL lo dung
+@ ngo ->L2 lo dung >quan t=1.6
+sfx P022*.5 P163*.3
+! two ngo quan
+QUAN so: Con khỉ! Ngươi đứng yên đấy, đừng —
+NGO: Hôm nay không đá. Ông có mất gì không?
+~ .8
+QUAN: Lò đủ. Thuốc đủ. Quạt đủ.
+NGO: Trâu?
+~ 1.2
+! mcu quan
+QUAN: Trâu thì mất làm sao được. Nó đi với ta từ hồi ta ra cửa Hàm Cốc cơ mà.
+~ .8
+NGO: Ông nhìn nó lần cuối là lúc nào?
+~ 1.4
+! mcu quan
+N: Lão Quân dừng tay quạt. Ngọn lửa trong lò cũng nhỏ đi.
+~ 2
+== Chuồng trâu nhà trời | lt:I14+J21 | day | O50 | 6
+@ dong C hien ngu ; quan L2 ngac dung >dong ; ngo L4 nghi dung
+sfx P078*.2
+! two quan dong
+N: Chuồng trâu mở toang. Bên máng cỏ có một chú bé đang ngủ, miệng còn dính thuốc.
+QUAN: Dậy! Trâu đâu?
+@ dong so ngoi
+DONG so: Ơ… Con nhặt được viên thuốc rơi. Con ăn thử có mỗi —
+~ .6
+QUAN: Ngủ mấy hôm rồi?
+DONG: Con mới chợp mắt ạ.
+~ .8
+! mcu ngo
+NGO: Trên này bảy ngày. Dưới kia bảy năm.
+~ 1.4
+! mcu quan
+N: Lão Quân sờ lên cái móc treo trên cột. Ngoài con trâu, còn mất một thứ nữa.
+~ 1
+QUAN: Cái vòng của ta.
+~ 2.2
+## Vòng ấy để làm gì
+== Viên thuốc rơi | lt:K18 | day | O36 | 7
+@ dong L1 lo quyviet >quan ; quan R1 gian dung >dong ; ngo R3 vui dung
+sfx P022*.4
+! two quan dong
+QUAN: Ngươi nhặt thuốc ở đâu?
+DONG: Dưới gầm lò ạ. Con quét nhà con thấy. Tròn tròn, thơm thơm.
+QUAN: Một viên ấy ta luyện mười hai năm!
+DONG khoc: Con tưởng nó là kẹo —
+~ .8
+! mcu ngo
+NGO cuoi: Ông đừng mắng nó. Hồi trước lão Tôn ăn cả năm hồ lô, cũng tưởng là kẹo.
+~ 1.2
+! mcu quan
+N: Lão Quân nhìn hai đứa, một lớn một bé. Ông thở dài, đi lấy cái quạt.
+~ 2
+== Bên cái cột buộc | lt:I14+J21 | dusk | O49 | 7
+@ quan R1 buon dung ; ngo L1 nghi dung >quan ; dong R3 lo dung
+sfx P003*.3
+! two ngo quan
+NGO: Cái vòng ghê gớm thế, ông rèn ra để đánh ai?
+QUAN: Để xỏ mũi trâu.
+~ 1.8
+! mcu ngo
+NGO: Cái gì cơ?
+~ .8
+! mcu quan
+QUAN: Hồi trẻ nó hung lắm, dây nào cũng đứt. Ta rèn cái vòng ấy, xỏ vào mũi nó. Nó theo ta từ đấy.
+~ 1.2
+! two dong quan
+DONG: Lúc cho nó nghỉ thì con tháo ra, con treo lên kia ạ.
+~ 1
+! cu ngo
+N: Tôn Ngộ Không không cười được. Anh vô thức đưa tay lên cái vòng trên đầu mình.
+~ 2.4
+== Đêm cửa chuồng mở | lt:I14+J21 | night | O50 | 8
+p L106@1.2,.2*1.2
+@ trau C buon dung ; dong L3 hien ngu
+sfx P042*.4 P106*.3
+! full trau
+N: Đêm ấy, bảy năm trước, con trâu tỉnh dậy thì thấy cửa chuồng mở. Chú bé ngủ say. Cái vòng treo trên cột.
+~ 1.2
+! ms trau
+N: Nó đứng rất lâu. Trên đời này, thứ nó ghét nhất và thứ nó hiểu rõ nhất là một.
+~ 1.4
+! mcu trau
+TRAU: Ngươi giữ được ta. Thì ngươi giữ được tất cả.
+~ 1.4
+! full trau
+@ trau ->OR nghiem di t=4
+N: Nó ngậm cái vòng, đi xuống núi.
+~ 2.4
+== Hai người đi xuống núi | lt:I14 | dawn | O33 | 7
+@ quan L1 nghiem dung >dong ; dong R1 lo dung >quan
+fx M27@quan M27@dong
+sfx P001*.4
+! two dong quan
+DONG: Cụ có đánh con trâu không ạ?
+QUAN: Ta mà đánh nó, thì hai trăm năm nay ta đánh rồi.
+DONG: Nó hư lắm ạ?
+~ .8
+! mcu quan
+QUAN: Có hôm mưa to, ta ngủ quên dưới gốc cây. Dậy thấy khô ráo. Nó đứng che cả đêm.
+~ 1.2
+DONG: Lúc ấy nó có đeo vòng không ạ?
+~ 1.4
+! mcu quan
+N: Lão Quân vuốt râu. Ông nhớ ra hôm ấy quên không đeo.
+~ 2.4
+# Hồi năm · Cái quạt
+## Xin lỗi con nào
+== Gọi ra khỏi động | lt:I04 | day | O28 | 6
+@ ngo L1 vui dung >trau ; trau R2 gian yeuvuong >ngo
+sfx P112*.4
+! two ngo trau
+NGO: Ra đây! Ta với ngươi đánh tay không!
+TRAU: Ngươi còn cái gì cho ta lấy nữa đâu.
+~ .8
+NGO: Còn một câu hỏi.
+~ .8
+TRAU: Hỏi đi.
+~ .8
+! mcu ngo
+NGO: Ngươi có cả một kho binh khí. Tối ngủ ngươi có duỗi được cái chân ra không?
+~ 1.6
+! mcu trau
+N: Con yêu quái đứng sững. Nó vẫn ngủ quỳ gối, kiểu người ta bị buộc ngắn dây.
+~ 1.2
+TRAU gian: Ai cho ngươi vào phòng ta!
+~ 1.6
+== Người đứng trên đỉnh núi | lt:J12+I04 | day | O24 | 6
+@ quan BC nghiem dung ; trau C so yeuvuong ; ngo L4 nghi dung
+sfx P106*.5
+! two quan trau
+QUAN vong: Trâu ơi. Về thôi.
+~ 1.6
+! mcu trau
+N: Mặt nó xám lại. Cả thiên binh, cả lửa, cả cát, nó không sợ. Chỉ mấy tiếng ấy thì đầu gối nó tự khuỵu xuống.
+~ 1
+TRAU nghen: Con khỉ. Ngươi tìm chủ ta ở đâu ra thế?
+~ 1.8
+== Quạt một cái | lt:J12+I04 | day | O28 | 7
+@ quan L2 nghiem phay >trau ; trau R1 gian nemvong ; ngo L4 nghi dung
+fx M30@trau
+sfx P126*1 P139*.8
+! full trau
+N: Nó tung cái vòng lên lần cuối. Lão Quân giơ tay ra bắt, như người ta bắt cái nón bay.
+~ 1
+sfx P004*1 P072*.8
+! full quan
+N: Ông phẩy quạt một cái. Cả kho binh khí ào ào bay ra trả chủ.
+~ .8
+fx! M17@trau
+sfx P127*1
+@ trau buon hienhinh
+! full trau
+N: Phẩy cái thứ hai. Trên đỉnh núi chỉ còn một con trâu xanh, đứng thở.
+~ 2.4
+== Người trộm với kẻ mất | lt:J12+I04 | dusk | O49 | 7
+p L106@.2,.6*1.2
+@ quan L1 buon dung >trau ; trau R2 buon dung ; ngo L4 nghi dung
+sfx P003*.3 P042*.3
+! two quan trau
+N: Lão Quân nhặt cái vòng, thổi một hơi cho sạch bụi. Con trâu cúi đầu xuống, chìa mũi ra. Nó quen rồi.
+~ 1.6
+! mcu quan
+QUAN: Bảy năm ở dưới này, ngươi thích nhất cái gì?
+~ 1.4
+! mcu trau
+TRAU: Sáng dậy, muốn quay đầu sang bên nào thì quay.
+~ 2
+! cu quan
+N: Ông già cầm cái vòng, đứng mãi không xỏ vào.
+~ 2.4
+## Cưỡi trâu về
+== Kho trống | lt:K13 | dusk | O50 | 8
+@ toan L1 buon dung >trau ; trau R2 buon dung >toan
+sfx P020*.4
+! two toan trau
+TOAN: Đại vương về trên ấy ạ? Thế con ở với ai?
+TRAU: Kho không khóa. Trong góc còn ba cái áo bông.
+~ .8
+TOAN: Áo này mặc vào nó siết lắm.
+TRAU: Ta gỡ chỉ rồi. Giờ nó chỉ ấm thôi.
+~ 1.4
+! mcu toan
+N: Lính chồn thử một cái. Rộng thùng thình. Đúng là nó chỉ ấm thôi.
+~ 2.2
+== Đường lên trời | lt:I14 | dusk | O50 | 6
+@ trau C nghiem di ; quan L2 nghiem dung ; dong R3 vui dung
+fx M27@trau
+sfx P071*.3 P107*.3
+! full trau
+N: Trong sách, Lão Quân xỏ vòng vào mũi con trâu, buộc dây lưng, cưỡi về cung Đâu Suất. Sách kể tới đấy.
+~ 1.2
+! two quan dong
+N: Kênh chúng tôi kể thêm một câu. Hôm ấy có người bảo, nhìn từ dưới lên thấy ông cụ đi bộ, dắt tay chú bé. Con trâu đi đằng sau.
+~ 1.4
+DONG: Cụ ơi, không buộc à? Nhỡ nó lại đi mất?
+~ .8
+QUAN: Thì nó đi.
+~ 2.4
+== Trước động, thầy trò gặp nhau | lt:I04 | dusk | O41 | 7
+@ ngo L1 vui vacgay >thay ; thay R1 lo dung >ngo ; bat R3 lo dung ; sa R4 nghiem ganh
+sfx P055*.4
+! two thay ngo
+THAY: Ta không nên bước ra khỏi cái vòng con vẽ.
+~ .8
+N: Bát Giới nhìn Ngộ Không, đợi anh mắng. Lần này mắng thì đúng quá rồi còn gì.
+~ 1
+! mcu ngo
+NGO: Con vẽ mà quên không để cửa.
+~ 1.6
+! mcu bat
+BAT: Anh ốm à?
+~ .8
+! mcu sa
+SA: Nhị sư huynh nói sai rồi.
+~ 2.2
+== Chuồng trâu buổi sáng | lt:I14+J21 | dawn | O41 | 6
+@ trau C hien ngoi ; dong L2 vui ngoi >trau
+sfx P153*.3 P042*.3
+! two dong trau
+N: Sáng hôm sau chú bé dậy, thấy cửa chuồng vẫn mở. Con trâu vẫn nằm đấy. Bốn chân duỗi thẳng.
+~ 1.4
+DONG: Sao ngươi không đi?
+~ .8
+! mcu trau
+TRAU: Đi rồi. Mới về.
+~ 1.6
+! est
+N: Có thứ gì bạn đang giữ rất chặt không? Thử nới ra một tối, xem sáng mai nó có còn nằm đấy không.
+~ 2.6
