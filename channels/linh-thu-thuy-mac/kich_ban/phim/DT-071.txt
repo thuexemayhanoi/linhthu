@@ -19,8 +19,8 @@ cau | ng:F02/G08/H12 | N11 | người đi câu |
 # Hồi một · Người đứng ngoài mạn thuyền
 ## Nửa câu thơ
 == Mạn thuyền đêm trăng | lt:I20 | night | O49 | 5
-p L90@-.8,-.4*1.3
-@ sinh L1 vui ngoi ; luyen R3 nghi nghetho >sinh
+p L90@-.6,-1*1.3
+@ sinh L1 vui ngoi ; luyen R1 nghi nghetho >sinh
 sfx P015*.3 P121*.3
 ! full sinh
 N: Đêm trăng, có anh học trò ngồi trong khoang thuyền đọc thơ. Đọc một mình, cho đỡ buồn.
@@ -40,7 +40,7 @@ LUYEN lo: Đến bây giờ thì sao?
 @ sinh ngac dung >luyen
 ! full sinh
 N: Anh thò đầu ra. Không có ai. Chỉ có một vòng nước tròn đang loang.
-@ luyen ->OR so boi
+@ luyen ->OR so
 sfx P063*.7
 ~ 1.8
 == Khoang thuyền buổi sáng | lt:K15 | day | O36 | 4
@@ -109,7 +109,7 @@ SINH: Vâng. Con chỉ đọc cho người quen thôi ạ.
 ## Đọc ba lượt thì khỏi
 == Khoang thuyền đêm ấy | lt:K15 | night | O49 | 4
 p L10@-.9,.5
-@ bach L2 lo dung >luyen ; luyen C buon ngat ; sinh R2 lo dung >luyen
+@ bach L2 lo dung >luyen ; luyen C buon ngoi ; sinh R2 lo dung >luyen
 sfx P003*.3
 ! two bach luyen
 N: Đêm ấy bà cụ dìu con gái sang. Cô nhắm mắt, người mềm như lá rong.
@@ -452,7 +452,7 @@ BACH: Với lại đừng có ngủ.
 ## Cái vò cạn
 == Nhà họ Mộ, mùa đông | lt:K04 | night | O50 | 6
 p L50@1.7,-.6*.7 L10@-1,.4
-@ luyen C buon ngat ; sinh L1 lo quyviet >luyen
+@ luyen C buon ngoi ; sinh L1 lo quyviet >luyen
 sfx P003*.6
 ! full sinh
 N: Mấy năm sau, có một mùa đông hồ đóng băng sớm. Thuyền chở nước không về kịp. Vò nước cạn tới giọt cuối cùng.
@@ -468,12 +468,12 @@ LUYEN: Nước về tới nơi, chàng đổ vào chậu, thả thiếp vào.
 ~ 1.4
 LUYEN be: Chàng đừng ngủ quên… đấy nhé.
 ~ 1
-@ luyen buon ngat
+@ luyen buon ngoi
 sfx P075*.6
 ~ 2.4
 == Đêm thứ mười lăm | lt:K04 | night | O50 | 6
 p L10@-.7,.5
-@ luyen C buon ngat ; sinh L1 buon ngoi >luyen ; cha R3 buon dung >sinh
+@ luyen C buon ngoi ; sinh L1 buon ngoi >luyen ; cha R3 buon dung >sinh
 sfx P003*.5
 ! full sinh
 N: Anh đọc. Sáng, trưa, chiều. Đọc hết những bài đã thuộc thì giở sách. Hết sách thì anh tự làm.
@@ -516,7 +516,7 @@ N: Bà cụ không biết đọc thơ. Bà chỉ biết húc. Sáu trăm dặm n
 ## Nửa câu còn lại
 == Sáng hôm nước về | lt:K04 | dawn | O49 | 6
 p L99@.9,-.3*.55
-@ luyen C buon ngat ; sinh L1 lo dung >luyen ; cha R3 lo dung
+@ luyen C buon ngoi ; sinh L1 lo dung >luyen ; cha R3 lo dung
 sfx P117*.9 P069*.4
 ! full sinh
 N: Tới ngày thứ hai mươi thì thuyền nước cập bến. Cả vò đổ vào chậu, thả cô vào.
@@ -554,8 +554,8 @@ LUYEN cuoi: Mà đêm qua có ai đọc bài gì về đường với cói ấy 
 N: Ông Mộ quay mặt vào tường. Vai ông rung rung.
 ~ 2.6
 ## Đọc xuống nước
-== Nhà mới bên hồ | lt:I20+J11 | dusk | O49 | 6
-@ sinh L1 vui ngoi ; luyen R1 vui nghetho >sinh ; bachca BR2 vui boi
+== Nhà mới bên hồ | lt:I20 | dusk | O49 | 5
+@ sinh L1 vui ngoi ; luyen R1 vui nghetho >sinh
 sfx P015*.4 P061*.3
 ! est
 N: Từ năm ấy, kiện hàng nào của ông Mộ bán ra cũng có kèm một câu thơ. Khách hỏi để làm gì, ông bảo để phòng khi ốm.
@@ -574,7 +574,7 @@ LUYEN hien: Chàng cứ đọc đi.
 ! mcu sinh
 SINH: Cói, ba đồng một bó. Đường, hai lạng một tạ…
 ~ 1.4
-! full bachca
+! est
 N: Dưới mặt nước có hàng trăm cái đầu cá nổi lên nghe. Bài này không có vần, vậy mà lần nào đọc cũng có người khóc.
 ~ 2
 == Mặt sông bây giờ | lt:I20 | night | O50 | 3

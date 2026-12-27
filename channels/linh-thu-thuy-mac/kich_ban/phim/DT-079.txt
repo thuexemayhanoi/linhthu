@@ -1,0 +1,620 @@
+title: Lục Nhĩ Mỹ Hầu|Con khỉ thứ hai|là ai?
+slug: dt-079
+ma: DT-079
+phut: 20.9
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+gia | lt:E07 | N27 | Ngộ Không thứ hai,con khỉ thứ hai |
+phan | lt:E24 | N34 | Phán Quan |
+luc | lt:E32 | N22 | Lục Nhĩ Mỹ Hầu,con khỉ sáu tai |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+quan | lt:E34 | N37 | Quan Âm |
+ly | lt:E39 | N05 | Lý Thiên Vương |
+diem | lt:E25 | N33 | Diêm Vương |
+thinh | lt:D76 | N32 | Đế Thính |
+phat | lt:E35 | N08 | Phật Như Lai |
+be | lt:D63 | N31 | khỉ con | o.s=.7
+== @intro | lt:J16 | night | O28 | 4
+@ luc C nghiem nghe
+# Hồi một · Đi hay ở
+## Hai cái chớp mắt
+== Trên mây | lt:I14 | day | O28 | 5
+@ ngo L2 gian vacgay >gia ; gia R2 gian vacgay >ngo
+fx M27@ngo M27@gia
+sfx P001*.4
+! two ngo gia
+N: Hai Tôn Ngộ Không đứng trước mặt nhau. Cùng một cái vòng trên đầu, cùng một cây gậy, cùng chớp mắt một lúc.
+~ 1
+NGO: Ngươi là ai?
+GIA: Ngươi là ai?
+~ .8
+NGO: Ta hỏi trước!
+GIA: Ta hỏi trước!
+~ 1.2
+! mcu ngo
+N: Trên đời có một người biết ai thật, ai giả. Người ấy đã nói với cả hai rằng, ta không dám nói.
+~ 2.2
+== Đường núi, năm ngày trước | lt:I04 | day | O31 | 6
+@ thay R1 nghiem dung >ngo ; ngo L1 lo quyviet >thay ; bat R3 lo dung ; sa R4 buon dungsan
+sfx P003*.4
+! two thay ngo
+N: Năm ngày trước. Thầy trò gặp cướp giữa đường. Ngộ Không đánh chúng quá tay.
+THAY: Ta đã dặn con thế nào?
+NGO: Chúng nó cầm dao, thầy ạ. Thầy bị trói trên cây.
+THAY: Ta hỏi, ta đã dặn con thế nào?
+~ 1
+! mcu ngo
+NGO be: Đừng đánh chết người.
+~ 1.2
+! mcu thay
+THAY: Con đi đi. Ta không nhận con nữa.
+~ 1.4
+! two bat sa
+BAT thitham: Lần này thầy nói thật đấy.
+SA thitham: Lần nào thầy cũng nói thật.
+~ 1.8
+## Một mũi kim
+== Trên mỏm đá | lt:I04 | dusk | O50 | 7
+@ ngo C buon ngoi
+sfx P001*.4 P055*.2
+! full ngo
+N: Anh đi được một đoạn thì ngồi xuống. Cái váy da hổ trên người bị rách một miếng.
+~ .8
+! mcu ngo
+N: Cái váy ấy thầy khâu cho anh hồi mới gặp nhau. Thầy khâu vụng, mũi dài mũi ngắn. Có một mũi khâu nhầm vào cả lớp lót, nên lúc nào cũng cộm.
+~ 1
+NGO: Cộm thế này mà mình mặc được mấy năm.
+~ 1.4
+! full ngo
+N: Anh không biết có người đang nghe. Người ấy ở xa nghìn dặm, mà nghe rõ từng chữ.
+~ 1.6
+== Trong hang tối | lt:K09 | night | O31 | 6
+@ luc C nghi nghe
+sfx P144*.4 P083*.3
+! ms luc
+N: Con khỉ ấy có sáu cái tai. Ngồi một chỗ, nó nghe được chuyện ngoài nghìn dặm. Chuyện đã qua, chuyện sắp tới, nó cũng biết.
+~ 1
+! mcu luc
+N: Nó nghe chuyện Tôn Ngộ Không từ lâu lắm. Nghe lúc anh đại náo thiên cung. Nghe lúc anh khóc. Nghe cả chuyện cái váy.
+~ 1.2
+LUC: Người ta không cần nó nữa.
+~ 1
+@ luc cuoigian
+LUC: Thế thì để ta.
+~ 2.2
+== Rừng trúc, đêm đầu tiên | lt:J12+I14 | night | O50 | 6
+@ quan BC nghiem ngoi ; ngo L1 khoc quyviet >quan
+sfx P106*.4 P005*.3
+! two ngo quan
+N: Tôn Ngộ Không không về núi. Anh bay tới Nam Hải, quỳ trước mặt Quan Âm, khóc như mưa.
+NGO khoc: Con cứu ông ấy bao nhiêu lần, ngài đếm hộ con đi!
+QUAN: Ta có đếm.
+~ .8
+NGO: Thế mà ông ấy đuổi con. Ngài tháo cái vòng này ra cho con —
+QUAN: Vòng ấy ta chỉ biết đeo, không biết tháo.
+~ 1.2
+! mcu quan
+QUAN: Con ở lại đây mấy hôm. Thầy con sắp cần tới con rồi.
+~ .8
+! mcu ngo
+NGO: Ông ấy đuổi con cơ mà.
+QUAN: Đuổi thì vẫn đuổi. Cần thì vẫn cần.
+~ 2
+== Soi xuống nước | lt:I06 | night | O31 | 7
+@ luc L1 nghi dung >be ; be R2 nghi ngoi >luc
+sfx P012*.4 P061*.3
+! two luc be
+N: Cũng đêm ấy, có một con khỉ đứng soi bóng xuống nước. Nó tập gãi tai. Tập nhảy một chân. Tập cười khà khà.
+~ .8
+LUC: Này bé con. Trông ta có giống Tôn Ngộ Không không?
+BE: Giống! Nhưng đại vương gãi bên này cơ.
+~ .8
+@ luc gaidau
+! mcu luc
+LUC: Thế này à?
+BE: Vâng. Rồi đại vương xoa đầu cháu một cái.
+~ 1.2
+! two luc be
+N: Con khỉ sáu tai nhìn bàn tay mình. Cái này thì nó chưa nghe thấy bao giờ. Xoa đầu không có tiếng.
+~ 2.2
+# Hồi hai · Người đi lấy nước
+## Bát nước lạnh
+== Dưới gốc cây bên đường | lt:I04 | day | O49 | 8
+@ thay R1 dau ngoi ; gia OL vui dung
+sfx P005*.3
+! full thay
+N: Hôm sau trời nắng to. Bát Giới đi tìm nước, mãi không về. Sa Tăng đi tìm Bát Giới. Còn mỗi một mình Đường Tăng.
+~ .6
+@ gia ->L1 nghiem dung t=2.5 hold=L52
+! two gia thay
+GIA: Thầy ơi, nước đây. Không có con thì đến nước thầy cũng không có mà uống.
+~ .8
+THAY: Ta khát thì ta chịu. Con đi đi.
+GIA: Thầy không cần con thật à?
+~ .8
+! mcu thay
+THAY: Không cần.
+~ 1.4
+! mcu gia
+N: Khuôn mặt con khỉ thay đổi. Chỉ một thoáng thôi.
+~ .8
+GIA gian: Lão già nhẫn tâm!
+sfx P104*1 P101*.6 P119*.6
+~ .6
+@ thay dau nam
+! full gia
+N: Nó giơ gậy, đánh ông một cái ngã ra đường. Rồi nó xách hai cái tay nải, bay mất.
+@ gia ->OL gian t=1.6
+sfx P140*.7
+~ 2
+== Sa Tăng và Bát Giới trở về | lt:I04 | dusk | O31 | 8
+@ bat L1 so quyviet >thay ; sa R2 lo dung >thay ; thay C dau nam
+sfx P070*.5
+! two bat sa
+BAT: Thầy! Ai đánh thầy?
+~ .6
+! ms thay
+THAY run: Ngộ Không.
+~ 1.2
+! two bat sa
+BAT gian: Biết ngay! Em đã bảo rồi! Con khỉ ấy —
+SA: Nhị sư huynh bảo lúc nào?
+~ .6
+BAT: Thì… bây giờ em bảo!
+~ 1
+! mcu sa
+SA: Đại sư huynh hay cãi thầy. Chưa đánh thầy bao giờ.
+~ 1
+! mcu thay
+THAY: Mất tay nải rồi. Giấy thông hành ở trong ấy. Không có nó thì không qua được cửa nào.
+~ 1
+! full sa
+N: Sa Tăng chống cây sạn đứng lên.
+SA: Để con đi hỏi.
+~ 2
+## Hoa Quả Sơn
+== Trước thác nước | lt:J12+I04 | day | O33 | 6
+@ gia BC nghiem ngoi ; sa OL lo dung ; be R3 vui ngoi
+@ sa ->L1 lo dungsan >gia t=2.5
+sfx P014*.5 P045*.5
+! two sa gia
+N: Hoa Quả Sơn. Con khỉ ngồi trên tảng đá cao, tay cầm tờ giấy thông hành, đọc to từng chữ.
+SA: Đại sư huynh. Trả tay nải cho thầy đi.
+GIA: Ta không trả. Ta tự đi lấy kinh.
+~ .8
+SA: Phật truyền kinh cho thầy. Anh đi một mình thì ai đưa cho anh?
+~ .8
+! mcu gia
+GIA cuoi: Ai bảo ta đi một mình? Ra đây!
+~ 1.4
+== Đoàn người thứ hai | lt:J12+I04 | day | O31 | 7
+p L47@-2.4,-.6
+@ gia BC vui ngoi ; sa L1 so dung ; thay R1 nghiem dung ; bat R3 vui chongcao
+sfx P135*.8 P066*.5
+! est
+N: Từ trong động bước ra một Đường Tăng. Rồi một Bát Giới. Đủ cả ngựa, cả hành lý.
+~ 1.4
+! mcu sa
+SA: Thầy… thầy đang nằm ở nhà cụ bán cơm mà.
+~ 1
+! ms thay
+N: Ông Đường Tăng ấy cười với anh. Cười rất hiền. Chỉ có điều là cười mãi, mặt không đổi.
+~ 1.4
+! mcu gia
+GIA: Thấy chưa? Người nào ta cũng có. Còn thiếu mỗi một Sa Tăng. Chú ở lại nhé?
+~ 1.2
+! mcu sa
+SA: Không.
+~ .8
+@ sa ->OL gian chay t=2
+! full gia
+N: Sa Tăng ít nói. Nhưng anh ấy chạy rất nhanh. Chạy thẳng tới Nam Hải.
+~ 2.2
+== Sau lưng con khỉ | lt:J12+I04 | dusk | O36 | 7
+@ thay L1 nghiem dung ; bat R1 nghi chongcao >thay ; gia BC gian dung
+sfx P045*.3
+! two bat thay
+N: Sa Tăng vừa đi khỏi, ông Bát Giới giả đã gãi mông.
+BAT: Đại vương ơi, con phải nói câu gì ấy nhỉ?
+~ .6
+! mcu gia
+GIA: Nói là, thầy ơi con đói.
+BAT: Thầy ơi con đói.
+~ .8
+! two bat thay
+BAT: Thế bao giờ thì được ăn thật ạ?
+~ 1
+! mcu gia
+N: Cả đoàn lấy kinh này đều là khỉ con hóa phép. Nói gì cũng được, chỉ không biết cãi nhau.
+~ 1
+GIA gian: Cãi nhau đi! Bên kia ngày nào họ cũng cãi nhau!
+~ .8
+! two bat thay
+BAT: Cãi về chuyện gì ạ?
+~ 1.2
+! mcu gia
+N: Con khỉ há miệng, rồi thôi. Nó nghe họ cãi nhau cả nghìn lần, mà không nhớ được lần nào có lý do.
+~ 2.2
+# Hồi ba · Từ biển lên trời
+## Trên núi Lạc Già
+== Rừng trúc Nam Hải | lt:J12+I14 | day | O24 | 6
+@ quan BC nghiem ngoi ; ngo R2 buon ngoi ; sa OL gian dung
+@ sa ->L1 gian dungsan >ngo t=2
+sfx P106*.4 P015*.3
+! two sa ngo
+SA gian: Anh ở đây à! Anh đánh thầy, rồi anh lại chạy tới trước mặt Bồ Tát!
+~ .6
+NGO ngac: Ai đánh thầy?
+~ .8
+! mcu quan
+QUAN: Ngộ Không ở đây với ta đã bốn ngày. Nó chưa ra khỏi rừng trúc.
+~ 1.2
+! mcu sa
+N: Sa Tăng nhìn anh. Mắt Ngộ Không đỏ, sưng húp.
+~ 1
+SA: Thế con khỉ ở Hoa Quả Sơn là ai?
+~ 1
+! mcu ngo
+NGO: Khỉ nào?
+~ .6
+@ ngo gian vacgay
+NGO: Nó ở nhà ta? Nó ngồi ghế ta?
+~ 2
+== Hai Ngộ Không gặp nhau | lt:J12+I04 | day | O28 | 6
+@ gia R1 vui ngoi ; ngo OL gian vacgay ; be R4 so dung ; sa XL lo dung
+@ ngo ->L1 gian vacgay >gia t=1.8
+@ gia gian vacgay >ngo
+sfx P014*.4 P136*.8
+! two ngo gia
+NGO: Con yêu nào dám mặc áo của ta!
+GIA: Câu ấy ta phải hỏi ngươi!
+~ .6
+@ ngo muagay
+@ gia muagay
+sfx P099*1 P134*.8 P104*.7
+! two ngo gia
+N: Hai cây gậy đập vào nhau. Đánh từ dưới đất lên mây. Cả đàn khỉ ngửa cổ lên nhìn.
+~ .6
+! ms be
+BE: Đại vương cố lên!
+~ .5
+BE nghi: Ơ… Đại vương nào nhỉ?
+~ 2
+== Bồ Tát thử lần một | lt:J12+I14 | day | O24 | 7
+@ quan BC nghiem niem ; ngo L2 dau quyviet ; gia R2 dau quyviet
+sfx P090*.6 P147*.4
+! two ngo gia
+N: Hai người kéo nhau tới Nam Hải. Bồ Tát thầm đọc bài chú siết vòng. Thật thì đau, giả thì không đau.
+~ .8
+NGO het: Đừng đọc nữa!
+GIA het: Đừng đọc nữa!
+~ 1.2
+! mcu quan
+N: Cả hai cùng ôm đầu. Cả hai cùng lăn.
+~ .8
+QUAN: Lên trời đi. Trên ấy có người quen mặt con hơn.
+~ 2
+## Tấm gương soi yêu
+== Điện Linh Tiêu | lt:J13+I14 | day | O26 | 5
+@ ly BC nghiem trangiu ; ngo L2 gian dung >gia ; gia R2 gian dung >ngo
+p L75@0,.6*1.6
+sfx P112*.5
+! two ngo gia
+N: Năm xưa, cả thiên đình nhớ mặt con khỉ này. Nhớ rất kỹ. Có người còn chưa trồng lại được vườn đào.
+~ .6
+! mcu ly
+LY: Đem gương chiếu yêu ra! Yêu quái nào soi vào cũng hiện nguyên hình.
+~ .6
+fx M26@L75*.5
+sfx P145*.8
+! ins L75
+N: Trong gương hiện ra hai Tôn Ngộ Không. Cùng gãi tai một lúc.
+~ 1.6
+! mcu ly
+LY: Lạ nhỉ. Hay là gương mờ?
+~ .8
+! two ngo gia
+NGO: Ông lau đi!
+GIA: Ông lau đi!
+~ .6
+LY: Hai anh đi chỗ khác mà cãi nhau. Trên này một anh đã quá đủ rồi.
+~ 2
+# Hồi bốn · Hỏi thầy
+## Thầy cũng không biết
+== Nhà người bán cơm | lt:K03 | dusk | O49 | 8
+@ thay BC dau ngoi ; ngo L1 quyviet lo >thay ; gia R1 quyviet lo >thay ; bat L4 so dung ; sa R4 lo dungsan
+sfx P078*.6
+! two ngo gia
+NGO: Thầy ơi, con là thật.
+GIA: Thầy ơi, con là thật!
+~ .8
+! mcu thay
+THAY run: Hai chú mỗi người cầm một anh. Ta đọc chú. Anh nào đau, là anh thật.
+~ .6
+sfx P090*.6
+@ ngo dau
+@ gia dau
+~ 1
+! two ngo gia
+GIA het: Đau quá! Con thật đây! Thầy tin con đi!
+~ .6
+NGO: Thầy thôi đi… Thầy đang ốm. Đọc nhiều hụt hơi.
+~ 1.4
+! mcu thay
+N: Đường Tăng ngừng lại. Hình như ông vừa nghe thấy một điều gì. Nhưng hai con khỉ đã nhảy bổ vào nhau.
+sfx P099*1
+~ .8
+@ ngo ->OL gian t=1.4
+@ gia ->OR gian t=1.4
+! mcu sa
+N: Trong nhà, chỉ có Sa Tăng là đứng im, nhìn theo rất lâu.
+~ 2.2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ luc L3 nghi nghe
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Tây Du Ký chép rằng Quan Âm, thiên đình, cả Đường Tăng đều không phân biệt được. Con khỉ thứ hai lập ra cả một đoàn lấy kinh giả, cũng có trong sách.
+N: Còn mũi kim trên cái váy da hổ, với câu nói lúc thầy đang ốm, là kênh Chuyện Linh Thú vẽ thêm.
+~ 1.6
+== Cái kim | lt:K03 | night | O49 | 7
+p L10@-.6,.4
+@ thay C buon ngoi
+sfx P078*.4 P003*.3
+! full thay
+N: Đêm ấy Đường Tăng không ngủ được. Tay nải mất rồi, trong người ông chỉ còn một cái kim, một cuộn chỉ.
+~ 1
+! mcu thay
+N: Ông nhớ cái hôm khâu váy cho con khỉ. Nó ngồi không yên, cứ hỏi xong chưa, xong chưa.
+~ .8
+THAY: Đọc nhiều hụt hơi.
+~ 1.4
+N: Từ ngày đi lấy kinh, có bốn người học trò nghe ông đọc chú. Chỉ có một đứa, vừa ôm đầu vừa để ý ông thở.
+~ 2.4
+## Đoán bừa
+== Sau nhà người bán cơm | lt:I16+J01 | night | O36 | 9
+@ bat L1 nghi ngoi >sa ; sa R1 nghiem ngoi >bat
+sfx P030*.4
+! two bat sa
+BAT: Chú đoán xem anh nào thật. Em đoán anh bên trái.
+SA: Hai anh đổi chỗ mấy lần rồi.
+BAT: Thế thì bên phải!
+~ .8
+SA: Nhị sư huynh. Một anh kêu, thầy tin con đi. Một anh kêu, thầy thôi đi.
+~ 1.2
+! mcu bat
+BAT: Thì khác gì nhau? Cũng là xin thầy đừng đọc.
+~ 1
+! mcu sa
+SA: Một anh lo cho cái đầu mình.
+~ 1.6
+SA: Một anh lo thầy hụt hơi.
+~ 1.4
+! mcu bat
+N: Bát Giới thôi nhai.
+BAT: Sao lúc nãy chú không nói?
+SA: Lúc nãy ồn quá.
+~ 2.4
+== Bát Giới đi lấy tay nải | lt:J12+I04 | day | O36 | 8
+p L47@1,.2
+@ bat L1 lo chongcao >be ; be R2 vui ngoi >bat
+sfx P014*.4
+! two bat be
+N: Trong lúc hai con khỉ đánh nhau trên trời, Bát Giới lẻn về Hoa Quả Sơn lấy lại tay nải.
+BAT: Bé kia, đồ của thầy ta đâu?
+BE: Ông có phải là ông Bát Giới thật không?
+BAT: Thật chứ!
+BE nghi: Hôm nọ cũng có một ông bảo là thật.
+~ .8
+! mcu bat
+BAT: Thế phải làm sao mới tin?
+~ .6
+! mcu be
+BE: Ông nói câu gì mà ông kia không biết nói đi.
+~ 1.4
+! mcu bat
+N: Bát Giới nghĩ mãi.
+BAT: Ta… ta nhớ anh Khỉ. Đừng có mách đấy nhé.
+~ 1.2
+! mcu be
+BE: Vâng, ông thật.
+~ 2
+# Hồi năm · Con thú nằm dưới bàn
+## Xuống âm phủ
+== Điện Diêm Vương | lt:J16 | night | O26 | 5
+@ diem BC nghiem ngutoa ; ngo L2 gian vacgay >gia ; gia R2 gian vacgay >ngo
+sfx P164*.7 P084*.3
+! two ngo gia
+N: Hai con khỉ đánh nhau xuống tận âm phủ. Quỷ sai chạy hết, không ai dám can.
+NGO: Tra sổ đi!
+GIA: Tra sổ đi!
+~ .8
+! mcu diem
+DIEM: Sổ thì… hai vị quên rồi à? Năm xưa chính tay vị nào đấy đã gạch sạch tên loài khỉ rồi.
+~ 1.2
+! two ngo gia
+N: Hai Ngộ Không cùng nhìn đi chỗ khác.
+~ 1.4
+@ phan L4 lo dung
+! ms phan
+PHAN: Bẩm, hay là cho hai vị điền tờ khai? Họ tên, quê quán, lý do xuống đây —
+NGO: Điền cái gì!
+GIA: Điền cái gì!
+PHAN so: Dạ thôi ạ.
+~ 1
+! mcu diem
+DIEM: Còn một cách. Dưới bàn của ngài Địa Tạng có con Đế Thính. Nó áp tai xuống đất, là biết hết.
+~ 2
+== Con thú áp tai | lt:J16 | night | O49 | 6
+@ thinh C nghiem nam
+sfx P076*.5
+! full thinh
+N: Con thú ấy già lắm rồi. Nó nằm xuống, áp một bên tai xuống nền đá.
+@ thinh apdat
+~ .8
+fx M16@thinh*.7
+sfx P077*.6
+! ms thinh
+N: Bốn châu lục, núi sông, đền miếu. Người ngay, kẻ gian. Con kiến đi ngoài đồng. Nó nghe hết trong một nhịp thở.
+~ 1.6
+@ thinh so ngoai
+! mcu thinh
+N: Rồi nó ngẩng phắt đầu lên.
+~ 2
+== Điều nó không dám nói | lt:J16 | night | O49 | 7
+@ thinh C lo dung ; ngo L3 lo dung >thinh ; gia R3 lo dung >thinh ; diem BC lo ngutoa
+sfx P076*.6
+! two thinh ngo
+NGO: Biết rồi chứ gì? Nói đi!
+~ .8
+! mcu thinh
+THINH: Tôi biết tên nó.
+~ .8
+THINH: Mà tôi không nói được.
+~ 1
+! two gia thinh
+GIA: Sao không nói được?
+THINH: Nói ra, nó phá nát chỗ này. Cả âm phủ gộp lại, cũng không giữ nổi nó.
+~ 1.4
+! mcu diem
+DIEM be: Thế phải làm sao?
+~ 1
+! ms thinh
+N: Con Đế Thính nhìn hai con khỉ. Nó nhìn một con lâu hơn một chút.
+~ 1.2
+THINH: Phép Phật không có bờ. Lên Linh Sơn đi.
+~ 2.4
+== Khi hai con khỉ đi rồi | lt:J16 | night | O49 | 8
+@ thinh L1 buon nam >diem ; diem R2 nghi dung >thinh
+sfx P003*.4
+! two thinh diem
+DIEM: Giờ thì nói được rồi. Con nào là giả?
+THINH: Con nào nghe rõ hơn, con ấy giả.
+~ .8
+DIEM: Sao ông biết?
+~ .6
+! mcu thinh
+THINH: Tôi cũng là loài đi nghe. Lúc tôi áp tai xuống, có một con nhìn tôi. Nó biết tôi sắp nghe thấy gì.
+~ 1.2
+DIEM: Nó dọa ông à?
+~ 1
+! ms thinh
+THINH: Không. Nó xin tôi.
+~ 2.4
+== Trên đường tới Linh Sơn | lt:I14 | dusk | O50 | 6
+@ ngo L2 nghiem vacgay >gia ; gia R2 nghiem vacgay >ngo
+fx M27@ngo M27@gia
+sfx P001*.4
+! two ngo gia
+N: Đánh nhau mệt quá, hai con khỉ bay cạnh nhau, không ai nói gì.
+~ 1
+NGO: Này. Cái váy của ngươi có cộm không?
+~ 1.4
+! mcu gia
+GIA: Cộm? Cộm chỗ nào?
+~ 1.2
+! mcu ngo
+N: Tôn Ngộ Không không nói nữa. Anh quay mặt đi, cười một mình.
+~ 1.4
+! cu gia
+N: Con khỉ thứ hai đưa tay sờ cái váy. Phẳng phiu, đẹp lắm. Nó nghe được cả thế gian mà chưa ai khâu cho nó cái gì.
+~ 2.6
+# Hồi sáu · Cái bát
+## Bốn loài khỉ
+== Trước tòa sen | lt:J19+I14 | dawn | O24 | 5
+@ phat BC nghiem ngoi ; ngo L2 nghiem quyviet ; gia R2 lo quyviet
+sfx P105*.5 P143*.4
+! two ngo gia
+NGO: Xin ngài phân biệt cho.
+GIA: Xin ngài phân biệt cho.
+~ .8
+! mcu phat
+PHAT: Trên đời có bốn loài khỉ không nằm trong sổ nào cả. Con thứ tư có sáu tai, giỏi nghe, biết trước biết sau.
+~ 1.2
+! cu gia
+N: Con khỉ bên phải không chớp mắt cùng lúc với bạn nó nữa.
+~ 1.4
+! mcu phat
+PHAT: Nó tên là Lục Nhĩ Mỹ Hầu.
+~ 1.8
+== Con ong | lt:J19+I14 | dawn | O28 | 6
+@ gia R2 so dung ; ngo L2 gian vacgay >gia ; phat BC nghiem ngoi
+fx! M17@gia
+sfx P127*.9 P168*.8
+! full gia
+N: Nó xoay mình hóa thành con ong, bay vút lên.
+@ -gia
+~ .6
+p L119@1.8,.2*1
+fx M30@L119
+sfx P148*1 P108*.8
+! ins L119
+N: Phật ném cái bát ăn cơm lên. Cái bát úp xuống.
+~ 1.6
+! mcu ngo
+NGO: Nó chạy mất rồi à?
+~ .8
+! mcu phat
+PHAT: Nó ở trong đó.
+~ 2
+== Dưới cái bát | lt:J19+I14 | dawn | O50 | 7
+@ luc R1 buon ngoi ; ngo L2 nghi vacgay >luc ; phat BC nghiem ngoi
+sfx P124*.5
+! full luc
+N: Lật bát lên, chỉ có một con khỉ gầy, sáu cái tai cụp xuống. Trên người nó không còn vòng kim cô, cũng không còn áo.
+~ 1.2
+! two ngo luc
+NGO: Ngươi muốn gì ở ta?
+~ .8
+! mcu luc
+LUC: Ta nghe họ gọi ngươi. Cách cả nghìn dặm. Sư huynh ơi. Đại vương ơi. Ngộ Không ơi.
+~ 1.2
+LUC: Chưa ai gọi ta.
+~ 2.2
+! mcu ngo
+N: Trong sách, tới đây Ngộ Không giơ gậy đánh một cái, loài khỉ sáu tai từ đấy không còn nữa. Phật không kịp ngăn.
+~ 1.4
+! full ngo
+N: Sách không chép lúc đánh xong thì mặt anh thế nào.
+~ 2.6
+## Mũi khâu
+== Trên đường cũ | lt:I04 | day | O41 | 6
+@ thay R1 vui ngoi >ngo ; ngo OL lo dung ; bat R3 vui dung ; sa R4 nghiem ganh
+@ ngo ->L1 lo quyviet >thay t=3
+sfx P055*.4
+! two thay ngo
+N: Bồ Tát đích thân đưa Ngộ Không về. Anh đứng từ xa, không dám lại gần.
+~ .6
+THAY: Lại đây. Quay lưng lại.
+NGO: Thầy định đuổi con nữa à?
+~ .8
+! mcu thay
+THAY: Váy con rách rồi. Để ta khâu.
+~ 2
+! full ngo
+N: Đường Tăng khâu tới chiều mới xong. Mũi dài, mũi ngắn. Lại có một mũi ăn vào lớp lót.
+~ 1.2
+! two bat ngo
+BAT: Anh có thấy cộm không?
+~ .8
+! mcu ngo
+NGO: Cộm lắm.
+~ .8
+NGO cuoi: Cứ để thế.
+~ 2.2
+== Hang tối bỏ trống | lt:K09 | night | O50 | 6
+@ thinh R2 buon nam
+sfx P144*.3 P020*.5
+! full thinh
+N: Người ta kể đêm ấy, ở dưới âm phủ, con Đế Thính áp tai xuống đất, nghe lại một lần. Rồi nó thì thầm một cái tên có bốn chữ.
+~ 1.4
+THINH thitham: Lục Nhĩ Mỹ Hầu ơi.
+~ 1.8
+N: Bạn có người bạn nào lâu rồi chưa ai gọi không? Xem phim xong, gọi một tiếng nhé.
+~ 2.6
