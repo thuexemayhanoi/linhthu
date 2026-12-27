@@ -3,13 +3,13 @@
  "film": "Ngọ: con Ngựa bị mất đôi cánh",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con ngựa: thiên mã mất đôi cánh vì một cánh cửa",
  "title_alternatives": [
   "Năm Ngọ: con Ngựa không bao giờ chịu gõ cửa",
   "Hai chiếc lông trắng rơi xuống mặt biển"
  ],
- "description": "Sự tích con ngựa kể từ ngày nó còn có cánh và chưa có cánh cửa nào cản nổi.\nỞ cổng Long Cung, một ông rùa già hỏi nó một câu rất lễ phép: ngài có hẹn trước không ạ?\n\nNgựa trời bay nhanh nhất, chạy cũng nhanh nhất, và biết rõ cả hai điều ấy. Nó đá cổng Long Cung rồi bay đi, chẳng ngoái lại. Một chiếc lông rơi xuống. Có người nhặt lên, lau khô, và định bụng đem trả.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể ngựa trời xông vào Long Cung, bị cắt cánh rồi đè dưới núi Côn Lôn.\n\nPhần kênh sáng tác: Trong chuyện cũ con rùa chết. Kênh kể khác đi: chiếc lông và cuộc gặp dưới chân núi là phần sáng tác.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamNgo #ThienMa #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con ngựa kể từ ngày nó còn có cánh và chưa có cánh cửa nào cản nổi.\nỞ cổng Long Cung, một ông rùa già hỏi nó một câu rất lễ phép: ngài có hẹn trước không ạ?\n\nNgựa trời bay nhanh nhất, chạy cũng nhanh nhất, và biết rõ cả hai điều ấy. Nó đá cổng Long Cung rồi bay đi, chẳng ngoái lại. Một chiếc lông rơi xuống. Có người nhặt lên, lau khô, và định bụng đem trả.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể ngựa trời xông vào Long Cung, bị cắt cánh rồi đè dưới núi Côn Lôn.\n\nPhần kênh sáng tác: Trong chuyện cũ con rùa chết. Kênh kể khác đi: chiếc lông và cuộc gặp dưới chân núi là phần sáng tác.\n\nChương:\n0:00 Hai chiếc lông\n0:24 Chưa có cửa nào không vào được\n0:50 Ngài có hẹn trước không\n2:14 Có nghe\n3:13 Tiếng bước chân\n4:04 Người khách đầu tiên\n5:58 Cây đào trên đỉnh núi\n7:16 Đứng dậy\n7:51 Cửa nhà thầy lang\n8:33 Ngủ đứng\n9:01 Chạy ngược\n9:57 Gõ cửa\n11:03 Thứ bảy\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamNgo #ThienMa #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con ngựa",
  "secondary_keywords": [
   "năm ngọ",
@@ -43,14 +43,14 @@
   "#12ConGiap",
   "#ChuyenLinhThu"
  ],
- "thumbnail_text": "có hẹn không ạ?",
+ "thumbnail_text": "mất đôi cánh",
  "thumbnail_text_options": [
   "có hẹn không ạ?",
   "mất đôi cánh",
   "chưa gõ cửa"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,74 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 749.46,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Hai chiếc lông"
+  },
+  {
+   "start": 24,
+   "time": "0:24",
+   "title": "Chưa có cửa nào không vào được"
+  },
+  {
+   "start": 50,
+   "time": "0:50",
+   "title": "Ngài có hẹn trước không"
+  },
+  {
+   "start": 134,
+   "time": "2:14",
+   "title": "Có nghe"
+  },
+  {
+   "start": 193,
+   "time": "3:13",
+   "title": "Tiếng bước chân"
+  },
+  {
+   "start": 244,
+   "time": "4:04",
+   "title": "Người khách đầu tiên"
+  },
+  {
+   "start": 358,
+   "time": "5:58",
+   "title": "Cây đào trên đỉnh núi"
+  },
+  {
+   "start": 436,
+   "time": "7:16",
+   "title": "Đứng dậy"
+  },
+  {
+   "start": 471,
+   "time": "7:51",
+   "title": "Cửa nhà thầy lang"
+  },
+  {
+   "start": 513,
+   "time": "8:33",
+   "title": "Ngủ đứng"
+  },
+  {
+   "start": 541,
+   "time": "9:01",
+   "title": "Chạy ngược"
+  },
+  {
+   "start": 597,
+   "time": "9:57",
+   "title": "Gõ cửa"
+  },
+  {
+   "start": 663,
+   "time": "11:03",
+   "title": "Thứ bảy"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
