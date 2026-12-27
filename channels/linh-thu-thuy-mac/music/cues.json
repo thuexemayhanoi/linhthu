@@ -579,7 +579,11 @@
   "dur": 90,
   "file": "O41.ogg",
   "release": "linh-thu-nhac-v1",
-  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền"
+  "license": "Tạo mới bằng ACE-Step 1.5 (MIT); không dùng bản ghi có bản quyền",
+  "bo": [
+   49.5,
+   61
+  ]
  },
  {
   "name": "O42",

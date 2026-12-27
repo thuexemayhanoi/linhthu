@@ -1,4 +1,4 @@
-"""Lấy nhạc O01–O50 từ music/audio/ trong repo (dự phòng: GitHub Release linh-thu-nhac-v1 của repo cũ video-youtube) rồi cắt đoạn hẫng ghi ở cues.json › bo (O09, O12).
+"""Lấy nhạc O01–O50 từ music/audio/ trong repo (dự phòng: GitHub Release linh-thu-nhac-v1 của repo cũ video-youtube) rồi cắt đoạn hẫng ghi ở cues.json › bo (O09, O12, O41).
 python3 lay_nhac.py <thư mục ra> [O01 O09 …]     (cần numpy, ffmpeg; repo riêng tư thì đặt GH_TOKEN)"""
 import json, os, subprocess, sys, urllib.request
 H = os.path.dirname(os.path.abspath(__file__)); R, W = sys.argv[1], sys.argv[2:]; os.makedirs(R, exist_ok=True)

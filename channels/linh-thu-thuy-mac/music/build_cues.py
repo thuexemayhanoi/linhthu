@@ -57,7 +57,7 @@ O50|tinh-buon|Gà gáy thì xa|66|G minor|96|tender xiao melody with zheng arpeg
 """
 VI = {'bi-an': 'Bí ẩn và hồi hộp', 'hung-trang': 'Hùng tráng', 'buon': 'Buồn', 'hanh-trinh': 'Hành trình', 'cung-dinh': 'Cung đình và lễ nghi', 'giao-tranh': 'Giao tranh', 'huyen-ao': 'Huyền ảo', 'lang-que': 'Làng quê yên bình', 'ket-phim': 'Kết phim', 'tet': 'Tết dân gian', 'coi-am': 'Cõi âm', 'tinh-buon': 'Tình buồn Liêu Trai'}
 LAI = {'O05': 7}   # bài phải tạo lại → đổi hạt giống
-BO = {'O09': [43, 54], 'O12': [70, 81]}   # đoạn hẫng (giây) trong bản ở Release; lay_nhac.py cắt khi tải về
+BO = {'O41': [49.5, 61], 'O09': [43, 54], 'O12': [70, 81]}   # đoạn hẫng (giây) trong bản ở Release; lay_nhac.py cắt khi tải về
 out = []
 for i, l in enumerate(x for x in R.strip().splitlines()):
     m, g, t, bpm, key, d, cap = l.split('|')
