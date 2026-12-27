@@ -351,6 +351,40 @@ NGO: Thử tới cái thứ hai mươi?
 ! mcu bat
 BAT: Độc nó hay nằm ở cái cuối.
 ~ 2
+== Nghỉ chân giữa trưa | lt:I02 | day | O50 | 8
+@ thay L1 vui dung >toan ; toan R1 nghiem dung >thay ; ngo L4 nghi vacgay ; bang -3.4,-3.6 y=2.6 nghiem dau
+sfx P055*.4 P062*.4
+! two thay toan
+N: Giữa trưa kiệu dừng lại nghỉ. Đường Tăng xuống kiệu, bưng nước ra mời từng người khênh.
+THAY: Các vị khênh từ sáng rồi. Uống chén nước đã.
+TOAN so: Dạ… chúng tôi không khát ạ.
+THAY: Nắng thế này mà không khát à?
+~ .6
+! mcu toan
+TOAN: Dạ, tôi uống rồi. Uống từ… hôm nào ấy ạ.
+~ 1
+! mcu thay
+THAY: Thế vai có đau không?
+~ 1.2
+! mcu toan
+N: Anh lính chồn tròn mắt. Đi lính bao nhiêu năm, người ta hỏi thẻ bài, hỏi khẩu lệnh. Chưa ai hỏi cái vai của anh.
+~ 1
+TOAN be: Hơi đau ạ.
+~ .8
+! two thay toan
+THAY: Thế ta đi bộ một đoạn. Kiệu nhẹ thì vai đỡ đau.
+~ 1
+! full toan
+N: Chiều hôm ấy, mười sáu người khênh một cái kiệu không. Anh lính chồn cứ ngoái lại nhìn ông thầy.
+TOAN thitham: Thầy ơi. Cái thành ấy —
+~ .6
+sfx P053*.8
+! ms bang
+N: Trên ngọn cây có tiếng đập cánh.
+~ 1
+! mcu toan
+N: Anh ta cúi xuống, khênh tiếp.
+~ 2
 == Trại nghỉ đêm | lt:I02 | night | O49 | 8
 fx M06@0,-1.6*.5
 @ sa L1 nghi ngoi >ngo ; ngo R1 nghi ngoi >sa ; bat R4 vui nam
@@ -631,6 +665,39 @@ N: Anh há miệng định trả lời. Rồi anh quay mặt vào tường, gãi
 ~ 1
 NGO: Con đi… mua đèn.
 ~ 2.2
+== Anh lính còn lại | lt:J02+I04 | dawn | O50 | 7
+@ toan L1 lo dung >ngo ; ngo R1 vui vacgay >toan
+sfx P055*.4 P066*.3
+! two toan ngo
+N: Lính trong thành chạy hết từ đêm. Ở cổng chỉ còn một anh lính chồn, tay cầm cái mõ, đứng đợi.
+TOAN: Ông là anh lính bếp hôm nọ phải không?
+NGO cuoi: Ừ. Thẻ bài của ta là đồ giả đấy.
+TOAN: Tôi biết. Về tới nhà thì tôi nghĩ ra.
+~ .8
+! mcu ngo
+NGO: Nghĩ ra cái gì?
+~ .6
+! mcu toan
+TOAN: Ông bảo đại vương khen ông nhóm lửa khéo. Đại vương có khen ai bao giờ đâu.
+~ 1.4
+! two toan ngo
+NGO: Biết thế, sao anh không đi báo?
+~ 1
+! mcu toan
+TOAN: Thầy của ông hỏi vai tôi có đau không.
+~ 1.8
+! mcu ngo
+N: Ngộ Không nhìn anh ta một lúc. Cây gậy trên vai, anh hạ xuống.
+~ .8
+NGO: Giờ anh định đi đâu?
+TOAN: Tôi chỉ biết đi tuần thôi ạ.
+NGO: Thì cứ đi tuần. Thấy ai lạc thì chỉ đường cho người ta.
+~ 1.2
+@ toan ->OL vui t=3
+sfx P109*.6
+! full toan
+N: Nghe nói trên núi ấy, bây giờ đêm vẫn có tiếng mõ. Người đi lạc cứ theo tiếng mõ là ra tới đường.
+~ 2
 == Phố buổi sáng | lt:J07+I04 | dawn | O41 | 6
 @ be R1 vui dung hold=L09 >ngo ; ngo L1 vui dung >be ; bat L4 vui xoabung ; thay L3 nghiem niemkinh
 sfx P153*.4 P153*.3 P109*.4

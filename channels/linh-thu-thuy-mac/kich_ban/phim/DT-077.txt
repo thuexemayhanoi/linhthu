@@ -207,6 +207,37 @@ VU ngac: Tôi có ốm đâu?
 ! mcu tieu
 TIEU be: Vâng. Ai cũng nói thế ạ.
 ~ 2
+== Đêm gió | lt:K01 | night | O50 | 7
+p L10@0,.4 L54@.5,.3
+@ vu L1 nghi ngoi >luc ; luc R1 vui ngoi >vu
+sfx P003*.5 P117*.3
+! two vu luc
+VU: Nhà cô có đông người không?
+LUC: Đông. Thiếp đếm ba ngày chưa xong.
+VU ngac: Ai cũng mặc áo xanh à?
+LUC cuoi: Có mỗi thiếp. Hồi bé thiếp bị trêu suốt.
+~ .8
+! mcu luc
+N: Cô kể, ngày trước cả nhà cô ai cũng hát. Sáng hát đi làm. Chiều hát đi về.
+~ .8
+LUC: Rồi cứ ai hát hay thì hôm sau không thấy về nữa. Chị cả trước. Sau tới chị ba.
+~ 1.2
+! mcu vu
+VU: Rồi sao?
+~ .8
+! mcu luc
+LUC: Mẹ bảo, thôi. Từ nay cả nhà im. Làm việc im, ăn cơm cũng im. Không ai dạy ai câu nào nữa.
+~ 1.6
+! two vu luc
+N: Ngón tay cô vẫn gõ nhịp trên mặt bàn, gõ khẽ, như người đang đếm.
+VU: Thế sao cô còn nhớ được bài ấy?
+~ 1
+! cu luc
+LUC be: Đêm nào thiếp cũng hát thầm một lần. Thiếp mà quên, thì nó mất hẳn.
+~ 1.6
+! full vu
+N: Vu Cảnh không biết nói gì. Anh lẳng lặng bỏ thêm một thìa mật.
+~ 1.8
 == Hiên sau lầu chuông | lt:J04+I02 | dusk | O31 | 8
 @ to R1 nghiem ngoi >vu ; vu OL vui dung
 @ vu ->L1 vui >to
@@ -484,6 +515,36 @@ TIEU: Thế để con tìm bên này. Thí chủ tìm bên kia.
 ! full vu
 N: Hai người tìm tới tối. Ong thì nhiều lắm. Con nào cũng kêu rất to.
 ~ 2.2
+== Khách thuê nhà | lt:K03 | night | O50 | 8
+fx M25@1.4,-1.4*.6
+@ nhen C nghiem dung ; vu L3 buon ngoi >nhen
+sfx P170*.4 P030*.3
+! two vu nhen
+N: Vu Cảnh giữ lời. Đêm nào anh cũng thắp đèn tới gà gáy. Tới đêm thứ ba thì có người đến nhận nhà.
+~ .6
+! ms nhen
+NHEN: Cửa quay hướng bắc. Gió lùa. Khung thì mọt.
+~ .6
+! mcu vu
+VU: Bà chê thì thôi.
+~ .6
+! mcu nhen
+NHEN: Ta có chê đâu. Ta đang xem nhà.
+~ .8
+! full nhen
+N: Nó đi một vòng quanh khung cửa, lấy chân mà đo. Đo rất kỹ, vì nó có những tám cái chân.
+~ 1
+! two vu nhen
+VU: Bà ăn muỗi thôi nhé. Ong thì đừng.
+NHEN: Ong thì làm sao?
+VU: Ong là khách của tôi.
+~ 1
+! mcu nhen
+NHEN: Khách của cậu có tới nữa đâu.
+~ 1.4
+! mcu vu
+N: Anh không trả lời. Anh khêu ngọn đèn cho sáng thêm một chút.
+~ 2
 ## Mùa đông không dán giấy
 == Phòng học mùa đông | lt:K01 | night | O50 | 9
 p L10@.3,.4 L54@.6,.3

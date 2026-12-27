@@ -174,6 +174,81 @@ HONG dau: Ái!
 ! mcu hau
 N: Nàng lùi một bước. Con thú cũng lùi một bước. Từ đấy ở giữa hai bên luôn luôn có mười bước.
 ~ 2.2
+== Con thú tập viết | lt:K09 | night | O36 | 8
+p L25@.3,.5*2 L10@-1.2,.2
+@ hong R1 nghiem nam >toan ; toan L1 lo dung >hong
+sfx P113*.4 P032*.3
+! two toan hong
+HONG: Viết đi. Nàng thích ăn gì.
+TOAN: Đại vương hỏi tôi ạ?
+HONG gian: Hỏi ông vua!
+~ .8
+! mcu toan
+TOAN: Thư gửi kẻ thù thì phải dọa mấy câu ạ. Đại loại như, ta sẽ đốt thành nhà ngươi.
+~ .8
+! mcu hong
+HONG: Thế thì viết, ta sẽ đốt thành nhà ngươi.
+~ .8
+HONG: Rồi viết, nàng thích ăn gì.
+~ 1.2
+! two toan hong
+N: Anh lính viết xong, đọc lại một lượt. Con thú nghe, nhăn mũi, lấy chân gạch câu đầu đi.
+~ .8
+HONG: Đưa bút đây. Để ta tự viết.
+~ 1
+! full hong
+N: Cái bút bé bằng sợi râu của nó. Hỏng mười hai tờ giấy, mới được một tờ.
+~ 2
+== Lá thư của yêu vương | lt:K10 | day | O49 | 8
+@ vua R1 dau ngoi >toan ; toan L1 lo dung >vua
+sfx P112*.3 P084*.2
+! two toan vua
+N: Từ hôm ấy, cứ mấy ngày lại có một anh lính chồn xuống núi, đem thư tới cho ông vua.
+~ .6
+VUA run: Nó đòi gì? Đòi vàng à? Đòi đất à?
+TOAN: Dạ, ngài xem thì biết ạ.
+~ 1
+! mcu vua
+N: Ông vua mở thư. Chữ to, nguệch ngoạc, như chân thú giẫm lên giấy.
+VUA: Nàng thích ăn gì.
+~ 1.4
+! two toan vua
+N: Cả lá thư chỉ có một câu ấy.
+VUA: Nó hỏi ta, vợ ta thích ăn gì à?
+TOAN: Vâng. Nương nương không chịu ăn. Đại vương tôi lo lắm ạ.
+~ 1.2
+! cu vua
+N: Ông vua định xé lá thư. Rồi ông cầm bút lên. Có một dòng thôi, mà ông viết rất lâu.
+~ 1
+VUA nghen: Nàng ăn cháo đậu. Loãng thôi. Đừng cho đường.
+~ 2.2
+== Bát cháo đậu | lt:K10 | night | O49 | 7
+p L52@.3,.5*1.4
+@ hau L2 buon ngoi >hong ; hong R3 lo nam >hau
+sfx P118*.4 P022*.2
+! full hong
+N: Tối hôm ấy, con thú đặt một bát cháo xuống đất, rồi lùi lại, đếm cho đủ mười bước.
+~ 1
+! two hau hong
+HAU: Ai nấu đấy?
+HONG: Ta. Cháy mất hai nồi.
+~ .6
+HAU: Tay ngài có sao không?
+HONG: Cháy có mỗi cái lông.
+~ 1
+! mcu hau
+N: Nàng nếm một thìa.
+HAU: Sao ngài biết ta không ăn đường?
+~ 1.4
+! mcu hong
+HONG: Có người bảo.
+~ 1.6
+! cu hau
+N: Trên đời chỉ có một người biết chuyện ấy. Nàng bưng bát cháo lên, ăn hết, không bỏ lại hạt nào.
+~ 1.4
+! ms hong
+N: Con thú mừng quá, quẫy đuôi đổ cả cây nến. Nó tưởng nàng ăn vì cháo ngon.
+~ 2.4
 == Viên thuốc đen | lt:K02 | night | O36 | 7
 p L55@.8,.2
 @ ngo C vui dung ; bat L2 nghi dung >ngo ; sa R2 nghiem dungsan

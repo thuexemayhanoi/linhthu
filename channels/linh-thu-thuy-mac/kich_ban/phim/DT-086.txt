@@ -63,6 +63,28 @@ TUONG: Ngôi bé ấy để yên. Nó thích nằm đấy.
 ! mcu tuong
 N: Ông biết tên từng ngôi một. Ở trên trời, chuyện ấy chẳng ai khen. Người ta chỉ hỏi sông có tràn không.
 ~ 2
+== Ngôi bé ở khúc quanh | lt:I21 | night | O50 | 6
+@ tuong L1 nghi dung >binh ; binh R1 nghi dung >tuong
+sfx P130*.3 P143*.3
+! two binh tuong
+BINH: Bẩm, sao ngôi ấy nằm lệch mà ngài không cho kéo lại ạ?
+TUONG: Cậu mới vào à?
+BINH: Dạ, mới được ba hôm.
+~ .8
+! mcu tuong
+TUONG: Đêm đầu tiên nhận sông, ta cũng lạc. Tám vạn quân chèo thuyền đi vòng vòng, không ai dám nói.
+~ .8
+! mcu binh
+BINH: Rồi làm sao ngài về được bến?
+~ .8
+! mcu tuong
+TUONG: Ta nhìn thấy nó. Bé tí, mà đêm nào cũng nằm đúng một chỗ.
+~ 1.2
+! two binh tuong
+N: Anh lính nhìn mãi mới thấy. Nó sáng không hơn hạt vừng.
+~ .8
+TUONG: Cả con sông này trôi. Có mỗi nó là không trôi. Nên trông mới lệch.
+~ 2
 ## Tiệc bàn đào
 == Bàn tiệc | lt:K10 | night | O25 | 5
 p L121@0,.5*1.3
@@ -300,6 +322,40 @@ TAI: Xem gì?
 ! mcu bat
 N: Chàng rể chỉ lên trời. Anh giúp việc nhìn, chỉ thấy sao.
 ~ 2
+== Trên bờ rơm | lt:I16+J01 | night | O50 | 8
+@ lan L1 vui ngoi >bat ; bat R1 vui ngoi >lan
+sfx P030*.5 P005*.3
+! two lan bat
+LAN: Ngôi kia tên là gì hả anh?
+BAT: Ngôi thứ ba mươi.
+LAN: Có thế thôi à?
+BAT: Trên ấy người ta chỉ đánh số.
+~ .8
+! mcu lan
+LAN: Thế để em đặt tên. Ngôi ấy là cái Muôi. Còn ngôi kia, tròn thế kia, là quả Cà.
+~ 1
+! mcu bat
+N: Chàng rể cười rung cả đống rơm. Hồi làm tướng, ông thuộc tên từng ngôi sao, mà toàn là con số.
+~ 1
+! two lan bat
+BAT: Ở khúc quanh còn một ngôi bé nữa. Nhìn lâu mới thấy.
+LAN: Đâu? Em có thấy đâu.
+~ 1.4
+LAN vui: A! Thấy rồi!
+~ 1.2
+! mcu bat
+N: Hôm ấy chàng rể suýt thì kể hết. Chỉ còn thiếu đúng một câu.
+BAT: Nàng này. Ta vốn là…
+~ .8
+! mcu lan
+LAN: Vốn là gì?
+~ 1.2
+! mcu bat
+BAT: Vốn là người ăn khỏe.
+~ .8
+! mcu lan
+LAN cuoi: Cái ấy thì cả làng biết rồi.
+~ 2
 == Bữa cơm nhà họ Cao | lt:K04 | dusk | O36 | 8
 p L53@.1,.4*1.5
 @ cao L1 lo ngoi >bat ; bat R1 vui ngoi ; lan BR3 vui dung
@@ -350,6 +406,26 @@ LAN: Khóa thì em đang ở đây chắc?
 ! full lan
 N: Ngoài cửa im lặng rất lâu. Rồi có tiếng chân bỏ đi. Cái khóa vẫn còn.
 ~ 2.4
+== Ông Cao gọi cửa | lt:I16+J01 | night | O50 | 8
+@ cao L1 khoc dung >bat ; bat R1 buon dung >cao
+sfx P112*.4 P003*.3
+! two cao bat
+CAO khoc: Cho ta gặp nó một lúc thôi.
+BAT: Gặp rồi cha đem nàng đi mất.
+CAO: Nó là con ta!
+~ 1
+! mcu bat
+N: Con lợn đứng chắn trước cửa buồng, tay nắm cái chìa khóa. Nó khỏe hơn cả làng gộp lại.
+~ .8
+! mcu cao
+CAO: Trên trời dưới đất, có ai giữ người ta bằng cái khóa mà giữ được không?
+~ 1.6
+! cu bat
+N: Nó nhớ tới một cái tay áo, trên cung trăng. Nó biết câu trả lời.
+~ 1.2
+! full bat
+N: Biết, mà hôm ấy nó vẫn không mở.
+~ 2.2
 # Hồi bốn · Cô dâu giả
 ## Người đi ngang
 == Ba ông thầy | lt:I16+J01 | day | O36 | 9
@@ -573,6 +649,35 @@ BAT: Cái ấy thì thật.
 ! mcu bat
 N: Ông tướng tám vạn quân nhấc gánh lên vai. Hai đầu gánh kêu kẽo kẹt, nghe hơi giống tiếng thuyền.
 ~ 2
+== Rẽ vào một tí | lt:I16+J21 | dusk | O50 | 8
+@ nai R2 hien nam >bat ; bat OL lo dung
+@ bat ->L1 lo quyviet >nai t=2.4
+sfx P030*.3 P155*.2
+! full bat
+N: Đường đi về phía tây có qua một ngôi làng nhỏ. Bát Giới bảo đợi em một tí, rồi rẽ vào sau cái chuồng đất.
+~ 1
+! two nai bat
+NAI: Ai đấy?
+BAT: Con ạ. Đứa bé nhất.
+~ 1.2
+NAI: Cái đứa hay đếm ấy à?
+BAT: Vâng.
+~ .8
+NAI: Có được ăn no không?
+~ .8
+! mcu bat
+BAT: Có ạ. Con ăn nhiều lắm.
+~ 1
+! mcu nai
+N: Lợn mẹ già rồi, mắt đã mờ. Nó dụi mũi vào bàn tay anh, hít một cái, rồi dịch sang bên, chừa ra một chỗ.
+~ 1.6
+! mcu bat
+BAT nghen: Con không nằm được. Con phải đi rồi.
+~ 1
+! two nai bat
+N: Anh lấy gói cơm nắm ra, bẻ đôi, để lại một nửa.
+BAT: Mẹ đói thì ăn. Đừng có ngại.
+~ 2.4
 == Đêm đầu tiên trên đường | lt:I04 | night | O49 | 7
 fx M06@0,-1.5*.45
 @ bat L1 vui ngoi ; ngo R1 nghi ngoi >bat ; thay R4 hien ngoi

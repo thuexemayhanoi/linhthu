@@ -273,6 +273,29 @@ NHAT: Dạ. Họ ngủ ở kho nến ạ. Ngáy to lắm.
 ! mcu thay
 N: Trong sách thì sáu chú tiểu không về nữa. Ở đây, kênh cho họ ngủ một giấc.
 ~ 2
+== Kho nến | lt:K07 | night | O36 | 8
+p L08@-1.7,-.4 L08@1.7,-.5 L10@.1,.5
+@ thay L1 lo dung >nhat ; nhat R1 vui dung >thay
+sfx P020*.4 P151*.3
+! two thay nhat
+N: Kho nến dài hun hút. Sau tấm màn có tiếng ngáy. Sáu người ngáy, đều như kéo bễ.
+~ .8
+THAY: Sao lại bắt họ về đây?
+NHAT: Cô chủ muốn hỏi chuyện kinh kệ ạ. Mà chú nào nhìn thấy cô chủ cũng ngất. Cô chủ đành đắp chăn cho.
+~ .8
+! mcu thay
+THAY: Nến nhiều thế này, cô ấy ăn hết à?
+~ .6
+! mcu nhat
+NHAT: Dạ không. Cô chủ chỉ đếm thôi.
+~ 1
+! two thay nhat
+THAY: Đếm để làm gì?
+NHAT: Cô chủ bảo hồi bé đói quá. Giờ phải thấy còn nhiều thì mới ngủ được.
+~ 1.6
+! full thay
+N: Đường Tăng đi rất khẽ, khép tấm màn lại cho gió khỏi lùa. Tự nhiên ông thấy đỡ sợ.
+~ 2
 == Thầy hỏi con chuột | lt:K03 | night | O49 | 7
 p L10@.1,.4
 @ thay R1 nghiem ngoi >nu ; nu L1 nghi ngoi >thay
@@ -294,6 +317,29 @@ THAY: Họ có hay xuống thăm không?
 ~ 1.4
 ! mcu nu
 NU: Ông ăn đi. Nguội rồi.
+~ 2.2
+== Thưa cha | lt:K09 | night | O49 | 6
+p L111@0,-.6*1.6 L07@0,.3
+fx M05@0,.3
+@ nu L1 vui quyviet ; nhat R2 nghi dung >nu
+sfx P020*.4
+! full nu
+N: Cơm nước xong, cô ta vào căn phòng trong cùng, khép cửa lại.
+~ .8
+! mcu nu
+NU: Thưa cha, hôm nay nhà mình có khách.
+~ 1
+! two nhat nu
+NHAT: Cô chủ ơi. Cha cô chủ có trả lời bao giờ chưa ạ?
+NU: Cha bận. Làm quan to thì bận lắm.
+NHAT: Bận ba trăm năm cơ ạ?
+~ 1
+NU: Nhắt. Thay hoa đi.
+~ 1.2
+! mcu nu
+N: Khói hương hôm ấy bay thẳng. Cô ta bảo, khói bay thẳng thì là cha đang nghe.
+~ 1
+NU be: Khách hỏi cha có hay xuống thăm không. Con bảo có.
 ~ 2.2
 == Con ruồi trong chén | lt:K10 | night | O36 | 7
 p L53@.1,.4*1.4
@@ -509,6 +555,36 @@ LY: Ta xin lỗi.
 ! mcu ngo
 NGO: Xin lỗi ta làm gì. Dưới kia có người đang đợi câu khác.
 ~ 2.2
+== Cái nút thắt | lt:I14 | dusk | O36 | 7
+@ ngo C vui ngoi hold=- ; ly R2 lo dung >ngo ; kim L2 lo dung >ngo ; na L4 nghi dung
+sfx P001*.4
+! two kim ngo
+KIM: Đại Thánh cho cởi trói đi. Trên này một ngày, dưới kia một năm đấy.
+NGO: Thì sao?
+KIM: Ngài nằm ăn vạ thêm một canh giờ, thầy ngài ở dưới ấy ăn thêm mấy chục bữa cỗ.
+~ 1.2
+! mcu ngo
+NGO het: Cởi! Cởi mau!
+~ .8
+! two ly ngo
+LY: Vừa nãy bảo đừng cởi cơ mà.
+NGO: Nút gì mà chặt thế này! Ai thắt?
+~ .6
+NA: Cha thắt ạ.
+~ 1
+! full ly
+N: Thiên Vương ngồi xuống gỡ. Trói người thì nhanh, mà gỡ ra thì lâu. Tay ông cứ lóng ngóng.
+~ 1
+! two kim ly
+KIM: Ngài đang nghĩ gì thế?
+LY: Nghĩ xem, gặp nó thì nói câu gì trước.
+~ .8
+KIM: Thì hỏi ăn cơm chưa.
+LY: Ba trăm năm mới gặp, mà hỏi có thế thôi à?
+~ 1.4
+! mcu kim
+KIM: Nhà tôi thì ngày nào cũng hỏi câu ấy.
+~ 2
 # Hồi năm · Cha đến
 ## Góc nhà tối nhất
 == Thiên binh xuống động | lt:K21 | night | O28 | 7
@@ -566,6 +642,28 @@ LY: Ừ. Ta đưa.
 ! mcu nu
 N: Từ xưa tới nay chưa có yêu quái nào bị giải về trời mà lại chải tóc cho gọn như thế.
 ~ 2.4
+== Ba cái đệm ngồi | lt:K10 | night | O50 | 7
+@ na L1 nghi dung >nu ; nu R1 buon dung
+sfx P071*.3 P020*.3
+! two na nu
+N: Na Tra đứng đợi ngoài cửa, ngó vào trong.
+NA: Xong chưa em?
+NU: Anh đợi một tí. Cái lược gãy mất răng.
+~ 1
+! mcu na
+N: Cậu nhìn quanh. Trong phòng xếp ba cái đệm ngồi. Một cái đã mòn. Hai cái còn mới nguyên.
+~ .8
+NA: Chỗ này ai hay ngồi?
+~ .8
+! mcu nu
+NU: Chưa ai ngồi ạ. Em để phần.
+~ 1.4
+@ na vui ngoi
+! full na
+N: Na Tra đánh trận nào cũng nhảy vào ầm ầm. Lần này cậu kéo cái đệm lại rất khẽ, ngồi xuống.
+~ .8
+NA: Vừa lắm.
+~ 2
 ## Nén hương cuối
 == Ngưỡng cửa động | lt:I04 | dawn | O50 | 7
 @ thay L1 nghiem dung >nu ; nu R1 buon dung >thay ; ngo L3 nghi vacgay

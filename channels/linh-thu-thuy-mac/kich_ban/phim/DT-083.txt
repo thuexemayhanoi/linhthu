@@ -120,6 +120,40 @@ UT: Chặt thì ông ấy đau.
 ! mcu ca
 CA: Em út. Nhà mình không có ai che cho. Có mỗi sợi tơ này. Buộc lỏng một lần là hết.
 ~ 2
+== Quên cái khăn | lt:K17 | dusk | O49 | 6
+fx M25@thay
+@ thay R1 buon dung hold=- >ut ; ut OL vui dung ; ca OL lo dung
+@ ut ->L1 vui t=2 >thay
+sfx P079*.3 P170*.3
+! two ut thay
+N: Các chị ra cửa hết rồi, em út lại chạy quay vào.
+UT: Em quên cái khăn!
+~ .8
+! mcu ut
+N: Nó không tìm khăn. Nó kiễng chân, nới sợi tơ trên cổ tay ông ra một tí.
+~ .8
+UT thitham: Ông đừng mách chị em nhé.
+~ .8
+! mcu thay
+THAY: Cháu có muốn ăn thịt ta không?
+~ .8
+! mcu ut
+UT: Không ạ. Em thích ăn mứt cơ.
+~ 1
+UT: Nhưng mà các chị em sợ. Sợ từ hôm người ta đốt cái nhà cũ.
+~ 1
+! mcu thay
+THAY: Nhà cũ của cháu ở đâu?
+~ .6
+! mcu ut
+UT: Dưới mái một cái miếu. Đêm nào cũng có trăng rọi vào.
+~ 1.2
+! full thay
+CA vong: Em út! Có đi không?
+@ ut ->OL vui chay t=1.6
+~ .8
+N: Nó chạy mất. Chạy được một đoạn, mới nhớ ra là mình quên khăn thật.
+~ 2
 == Đợi tới chiều | lt:I02 | dusk | O50 | 8
 @ ngo C lo dung ; bat L2 buon ngoi ; sa R2 lo dung hold=-
 sfx P005*.4 P057*.4
@@ -263,6 +297,33 @@ MA: Ừ. Để đấy.
 ! cu ut
 N: Cô bé giơ tay ra một lúc. Rồi tự thổi.
 ~ 2.2
+== Ngày còn đi học | lt:J05+I02 | dawn | O49 | 8
+@ ma R1 nghiem dung ; ut OL vui dung
+@ ut ->L1 vui chay t=2 >ma
+sfx P055*.5 P091*.4
+! two ut ma
+N: Ngày trước, cổng trường đóng rất sớm. Mà em út thì hôm nào cũng đến muộn.
+UT het: Sư huynh ơi! Mở cửa!
+~ .8
+! mcu ma
+MA: Muộn lần thứ mấy rồi?
+~ .5
+! mcu ut
+UT: Ba mươi hai ạ.
+~ .5
+! mcu ma
+MA: Ba mươi ba.
+~ 1
+! two ut ma
+UT: Sao hôm nào sư huynh cũng ra nhanh thế?
+MA: Vì ngươi gọi to.
+~ 1.2
+! mcu ma
+N: Ông chê vậy thôi. Trong lớp, ông xin ngồi chỗ gần cổng nhất. Ngồi xa thì sợ không nghe thấy.
+~ 1.4
+! full ma
+N: Về sau ông luyện được nghìn con mắt. Ai đứng ngoài cổng, ông nhìn là biết. Từ đấy ông không cần nghe ai gọi nữa.
+~ 2.2
 == Bốn chén trà | lt:K08 | day | O31 | 6
 p L54@.1,.4 L53@0,.4*1.2
 @ thay L1 vui ngoi ; ma R1 nghiem dung ; bat L3 vui ngoi ; sa R3 nghiem ngoi ; ngo BL2 nghi dung
@@ -351,6 +412,27 @@ MA: Em gái thì… nhận người khác cũng được.
 ! ms nhen
 N: Từ đấy không có tiếng khóc nào nữa.
 ~ 2.4
+== Bảy chị em ngồi im | lt:K17 | night | O50 | 8
+fx M25@-1.4,-1.2
+@ ut L1 buon ngoi >ca ; ca R1 buon ngoi >ut ; nam R3 buon ngoi
+sfx P003*.4
+! two ut ca
+UT: Chị ơi. Sư huynh nói đùa đúng không?
+~ 1
+! mcu ca
+CA: Ừ. Đùa đấy.
+~ 1
+! mcu ut
+UT: Thế sao lúc nói, sư huynh không cười?
+~ 1.2
+! two ut ca
+N: Chị cả kéo em lại gần, gỡ sợi tơ vướng trên tóc nó. Gỡ rất lâu, dù trên tóc chẳng còn sợi nào.
+~ 1
+UT be: Hay tại em hay đến muộn?
+~ 1.2
+! cu ca
+CA: Không phải tại em.
+~ 2.2
 # Hồi bốn · Nghìn con mắt
 ## Ánh sáng không có cửa
 == Cởi áo | lt:J05+I02 | night | O28 | 6
@@ -390,6 +472,29 @@ N: Lúc ngoi lên, mười đầu ngón tay đau rát. Chung quanh vắng tanh. 
 ~ .8
 NGO: Thầy ơi. Chén trà ấy con nhìn thấy rồi mà. Con thấy mà con không hất đi.
 ~ 2.4
+== Thiếu cái gì | lt:K08 | night | O49 | 8
+p L54@1.8,-.4
+@ ma C nghiem dung
+sfx P003*.4 P118*.2
+! full ma
+N: Con khỉ chạy mất rồi. Quán Hoàng Hoa lại sạch sẽ, lại yên như cũ.
+~ .8
+N: Ông đạo sĩ đi đếm lại đồ. Thuốc ba trăm lọ, đủ. Chén vỡ ba cái. Khách ba người, nằm nguyên ở buồng trong.
+~ .8
+! mcu ma
+MA: Đủ cả.
+~ 1.4
+N: Vậy mà ông cứ thấy thiếu cái gì. Ông đếm lại lần nữa. Nghìn con mắt lùa vào từng góc tủ.
+~ 1
+MA nghi: Thuốc. Chén. Khách —
+~ 1.2
+sfx P091*.5
+! full ma
+N: Ngoài cổng có tiếng gì như tiếng gọi. Ông đi ra rất nhanh, mở cửa.
+~ 1.4
+! mcu ma
+N: Gió thôi.
+~ 2.2
 == Tiếng khâu áo | lt:I04 | dawn | O24 | 8
 @ lam R1 nghiem theu ; ngo L1 buon quyviet >lam
 sfx P071*.4 P055*.3

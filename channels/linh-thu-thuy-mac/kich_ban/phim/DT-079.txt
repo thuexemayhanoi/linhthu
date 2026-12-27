@@ -153,6 +153,29 @@ N: Nó giơ gậy, đánh ông một cái ngã ra đường. Rồi nó xách hai
 @ gia ->OL gian t=1.6
 sfx P140*.7
 ~ 2
+== Mở tay nải | lt:I04 | dusk | O50 | 7
+p L47@-1.2,.3
+@ gia C nghi ngoi
+sfx P001*.4 P112*.3
+! full gia
+N: Bay được một quãng, con khỉ dừng ở chỗ vắng, mở tay nải ra đếm. Một tờ giấy thông hành. Hai cái áo vá. Một cuốn sổ, ghi Bát Giới còn nợ mấy cái bánh.
+~ .8
+! mcu gia
+GIA: Có thế này mà đi được mấy nghìn dặm.
+~ 1
+! full gia
+N: Dưới cùng có một nắm cơm, để riêng một góc.
+~ .8
+! mcu gia
+GIA nghi: Cái này của ai?
+~ 1
+N: Nó lắng tai, nghe lại cả quãng đường của năm người họ. Không có ai nhắc tới nắm cơm này.
+~ .8
+GIA: Không ai nói gì. Thế là đồ bỏ quên.
+~ 1
+! full gia
+N: Nó ăn. Cơm nguội, hơi mặn, có vài hạt sạn. Ăn xong rồi, nó cứ ngồi nhìn bàn tay không.
+~ 2
 == Sa Tăng và Bát Giới trở về | lt:I04 | dusk | O31 | 8
 @ bat L1 so quyviet >thay ; sa R2 lo dung >thay ; thay C dau ngoi
 sfx P070*.5
@@ -351,6 +374,43 @@ GIA: Ông lau đi!
 ~ .6
 LY: Hai anh đi chỗ khác mà cãi nhau. Trên này một anh đã quá đủ rồi.
 ~ 2
+== Hai tờ giấy | lt:J13+I14 | day | O36 | 6
+@ ly BC nghiem trangiu ; ngo L2 nghi ngoi ; gia R2 nghi ngoi
+sfx P112*.4 P084*.3
+! two ngo gia
+N: Đuổi thì đuổi, Thiên Vương vẫn tiếc. Ông gọi lính đem ra hai tờ giấy.
+~ .6
+! mcu ly
+LY: Mỗi anh viết một điều chỉ Tôn Ngộ Không mới biết. Viết xong thì úp xuống.
+~ .6
+sfx P113*.6
+! two ngo gia
+N: Hai con khỉ ngồi cắn bút. Cắn xong, cùng viết. Viết xong, cùng úp.
+~ .8
+! mcu ly
+LY: Tờ này ghi, lão Tôn nhớ nhà.
+~ .6
+LY nghi: Tờ kia cũng ghi, lão Tôn nhớ nhà.
+~ 1.2
+! two ngo gia
+NGO: Ông hỏi câu khác đi!
+GIA: Ông hỏi câu khác đi!
+~ .8
+! mcu ly
+LY: Được. Năm trăm năm nằm dưới núi, anh nghĩ những gì?
+~ 2
+! two ngo gia
+N: Lần đầu tiên, hai con khỉ không nói cùng một câu. Cả hai đều im.
+~ 1.2
+! mcu ngo
+N: Một con im, vì không muốn kể.
+~ .8
+! mcu gia
+N: Một con im, vì năm trăm năm ấy nó có nghe thấy gì đâu.
+~ 1.2
+! full ly
+N: Mà im thì ai nghe ra được là im kiểu nào. Thiên Vương thở dài, sai lính mở cổng.
+~ 2.2
 # Hồi bốn · Hỏi thầy
 ## Thầy cũng không biết
 == Nhà người bán cơm | lt:K03 | dusk | O49 | 8
@@ -572,6 +632,17 @@ NGO: Còn lúc ông ấy để phần cơm thì sao?
 ~ 1.4
 ! cu gia
 N: Con khỉ thứ hai ngẩn ra. Người ta để phần cơm cho nhau thì không nói gì cả. Nên nó không nghe thấy.
+~ 1.2
+GIA be: Ta ăn mất rồi.
+~ 1
+! mcu ngo
+NGO: Có mặn không?
+~ .6
+! mcu gia
+GIA: Mặn.
+~ .6
+! two gia ngo
+NGO: Thế thì đúng là ông ấy nấu.
 ~ 2.4
 # Hồi sáu · Cái bát
 ## Bốn loài khỉ

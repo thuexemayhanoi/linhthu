@@ -130,6 +130,41 @@ BAT: Kể không hay thì sao?
 THO: Thì cậu ấy đốt râu tôi —
 BAT: Thôi. Em không đi đâu.
 ~ 2
+== Chuyện kể trước giờ ngủ | lt:K09 | night | O49 | 8
+p L10@.1,.5
+@ hong L1 nghi ngoi >tho ; tho R1 lo ngoi >hong
+sfx P020*.4 P083*.3
+! two hong tho
+N: Trong động Hỏa Vân, tối nào cũng có một ông thổ địa bị gọi vào kể chuyện.
+THO: Ngày xửa ngày xưa, có một ông bố đi cày…
+HONG: Rồi ông ấy có về không?
+THO: Dạ có. Tối nào cũng về ạ.
+~ .8
+! mcu hong
+HONG gian: Nói dối! Bố gì mà tối nào cũng về?
+~ .8
+! mcu tho
+N: Ông thổ địa sờ râu. Râu chỉ còn có một nửa.
+THO run: Dạ… thế thì, thỉnh thoảng ông ấy mới về ạ.
+~ .8
+! mcu hong
+HONG: Thỉnh thoảng là mấy hôm?
+~ .6
+! mcu tho
+THO: Cậu muốn mấy hôm ạ?
+~ 1.4
+! cu hong
+N: Đứa bé xòe bàn tay ra đếm. Đếm xong, nó cụp bớt đi hai ngón.
+~ 1
+HONG be: Ba hôm. Ba hôm về một lần cũng được.
+~ 1.4
+! two hong tho
+THO: Thế… hôm nào về thì ông ấy làm gì ạ?
+HONG: Thì ngồi ăn cơm. Hỏi làm gì, kể đi!
+~ .8
+! full tho
+N: Ông thổ địa kể tiếp. Đêm ấy bộ râu của ông không bị làm sao cả.
+~ 2
 # Hồi hai · Lửa Tam Muội
 ## Năm cái xe
 == Cửa động Hỏa Vân | lt:I04 | day | O28 | 5
@@ -588,6 +623,44 @@ QUAN: Cả đêm.
 ~ 1.4
 ! full hong
 N: Từ lúc ấy nó lạy chậm hẳn lại. Đường ra Nam Hải ba ngàn dặm. Tự nhiên thấy ngắn.
+~ 2.4
+== Đêm đầu tiên bên bờ biển | lt:I05 | night | O49 | 8
+@ hong L1 lo ngoi >quan ; quan R1 nghiem ngoi >hong
+sfx P015*.5 P030*.3
+! two hong quan
+N: Nửa đêm, đứa bé giật mình thức dậy, ngồi bật lên, nhìn quanh. Người vẫn ngồi đấy.
+~ .8
+HONG: Ngài không ngủ à?
+QUAN: Ta bảo ngồi thì ta ngồi.
+~ 1
+! mcu hong
+HONG: Ngài có biết kể chuyện không?
+~ .6
+! mcu quan
+QUAN: Con kể đi. Ta nghe.
+~ .8
+! mcu hong
+HONG ngac: Con kể á?
+~ .8
+N: Ba trăm năm nay nó bắt người ta kể cho nó nghe. Chưa ai bảo nó kể bao giờ.
+~ 1.2
+HONG: Ngày xửa ngày xưa… có một thằng bé, nó nấu cơm.
+~ .8
+! two hong quan
+QUAN: Nấu có ngon không?
+HONG: Chưa ai ăn, nên không biết.
+~ 1.4
+! mcu quan
+QUAN: Rồi sao nữa?
+~ .8
+! mcu hong
+HONG: Rồi nó dọn mâm. Nó để thừa một cái bát, để mãi.
+~ 1.2
+! mcu quan
+QUAN: Mai con nấu nhé.
+~ 1.4
+! full hong
+N: Nó gật đầu. Rồi nó nằm xuống, ngủ một mạch tới sáng, không dậy nhìn thêm lần nào nữa.
 ~ 2.4
 # Hồi năm · Người trong mâm cơm
 ## Ai ngồi ghế đá

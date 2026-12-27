@@ -285,6 +285,35 @@ NGO: Tối thế này sao chú biết đường?
 ! mcu bat
 BAT: Em nhìn trên trời.
 ~ 2.4
+== Cái hố | lt:I04 | night | O36 | 8
+@ ngo R1 ngu dung ; bat OL lo dung
+sfx P073*.8
+! mcu ngo
+BAT vong: Ối!
+~ .8
+NGO: Chú đâu rồi?
+BAT vong: Em ở dưới này. Có cái hố.
+NGO: Sao không bảo là có hố!
+BAT vong: Thì em vừa bảo đấy thôi!
+~ 1
+@ ngo quyviet
+! full ngo
+N: Ngộ Không quỳ xuống, thò tay mò mẫm. Anh sờ thấy một cái tai rất to, bèn nắm lấy, kéo.
+~ .6
+BAT vong: Đau! Tai em!
+NGO: Thế kéo chỗ nào?
+BAT vong: Kéo tay! Ai lại đi kéo tai!
+~ .8
+sfx P077*.5
+@ bat ->L1 lo ngoi t=1.6 >ngo
+~ .8
+! two bat ngo
+N: Lên tới nơi, hai người ngồi thở. Hóa ra người không nhìn thấy đường, cũng kéo được người nhìn thấy đường.
+~ 1.2
+@ bat vui ngoi
+@ ngo vui ngoi
+N: Rồi tự nhiên cả hai cùng cười. Nửa tháng đi với nhau, giờ họ mới cười chung một chuyện.
+~ 2
 == Ánh đèn ven rừng | lt:I02 | night | O49 | 7
 @ gia R1 nghi dung hold=L09 >ngo ; bat L1 lo dung ; ngo L3 dau dung ; chau R3 nghi dung
 sfx P035*.5 P107*.3
@@ -320,7 +349,7 @@ NGO: Có con lợn đang đói.
 ~ 2
 ## Đêm nhắm mắt
 == Cô bé dạy nhìn bằng tay | lt:K03 | night | O49 | 7
-@ chau L1 vui ngoi >ngo ; ngo R1 nghi ngoi
+@ chau L1 vui ngoi >ngo ; ngo R1 ngu ngoi
 sfx P030*.3
 ! two chau ngo
 CHAU: Chú sờ xem cái này là cái gì?
@@ -335,8 +364,35 @@ N: Ngộ Không lần theo mép bát. Mắt lửa nhìn thấu đá, mà chỗ m
 ~ 1
 NGO: Thầy ta cũng hay cầm cái bát mẻ.
 ~ 2.2
+== Người thắng trận | lt:K09 | night | O49 | 6
+p L08@-1.4,.3 L08@1.4,.3 L10@.1,.5
+@ chon L1 nghi dungnhin >tieu ; tieu R1 lo dung >chon
+sfx P003*.4 P151*.3
+! two chon tieu
+N: Cũng đêm ấy, trong động Hoàng Phong, con chồn thắng trận mà không ngủ được.
+CHON: Con khỉ mù thật rồi chứ?
+TIEU: Dạ, mù rồi ạ.
+CHON: Mù thì nó nhìn thấy gì?
+~ .8
+! mcu tieu
+TIEU: Chắc là… thấy tối ạ. Tối như lúc đại vương thổi.
+~ 1.2
+! mcu chon
+N: Con chồn kéo cái đèn lại gần thêm một chút.
+~ .8
+CHON: Nó đi một mình à?
+~ .6
+! mcu tieu
+TIEU: Không ạ. Có con lợn dắt. Hai đứa vừa đi vừa cãi nhau.
+~ 1.4
+! mcu chon
+CHON: Cãi nhau à?
+~ 1
+! full chon
+N: Quanh nó có hai mươi ngọn đèn, không ngọn nào cãi lại câu gì. Nó ngồi nhìn đèn tới sáng.
+~ 2.2
 == Hai anh em trong bóng tối | lt:K03 | night | O49 | 6
-@ ngo L1 nghi ngoi ; bat R1 lo ngoi >ngo
+@ ngo L1 ngu ngoi ; bat R1 lo ngoi >ngo
 sfx P030*.5
 ! two ngo bat
 NGO: Chú Lợn. Chú ngủ chưa?
@@ -391,6 +447,28 @@ NGO: Hết rồi.
 ~ 1.2
 ! mcu bat
 BAT: Sao anh lại nhai tờ giấy?
+~ 2
+== Nhắm mắt đi lại | lt:I04 | day | O50 | 7
+@ ngo L1 ngu dung ; bat R1 nghi dung >ngo
+sfx P055*.4 P066*.4
+! two bat ngo
+N: Trên đường quay lại núi, đang đi thì Ngộ Không nhắm mắt.
+BAT: Anh lại đau à?
+NGO: Không. Ta thử xem. Chỗ này có vũng nước.
+BAT: Bên trái.
+NGO: Ừ. Bên trái.
+~ 1
+! mcu ngo
+N: Anh đi từng bước. Chỗ hòn đá thì nhấc cao chân. Chỗ cái hố thì vòng ra. Hôm qua tối đen, mà sao nhớ rõ thế.
+~ 1
+N: Bao nhiêu năm mở mắt đi đường, anh có nhớ được con đường nào đâu.
+~ 1.4
+@ ngo vui dung
+! two bat ngo
+BAT: Anh mở mắt ra đi. Có người nhìn kìa.
+NGO: Ai nhìn?
+~ .8
+BAT: Em.
 ~ 2
 # Hồi bốn · Người giữ gió
 ## Hỏi đường
@@ -605,6 +683,32 @@ NGO: Có người dắt.
 ! mcu bat
 N: Bát Giới nhìn lên trần động, huýt sáo.
 ~ 2.2
+== Cái bát mẻ | lt:K09 | night | O50 | 8
+p L08@-1.9,-.4 L08@2,-.4 L53@.1,.6*1.3
+@ ngo L1 ngu ngoi ; thay R1 vui ngoi >ngo ; bat R3 vui ngoi
+sfx P118*.4 P022*.3
+! two ngo thay
+N: Tối ấy thầy trò nấu cơm ngay trong động. Xới xong, Ngộ Không nhắm mắt, sờ một vòng quanh từng cái miệng bát.
+~ .6
+BAT: Anh tìm cái gì đấy?
+NGO: Tìm chỗ mẻ.
+~ 1
+@ ngo vui ngoi >thay
+! mcu ngo
+N: Anh đưa cho thầy cái bát lành.
+~ .6
+! mcu thay
+THAY: Mọi khi ta dùng cái kia cơ mà.
+~ .5
+! mcu ngo
+NGO: Cái kia con mượn.
+~ 1.4
+! mcu bat
+BAT: Thế bát của em thì sao?
+~ .5
+! mcu ngo
+NGO: Bát của chú to nhất rồi còn gì.
+~ 2
 == Lính chuột ở lại | lt:K09 | night | O50 | 8
 p L10@.2,.5
 @ tieu C buon dung ; ngo L2 vui dung >tieu ; thay R2 vui dung >tieu
