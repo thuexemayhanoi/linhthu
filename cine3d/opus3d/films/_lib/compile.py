@@ -439,6 +439,8 @@ PH = float(meta['phut']) if meta.get('phut') else None   # phut: đích thời l
 NEED = (PH * .96 if PH else float(meta.get('mindur', 12.05))) * 60 - endt
 if NEED > 0 and GX < .71:
     g2 = min(.86, GX + NEED / (len(lines) + 2 * len(scenes)) + .004); os.environ['GAPX'] = f'{g2:.4f}'; os.execv(sys.executable, [sys.executable, *sys.argv])
+for q in shots:   # con thú treo ngược: mặt ở dưới, thân ở trên, nên cỡ ms để trống nửa dưới khung → thay bằng mcu
+    if q.get('type') == 'ms' and len(q.get('subj') or []) == 1 and any(k['scene'] == q['scene'] and k['t0'] <= q['t0'] + .05 < k['t1'] and k.get('pose') == 'treonguoc' for k in tracks.get(q['subj'][0], [])): q['type'] = 'mcu'
 F = {'title': meta['title'], 'kicker': meta.get('kicker', 'Cổ tích Việt Nam · Hoạt hình 3D'), 'slug': meta['slug'], 'seed': int(meta.get('seed', 1)), 'west': meta.get('west') == '1', 'troopCol': meta.get('troop'), 'end': meta.get('end'), 'dur': endt, 'fps': FPS,
      'cast': {k: {'type': c['type'], 'animal': c.get('animal', False), 'over': c['over'], 'voice': c['voice'], **{x: c[x] for x in ('lt', 'ng') if x in c}} for k, c in cast.items()}, 'scenes': scenes, 'shots': shots, 'tracks': {k: v for k, v in tracks.items() if v}, 'lines': lines, 'fx': fxs, 'props': props, 'crowd': crowds}
 if LTF: F.update(sfx=sfx, kenh='Chuyện Linh Thú', **({'ma': meta['ma']} if meta.get('ma') else {}), **({'phut': PH} if PH else {}))

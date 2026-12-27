@@ -623,6 +623,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - M40 Hoa trời hóa mào gà
 - M41 Trăng giấy, đũa hóa tiên nữ
 - M42 Khói đen quấn
+- M43 Bóng tách khỏi thân
 
 **Giọng (8)**
 - N31 Giọng thú nhỏ lanh lợi

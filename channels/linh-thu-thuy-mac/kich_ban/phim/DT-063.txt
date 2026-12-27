@@ -1,0 +1,439 @@
+title: Thân|Rừng không có Hổ|Khỉ làm vua
+slug: dt-063
+ma: DT-063
+phut: 12
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+khi | lt:D63 | N27 | Khỉ,con khỉ |
+ho | lt:D58 | N21 | Hổ,con hổ |
+lon | lt:D66 | N28 | Lợn Lòi,con lợn lòi | v.gam=.2
+san | ng:F03/G12/H12 | N03 | người thợ săn | v.speed=.93 v.gam=.2
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.2
+== @intro | lt:I02 | night | O42 | 1
+@ khi C nghiem ngoi
+# Hồi một · Ngọn đèn thứ mười
+## Vua bị treo ngược
+== Giữa rừng sâu | lt:I02 | night | O05 | 4
+p L127@-1.9,-2.1 L09@2.3,-.5
+@ ho .9,-1.7 gian treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -.55,-2.1 y=2.42 nghi ngoi >ho
+sfx P031*.8 P137*.5
+! full ho
+N: Vua của cả khu rừng đang bị treo ngược. Bốn chân chổng lên trời, trong một túi lưới, giữa đêm.
+~ .8
+N: Nó gầm từ chập tối. Cả rừng đều nghe thấy, và cả rừng nằm im, giả vờ ngủ.
+! two khi ho
+KHI: Đừng giãy nữa. Lưới này càng giãy càng siết.
+HO: Gỡ ra.
+KHI cuoi: Ơ hay. Vua mà cũng phải nhờ à?
+HO gian: Gỡ.
+KHI ranh: Gỡ thì ta được cái gì?
+~ .8
+! cu ho
+HO: Ta nợ ngươi.
+! mcu khi
+KHI: Hổ nợ thì ai dám đòi.
+! two khi ho
+HO gian: Ngươi xuống đây.
+KHI: Thôi, ở trên này mát hơn, lại trông thấy rõ mặt vua.
+~ .8
+! full khi
+N: Con khỉ nói liến thoắng, nhưng nó không trèo xuống. Nó ngồi ở cành ấy từ chập tối. Nó trông thấy cái lưới sập, và nó không kêu một tiếng nào.
+~ .8
+! cu ho
+HO: Sao không kêu?
+~ 1
+! mcu khi
+KHI lo: Ta… ta đang bận ăn.
+## Người ta đi khoe
+== Mỏm đá của Hổ | lt:I04 | night | O40 | 2
+@ ho C nghiem ngoi ts=vuong:1,sang:0
+sfx P001*.5
+! full ho
+N: Con hổ này có một cái tật. Đêm nào nó cũng ra mỏm đá, đếm đủ chín ngọn đèn dưới làng rồi mới ngủ. Ai đã xem chuyện con Hổ thì còn nhớ.
+N: Dưới làng người ta cũng biết. Họ quý nó lắm, nên họ đem chuyện ấy đi khoe khắp nơi. Và có kẻ đã nghe.
+~ .8
+@ ho nghi dung
+! mcu ho
+HO be: Tám. Chín.
+~ 1
+HO nghi: Mười?
+! full ho
+N: Ngọn thứ mười ở giữa rừng, chỗ không có nhà ai. Con hổ tưởng có người lạc. Nó đi xuống xem.
+## Ba lá bùa
+== Giữa rừng sâu | lt:I02 | night | O05 | 4
+p L127@-1.9,-2.1 L09@2.3,-.5
+@ ho .9,-1.7 gian treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -.55,-2.1 y=2.42 nghi ngoi >ho
+fx M31@ho
+sfx P147*.6
+! full ho
+N: Dưới ngọn đèn không có ai lạc cả. Chỉ có một tấm lưới, trên miệng lưới buộc ba lá bùa.
+N: Bùa ấy ăn bóng. Ai gỡ một lá thì phải để lại một cái bóng. Mà người ta sinh ra, ai cũng chỉ có một.
+~ 1
+fx -
+! two khi ho
+KHI vui: Thôi, vua cứ nghỉ cho khỏe. Rừng không có hổ thì khỉ làm vua vậy.
+HO: Ngươi?
+KHI: Ta có cả đàn cơ mà! Bầy khỉ đồi Đông đấy. Ngươi không nghe thấy à?
+~ 1
+! cu ho
+HO: Có nghe.
+# Hồi hai · Vua một đêm
+## Lạnh thế này
+== Mỏm đá của Hổ | lt:I04 | night | O36 | 2
+@ khi C vui ngoi
+sfx P001*.6
+! full khi
+N: Nó leo lên mỏm đá, ngồi vào đúng chỗ con hổ vẫn ngồi. Rồi nó bắc tay làm loa, gọi về phía đồi Đông.
+@ khi vui voi
+KHI vong: Cả nhà ơi! Ta làm vua rồi!
+sfx P157*.8 P045*.4
+~ 1.2
+N: Từ đồi Đông có đến mấy giọng khỉ đáp lại. Giọng già, giọng trẻ, giọng con nít. Cả rừng không ai lạ gì cái bầy ấy, tối nào chúng nó cũng gọi nhau.
+@ khi L2 nghi ngoi >lon ; lon OR nghi dung >khi
+@ lon ->R3 nghi >khi
+sfx P043*.7
+! two khi lon
+LON: Tâu vua mới. Ngoài suối có cái gì nó kêu.
+KHI: Kêu thì cứ để nó kêu.
+LON: Vua cũ thì đi xem ạ.
+KHI ngac: Đi xem? Tối thế này?
+LON: Đêm nào cũng đi. Vừa đi vừa lẩm bẩm.
+KHI: Lẩm bẩm gì?
+! mcu lon
+LON: Một, hai, ba. Đếm tới chín, xong lại đếm từ đầu.
+KHI: Sao cái gì cũng tới tay vua thế nhỉ?
+LON: À, con hoẵng ở bìa rừng lạc mất con, vua cũ hẹn tối nay đi tìm hộ.
+KHI: Tìm trong cái chỗ tối om kia á?
+~ 1
+! two khi lon
+KHI: Hay là… ông ấy sợ?
+LON ngac: Vua thì sợ cái gì ạ?
+@ lon ->OR nghi
+~ .6
+! full khi
+N: Con lợn đi rồi. Mỏm đá cao nhất rừng, gió lùa bốn phía, nhìn đâu cũng tối. Con khỉ khoanh tay lại. Nó chưa nghe ai kể là làm vua thì lạnh thế này.
+~ 1
+## Nghe đỡ tối
+== Giữa rừng sâu, nửa đêm | lt:I02 | night | O18 | 4
+p L127@-1.9,-2.1
+@ ho .9,-1.7 lo treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -1.1,-.3 y=0 ranh dung >ho
+sfx P074*.5 P030*.3
+! two khi ho
+N: Nửa đêm, ngọn đèn mồi cạn dầu, tắt phụt. Con khỉ quay lại.
+KHI: Vua mới tới thăm vua cũ đây. Này. Ngươi run đấy à?
+HO: Không.
+KHI: Run rung cả cây đây này.
+~ 1.2
+! cu ho
+HO be: Tối quá.
+~ 1.6
+! mcu khi
+N: Con khỉ há miệng định cười. Rồi nó không cười.
+@ khi nghiem khom
+sfx P022*.4
+p L09@.2,-.1
+! full khi
+N: Nó mò dưới đất tìm cái đèn, vét chỗ dầu cặn, thổi phù phù cho tới khi bấc đỏ lên.
+@ khi hien dung >ho
+! two khi ho
+KHI: Đấy. Có đèn rồi. Đừng kể với ai là ta làm.
+HO: Đừng kể với ai.
+~ 1
+HO: Đàn ngươi đâu?
+KHI lo: Ngủ. Ngủ hết rồi.
+HO: Gọi ra đây.
+KHI: Chúng nó sợ hổ. Với lại đông lắm, ồn ào —
+HO: Toàn một giọng.
+~ 2
+! cu khi
+N: Tai hổ thính lắm. Đêm nào nó cũng nghe bầy khỉ đồi Đông gọi nhau. Ông khỉ già, cô khỉ trẻ, thằng khỉ con. Đều chung một cổ họng.
+~ 1.2
+KHI buon: Ngươi biết từ bao giờ?
+! cu ho
+HO: Lâu rồi.
+KHI: Thế sao không nói?
+~ 1.2
+HO be: Nghe đỡ tối.
+~ 1.8
+! two khi ho
+KHI: Ta cứ tưởng ngươi ghét ồn.
+HO: Ghét.
+KHI: Ghét mà vẫn nghe?
+HO: Ghét tối hơn.
+~ 1.2
+# Hồi ba · Cái lưới ấy ta biết
+## Năm nó còn bé
+== Gốc cây năm ấy | lt:I02 | night | O19 | 8
+p L127@-1.9,-2.1 L09@1.4,-.6
+@ khi -.55,-2.1 y=2.42 buon ngoi
+sfx P058*.5 P005*.4
+! full khi
+KHI: Cái lưới này ta biết.
+N: Năm nó còn bé, cũng có một ngọn đèn treo giữa rừng như thế. Cả đàn rủ nhau xuống xem. Riêng nó tham quả, còn ngồi lại trên cây.
+~ .8
+@ khi so ngoi
+! mcu khi
+N: Nó trông thấy lưới sập. Nó không kêu. Nó bịt miệng, ngồi im tới sáng.
+~ 1.4
+! est
+N: Sáng ra dưới gốc cây không còn ai. Chỉ còn ngọn đèn.
+~ 1
+== Đồi Đông dưới trăng | lt:I03 | night | O32 | 3
+@ khi C buon ngoi
+fx M14
+sfx P002*.5
+! full khi
+N: Từ đấy nó ở một mình. Có đêm trăng tròn, buồn quá, nó gọi bừa một câu.
+KHI vong: Bác Cả ơi!
+~ .8
+@ khi ngac phanthan
+fx M14 M43@khi*.17
+sfx P127*.7 P126*.5
+! full khi
+N: Cái bóng dưới chân nó đứng dậy. Đứng dậy rồi gãi đầu, đúng cái kiểu của bác Cả ngày trước.
+~ 1.2
+@ khi vui reo
+fx M14 M43@khi*.5
+N: Nó gọi thêm chị Hai. Gọi thêm thằng Út. Phép ấy chẳng có thầy nào dạy. Nhớ quá thì tự biết.
+~ 1.4
+## Chào cả nhà
+== Giữa rừng sâu, quá nửa đêm | lt:I02 | night | O42 | 4
+p L127@-1.9,-2.1 L09@1.6,.2
+@ ho .9,-1.7 nghi treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -1.1,-.2 y=0 hien dung >ho
+fx M43@khi*.5
+sfx P126*.4
+! full khi
+KHI: Giới thiệu với ngươi. Đây là bác Cả, đi đâu cũng ngoái lại đếm người.
+KHI: Đây là chị Hai, mắng ai cũng mắng rất to. Còn thằng này là thằng Út, hay khóc nhè.
+~ 1.4
+! cu ho
+HO: Chào cả nhà.
+~ 1.6
+! full khi
+N: Ba cái bóng cúi đầu chào lại. Lâu lắm rồi mới có người chào chúng nó.
+~ 1
+fx -
+! two khi ho
+KHI: Ngươi đừng nhìn ba lá bùa nữa. Ta không gỡ đâu.
+HO: Ừ. Đừng gỡ.
+KHI ngac: Ngươi bảo gì cơ?
+HO: Còn bóng thì giữ.
+~ 1.6
+HO: Về đi. Sắp sáng.
+@ khi -.55,-2.1 y=2.42 buon ngoi
+! full khi
+N: Con khỉ trèo lên cây. Vẫn cành ấy, vẫn chỗ ngồi ấy. Dưới đường đã có tiếng chân người.
+~ 1
+## Người đặt đèn
+== Giữa rừng sâu, lúc gần sáng | lt:I02 | night | O28 | 4
+p L127@-1.9,-2.1 L09@1.6,.2
+@ ho .9,-1.7 gian treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -.55,-2.1 y=2.42 so ngoi ; san OR nghiem dung
+@ san ->R3 nghiem >ho
+sfx P066*.8 P005*.5
+! full san
+N: Người thợ săn tới, thong thả, như người đi thăm ruộng.
+! two ho san
+SAN: Chín ngọn rồi mà vẫn tham. Thêm một ngọn là xuống ngay.
+HO: Đèn giả.
+SAN cuoi: Đèn thật chứ. Chỉ có cái nhà là không có.
+~ 1
+SAN: Dưới làng họ khoe hết với ta. Khoe cả chỗ ngươi vẫn ngồi.
+HO: Làng có biết đâu.
+SAN: Cả rừng sợ ngươi, thế mà chỉ một cái đèn bằng nắm tay là ngươi chui vào túi ta.
+~ .8
+! mcu san
+SAN: Bẫy này mỗi mùa ta treo một chỗ. Có năm được cả một đàn khỉ.
+~ 1.6
+! cu khi
+N: Hai tay con khỉ đang bịt miệng.
+~ 1.4
+N: Nó bỏ tay xuống.
+@ khi gian reo
+sfx P045
+! thap khi
+KHI het: Này! Năm ấy ngươi còn sót một con!
+~ .8
+@ san ngac dung >khi
+! mcu san
+SAN ngac: Ở đâu ra —
+# Hồi bốn · Gỡ
+## Bóng khỉ đầy rừng
+== Rừng đầy bóng khỉ | lt:I02 | night | O31 | 6
+@ khi XL gian phanthan ; san OL gian chay
+@ san ->R2 gian chay t=4
+fx M43@khi
+sfx P157 P045*.7 P005*.6
+! full khi
+N: Trăng đang tròn. Bóng khỉ nhảy xuống từ cành nọ, chui ra từ bụi kia, chỗ nào cũng khẹc khẹc.
+@ san gian aim >khi
+! ms san
+SAN: Con nào là thật? Con nào —
+sfx P102
+~ .6
+! full khi
+N: Mũi tên xuyên qua một cái bóng. Cái bóng gãi đầu, rồi bỏ chạy. Vừa chạy vừa ngoái lại.
+@ san ->OR gian chay t=3
+sfx P070*.7
+! track san
+N: Người thợ săn đuổi theo nó. Bác Cả ngày trước chạy cũng thế, cứ phải ngoái lại xem có đứa nào bị rớt.
+~ .8
+## Để đấy
+== Giữa rừng sâu, lúc gần sáng | lt:I02 | night | O17 | 4
+p L127@-1.9,-2.1 L09@1.6,.2
+@ ho .9,-1.7 ngac treonguoc ts=vuong:1,sang:0,luoi:1,bua:3 yaw=80 ; khi -.75,-1.1 y=0 nghiem goluoi >ho
+fx M43@khi*.5
+sfx P074*.5
+! two khi ho
+HO: Ngươi làm gì?
+KHI nghiem: Im cho ta gỡ.
+~ .8
+KHI be: Bác Cả ơi. Bác về trước nhé.
+@ ho ts=vuong:1,sang:0,luoi:1,bua:2
+fx M43@khi*.34
+sfx P116 P128*.6
+~ 1.4
+! full khi
+N: Lá bùa thứ nhất cháy thành tro. Một cái bóng gãi đầu, rồi không còn ở đấy nữa.
+! mcu khi
+KHI be: Chị Hai. Em xin lỗi chị nhé.
+@ ho ts=vuong:1,sang:0,luoi:1,bua:1
+fx M43@khi*.17
+sfx P116 P128*.6
+~ 1.6
+! two khi ho
+N: Tới lá thứ ba thì tay nó không nhấc lên được. Chỉ còn thằng Út.
+~ 1
+HO: Để đấy.
+KHI: Nhưng lưới vẫn chưa —
+HO: Để nó lại.
+~ 1.8
+! full khi
+N: Thằng Út hay khóc nhất nhà. Cái bóng bé tí ấy tự đi ra, kiễng chân lên, rồi tự tay bóc lá bùa cuối cùng.
+@ ho ts=vuong:1,sang:0,luoi:1,bua:0
+fx -
+sfx P116 P126*.7
+~ 2
+! cu khi
+N: Lần này nó không khóc.
+~ 1.6
+## Để đèn lại
+== Giữa rừng sâu, trời hửng | lt:I02 | dawn | O28 | 4
+p L127@-1.9,-2.1 L09@1.6,.2
+@ ho L1 nghiem dung ts=vuong:1,sang:0 ; khi L3 buon ngoi ; san OR gian dung
+@ san ->R3 gian >ho
+sfx P073 P066*.7
+! full ho
+N: Túi lưới rơi xuống như cái áo rách. Con hổ đứng dậy, rũ lông.
+! two ho san
+SAN gian: Đứng lại! Con hổ ấy là của —
+@ ho gian gamrung
+fx M20
+sfx P031 P135 P004
+! thap ho
+~ 1.6
+@ san so scared >ho
+N: Nó chỉ gầm một tiếng. Lá trên cây rụng sạch.
+! two ho san
+SAN so: Đừng ăn thịt ta! Ta xin —
+@ ho nghiem dung >san
+HO: Về đi.
+SAN: Vâng. Vâng, ta về ngay.
+~ .6
+HO: Để đèn lại.
+SAN ngac: Cái đèn này á?
+HO: Có người dùng.
+~ 1.4
+# Hồi năm · Thứ chín
+## Có người ơi lại
+== Đồi Đông dưới trăng | lt:I03 | night | O42 | 3
+@ khi C buon ngoi
+fx M14
+sfx P002*.4
+! full khi
+N: Tối hôm sau, con khỉ ra đồi, gọi như mọi tối.
+KHI vong: Bác Cả ơi!
+~ 2
+KHI vong: Chị Hai ơi!
+~ 2
+! ms khi
+N: Trăng sáng lắm. Dưới chân nó có đúng một cái bóng, và cái bóng ấy ngồi im.
+~ 1
+@ ho OR nghiem di ts=vuong:1,sang:0 >khi
+@ ho ->R3 nghiem di >khi
+! cu khi
+KHI nghen: Út ơi.
+~ 1.8
+@ ho nghiem ngoi >khi
+! cu ho
+HO: Ơi.
+~ 2.4
+! two khi ho
+N: Giọng trầm, to đùng, chẳng giống thằng Út tí nào.
+~ 1
+KHI: Ngươi có phải thằng Út đâu.
+HO: Ừ. Gọi lại đi.
+~ 2
+## Đợi người nhà
+== Cổng trời | lt:I14+J13 | day | O10 | 7
+@ bach L2 nghi dung >ho ; ho R1 nghiem ngoi ts=vuong:1,sang:0 >bach
+sfx P112*.6
+! two bach ho
+N: Ngày trời chọn mười hai con giáp, Hổ về thứ ba. Về rồi mà nó không vào. Nó ngồi chắn ngay giữa cổng.
+BACH: Ngươi còn đợi gì nữa?
+HO: Người nhà.
+BACH: Nhà ngươi có ai đâu?
+HO: Có con khỉ.
+BACH cuoi: Hổ với khỉ thì họ hàng kiểu gì?
+~ 1
+! cu ho
+HO: Nó gọi, ta ơi.
+~ 1.6
+! full ho
+N: Thỏ vào, Rồng vào. Tới con thứ tám vào xong thì trời đã xế.
+! two bach ho
+BACH: Lão phải đóng cổng đây. Người nhà ngươi đông không?
+HO: Một.
+~ .8
+@ khi WC lo di >C
+@ khi ->C lo di >ho
+! full khi
+N: Con khỉ đi chậm, vì dọc đường nó cứ ngoái lại, xem có ai đi theo không. Nhà nó đi đường vẫn thế.
+@ khi C lo dung >bach
+! two bach khi
+BACH vong: Thân! Khỉ. Đứng thứ chín.
+BACH nghi: Đi có một mình thôi à?
+~ 1.2
+! mcu khi
+KHI buon: Vâng. Trước thì con có —
+! cu ho
+HO: Hai.
+~ 2
+! full khi
+N: Con khỉ nhìn sang. Con hổ đang nhìn đi chỗ khác.
+~ .8
+! two bach khi
+BACH cuoi: Ừ, lão đếm nhầm. Hai. Thôi, dắt nhau vào cho lão còn đóng cổng.
+~ 1
+== Mỏm đá của Hổ | lt:I04 | night | O40 | 2
+p L09@.1,.35
+@ ho R1 nghiem ngoi ts=vuong:1,sang:0 ; khi L1 vui ngoi
+sfx P001*.3 P030*.3
+! two khi ho
+N: Chuyện hổ mắc lưới, khỉ gỡ ra, rồi hổ mang ơn mà xin cho khỉ một chỗ, dân gian Trung Hoa vẫn kể.
+N: Còn ngọn đèn thứ mười với mấy cái bóng là phần kênh Chuyện Linh Thú kể thêm.
+KHI: Tám. Chín. Đủ rồi, đi ngủ.
+HO: Mười.
+KHI ngac: Mười ở đâu ra?
+~ 1
+! ins L09
+N: Con hổ hất đầu về phía cái đèn đặt giữa hai đứa.
+~ 1.6
+! full khi
+N: Về sau người ta hay nói, rừng không có hổ thì khỉ làm vua. Nói thế là chưa hỏi con khỉ. Nó làm thử một đêm, lạnh quá, nó trả rồi.
+~ .8
+! est
+N: Đêm qua rừng mà nghe tiếng khỉ gọi, bạn thử lắng tai xem. Có giọng nào trầm trầm ơi lại thì đừng sợ. Người nhà nó đấy.
+~ 1.4

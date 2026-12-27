@@ -514,7 +514,7 @@
 "N30":{"ten": "Đường Tăng", "toc": 0.9},
 "D56":{"ten": "Chuột", "phim": "DT-056", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "dungngong", "omhat", "lon", "nhay", "ruaMat", "noi", "bam"], "co": [0.26, 0.44, 1.16]},
 "D57":{"ten": "Trâu", "phim": "DT-056, DT-057", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "keocay", "gamco", "nhailai", "huc", "boi", "noi"], "co": [1.18, 1.51, 2.76]},
-"D58":{"ten": "Hổ", "phim": "DT-058, DT-063, DT-075", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "khacvach", "gamrung", "voimoi", "quyxuong", "hoc", "noi", "treoluoi"], "co": [0.62, 1.57, 3.65]},
+"D58":{"ten": "Hổ", "ta": "Trong túi lưới: ts=vuong:1,sang:0,luoi:1,bua:3 đi với treonguoc.", "phim": "DT-058, DT-063, DT-075", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "khacvach", "gamrung", "voimoi", "quyxuong", "hoc", "noi", "treoluoi", "treonguoc"], "co": [0.62, 1.57, 3.65]},
 "D59":{"ten": "Mèo", "phim": "DT-056, DT-058, DT-059, DT-065", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "lietm", "vuonvai", "congLung", "ngutron", "rinhmoi", "dung2", "noi", "nhayvo"], "co": [0.24, 0.82, 1.26]},
 "D60":{"ten": "Rắn có bốn chân", "phim": "DT-061", "dongtac": ["bay", "luon", "bo", "di", "cuon", "ngoc", "quan", "ngu", "gam", "dung", "luoi", "matchan", "truon", "ngocdau", "noi"], "co": [0.73, 0.51, 3.19]},
 "D61":{"ten": "Ngựa có cánh", "phim": "DT-062", "dongtac": ["dung", "di", "chay", "vo", "ngoi", "nam", "ngu", "gam", "ngoai", "cui", "chom", "cao", "rinh", "baytroi", "xoecanh", "hivang", "phi", "rungcanh", "khongcanh", "noi"], "co": [0.88, 1.78, 3.01]},
@@ -700,5 +700,6 @@
 "M39":{"ten": "Mặt trời mọc", "phim": "DT-064"},
 "M40":{"ten": "Hoa trời hóa mào gà", "phim": "DT-064"},
 "M41":{"ten": "Trăng giấy, đũa hóa tiên nữ", "phim": "DT-076"},
-"M42":{"ten": "Khói đen quấn", "phim": "DT-058, DT-065"}
+"M42":{"ten": "Khói đen quấn", "phim": "DT-058, DT-065"},
+"M43":{"ten": "Bóng tách khỏi thân", "phim": "DT-063", "ta": "Bóng đen viền sáng đứng dậy quanh chủ; M43@vai*.5 là ba cái, *.34 hai cái, *.17 một cái."}
 }
