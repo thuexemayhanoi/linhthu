@@ -306,7 +306,7 @@ N: Nó đi ra, đóng sập cửa. Lát sau có người đẩy vào một bó r
 # Hồi ba · Cát vàng
 ## Người biết mà không nói
 == Linh Sơn | lt:J19+I14 | dawn | O24 | 5
-@ phat BC nghiem ngoi ; ngo C lo quyviet >phat
+@ phat R1 nghiem ngoi >ngo ; ngo L2 lo quyviet >phat
 sfx P105*.5 P143*.4
 ! two ngo phat
 NGO: Nó là con gì? Ngài nhìn thấy hết, ngài nói con nghe đi.

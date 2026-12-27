@@ -642,7 +642,7 @@ N: Bát Giới sờ môi, không cãi được.
 SA: Có người bảo đừng lại gần, là muốn mình đi. Có người bảo đừng lại gần, là đã sợ sẵn rồi.
 ~ 2.2
 == Linh Sơn, nhiều năm sau | lt:J19+I14 | dawn | O24 | 5
-@ phat BC nghiem ngoi ; thay C nghiem quyviet >phat
+@ phat R1 nghiem ngoi >thay ; thay L2 nghiem quyviet >phat
 sfx P105*.6 P143*.4
 ! two phat thay
 N: Nhiều năm sau, Đường Tăng tới được Linh Sơn. Ông quỳ trước mặt Phật, thấy trên bàn tay ngài có một chấm nhỏ, bằng đầu tăm.
