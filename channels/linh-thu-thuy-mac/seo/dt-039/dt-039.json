@@ -3,13 +3,13 @@
  "film": "Bạch Xà và chiếc ô trong mưa Tây Hồ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Bạch Xà truyện: người trả ô khô áo giữa mưa Tây Hồ",
  "title_alternatives": [
   "Bạch nương tử và chiếc ô mượn trong mưa Tây Hồ",
   "Chàng Hứa cho mượn ô, ba hôm sau người trả vẫn khô áo"
  ],
- "description": "Bạch Xà truyện mở ra từ một chiếc ô đem trả giữa cầu, người cầm ô vẫn khô áo trong mưa.\nPhim kể chuyện Bạch nương tử và chàng Hứa làm thuê ở hiệu thuốc, cùng những điều chàng thấy mà không dám hỏi.\n\nBa hôm trước, Hứa Tiên cho một cô gái lạ mượn ô. Hôm nay cô đem trả, cụp ô giữa mưa mà vai áo vẫn khô. Cô buộc lại chiếc nan gãy, ngỏ lời cưới, rồi đưa chàng thỏi bạc làm lễ. Thỏi bạc ấy lại mang dấu kho quan. Khi thương một người còn giấu mình một chuyện, nên hỏi hay nên im lặng?\n\nSách cổ và dân gian ghi gì: Cảnh Thế Thông Ngôn quyển 28 của Phùng Mộng Long kể chuyện Bạch nương tử và chàng Hứa Tuyên gặp nhau trong mưa ở Tây Hồ, có chi tiết mượn ô. Các bản đời sau gọi chàng là Hứa Tiên.\n\nPhần kênh sáng tác: Người trả ô khô áo, mối chỉ buộc nan, góc nhìn theo chiếc ô và trận nước dâng trong phim là phần kênh thêm vào. Bản Cảnh Thế Thông Ngôn không có trận nước dâng Kim Sơn.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Cảnh Thế Thông Ngôn, quyển 28.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachXaTruyen #BachNuongTu #YeuQuai #ChuyenLinhThu",
+ "description": "Bạch Xà truyện mở ra từ một chiếc ô đem trả giữa cầu, người cầm ô vẫn khô áo trong mưa.\nPhim kể chuyện Bạch nương tử và chàng Hứa làm thuê ở hiệu thuốc, cùng những điều chàng thấy mà không dám hỏi.\n\nBa hôm trước, Hứa Tiên cho một cô gái lạ mượn ô. Hôm nay cô đem trả, cụp ô giữa mưa mà vai áo vẫn khô. Cô buộc lại chiếc nan gãy, ngỏ lời cưới, rồi đưa chàng thỏi bạc làm lễ. Thỏi bạc ấy lại mang dấu kho quan. Khi thương một người còn giấu mình một chuyện, nên hỏi hay nên im lặng?\n\nSách cổ và dân gian ghi gì: Cảnh Thế Thông Ngôn quyển 28 của Phùng Mộng Long kể chuyện Bạch nương tử và chàng Hứa Tuyên gặp nhau trong mưa ở Tây Hồ, có chi tiết mượn ô. Các bản đời sau gọi chàng là Hứa Tiên.\n\nPhần kênh sáng tác: Người trả ô khô áo, mối chỉ buộc nan, góc nhìn theo chiếc ô và trận nước dâng trong phim là phần kênh thêm vào. Bản Cảnh Thế Thông Ngôn không có trận nước dâng Kim Sơn.\n\nChương:\n0:00 Áo khô\n3:58 Bạc trong ô\n9:44 Bát úp\n13:28 Áo mặc nhờ\n18:25 Bát thứ tư\n21:38 Bắt rắn\n27:37 Trước khi mưa tạnh\n34:15 Khoảng sân trống\n\nNguồn: Cảnh Thế Thông Ngôn, quyển 28.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BachXaTruyen #BachNuongTu #YeuQuai #ChuyenLinhThu",
  "primary_keyword": "bạch xà truyện",
  "secondary_keywords": [
   "bạch nương tử",
@@ -54,8 +54,8 @@
   "cơn mưa hẹn trước",
   "đừng hỏi tên nàng"
  ],
- "thumb_nguon": "tam",
- "thumb_bo_cuc": "ben-dem-phai",
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -63,8 +63,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 40,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 2331.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Áo khô"
+  },
+  {
+   "start": 238,
+   "time": "3:58",
+   "title": "Bạc trong ô"
+  },
+  {
+   "start": 584,
+   "time": "9:44",
+   "title": "Bát úp"
+  },
+  {
+   "start": 808,
+   "time": "13:28",
+   "title": "Áo mặc nhờ"
+  },
+  {
+   "start": 1105,
+   "time": "18:25",
+   "title": "Bát thứ tư"
+  },
+  {
+   "start": 1298,
+   "time": "21:38",
+   "title": "Bắt rắn"
+  },
+  {
+   "start": 1657,
+   "time": "27:37",
+   "title": "Trước khi mưa tạnh"
+  },
+  {
+   "start": 2055,
+   "time": "34:15",
+   "title": "Khoảng sân trống"
+  }
+ ],
  "playlist": "Hung thú và yêu quái",
  "end_screen": [
   {
