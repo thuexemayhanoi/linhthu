@@ -1,0 +1,86 @@
+{
+ "id": "DT-086",
+ "film": "Thiên Bồng Nguyên Soái: trước khi là con lợn",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Thiên Bồng Nguyên Soái: Trư Bát Giới trước khi là con lợn",
+ "title_alternatives": [
+  "Tỉnh dậy trong chuồng, nghe thấy tiếng mình eng éc",
+  "Ông tướng thuộc tên từng ngôi sao"
+ ],
+ "description": "Thiên Bồng Nguyên Soái tỉnh dậy, thấy ấm, thấy mùi rơm, rồi nhìn xuống tay mình.\nHai cái móng. Chín tháng trước, dưới tay ông còn có tám vạn thủy quân.\n\nÔng coi giữ sông Ngân, thuộc tên từng ngôi sao một, mà chuyện ấy chẳng ai khen. Rồi có một bữa tiệc, mười chén rượu, và một tay áo ông không nên nắm. Xuống trần, ông làm rể nhà họ Cao, cày ba năm không nghỉ, cho tới hôm trời nổi gió.\n\nSách cổ và dân gian ghi gì: Trong Tây Du Ký, Bát Giới vốn cai quản sông Ngân, say rượu vô lễ với Hằng Nga nên bị đày, đầu thai nhầm vào chuồng lợn, rồi làm rể nhà họ Cao.\n\nPhần kênh sáng tác: Ngôi sao bé ở khúc quanh là kênh đặt vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThienBong #TruBatGioi #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "thiên bồng nguyên soái",
+ "secondary_keywords": [
+  "trư bát giới",
+  "hằng nga",
+  "cao lão trang",
+  "vì sao bát giới là lợn",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "thiên bồng nguyên soái là ai",
+  "vì sao trư bát giới thành lợn",
+  "bát giới và hằng nga",
+  "bát giới ở cao lão trang"
+ ],
+ "tags": [
+  "thiên bồng nguyên soái",
+  "cao lão trang",
+  "hằng nga",
+  "bát giới",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ThienBong",
+  "#TruBatGioi",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "tay ta đâu rồi?",
+ "thumbnail_text_options": [
+  "tay ta đâu rồi?",
+  "say một lần",
+  "tướng trời hóa lợn"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-087",
+   "film": "Con chồn vàng thổi mù mắt Tôn Ngộ Không"
+  },
+  {
+   "id": "DT-080",
+   "film": "Hồng Hài Nhi và ngọn lửa không dập được"
+  }
+ ],
+ "pinned_comment": "Bạn thích Bát Giới ở điểm nào nhất? Mình thích lúc anh gánh hành lý.",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-086.mp4",
+  "subtitles": "dt-086.srt",
+  "thumbnail": "dt-086.jpg"
+ }
+}

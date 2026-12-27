@@ -1,0 +1,85 @@
+{
+ "id": "DT-079",
+ "film": "Lục Nhĩ Mỹ Hầu: con khỉ thứ hai là ai?",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Lục Nhĩ Mỹ Hầu: hai Tôn Ngộ Không, ai mới là thật?",
+ "title_alternatives": [
+  "Con khỉ thứ hai là ai? Đế Thính biết mà không dám nói",
+  "Sáu cái tai và một cái váy da hổ khâu vụng"
+ ],
+ "description": "Lục Nhĩ Mỹ Hầu giống Tôn Ngộ Không tới mức cả Quan Âm và thiên đình đều chịu, không phân ra được.\nCó một con thú nghe là biết ai thật ai giả. Nó nói với cả hai rằng: ta không dám nói.\n\nNgộ Không vừa bị thầy đuổi. Ở xa nghìn dặm, một con khỉ sáu tai ngồi trong hang nghe rõ từng chữ. Nó biết chuyện đại náo thiên cung, biết cả lúc anh khóc. Rồi trên đường xuất hiện một đoàn lấy kinh thứ hai, đủ thầy đủ trò.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép Quan Âm, thiên đình và Đường Tăng đều không phân biệt được, và con khỉ thứ hai lập cả đoàn lấy kinh giả.\n\nPhần kênh sáng tác: Mũi kim trên cái váy da hổ là chi tiết kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LucNhiMyHau #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "lục nhĩ mỹ hầu",
+ "secondary_keywords": [
+  "tôn ngộ không thật giả",
+  "mỹ hầu vương giả",
+  "đế thính",
+  "thật giả mỹ hầu vương",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "lục nhĩ mỹ hầu là ai",
+  "tôn ngộ không thật hay giả",
+  "lục nhĩ mỹ hầu tây du ký",
+  "vì sao đế thính không dám nói"
+ ],
+ "tags": [
+  "lục nhĩ mỹ hầu",
+  "thật giả mỹ hầu vương",
+  "đế thính",
+  "tôn ngộ không giả",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LucNhiMyHau",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai là thật?",
+ "thumbnail_text_options": [
+  "ai là thật?",
+  "không dám nói",
+  "sáu cái tai"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-078",
+   "film": "Sư Đà Lĩnh: con đại bàng nuốt cả một vương quốc"
+  },
+  {
+   "id": "DT-080",
+   "film": "Hồng Hài Nhi và ngọn lửa không dập được"
+  }
+ ],
+ "pinned_comment": "Bạn tin con khỉ đi tiếp tới Tây Thiên là con nào? Kể lý do nhé.",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-079.mp4",
+  "subtitles": "dt-079.srt",
+  "thumbnail": "dt-079.jpg"
+ }
+}

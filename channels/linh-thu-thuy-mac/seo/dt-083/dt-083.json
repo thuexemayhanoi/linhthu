@@ -1,0 +1,87 @@
+{
+ "id": "DT-083",
+ "film": "Bảy yêu nhện và con rết nghìn mắt",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Nhện tinh động Bàn Tơ và con rết có nghìn con mắt",
+ "title_alternatives": [
+  "Bảy tiếng cười sau bức màn tơ trắng",
+  "Bốn chén trà táo đỏ, một chén táo đen"
+ ],
+ "description": "Nhện tinh động Bàn Tơ phủ trắng một con đường mà sáng nay còn đi được.\nĐường Tăng bưng bát đi xin cơm một mình, dáng đi vui lắm. Trong nhà có bảy cô gái, bốn cô ngồi thêu.\n\nTơ mềm, dính, giằng không đứt. Cứu được thầy ra thì cả đoàn vào nghỉ ở quán Hoàng Hoa. Ông đạo sĩ rót trà, đếm táo rất kỹ. Ngộ Không để ý thấy chén của chủ nhà khác chén của khách. Rồi ông ta cởi áo ra.\n\nSách cổ và dân gian ghi gì: Tây Du Ký có bảy con nhện tinh, ông đạo sĩ rết tinh là sư huynh của họ, chén trà táo đỏ và tấm thân nghìn con mắt.\n\nPhần kênh sáng tác: Cô em út hay thắt nơ là do kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongBanTo #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "nhện tinh bàn tơ động",
+ "secondary_keywords": [
+  "động bàn tơ",
+  "đa mục quái",
+  "rết tinh tây du ký",
+  "tỳ lam bà bồ tát",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "nhện tinh động bàn tơ",
+  "bảy yêu nhện tây du ký",
+  "con rết nghìn mắt",
+  "trà độc quán hoàng hoa"
+ ],
+ "tags": [
+  "nhện tinh bàn tơ động",
+  "nhện tinh",
+  "động bàn tơ",
+  "bảy yêu nhện",
+  "đa mục quái",
+  "rết tinh",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DongBanTo",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng uống trà",
+ "thumbnail_text_options": [
+  "đừng uống trà",
+  "nghìn con mắt",
+  "bảy tiếng cười"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-081",
+   "film": "Bọ cạp tinh ở Nữ Nhi Quốc: vết đốt khiến Phật cũng đau"
+  },
+  {
+   "id": "DT-085",
+   "film": "Chuột tinh ở động Không Đáy"
+  }
+ ],
+ "pinned_comment": "Bạn có để ý chén trà của chủ nhà khác chén của khách không?",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-083.mp4",
+  "subtitles": "dt-083.srt",
+  "thumbnail": "dt-083.jpg"
+ }
+}

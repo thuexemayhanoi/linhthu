@@ -1,0 +1,85 @@
+{
+ "id": "DT-076",
+ "film": "Đạo sĩ núi Lao và bức tường biết mở",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Đạo sĩ núi Lao: học ba tháng, về nhà đâm đầu vào tường",
+ "title_alternatives": [
+  "Anh học trò và bức tường chỉ mở một lần",
+  "Mặt trăng cắt bằng giấy trên núi Lao"
+ ],
+ "description": "Đạo sĩ núi Lao dạy học trò đi xuyên tường. Về tới nhà, anh ta gọi cả xóm ra xem.\nLùi bảy bước, xắn tay áo, cúi đầu, rồi chạy. Đầu đi trước.\n\nVương Sinh lên núi học phép tiên, thầy đưa cho một cái rìu. Bổ củi một tháng, hai tháng, ba tháng. Tối nọ thầy cắt tờ giấy tròn dán lên vách, và nó sáng như trăng thật. Anh chỉ xin học đúng một phép trước khi về.\n\nSách cổ và dân gian ghi gì: Mặt trăng cắt bằng giấy, chiếc đũa hóa thành cô tiên và cú đâm đầu vào tường đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Con thỏ đi nhầm và chuyện kho rơm cháy ở cuối phim là kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoSiNuiLao #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "đạo sĩ núi lao",
+ "secondary_keywords": [
+  "phép xuyên tường",
+  "vương sinh",
+  "núi lao",
+  "học phép tiên",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "đạo sĩ núi lao liêu trai chí dị",
+  "anh học trò đi xuyên tường",
+  "phép đi xuyên tường",
+  "trăng cắt bằng giấy"
+ ],
+ "tags": [
+  "đạo sĩ núi lao",
+  "lao sơn đạo sĩ",
+  "phép xuyên tường",
+  "học phép tiên",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DaoSiNuiLao",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đâm vào tường",
+ "thumbnail_text_options": [
+  "đâm vào tường",
+  "ba tháng bổ củi",
+  "trăng bằng giấy"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-077",
+   "film": "Cô gái áo xanh và con ong trong nghiên mực"
+  },
+  {
+   "id": "DT-073",
+   "film": "Chàng thư sinh hóa thành quạ"
+  }
+ ],
+ "pinned_comment": "Nếu được học đúng một phép thuật, bạn chọn phép gì?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-076.mp4",
+  "subtitles": "dt-076.srt",
+  "thumbnail": "dt-076.jpg"
+ }
+}

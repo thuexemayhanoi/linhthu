@@ -1,0 +1,85 @@
+{
+ "id": "DT-072",
+ "film": "Hoa Cô Tử và món nợ của con hươu xạ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Hoa Cô Tử: con hươu xạ trả ơn suốt năm năm trời",
+ "title_alternatives": [
+  "Món nợ của con hươu xạ trên núi Hoa Sơn",
+  "Nồi rượu trào và con búp bê bện dở"
+ ],
+ "description": "Hoa Cô Tử ngồi canh nồi rượu mà để rượu trào ra lửa, vì mải bện một con búp bê lõi ngô.\nNgười khách lạc đường ngửi thấy trên người cô một mùi thơm. Không phải mùi hoa, mà giống rừng sau mưa.\n\nNửa đêm trên núi, có hai đốm sáng nhìn anh An mà không chớp. Một ông lão chống gậy chặn ngang, kéo anh rẽ vào khe đá. Cả nhà ấy cứ nhìn anh mà cười. Họ biết anh là ai. Còn hai đốm sáng kia thì vẫn đợi ngoài đường.\n\nSách cổ và dân gian ghi gì: Con hươu xạ được thả, nồi rượu trào, con búp bê lõi ngô và thứ nằm đợi trong núi đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Vách đá đầy vạch và ông lão hay tính nợ là phần kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoaCoTu #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "hoa cô tử",
+ "secondary_keywords": [
+  "hươu xạ trả ơn",
+  "an ấu dư",
+  "trăn tinh",
+  "hoa sơn",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "hoa cô tử liêu trai chí dị",
+  "hươu xạ trả ơn người",
+  "chuyện con hươu báo ơn",
+  "hoa cô tử và an ấu dư"
+ ],
+ "tags": [
+  "hoa cô tử",
+  "hươu xạ",
+  "hươu trả ơn",
+  "an ấu dư",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HoaCoTu",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai đang đợi?",
+ "thumbnail_text_options": [
+  "ai đang đợi?",
+  "món nợ của hươu",
+  "đừng rẽ lối kia"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-071",
+   "film": "Bạch Thu Luyện, nàng cá sống bằng thơ"
+  },
+  {
+   "id": "DT-075",
+   "film": "Con hổ ra công đường nhận tội"
+  }
+ ],
+ "pinned_comment": "Có ai từng giúp bạn mà tới giờ bạn vẫn chưa kịp cảm ơn không?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-072.mp4",
+  "subtitles": "dt-072.srt",
+  "thumbnail": "dt-072.jpg"
+ }
+}

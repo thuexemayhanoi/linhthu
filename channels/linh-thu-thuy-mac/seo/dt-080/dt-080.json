@@ -1,0 +1,85 @@
+{
+ "id": "DT-080",
+ "film": "Hồng Hài Nhi và ngọn lửa không dập được",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Hồng Hài Nhi: đứa bé ba trăm tuổi và ngọn lửa không dập được",
+ "title_alternatives": [
+  "Mưa càng to, lửa của nó càng cháy",
+  "Mâm cơm nguội trong động Hỏa Vân"
+ ],
+ "description": "Hồng Hài Nhi phun ra ngọn lửa mà mưa của bốn ông rồng đổ xuống lại càng cháy to.\nTrên cây thông có đứa bé bị trói, khóc khản cổ. Ngộ Không nhìn xuống đất, không thấy một dấu chân nào.\n\nNó bảy tuổi, nhưng là bảy tuổi được ba trăm năm rồi. Bắt được Đường Tăng, nó không vội ăn. Nó bày mâm, xếp đũa, sai người đi mời cha. Cha nó nổi tiếng khắp nơi, và lâu lắm rồi chưa ghé về nhà.\n\nSách cổ và dân gian ghi gì: Tây Du Ký kể Hồng Hài Nhi sai người mời cha về ăn thịt Đường Tăng cùng, và mưa làm lửa Tam Muội cháy to hơn.\n\nPhần kênh sáng tác: Lúc nó ngồi đợi cha bên mâm cơm là đoạn kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HongHaiNhi #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "hồng hài nhi",
+ "secondary_keywords": [
+  "tam muội chân hỏa",
+  "ngưu ma vương",
+  "động hỏa vân",
+  "thiện tài đồng tử",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "hồng hài nhi tây du ký",
+  "lửa tam muội là gì",
+  "hồng hài nhi là con ai",
+  "hồng hài nhi thành thiện tài đồng tử"
+ ],
+ "tags": [
+  "hồng hài nhi",
+  "tam muội chân hỏa",
+  "ngưu ma vương",
+  "thiện tài đồng tử",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#HongHaiNhi",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "mưa càng cháy",
+ "thumbnail_text_options": [
+  "mưa càng cháy",
+  "đợi cha về ăn",
+  "bé mà có lửa"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-079",
+   "film": "Lục Nhĩ Mỹ Hầu: con khỉ thứ hai là ai?"
+  },
+  {
+   "id": "DT-085",
+   "film": "Chuột tinh ở động Không Đáy"
+  }
+ ],
+ "pinned_comment": "Hồi bé, bạn hay ngồi đợi ai về ăn cơm nhất?",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-080.mp4",
+  "subtitles": "dt-080.srt",
+  "thumbnail": "dt-080.jpg"
+ }
+}

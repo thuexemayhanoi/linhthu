@@ -1,0 +1,85 @@
+{
+ "id": "DT-069",
+ "film": "Anh Ninh, nàng hồ ly không biết khóc",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Anh Ninh Liêu Trai: cô gái cười mãi giữa thung lũng không người",
+ "title_alternatives": [
+  "Vì sao cô ấy cứ cười, kể cả hôm cưới?",
+  "Cành mai rơi và nàng con gái của một con cáo"
+ ],
+ "description": "Anh Ninh trong Liêu Trai là cô gái hễ mở miệng là cười, giữa ngọn núi chẳng có nhà ai.\nAnh học trò nhặt được cành mai cô đánh rơi, giấu dưới gối tới khi hoa khô, rồi đi tìm.\n\nQuanh đó ba mươi dặm không có một mái nhà, tới lối mòn cũng không. Vậy mà tiếng cười cứ trong veo vọng ra. Cô về làm dâu, cười cả trong đám cưới. Người ta khó chịu, người ta bảo cô thôi đi. Rồi một hôm, cô thôi thật.\n\nSách cổ và dân gian ghi gì: Cành mai, câu nói đùa của ông anh họ, thung lũng đầy hoa và người mẹ là con cáo đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Sách không nói vì sao cô cười. Lời giải trong phim là cách kênh nghĩ.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AnhNinh #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "anh ninh liêu trai",
+ "secondary_keywords": [
+  "anh ninh",
+  "nàng hồ ly",
+  "hồ ly liêu trai",
+  "vương tử phục",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "anh ninh liêu trai chí dị",
+  "nàng hồ ly hay cười",
+  "chuyện hồ ly lấy chồng",
+  "vì sao anh ninh cười"
+ ],
+ "tags": [
+  "anh ninh liêu trai",
+  "anh ninh",
+  "nàng hồ ly",
+  "hồ ly liêu trai",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#AnhNinh",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "sao cô cười?",
+ "thumbnail_text_options": [
+  "sao cô cười?",
+  "cười cả đám cưới",
+  "cô thôi cười"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 22,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-068",
+   "film": "Nhiếp Tiểu Thiến và đêm ở chùa Lan Nhược"
+  },
+  {
+   "id": "DT-071",
+   "film": "Bạch Thu Luyện, nàng cá sống bằng thơ"
+  }
+ ],
+ "pinned_comment": "Trong nhà bạn, tiếng cười của ai là dễ nhận ra nhất?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-069.mp4",
+  "subtitles": "dt-069.srt",
+  "thumbnail": "dt-069.jpg"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "DT-077",
+ "film": "Cô gái áo xanh và con ong trong nghiên mực",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Lục Y Nữ: cô gái áo xanh hát thật khẽ kẻo có người nghe",
+ "title_alternatives": [
+  "Con ong bò qua nghiên mực, viết đúng một chữ",
+  "Cô ấy chỉ xin một thứ, là mật bỏ vào trà"
+ ],
+ "description": "Lục Y Nữ đêm nào cũng tới phòng học trò, gà gáy thì về, và không bao giờ dám hát to.\nCó con ong bò lên nghiên mực, dìm cả người xuống, rồi lê trên giấy từng nét một.\n\nVu Cảnh ở nhờ trong chùa để ôn thi. Cô gái áo xanh lưng nhỏ như thắt được bằng sợi chỉ. Anh xin cô hát một lần. Cô nhìn quanh rồi mới hát, sợ có người nghe thấy. Dưới mái hiên, đúng là có kẻ đang nghe.\n\nSách cổ và dân gian ghi gì: Tiếng hát sợ người nghe, con nhện dưới hiên và chữ viết bằng mực đều có trong truyện Lục Y Nữ rất ngắn của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Chú tiểu, sư cụ, bà thợ dệt và câu huýt sáo do kênh đặt thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LucYNu #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "lục y nữ",
+ "secondary_keywords": [
+  "cô gái áo xanh",
+  "con ong liêu trai",
+  "vu cảnh",
+  "nhện tinh",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "lục y nữ liêu trai chí dị",
+  "cô gái áo xanh là con ong",
+  "chuyện con ong và học trò",
+  "con ong viết chữ"
+ ],
+ "tags": [
+  "lục y nữ",
+  "cô gái áo xanh",
+  "con ong",
+  "vu cảnh",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LucYNu",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng hát to",
+ "thumbnail_text_options": [
+  "đừng hát to",
+  "ai nghe lén?",
+  "ong viết chữ"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-076",
+   "film": "Đạo sĩ núi Lao và bức tường biết mở"
+  },
+  {
+   "id": "DT-069",
+   "film": "Anh Ninh, nàng hồ ly không biết khóc"
+  }
+ ],
+ "pinned_comment": "Có bài hát nào bạn chỉ dám hát lúc ở một mình không?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-077.mp4",
+  "subtitles": "dt-077.srt",
+  "thumbnail": "dt-077.jpg"
+ }
+}

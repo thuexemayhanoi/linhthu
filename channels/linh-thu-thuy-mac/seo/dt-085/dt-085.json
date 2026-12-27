@@ -1,0 +1,86 @@
+{
+ "id": "DT-085",
+ "film": "Chuột tinh ở động Không Đáy",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Chuột tinh động Không Đáy: vì sao thờ Lý Thiên Vương làm cha?",
+ "title_alternatives": [
+  "Hai tấm bài vị sâu dưới lòng đất",
+  "Tôn Ngộ Không vác đơn lên trời đi kiện"
+ ],
+ "description": "Chuột tinh động Không Đáy thắp hương mỗi ngày hai lần trước tên một vị tướng nhà trời.\nTôn Ngộ Không cúi xuống đọc hai tấm bài vị. Đọc xong, anh dụi mắt rồi đọc lại.\n\nCô gái bị trói trong rừng thông vừa khóc vừa dựng tai lên nghe. Tới chùa Trấn Hải, sáng ra thấy thừa mấy đôi dép trước cửa. Cái hang ăn sâu ba trăm dặm, thầy thì mất tích. Dưới đáy, có một thứ đủ để kiện lên tận cổng trời.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép con chuột tinh dùng giày thêu làm thân giả, trong động có bài vị Lý Thiên Vương và Na Tra, Ngộ Không đem lên trời kiện.\n\nPhần kênh sáng tác: Ý nghĩa của nén hương hai lần mỗi ngày là cách kể của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuotTinh #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "chuột tinh động không đáy",
+ "secondary_keywords": [
+  "lý thiên vương",
+  "na tra",
+  "động không đáy",
+  "địa dũng phu nhân",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "chuột tinh tây du ký",
+  "động không đáy tây du ký",
+  "con gái nuôi lý thiên vương",
+  "tôn ngộ không kiện lý thiên vương"
+ ],
+ "tags": [
+  "chuột tinh động không đáy",
+  "chuột tinh",
+  "lý thiên vương",
+  "na tra",
+  "động không đáy",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ChuotTinh",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "cha quên mất con",
+ "thumbnail_text_options": [
+  "cha quên mất con",
+  "ai thắp hương?",
+  "kiện lên trời"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-080",
+   "film": "Hồng Hài Nhi và ngọn lửa không dập được"
+  },
+  {
+   "id": "DT-083",
+   "film": "Bảy yêu nhện và con rết nghìn mắt"
+  }
+ ],
+ "pinned_comment": "Có ai từng làm một việc rất nhỏ cho bạn mà bạn nhớ tới tận giờ không?",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-085.mp4",
+  "subtitles": "dt-085.srt",
+  "thumbnail": "dt-085.jpg"
+ }
+}

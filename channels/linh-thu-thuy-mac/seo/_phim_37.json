@@ -111,7 +111,7 @@
   "id": "DT-068",
   "mua": "Liêu Trai",
   "ten": "Nhiếp Tiểu Thiến và đêm ở chùa Lan Nhược",
-  "phut": 42,
+  "phut": 31,
   "tu_khoa": "nhiếp tiểu thiến",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -120,7 +120,7 @@
   "id": "DT-069",
   "mua": "Liêu Trai",
   "ten": "Anh Ninh, nàng hồ ly không biết khóc",
-  "phut": 38,
+  "phut": 22,
   "tu_khoa": "anh ninh liêu trai",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -129,7 +129,7 @@
   "id": "DT-070",
   "mua": "Liêu Trai",
   "ten": "Chợ biển La Sát: xứ sở coi xấu là đẹp",
-  "phut": 40,
+  "phut": 20,
   "tu_khoa": "la sát hải thị",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -138,7 +138,7 @@
   "id": "DT-071",
   "mua": "Liêu Trai",
   "ten": "Bạch Thu Luyện, nàng cá sống bằng thơ",
-  "phut": 36,
+  "phut": 20,
   "tu_khoa": "bạch thu luyện",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -147,7 +147,7 @@
   "id": "DT-072",
   "mua": "Liêu Trai",
   "ten": "Hoa Cô Tử và món nợ của con hươu xạ",
-  "phut": 32,
+  "phut": 20,
   "tu_khoa": "hoa cô tử",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -156,7 +156,7 @@
   "id": "DT-073",
   "mua": "Liêu Trai",
   "ten": "Chàng thư sinh hóa thành quạ",
-  "phut": 30,
+  "phut": 20,
   "tu_khoa": "trúc thanh liêu trai",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -165,7 +165,7 @@
   "id": "DT-074",
   "mua": "Liêu Trai",
   "ten": "Con dế nhỏ mang hồn một đứa trẻ",
-  "phut": 28,
+  "phut": 20,
   "tu_khoa": "xúc chức liêu trai",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -174,7 +174,7 @@
   "id": "DT-075",
   "mua": "Liêu Trai",
   "ten": "Con hổ ra công đường nhận tội",
-  "phut": 24,
+  "phut": 20,
   "tu_khoa": "triệu thành hổ",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -183,7 +183,7 @@
   "id": "DT-076",
   "mua": "Liêu Trai",
   "ten": "Đạo sĩ núi Lao và bức tường biết mở",
-  "phut": 24,
+  "phut": 20,
   "tu_khoa": "đạo sĩ núi lao",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -201,7 +201,7 @@
   "id": "DT-078",
   "mua": "Tây Du Ký",
   "ten": "Sư Đà Lĩnh: con đại bàng nuốt cả một vương quốc",
-  "phut": 45,
+  "phut": 20,
   "tu_khoa": "sư đà lĩnh",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -210,7 +210,7 @@
   "id": "DT-079",
   "mua": "Tây Du Ký",
   "ten": "Lục Nhĩ Mỹ Hầu: con khỉ thứ hai là ai?",
-  "phut": 36,
+  "phut": 20,
   "tu_khoa": "lục nhĩ mỹ hầu",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -219,7 +219,7 @@
   "id": "DT-080",
   "mua": "Tây Du Ký",
   "ten": "Hồng Hài Nhi và ngọn lửa không dập được",
-  "phut": 34,
+  "phut": 20,
   "tu_khoa": "hồng hài nhi",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -228,7 +228,7 @@
   "id": "DT-081",
   "mua": "Tây Du Ký",
   "ten": "Bọ cạp tinh ở Nữ Nhi Quốc: vết đốt khiến Phật cũng đau",
-  "phut": 34,
+  "phut": 20,
   "tu_khoa": "bọ cạp tinh",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -237,7 +237,7 @@
   "id": "DT-082",
   "mua": "Tây Du Ký",
   "ten": "Con trâu xanh trốn khỏi cung Lão Quân",
-  "phut": 32,
+  "phut": 20,
   "tu_khoa": "thanh ngưu tinh",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -246,7 +246,7 @@
   "id": "DT-083",
   "mua": "Tây Du Ký",
   "ten": "Bảy yêu nhện và con rết nghìn mắt",
-  "phut": 32,
+  "phut": 20,
   "tu_khoa": "nhện tinh bàn tơ động",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -255,7 +255,7 @@
   "id": "DT-084",
   "mua": "Tây Du Ký",
   "ten": "Kim Mao Hống, thú cưỡi của Quan Âm bỏ trốn",
-  "phut": 30,
+  "phut": 20,
   "tu_khoa": "kim mao hống",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -264,7 +264,7 @@
   "id": "DT-085",
   "mua": "Tây Du Ký",
   "ten": "Chuột tinh ở động Không Đáy",
-  "phut": 30,
+  "phut": 20,
   "tu_khoa": "chuột tinh động không đáy",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -273,7 +273,7 @@
   "id": "DT-086",
   "mua": "Tây Du Ký",
   "ten": "Thiên Bồng Nguyên Soái: trước khi là con lợn",
-  "phut": 28,
+  "phut": 20,
   "tu_khoa": "thiên bồng nguyên soái",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -282,7 +282,7 @@
   "id": "DT-087",
   "mua": "Tây Du Ký",
   "ten": "Con chồn vàng thổi mù mắt Tôn Ngộ Không",
-  "phut": 24,
+  "phut": 20,
   "tu_khoa": "hoàng phong quái",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -291,7 +291,7 @@
   "id": "DT-088",
   "mua": "Cõi Âm",
   "ten": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?",
-  "phut": 15,
+  "phut": 14,
   "tu_khoa": "cấp bậc âm phủ",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -300,7 +300,7 @@
   "id": "DT-089",
   "mua": "Cõi Âm",
   "ten": "Vì sao có tới mười Diêm Vương?",
-  "phut": 15,
+  "phut": 14,
   "tu_khoa": "thập điện diêm vương",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -309,7 +309,7 @@
   "id": "DT-090",
   "mua": "Cõi Âm",
   "ten": "Bát canh Mạnh Bà: người duy nhất không chịu uống",
-  "phut": 14,
+  "phut": 13,
   "tu_khoa": "canh mạnh bà",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"
@@ -327,7 +327,7 @@
   "id": "DT-092",
   "mua": "Cõi Âm",
   "ten": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục",
-  "phut": 13,
+  "phut": 12,
   "tu_khoa": "đầu trâu mặt ngựa",
   "nguon": "DG",
   "su_that": "xem co_van trong _chu.json"

@@ -1,0 +1,86 @@
+{
+ "id": "DT-092",
+ "film": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục từng là ai?",
+ "title_alternatives": [
+  "Ông lão mù nghe tiếng móng, hỏi trâu nhà ai đau chân",
+  "Hai người lính và bản án của Diêm Vương"
+ ],
+ "description": "Đầu Trâu Mặt Ngựa tới cửa nhà nào, nhà ấy sợ. Đêm nay có ông lão mù lại mời họ vào.\nSợi xích đã bò qua khe cửa. Ông lão nghiêng tai: trâu nhà ai đi chân thấp chân cao thế kia?\n\nÔng lão biết họ tới đón mình. Ông chỉ xin đợi một canh, vì con trâu trong chuồng đang đẻ lứa đầu. Trễ một khắc là phải khai với Diêm Vương. Hai kẻ gác cổng đứng ngoài sân nhìn nhau, rồi một người xắn tay áo.\n\nSách cổ và dân gian ghi gì: Đầu Trâu có gốc từ kinh sách nhà Phật, Mặt Ngựa được thêm vào sau ở Trung Hoa cho có đôi. Dân gian dặn nhau ở ác với trâu ngựa thì xuống dưới sẽ gặp họ.\n\nPhần kênh sáng tác: Hai người lính tải lương và ông lão mù do kênh viết thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DauTrauMatNgua #AmPhu #CoiAm #ChuyenLinhThu",
+ "primary_keyword": "đầu trâu mặt ngựa",
+ "secondary_keywords": [
+  "ngưu đầu mã diện",
+  "quỷ môn quan",
+  "quỷ sai",
+  "lính gác địa ngục",
+  "âm phủ"
+ ],
+ "long_tail_keywords": [
+  "đầu trâu mặt ngựa là ai",
+  "ngưu đầu mã diện là gì",
+  "vì sao gọi là đầu trâu mặt ngựa",
+  "ai gác cổng địa ngục"
+ ],
+ "tags": [
+  "đầu trâu mặt ngựa",
+  "ngưu đầu mã diện",
+  "quỷ môn quan",
+  "quỷ sai",
+  "âm phủ",
+  "truyện cõi âm",
+  "diêm vương",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#DauTrauMatNgua",
+  "#AmPhu",
+  "#CoiAm",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "trâu nhà ai?",
+ "thumbnail_text_options": [
+  "trâu nhà ai?",
+  "đợi một canh",
+  "ai cũng sợ họ"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 12,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Cõi Âm",
+ "end_screen": [
+  {
+   "id": "DT-088",
+   "film": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?"
+  },
+  {
+   "id": "DT-091",
+   "film": "Đường tới cầu Nại Hà phải qua núi chó dữ"
+  }
+ ],
+ "pinned_comment": "Con vật nhà bạn báo cho bạn biết nó đau bằng cách nào?",
+ "sources": [
+  "Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-092.mp4",
+  "subtitles": "dt-092.srt",
+  "thumbnail": "dt-092.jpg"
+ }
+}

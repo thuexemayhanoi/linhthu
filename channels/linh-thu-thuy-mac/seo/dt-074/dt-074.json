@@ -1,0 +1,85 @@
+{
+ "id": "DT-074",
+ "film": "Con dế nhỏ mang hồn một đứa trẻ",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Xúc Chức Liêu Trai: một con dế đáng giá mấy mạng người?",
+ "title_alternatives": [
+  "Con dế nhỏ mang hồn một đứa trẻ",
+  "Cha dặn không được mở nắp, thằng bé đã mở"
+ ],
+ "description": "Xúc Chức trong Liêu Trai kể về một con dế, và một đứa bé trót mở nắp cái chậu đất.\nCả nhà sống hay chết đều trông vào cái chậu ấy. Tiếng dế trong lòng bàn tay nó vừa tắt.\n\nNhà vua mê chọi dế, quan bắt làng nộp dế, làng lùi lại một bước, thành ra bác Thành đứng đầu hàng. Bác bị đánh tới không ngồi được. Đêm mưa hôm ấy, có tiếng dế gáy ngoài cửa. Một con dế bé tí, và nó không chịu bỏ đi.\n\nSách cổ và dân gian ghi gì: Vua ham dế, cả nước đi bắt dế, tờ giấy vẽ con cóc và đứa trẻ hóa dế đều có trong truyện Xúc Chức của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Điệu huýt sáo của người cha là phần kênh thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#XucChuc #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "xúc chức liêu trai",
+ "secondary_keywords": [
+  "con dế liêu trai",
+  "chọi dế",
+  "đứa trẻ hóa dế",
+  "bác thành",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "xúc chức liêu trai chí dị",
+  "chuyện con dế và đứa bé",
+  "vua mê chọi dế",
+  "đứa trẻ hóa thành dế"
+ ],
+ "tags": [
+  "xúc chức liêu trai",
+  "xúc chức",
+  "con dế",
+  "chọi dế",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#XucChuc",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đừng mở nắp!",
+ "thumbnail_text_options": [
+  "đừng mở nắp!",
+  "tiếng dế tắt",
+  "bé mà không thua"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-073",
+   "film": "Chàng thư sinh hóa thành quạ"
+  },
+  {
+   "id": "DT-075",
+   "film": "Con hổ ra công đường nhận tội"
+  }
+ ],
+ "pinned_comment": "Hồi bé, có lần nào bạn lỡ làm hỏng một thứ rồi sợ không dám về nhà không?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-074.mp4",
+  "subtitles": "dt-074.srt",
+  "thumbnail": "dt-074.jpg"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "DT-070",
+ "film": "Chợ biển La Sát: xứ sở coi xấu là đẹp",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "La Sát hải thị: xứ sở coi người đẹp là quái vật",
+ "title_alternatives": [
+  "Đẹp trai thì bị đuổi, chuyện chợ biển La Sát",
+  "Chàng lái buôn và cái chợ mọc lên giữa biển"
+ ],
+ "description": "La Sát hải thị kể chuyện một chàng trai đẹp vừa bước qua cổng thành thì cả phố bỏ chạy.\nChàng ngoảnh lại sau lưng xem con quái vật ở đâu. Sau lưng chẳng có ai cả.\n\nThuyền buôn gặp bão, Mã Ký trôi vào một nước mà càng xấu thì làm quan càng to. Anh bôi nhọ lên mặt cho giống người ta, và lần đầu tiên được khen. Rồi có người rủ anh ra biển, nơi mỗi năm một lần, chợ mọc lên giữa sóng.\n\nSách cổ và dân gian ghi gì: Xứ La Sát chê đẹp khen xấu, ông quan ba lỗ mũi, chợ giữa biển, con ngựa rẽ nước và con gái Long Vương đều do Bồ Tùng Linh viết trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Cái giếng sau dinh Tể tướng là do kênh đặt thêm vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#LaSatHaiThi #LieuTrai #ChuyenLinhThu",
+ "primary_keyword": "la sát hải thị",
+ "secondary_keywords": [
+  "chợ biển la sát",
+  "mã ký",
+  "nước la sát",
+  "long nữ",
+  "liêu trai chí dị"
+ ],
+ "long_tail_keywords": [
+  "la sát hải thị là gì",
+  "chuyện la sát hải thị",
+  "la sát hải thị liêu trai chí dị",
+  "nước la sát coi xấu là đẹp"
+ ],
+ "tags": [
+  "la sát hải thị",
+  "chợ biển la sát",
+  "mã ký",
+  "nước la sát",
+  "long cung",
+  "liêu trai chí dị",
+  "phim liêu trai",
+  "bồ tùng linh",
+  "truyện liêu trai",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#LaSatHaiThi",
+  "#LieuTrai",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đẹp thì bị đuổi",
+ "thumbnail_text_options": [
+  "đẹp thì bị đuổi",
+  "xấu mới làm quan",
+  "chợ giữa biển"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Liêu Trai",
+ "end_screen": [
+  {
+   "id": "DT-073",
+   "film": "Chàng thư sinh hóa thành quạ"
+  },
+  {
+   "id": "DT-068",
+   "film": "Nhiếp Tiểu Thiến và đêm ở chùa Lan Nhược"
+  }
+ ],
+ "pinned_comment": "Có lúc nào bạn phải đeo một cái mặt nạ thì người ta mới quý bạn không?",
+ "sources": [
+  "Liêu Trai chí dị, Bồ Tùng Linh"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-070.mp4",
+  "subtitles": "dt-070.srt",
+  "thumbnail": "dt-070.jpg"
+ }
+}

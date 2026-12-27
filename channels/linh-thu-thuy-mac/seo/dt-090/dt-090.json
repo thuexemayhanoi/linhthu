@@ -1,0 +1,87 @@
+{
+ "id": "DT-090",
+ "film": "Bát canh Mạnh Bà: người duy nhất không chịu uống",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Canh Mạnh Bà: người duy nhất úp bát xuống, không chịu uống",
+ "title_alternatives": [
+  "Bà bán canh quên và thằng bé rửa bát",
+  "Những thứ người ta quên thì đi đâu?"
+ ],
+ "description": "Canh Mạnh Bà uống xong là quên sạch. Cả hàng dài đưa tay ra nhận, chỉ một người úp bát.\nHỏi chê đắng à, chị lắc đầu. Hỏi sợ nóng à, chị cũng lắc. Chị chỉ đưa tay giữ chặt lấy ngực.\n\nĐầu cầu Nại Hà có cái quán bán đúng một món mà không lấy tiền. Chị Lành ngồi bên sông, hát bài hát ru cho không ai cả. Trong quán, có một thằng bé rửa bát bỗng dừng tay. Nó bảo, bài này con nghe rồi.\n\nSách cổ và dân gian ghi gì: Mạnh Bà và bát canh quên là chuyện dân gian Trung Hoa, mỗi vùng kể một khác. Có nơi nói canh nấu bằng nước mắt.\n\nPhần kênh sáng tác: Chị Lành, thằng bé rửa bát và con đường hoa do kênh viết thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ManhBa #CauNaiHa #CoiAm #ChuyenLinhThu",
+ "primary_keyword": "canh mạnh bà",
+ "secondary_keywords": [
+  "mạnh bà",
+  "cầu nại hà",
+  "sông vong xuyên",
+  "hoa bỉ ngạn",
+  "âm phủ"
+ ],
+ "long_tail_keywords": [
+  "canh mạnh bà là gì",
+  "mạnh bà là ai",
+  "không uống canh mạnh bà thì sao",
+  "bát canh quên kiếp trước"
+ ],
+ "tags": [
+  "canh mạnh bà",
+  "mạnh bà",
+  "cầu nại hà",
+  "sông vong xuyên",
+  "hoa bỉ ngạn",
+  "âm phủ",
+  "truyện cõi âm",
+  "diêm vương",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ManhBa",
+  "#CauNaiHa",
+  "#CoiAm",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "không uống!",
+ "thumbnail_text_options": [
+  "không uống!",
+  "ai úp bát?",
+  "quên rồi đi đâu"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 13,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Cõi Âm",
+ "end_screen": [
+  {
+   "id": "DT-091",
+   "film": "Đường tới cầu Nại Hà phải qua núi chó dữ"
+  },
+  {
+   "id": "DT-088",
+   "film": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?"
+  }
+ ],
+ "pinned_comment": "Nếu chỉ được giữ lại một chuyện, bạn giữ chuyện nào?",
+ "sources": [
+  "Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-090.mp4",
+  "subtitles": "dt-090.srt",
+  "thumbnail": "dt-090.jpg"
+ }
+}

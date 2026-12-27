@@ -1,0 +1,86 @@
+{
+ "id": "DT-089",
+ "film": "Vì sao có tới mười Diêm Vương?",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Thập Điện Diêm Vương: vì sao dưới âm phủ cần tới mười vua?",
+ "title_alternatives": [
+  "Mười cánh cửa cùng mở, chỉ để xét một tên trộm",
+  "Ngày xưa chỉ có một Diêm Vương, và ông xử nhầm"
+ ],
+ "description": "Thập Điện Diêm Vương là mười vị vua, mỗi vị một điện. Vì sao một người không làm hết?\nDưới sân chỉ có anh Vẹt, trộm chuông chùa. Trên mười cái ngai, mười ông vua cùng nhìn xuống.\n\nAnh lính quỷ kể rằng ngày xưa chỉ có một ông vua, người chết xếp hàng tới tận bờ sông, và ông hay nói một chữ: tiếp. Rồi có một chị bán củi không trả lời câu hỏi nào. Con dấu đóng xuống xong, người ta mới bảo ông vì sao.\n\nSách cổ và dân gian ghi gì: Kinh sách nhà Phật ở Trung Hoa từ thời Đường đã có mười vị vua xét người chết. Dân gian còn kể vua điện năm vốn ở điện một, vì quá thương người chết oan mà bị chuyển xuống.\n\nPhần kênh sáng tác: Chị bán củi và anh Vẹt do kênh viết thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThapDien #DiemVuong #CoiAm #ChuyenLinhThu",
+ "primary_keyword": "thập điện diêm vương",
+ "secondary_keywords": [
+  "mười vị diêm vương",
+  "diêm la vương",
+  "tần quảng vương",
+  "gương soi tội",
+  "âm phủ"
+ ],
+ "long_tail_keywords": [
+  "thập điện diêm vương là ai",
+  "vì sao có mười diêm vương",
+  "mười điện âm phủ xét tội gì",
+  "diêm la vương ở điện thứ mấy"
+ ],
+ "tags": [
+  "thập điện diêm vương",
+  "mười điện diêm vương",
+  "diêm la vương",
+  "tần quảng vương",
+  "âm phủ",
+  "truyện cõi âm",
+  "diêm vương",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#ThapDien",
+  "#DiemVuong",
+  "#CoiAm",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "sao tới mười?",
+ "thumbnail_text_options": [
+  "sao tới mười?",
+  "xử nhầm một lần",
+  "tiếp!"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Cõi Âm",
+ "end_screen": [
+  {
+   "id": "DT-088",
+   "film": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?"
+  },
+  {
+   "id": "DT-092",
+   "film": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục"
+  }
+ ],
+ "pinned_comment": "Đã bao giờ bạn bị hiểu nhầm mà không kịp giải thích chưa?",
+ "sources": [
+  "Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-089.mp4",
+  "subtitles": "dt-089.srt",
+  "thumbnail": "dt-089.jpg"
+ }
+}

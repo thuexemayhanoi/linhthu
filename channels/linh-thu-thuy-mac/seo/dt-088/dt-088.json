@@ -1,0 +1,87 @@
+{
+ "id": "DT-088",
+ "film": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Cấp bậc âm phủ: ai mới là trùm cuối dưới địa ngục?",
+ "title_alternatives": [
+  "Bà cụ bán chè đi lên từng bậc để xin về tắt bếp",
+  "Từ Thổ Địa tới Phong Đô Đại Đế, ai to nhất?"
+ ],
+ "description": "Cấp bậc âm phủ xếp từ quỷ sai lên tới người ngồi cao nhất, và bà Tám phải đi qua hết.\nBà chết trong giấc ngủ, nhẹ lắm. Có mỗi một chuyện làm bà không yên: nồi chè đậu còn trên bếp.\n\nThổ Địa bảo hỏi người đứng trên. Quỷ sai bảo hỏi người gác cổng. Hắc Bạch Vô Thường, Phán Quan, Diêm Vương, ai cũng có việc của mình, không ai coi chuyện bếp núc. Người cao nhất lại bảo bà đi xuống, xuống tới lúc hết bậc.\n\nSách cổ và dân gian ghi gì: Bảng cấp bậc này gom từ chuyện dân gian và tôn giáo, mỗi nơi xếp một khác. Đạo giáo có Phong Đô Đại Đế, nhà Phật có Địa Tạng Bồ Tát và mười vị vua âm phủ.\n\nPhần kênh sáng tác: Bà Tám với nồi chè là nhân vật kênh nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AmPhu #DiemVuong #CoiAm #ChuyenLinhThu",
+ "primary_keyword": "cấp bậc âm phủ",
+ "secondary_keywords": [
+  "phong đô đại đế",
+  "hắc bạch vô thường",
+  "phán quan",
+  "địa tạng bồ tát",
+  "âm phủ"
+ ],
+ "long_tail_keywords": [
+  "cấp bậc dưới âm phủ",
+  "ai đứng đầu âm phủ",
+  "phong đô đại đế là ai",
+  "hắc bạch vô thường là ai"
+ ],
+ "tags": [
+  "cấp bậc âm phủ",
+  "phong đô đại đế",
+  "hắc bạch vô thường",
+  "phán quan",
+  "địa tạng",
+  "âm phủ",
+  "truyện cõi âm",
+  "diêm vương",
+  "thần thoại trung hoa",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#AmPhu",
+  "#DiemVuong",
+  "#CoiAm",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "ai là trùm cuối?",
+ "thumbnail_text_options": [
+  "ai là trùm cuối?",
+  "chưa tắt bếp!",
+  "còn bậc nữa à?"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 14,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Cõi Âm",
+ "end_screen": [
+  {
+   "id": "DT-089",
+   "film": "Vì sao có tới mười Diêm Vương?"
+  },
+  {
+   "id": "DT-090",
+   "film": "Bát canh Mạnh Bà: người duy nhất không chịu uống"
+  }
+ ],
+ "pinned_comment": "Ra khỏi nhà rồi, bạn hay sợ quên nhất việc gì: tắt bếp, khóa cửa hay rút bàn ủi?",
+ "sources": [
+  "Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-088.mp4",
+  "subtitles": "dt-088.srt",
+  "thumbnail": "dt-088.jpg"
+ }
+}

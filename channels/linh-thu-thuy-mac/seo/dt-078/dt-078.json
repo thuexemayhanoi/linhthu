@@ -1,0 +1,85 @@
+{
+ "id": "DT-078",
+ "film": "Sư Đà Lĩnh: con đại bàng nuốt cả một vương quốc",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Sư Đà Lĩnh: cả nghìn người đi trên phố, không ai có bóng",
+ "title_alternatives": [
+  "Con đại bàng nuốt cả một vương quốc",
+  "Thành phố sáng đèn mà dưới đất trống trơn"
+ ],
+ "description": "Sư Đà Lĩnh là chặng đáng sợ nhất Tây Du Ký: thành phố đông người mà không ai có bóng.\nTôn Ngộ Không đứng giữa phố sáng đèn, nhìn xuống đất. Rồi anh thấy lạnh gáy.\n\nBa con yêu canh một ngọn núi: con sư tử, con voi và con đại bàng. Có cái bình nhốt được Ngộ Không, có cái lồng hấp bốn tầng đang chờ người. Trong tòa thành sau núi, một con bé bán đèn gọi khách. Đèn của nó sáng lắm, mà chân nó thì không có bóng.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép rằng năm trăm năm trước con đại bàng đã ăn hết vua quan và dân cả thành Sư Đà, rồi cho yêu quái vào ở.\n\nPhần kênh sáng tác: Con bé bán đèn không có trong sách, do kênh đặt vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#SuDaLinh #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "sư đà lĩnh",
+ "secondary_keywords": [
+  "đại bàng tây du ký",
+  "sư đà quốc",
+  "kim sí đại bàng",
+  "ba ma vương sư đà lĩnh",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "sư đà lĩnh tây du ký",
+  "đại bàng nuốt cả vương quốc",
+  "sư đà lĩnh có gì đáng sợ",
+  "ba yêu quái sư đà lĩnh"
+ ],
+ "tags": [
+  "sư đà lĩnh",
+  "sư đà quốc",
+  "kim sí đại bàng",
+  "đại bàng tây du ký",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#SuDaLinh",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "không ai có bóng",
+ "thumbnail_text_options": [
+  "không ai có bóng",
+  "phố của yêu quái",
+  "ăn hết cả thành"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-079",
+   "film": "Lục Nhĩ Mỹ Hầu: con khỉ thứ hai là ai?"
+  },
+  {
+   "id": "DT-082",
+   "film": "Con trâu xanh trốn khỏi cung Lão Quân"
+  }
+ ],
+ "pinned_comment": "Trong các chặng Tây Du Ký, chặng nào làm bạn sợ nhất hồi bé?",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-078.mp4",
+  "subtitles": "dt-078.srt",
+  "thumbnail": "dt-078.jpg"
+ }
+}

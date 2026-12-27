@@ -1,0 +1,85 @@
+{
+ "id": "DT-081",
+ "film": "Bọ cạp tinh ở Nữ Nhi Quốc: vết đốt khiến Phật cũng đau",
+ "channel": "Chuyện Linh Thú",
+ "owner": "Thu Hà",
+ "status": "cho-phim",
+ "title": "Bọ cạp tinh ở Nữ Nhi Quốc: vết đốt khiến Phật cũng đau",
+ "title_alternatives": [
+  "Ba bước chân, mà Tôn Ngộ Không không kịp",
+  "Yêu quái sợ đúng một tiếng gà gáy"
+ ],
+ "description": "Bọ cạp tinh cướp Đường Tăng ngay giữa lễ tiễn của Nữ Nhi Quốc, trước mặt Tôn Ngộ Không.\nAnh đứng cách đấy có ba bước. Gió cuốn đúng một người, và anh thò tay ra thì chỉ nắm được không khí.\n\nNữ vương muốn giữ chú rể, Bát Giới thì nhìn mâm cỗ. Không ai để ý trong đám đông có một cô gái, hễ tới gần là lạnh gáy. Trong động Tỳ Bà, cô bày hai đĩa bánh. Đuôi cô đốt ai thì người ấy đau tới tận xương, kể cả Ngộ Không.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép nữ yêu này là con bọ cạp từng nghe kinh ở Lôi Âm và đốt cả tay Phật. Hai đĩa bánh cũng có trong sách.\n\nPhần kênh sáng tác: Câu hỏi có đau không của Đường Tăng là phần kênh thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#BoCapTinh #TayDuKy #ChuyenLinhThu",
+ "primary_keyword": "bọ cạp tinh",
+ "secondary_keywords": [
+  "nữ nhi quốc",
+  "mão nhật tinh quan",
+  "động tỳ bà",
+  "nữ vương tây lương",
+  "tây du ký"
+ ],
+ "long_tail_keywords": [
+  "bọ cạp tinh tây du ký",
+  "bọ cạp đốt phật tổ",
+  "mão nhật tinh quan trị bọ cạp",
+  "nữ nhi quốc tây du ký"
+ ],
+ "tags": [
+  "bọ cạp tinh",
+  "nữ nhi quốc",
+  "mão nhật tinh quan",
+  "nữ vương tây lương",
+  "tây du ký",
+  "tôn ngộ không",
+  "yêu quái tây du ký",
+  "trư bát giới",
+  "hoạt hình 3d đen trắng",
+  "chuyện linh thú"
+ ],
+ "hashtags": [
+  "#BoCapTinh",
+  "#TayDuKy",
+  "#ChuyenLinhThu"
+ ],
+ "thumbnail_text": "đốt cả tay phật",
+ "thumbnail_text_options": [
+  "đốt cả tay phật",
+  "không kịp cứu",
+  "sợ gà gáy"
+ ],
+ "thumb_nguon": null,
+ "thumb_bo_cuc": null,
+ "category": {
+  "id": 1,
+  "name": "Phim và hoạt hình"
+ },
+ "language": "vi",
+ "caption_language": "vi",
+ "target_minutes": 20,
+ "duration_seconds": null,
+ "chapters": [],
+ "playlist": "Tây Du Ký",
+ "end_screen": [
+  {
+   "id": "DT-083",
+   "film": "Bảy yêu nhện và con rết nghìn mắt"
+  },
+  {
+   "id": "DT-084",
+   "film": "Kim Mao Hống, thú cưỡi của Quan Âm bỏ trốn"
+  }
+ ],
+ "pinned_comment": "Theo bạn, Đường Tăng có lúc nào định ở lại Nữ Nhi Quốc không?",
+ "sources": [
+  "Tây Du Ký, Ngô Thừa Ân"
+ ],
+ "original_story": false,
+ "ai_voice": true,
+ "made_for_kids": false,
+ "privacy": "private",
+ "files": {
+  "video": "dt-081.mp4",
+  "subtitles": "dt-081.srt",
+  "thumbnail": "dt-081.jpg"
+ }
+}
