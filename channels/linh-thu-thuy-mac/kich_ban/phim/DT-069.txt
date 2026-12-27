@@ -679,7 +679,7 @@ N: Ở bìa rừng, con cáo đứng dậy. Nó nghe hết tiếng cười ấy,
 ## Dì tới chơi
 == Buồng anh Phục đêm ấy | lt:K04 | night | O49 | 8
 @ phuc L1 ngac ngoi >di ; di R2 vui dung >phuc
-fx M21@di*.5
+fx M21@di*.35
 sfx P130*.3
 ! two phuc di
 N: Đêm ấy, anh Phục nằm mơ thấy bà cụ tới. Áo quần tươm tất, tóc chải gọn gàng.

@@ -1,0 +1,592 @@
+title: Bạch Thu Luyện|Nàng cá chết|nửa câu thơ
+slug: dt-071
+ma: DT-071
+phut: 19
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+luyen | lt:D73 | N13 | Thu Luyện,cô gái |
+sinh | ng:F06/G01/H02 | N09 | Mộ Sinh,anh Mộ |
+cha | ng:F20/G09/H03 | N03 | ông Mộ,người cha |
+bach | ng:F30/G14/H08 | N15 | bà Bạch,bà cụ |
+bachca | lt:D73 | N15 | bà Bạch,con cá trắng | o.s=1.25
+dao | ng:F14/G10/H04 | N08 | ông đạo sĩ thọt |
+cau | ng:F02/G08/H12 | N11 | người đi câu |
+== @intro | lt:I20 | night | O49 | 3
+@ luyen C nghiem nghetho
+# Hồi một · Người đứng ngoài mạn thuyền
+## Nửa câu thơ
+== Mạn thuyền đêm trăng | lt:I20 | night | O49 | 5
+p L90@-.8,-.4*1.3
+@ sinh L1 vui ngoi ; luyen R3 nghi nghetho >sinh
+sfx P015*.3 P121*.3
+! full sinh
+N: Đêm trăng, có anh học trò ngồi trong khoang thuyền đọc thơ. Đọc một mình, cho đỡ buồn.
+~ .8
+! ms luyen
+N: Ngoài mạn thuyền có người đứng nghe. Mà thuyền đang đậu giữa hồ, chung quanh toàn là nước.
+~ 1.6
+! two sinh luyen
+SINH: Bên bờ hồ rộng, trăng lên muộn. Người đi năm trước, đến bây giờ —
+sfx P078*.4
+~ .8
+N: Anh ho một cái, rồi quên mất câu sau.
+~ .8
+! mcu luyen
+LUYEN lo: Đến bây giờ thì sao?
+~ 1.4
+@ sinh ngac dung >luyen
+! full sinh
+N: Anh thò đầu ra. Không có ai. Chỉ có một vòng nước tròn đang loang.
+@ luyen ->OR so boi
+sfx P063*.7
+~ 1.8
+== Khoang thuyền buổi sáng | lt:K15 | day | O36 | 4
+@ cha L1 gian dung >sinh ; sinh R1 lo ngoi >cha
+sfx P122*.5
+! two cha sinh
+N: Anh học trò họ Mộ. Cha anh đi buôn, thấy con đọc sách mãi chẳng ra tiền, bèn lôi theo xuống phương nam tập buôn bán.
+CHA: Hôm qua cha bảo con tính sổ. Con tính tới đâu rồi?
+SINH: Dạ, tới câu thứ hai ạ.
+CHA gian: Sổ chứ có phải thơ đâu mà câu!
+~ .8
+! mcu sinh
+SINH: Cha ơi, đêm nào cũng có người đứng ngoài thuyền nghe con đọc.
+CHA: Giữa hồ thì ai đứng? Chắc nó đứng nghe xem bao giờ con thôi để nó còn ngủ!
+~ 1.4
+## Bà cụ đi hỏi chồng cho con
+== Trên thuyền lúc cha đi vắng | lt:K15 | dusk | O49 | 4
+@ bach R1 lo ngoi >sinh ; sinh L1 nghi ngoi >bach
+sfx P121*.4
+! two bach sinh
+N: Một chiều, ông Mộ lên bờ xem hàng. Có bà cụ tóc bạc chèo thuyền con ghé tới.
+BACH: Cậu giết con gái tôi rồi!
+SINH ngac: Bà ơi, cháu có làm gì đâu ạ!
+~ .8
+! mcu bach
+BACH: Tôi họ Bạch. Con bé nhà tôi là Thu Luyện. Nó nghe cậu đọc thơ, mê quá, bỏ cả ăn cả ngủ.
+BACH: Cậu đọc thì đọc cho hết! Cậu toàn đọc nửa câu rồi ngủ mất. Nó nằm nó nghĩ nốt nửa kia, nghĩ ra bệnh!
+~ 1.4
+! two bach sinh
+SINH: Cháu… cháu cứ buồn ngủ là quên ạ.
+BACH: Giờ nó chỉ còn thở thoi thóp. Tôi muốn gả nó cho cậu, để nó hỏi cho xong.
+~ 1.2
+! mcu sinh
+N: Trong bụng anh thích lắm. Nhưng anh thưa thật, việc này phải hỏi cha.
+~ 1
+== Ông cha không chịu | lt:K15 | night | O36 | 4
+p L10@-1,.4
+@ cha L1 gian dung >sinh ; sinh R1 lo dung >cha
+! two cha sinh
+CHA gian: Không! Con gái nhà ai mà tự chèo thuyền đi hỏi chồng? Mai nhổ neo, về bắc!
+SINH: Cha, cô ấy ốm vì con mà.
+CHA: Ốm vì thơ thì đi mà uống thơ!
+~ 1
+N: Ông không ngờ, câu ấy ông nói trúng.
+~ 1.6
+## Cát mọc dưới đáy hồ
+== Thuyền mắc cạn | lt:I20 | night | O31 | 5
+p L91@0,-3*.9
+@ bachca C gian boi
+sfx P013*.4 P063*.5
+! est
+N: Nửa đêm, nước rút. Cát dưới đáy hồ đùn lên, ôm lấy chiếc thuyền. Lái thuyền ba mươi năm, chưa ai thấy cát mọc nhanh như thế.
+~ 1.2
+! full bachca
+N: Dưới nước có một cái bóng trắng, dài hơn cả con thuyền con. Nó cứ lượn vòng, đẩy cát.
+~ 1.6
+== Khoang thuyền | lt:K15 | dawn | O36 | 4
+@ cha R1 lo dung ; sinh L1 vui ngoi >cha
+sfx P122*.4
+! two cha sinh
+N: Thuyền mắc kẹt, đợi tới mùa nước mới ra được. Ông Mộ đành về bắc lấy thêm hàng, để con ở lại trông thuyền.
+CHA: Con ngồi yên đấy. Không được đọc thơ cho người lạ nghe!
+SINH: Vâng. Con chỉ đọc cho người quen thôi ạ.
+~ 1.6
+# Hồi hai · Uống thơ
+## Đọc ba lượt thì khỏi
+== Khoang thuyền đêm ấy | lt:K15 | night | O49 | 4
+p L10@-.9,.5
+@ bach L2 lo dung >luyen ; luyen C buon ngat ; sinh R2 lo dung >luyen
+sfx P003*.3
+! two bach luyen
+N: Đêm ấy bà cụ dìu con gái sang. Cô nhắm mắt, người mềm như lá rong.
+BACH: Đấy, tôi giao cho cậu. Cậu làm nó ốm thì cậu chữa.
+@ -bach
+~ 1
+! full sinh
+N: Bà cụ đi mất. Anh Mộ xách cây đèn lại gần. Anh chưa bao giờ nhìn thấy ai trong như thế. Trong tới mức soi được cả ngọn lửa.
+~ 1.4
+@ sinh ->R1 lo ngoi >luyen
+! two sinh luyen
+SINH: Cô ơi. Cô có cần thuốc gì không?
+~ 1
+LUYEN be: Có. Chàng đọc hộ thiếp bài gì mà có áo lụa ấy. Đọc ba lượt là khỏi.
+~ .8
+! mcu sinh
+N: Anh đọc bài cung từ đời Đường, kể chuyện múa áo lụa. Tới lượt thứ nhất thì má cô có màu. Tới lượt thứ hai thì cô ngồi dậy.
+@ luyen vui dung >sinh
+~ .8
+! two sinh luyen
+N: Tới lượt thứ ba thì cô đọc theo.
+fx M19
+sfx P126*.6
+~ 1.2
+LUYEN vui: Khỏi rồi! Chàng thấy chưa?
+SINH ngac: Đọc thơ mà khỏi bệnh thật à?
+LUYEN cuoi: Có bài khỏi nhanh, có bài khỏi chậm. Bài nào dở thì ốm thêm.
+~ 1.8
+## Từ dưới nước nghe lên
+== Mũi thuyền dưới trăng | lt:I20 | night | O49 | 5
+p L90@-.6,-1*1.3
+@ sinh L1 vui ngoi >luyen ; luyen R1 vui dung >sinh
+sfx P015*.3 P061*.2
+! two sinh luyen
+SINH: Sao hôm nọ cô không gọi tôi, mà cứ đứng ngoài thế?
+LUYEN: Thiếp sợ chàng thôi không đọc nữa.
+~ .8
+SINH: Thế ngày trước cô nghe thơ ở đâu?
+~ 1.2
+! mcu luyen
+LUYEN: Ở xa. Nghe câu được câu chăng. Nước… Gió ồn quá, lấy mất một nửa.
+~ 1
+LUYEN: Có câu thiếp nghe từ hồi còn bé tí, tới giờ vẫn chưa biết nửa sau.
+SINH: Câu nào?
+~ 1
+! cu luyen
+LUYEN hien: Chết mà xa nhau thì nuốt tiếng khóc.
+~ 1.8
+! two sinh luyen
+N: Đấy là thơ Đỗ Phủ nhớ Lý Bạch. Anh Mộ thuộc. Anh định đọc tiếp, rồi lại thôi.
+SINH: Câu ấy buồn lắm. Để hôm nào thật cần, tôi đọc nốt cho cô.
+~ 1.2
+LUYEN: Chàng hứa đấy nhé. Đừng có ngủ quên.
+~ 2
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ luyen L2 nghi dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Cô gái chữa bệnh bằng thơ này là nhân vật trong Liêu Trai chí dị của Bồ Tùng Linh. Bà mẹ tự đi hỏi chồng cho con, chiếc thuyền mắc cạn, vò nước hồ, đều là chuyện trong sách.
+N: Còn chuyện thơ rơi xuống nước chỉ còn một nửa là kênh Chuyện Linh Thú nghĩ thêm.
+~ 1.2
+== Khoang thuyền, chơi bói thơ | lt:K15 | night | O36 | 4
+p L21@.1,.5*1.5 L10@-1,.4
+@ sinh L1 vui ngoi >luyen ; luyen R1 vui ngoi >sinh
+sfx P114*.6
+! two sinh luyen
+N: Đêm nào cô cũng sang. Hai người nghĩ ra trò bói thơ. Nhắm mắt lật sách, trúng câu nào thì đấy là số phận.
+LUYEN: Thiếp bói trước nhé. Xem mai kia lấy chồng thì ra sao.
+sfx P114*.7
+~ .8
+! mcu luyen
+LUYEN lo: Trúng câu này. Lấy chồng lái buôn, sáng nào cũng lỡ hẹn.
+~ 1.2
+! two sinh luyen
+SINH: Khoan, để tôi lật lại cho.
+LUYEN: Bói mà cũng lật lại được à?
+SINH: Lái buôn thì cái gì chả mặc cả được. Đây, ta bớt cho nàng một nửa.
+SINH: Chỉ lỡ hẹn buổi sáng thôi, buổi tối thì không.
+~ 1
+LUYEN cuoi: Chàng cũng có máu buôn đấy.
+~ 1.6
+== Khoang thuyền, ông Mộ về sớm | lt:K15 | dawn | O36 | 4
+@ cha OL gian dung
+@ cha ->L1 gian dung >sinh
+@ sinh R1 so dung >cha
+sfx P091*.6
+! two cha sinh
+N: Có hôm ông Mộ quay lại bất ngờ. Vừa bước vào khoang ông đã hít hít.
+CHA nghi: Có mùi phấn!
+SINH lo: Dạ, mùi… cá ạ.
+CHA: Cá gì mà thơm?
+SINH: Cá này nó chải tóc cha ạ.
+~ 1
+! mcu cha
+N: Ông Mộ kiểm lại hàng, không thiếu một xu. Ông gãi đầu. Người ta trốn cha vào thuyền thì phải lấy đi cái gì chứ. Đằng này lại để lại một bó hoa sen.
+~ 1.8
+## Ông cha đi buôn
+== Khoang thuyền mùa nước lên | lt:K15 | day | O50 | 4
+@ sinh L1 buon dung >luyen ; luyen R1 buon dung >sinh
+sfx P013*.4
+! two sinh luyen
+N: Mùa nước lên, ông Mộ quay lại. Thuyền nổi, là phải đi.
+LUYEN: Chàng cứ về. Cha chàng sẽ chịu thôi.
+SINH: Cha tôi mà chịu? Cha tôi có tiếng là không đổi ý bao giờ.
+~ .8
+! mcu luyen
+LUYEN cuoi: Ông ấy đi buôn. Người đi buôn thì chỉ nghe một thứ tiếng. Thiếp nói tiếng ấy cho.
+~ 1.4
+== Nhà họ Mộ ở phương bắc | lt:K05 | day | O36 | 5
+@ sinh C buon nam ; cha L2 lo dung >luyen ; luyen R2 nghiem dung >cha
+sfx P078*.4
+! two cha luyen
+N: Về tới nhà, anh Mộ ốm liệt giường. Ông cha hoảng quá, phải cho người đi mời cô tới. Cô đọc một bài, anh ngồi dậy đòi ăn cơm.
+@ sinh vui ngoi
+CHA: Cô chữa cho con tôi, tôi trả tiền. Còn cưới thì không.
+~ .8
+! mcu luyen
+LUYEN: Cháu không xin tiền. Cháu xin bác nghe một câu. Bác định mua gì chuyến này?
+CHA: Mua lụa. Sao?
+LUYEN: Lụa thì lỗ. Bác mua cói với đường. Lãi gấp ba.
+~ 1
+! two cha luyen
+CHA nghi: Con gái biết gì mà nói!
+~ .8
+N: Ông mua lụa. Nhưng ông là người cẩn thận, ông có trích ra một ít, mua thêm cói với đường.
+~ 1.2
+== Nhà họ Mộ, ba tháng sau | lt:K05 | dusk | O41 | 5
+@ cha L1 ngac dung >luyen ; luyen R1 vui dung >cha ; sinh R3 vui dung
+sfx P120*.8
+! mcu cha
+N: Lụa lỗ sạch. Cói với đường lãi đúng gấp ba.
+~ 1.2
+! two cha luyen
+CHA ngac: Cô… Sao cô biết?
+LUYEN: Cháu nghe sóng nói ạ. Thuyền nào đi đâu, chở cái gì, sóng nó đập kêu mỗi kiểu một khác.
+~ 1
+CHA vui: Bao giờ cưới được?
+~ .6
+! mcu sinh
+N: Có mỗi câu ấy là anh Mộ không nghĩ ra nổi từ nào hay hơn để thêm vào.
+~ 1.8
+# Hồi ba · Vò nước Động Đình
+## Chấm một giọt
+== Bữa cơm nhà họ Mộ | lt:K04 | day | O36 | 6
+p L53@.1,.6*1.4 L50@1.7,-.6*.7
+@ luyen R1 vui ngoi >sinh ; sinh L1 nghi ngoi >luyen ; cha L3 nghi ngoi >luyen
+sfx P118*.4
+! two sinh luyen
+N: Cô về làm dâu, không đòi vòng, không đòi áo. Cô chỉ xin một vò nước hồ Động Đình.
+N: Bữa nào cô cũng nhỏ vào bát một giọt, như người ta chấm giấm.
+~ .8
+CHA: Nước hồ có gì ngon?
+LUYEN: Dạ, có mùi nhà cháu ạ.
+~ 1.4
+! mcu sinh
+N: Mỗi năm nhà họ Mộ đi nam một chuyến. Hàng gì thì hàng, lúc về trên thuyền cũng phải có một vò nước.
+~ 1.6
+== Thư phòng mùa tuyết đầu tiên | lt:K01 | night | O49 | 6
+p L10@.2,.4
+@ sinh L1 vui ngoi >luyen ; luyen R1 ngac nghetho >sinh
+sfx P003*.4
+! two sinh luyen
+N: Mùa đông đầu tiên ở phương bắc, cô nghe thơ suốt đêm. Trên cạn, thơ có đủ cả hai nửa.
+LUYEN ngac: Khoan. Câu ấy hết như thế à?
+SINH: Ừ. Đầu giường ánh trăng sáng, ngỡ là sương trên đất.
+~ .8
+LUYEN: Mấy trăm năm nay thiếp cứ tưởng nửa sau là, đầu giường ánh trăng sáng, cá con ngủ đi thôi.
+~ 1.4
+! mcu sinh
+SINH cuoi: Ai bảo nàng thế?
+LUYEN: Thiếp tự nghĩ. Câu nào thiếu thì thiếp nghĩ thêm vào cho nó đỡ trống.
+~ 1.2
+! two sinh luyen
+N: Đêm ấy anh lấy giấy ra, bắt cô đọc hết những nửa câu cô nghĩ thêm. Anh chép kín một quyển.
+SINH: Có mấy câu hay hơn bản gốc đấy.
+LUYEN cuoi: Chàng nịnh vợ.
+SINH: Không. Tôi đọc sách kỹ lắm. Tôi không nịnh thơ bao giờ.
+~ 2
+## Con cá biết khóc
+== Bến hồ | lt:I20 | day | O36 | 6
+p L60@1.4,-.2
+@ cau R2 vui dung >sinh ; bachca BR1 buon boi ; sinh L2 nghi dung >bachca
+sfx P084*.3 P063*.6
+! two cau sinh
+N: Năm thứ ba, hai vợ chồng cùng về thăm hồ. Bà mẹ không thấy ra đón. Trên bến thì người ta đang bu quanh một con cá lạ.
+CAU vui: Tôi câu được đấy! Cá gì mà to như người, da trắng bóc! Mười lạng bạc, ai mua thì mua!
+~ .8
+! mcu bachca
+N: Con cá trắng nằm trong lưới. Nó không giãy. Nó nhìn lên, hai mắt ướt.
+~ 1.8
+! two cau sinh
+SINH lo: Bác ơi, sao nó khóc?
+CAU: Cá ở dưới nước thì mắt nó phải ướt chứ!
+~ 1.4
+== Trong khoang thuyền | lt:K15 | day | O31 | 4
+@ sinh L1 vui dung >luyen ; luyen R1 vui dung >sinh
+! two sinh luyen
+SINH: Nàng biết không, ngoài bến có con cá lạ lắm. Trắng, to bằng người, có hai mắt như —
+@ luyen so dung >sinh
+sfx P119*.7
+~ 1
+! cu luyen
+LUYEN so: Chàng mua đi. Mua ngay đi! Thả nó ra!
+~ .8
+! two sinh luyen
+SINH ngac: Mười lạng bạc đấy nàng. Cha mà biết thì —
+LUYEN gian: Thế thì thiếp nhảy xuống hồ, chàng ở trên này mà giữ lấy mười lạng bạc!
+~ 1.6
+! mcu sinh
+N: Ba năm lấy nhau, đây là lần đầu tiên cô to tiếng.
+~ 1.6
+== Ven bờ lúc chiều | lt:I20 | dusk | O50 | 6
+@ sinh L1 nghiem dung ; bachca R1 vui boi >sinh ; luyen R3 khoc dung >bachca
+sfx P160*.7
+! full bachca
+N: Anh trả tiền, tự tay gỡ lưới. Con cá trắng lặn xuống, rồi lại trồi lên, bơi quanh chân anh ba vòng.
+~ 1.6
+@ bachca ->OR vui boi
+! two sinh luyen
+N: Lúc quay lại, anh thấy vợ quỳ ở mép nước.
+SINH: Nàng… Con cá ấy là gì của nàng?
+~ 2
+LUYEN nghen: Là mẹ thiếp.
+~ 2.4
+## Nói thật
+== Mạn thuyền đêm ấy | lt:I20 | night | O50 | 5
+p L90@-.6,-1*1.3
+@ luyen R1 buon hoaca ; sinh L1 ngac ngoi >luyen
+fx M17@luyen
+sfx P127*.6 P015*.3
+! full luyen
+N: Cô bước xuống nước. Tà áo xòe ra, mềm đi, thành vây. Rồi cô ngoi lên, lại là người.
+@ luyen buon hoanguoi >sinh
+~ 1.4
+! two sinh luyen
+LUYEN: Giờ chàng biết rồi. Thiếp nghe thơ từ dưới đáy hồ. Nước lấy mất một nửa, là vì thế.
+~ 1.6
+LUYEN be: Chàng có sợ không?
+~ 2
+! mcu sinh
+N: Anh nghĩ một lúc lâu.
+~ .8
+SINH: Tôi chỉ đang nghĩ…
+~ .6
+SINH: Mười năm nay tôi đọc thơ trong nhà, đóng kín cửa. Cha tôi bảo đọc thế có ai nghe.
+~ 1.4
+SINH nghen: Hóa ra tận dưới đáy hồ cũng có người nghe.
+~ 2.6
+## Một chữ
+== Bên hồ lúc gần sáng | lt:I20 | dawn | O31 | 5
+@ luyen R1 lo dung >sinh ; sinh L1 lo dung >luyen
+sfx P003*.4
+! two sinh luyen
+SINH: Sao mẹ lại mắc câu được? Mẹ khôn lắm cơ mà.
+LUYEN: Vua hồ muốn đem thiếp vào cung. Mẹ nói dối là thiếp chết rồi.
+LUYEN: Vua giận, đày mẹ ra bãi cạn. Ở đấy không có gì ăn, mẹ đói quá, thấy miếng mồi…
+~ 1.6
+SINH: Vua còn đuổi mẹ tới bao giờ?
+~ .8
+! mcu luyen
+LUYEN: Tới lúc có người xin được chữ tha. Sáng nay sẽ có một ông đạo sĩ thọt chân đi qua đây.
+LUYEN: Chàng cứ quỳ theo ông ấy. Ông ấy đi xuống nước, chàng cũng phải đi xuống.
+~ .8
+! two sinh luyen
+SINH so: Tôi không biết bơi!
+LUYEN: Vâng. Nên mới phải là chàng xin.
+~ 1.8
+== Đường ven hồ | lt:I20 | dawn | O33 | 7
+@ dao OL nghiem dung
+@ dao ->R1 nghiem t=5
+@ sinh OL lo dung
+@ sinh ->L1 lo quyviet >dao
+sfx P066*.6
+! full dao
+N: Có ông đạo sĩ thọt, chống gậy khập khiễng đi tới. Anh Mộ quỳ xuống lạy. Ông đi, anh lết theo. Ông xuống nước, anh cũng nhắm mắt bước xuống.
+sfx P069*.7
+~ 1.4
+! two dao sinh
+N: Nước tới đầu gối. Tới ngực. Tới cằm.
+~ 1
+SINH so het: Cụ ơi! Cháu… ọc… cháu xin một chữ thôi!
+~ 1
+@ dao cuoi dung >sinh
+N: Ông đạo sĩ ném cây gậy xuống. Gậy hóa thành con thuyền, đỡ anh lên.
+sfx P127*.6
+~ 1.2
+== Trên con thuyền bằng gậy | lt:I20 | dawn | O33 | 6
+p L90@0,-.8*1.4
+@ dao R1 vui dung >sinh ; sinh L1 lo ngoi >dao
+sfx P121*.4
+! two dao sinh
+DAO: Không biết bơi mà cũng xuống. Ngươi xin chữ gì?
+SINH: Dạ, xin chữ tha. Cho mẹ vợ cháu.
+~ .6
+DAO: Vợ ngươi là ai?
+~ 1.2
+! mcu sinh
+N: Nói dối thì dễ. Anh đã nghĩ sẵn ba câu nói dối.
+~ .8
+SINH: Là một con cá ạ.
+~ 1.4
+SINH: Một con cá mê thơ. Cháu không có tiền, cháu đọc cụ nghe một bài được không?
+~ 1.6
+! full dao
+N: Ông đạo sĩ ngồi nghe hết bài thơ. Nghe xong ông lấy bút, viết vào một vuông lụa đúng một chữ. Tha.
+fx M31
+sfx P113*.7 P130*.5
+~ 1
+DAO cuoi: Con cá ấy tai tinh đấy. Vua hồ nhiều vợ rồi, có biết nghe thơ đâu mà đòi. Về đi.
+~ 2.2
+== Mẹ vợ được tha | lt:I20 | dusk | O36 | 6
+@ bach R1 vui dung >sinh ; sinh L1 vui dung >bach ; luyen L3 vui dung >bach
+sfx P069*.5 P015*.3
+! two bach sinh
+N: Chữ tha dán lên cửa hồ. Chiều hôm ấy bà Bạch lên bờ, tay xách một xâu tôm to.
+BACH: Con rể.
+SINH: Dạ.
+BACH: Hôm ở bến, mười lạng bạc, con có mặc cả không?
+~ .6
+SINH: Dạ… có ạ.
+BACH: Mặc cả được bao nhiêu?
+SINH be: Còn chín lạng rưỡi.
+~ 1.4
+! mcu bach
+BACH nghi: Tức là bà đây kém giá mất nửa lạng.
+~ 1.4
+BACH cuoi: Khá. Lấy con gái tôi mà tiêu hoang thì tôi mới lo.
+~ 1
+! two sinh luyen
+LUYEN cuoi: Mẹ đừng dọa anh ấy.
+BACH: Ai dọa? Này, tối đọc thơ thì ngồi sát mép nước vào. Tai mẹ kém rồi.
+SINH: Vâng ạ!
+~ 1
+BACH: Đọc to lên.
+SINH: Vâng!
+BACH: Với lại đừng có ngủ.
+~ 2
+# Hồi bốn · Hết nước
+## Cái vò cạn
+== Nhà họ Mộ, mùa đông | lt:K04 | night | O50 | 6
+p L50@1.7,-.6*.7 L10@-1,.4
+@ luyen C buon ngat ; sinh L1 lo quyviet >luyen
+sfx P003*.6
+! full sinh
+N: Mấy năm sau, có một mùa đông hồ đóng băng sớm. Thuyền chở nước không về kịp. Vò nước cạn tới giọt cuối cùng.
+~ 1
+! two sinh luyen
+N: Thu Luyện thở gấp, cả ngày lẫn đêm. Da cô khô lại như tờ giấy.
+LUYEN be: Chàng nghe này. Thiếp có tắt thở thì chàng đừng chôn.
+SINH nghen: Nàng đừng nói thế —
+~ .8
+! cu luyen
+LUYEN: Sáng, trưa, chiều, chàng đọc cho thiếp nghe. Còn nghe được thơ thì thiếp chưa hỏng.
+LUYEN: Nước về tới nơi, chàng đổ vào chậu, thả thiếp vào.
+~ 1.4
+LUYEN be: Chàng đừng ngủ quên… đấy nhé.
+~ 1
+@ luyen buon ngat
+sfx P075*.6
+~ 2.4
+== Đêm thứ mười lăm | lt:K04 | night | O50 | 6
+p L10@-.7,.5
+@ luyen C buon ngat ; sinh L1 buon ngoi >luyen ; cha R3 buon dung >sinh
+sfx P003*.5
+! full sinh
+N: Anh đọc. Sáng, trưa, chiều. Đọc hết những bài đã thuộc thì giở sách. Hết sách thì anh tự làm.
+~ 1.2
+@ cha ->R1 buon >sinh
+! two cha sinh
+CHA: Con ngủ đi một lúc. Mười lăm hôm rồi.
+SINH: Con ngủ thì cô ấy nghe ai?
+~ 2
+! mcu cha
+N: Ông Mộ đi buôn cả đời, chưa thuộc một câu thơ nào. Ông đứng gãi đầu một lúc lâu.
+~ 1.2
+@ cha buon ngoi
+CHA: Thế… cha không biết thơ. Cha đọc giá hàng cho nó nghe, có được không?
+~ 1.6
+! two cha luyen
+CHA: Cói, ba đồng một bó. Đường, hai lạng một tạ. Lụa thì… Lụa lỗ. Con dặn đừng mua lụa, mà cha không nghe.
+~ 2
+! full cha
+N: Ông đọc suốt đêm. Con trai ông gục xuống bên giường, ngủ được một giấc.
+~ 2.6
+## Phá băng
+== Giữa hồ đóng băng | lt:I08 | dawn | O30 | 4
+p L90@.6,-1*1.4
+@ bachca C gian boi
+sfx P028*.8 P003*.6
+! full bachca
+N: Cùng lúc ấy ở phương nam, chiếc thuyền chở nước mắc cứng giữa hồ băng. Mấy người lái đò đã bỏ thuyền, lên bờ sưởi lửa.
+~ 1.2
+! mcu bachca
+N: Từ dưới sâu, có cái bóng trắng lao lên. Nó húc đầu vào lớp băng.
+sfx P135*.8 P028*.9
+~ 1.4
+! est
+N: Một lần. Hai lần. Tới lần thứ chín thì băng nứt. Người trên bờ thấy chiếc thuyền không ai chèo, cứ thế trôi ngược lên phía bắc. Trước mũi thuyền có một vệt đỏ rất mảnh.
+~ 1.6
+! full bachca
+N: Bà cụ không biết đọc thơ. Bà chỉ biết húc. Sáu trăm dặm nước đóng băng, bà húc suốt năm ngày năm đêm.
+~ 2.4
+## Nửa câu còn lại
+== Sáng hôm nước về | lt:K04 | dawn | O49 | 6
+p L99@.9,-.3*.55
+@ luyen C buon ngat ; sinh L1 lo dung >luyen ; cha R3 lo dung
+sfx P117*.9 P069*.4
+! full sinh
+N: Tới ngày thứ hai mươi thì thuyền nước cập bến. Cả vò đổ vào chậu, thả cô vào.
+~ 1.4
+! mcu sinh
+N: Đợi hết một tuần hương. Cô không động đậy.
+~ 2
+! two sinh cha
+CHA lo: Hay là muộn rồi con?
+~ 1.6
+! cu sinh
+N: Anh Mộ cúi xuống sát mặt nước. Anh nhớ ra có một câu anh hẹn mà chưa đọc.
+~ 1.4
+SINH nghen: Chết mà xa nhau thì nuốt tiếng khóc…
+~ 2.4
+N: Anh dừng ở đấy. Lần này không phải vì buồn ngủ.
+~ 2.4
+! cu luyen
+N: Mặt nước gợn lên một cái.
+sfx P018*.6
+~ 1.6
+LUYEN thitham: Sao… chàng cứ đọc có một nửa thế?
+~ 1.8
+@ luyen vui ngoi >sinh
+! two sinh luyen
+SINH khoc: Sống mà xa nhau thì nhớ hoài, nhớ mãi. Đấy, hết rồi! Hết câu rồi đấy!
+sfx P126*.7
+fx M19
+~ 1.6
+LUYEN khoc: Hay quá.
+~ 1.4
+LUYEN cuoi: Mà đêm qua có ai đọc bài gì về đường với cói ấy nhỉ? Bài ấy thiếp thích lắm.
+~ 1.6
+! mcu cha
+N: Ông Mộ quay mặt vào tường. Vai ông rung rung.
+~ 2.6
+## Đọc xuống nước
+== Nhà mới bên hồ | lt:I20+J11 | dusk | O49 | 6
+@ sinh L1 vui ngoi ; luyen R1 vui nghetho >sinh ; bachca BR2 vui boi
+sfx P015*.4 P061*.3
+! est
+N: Từ năm ấy, kiện hàng nào của ông Mộ bán ra cũng có kèm một câu thơ. Khách hỏi để làm gì, ông bảo để phòng khi ốm.
+~ 1.4
+N: Sau này ông Mộ mất, cả nhà dọn hẳn xuống sống cạnh hồ. Từ đấy cô không phải nhỏ từng giọt nước nữa.
+~ 1.2
+! two sinh luyen
+N: Tối nào anh cũng ra mạn thuyền đọc thơ. Đọc to, đọc chậm, đọc hết câu.
+~ 1
+SINH: Hôm nay nàng muốn nghe bài nào?
+LUYEN: Bài của cha.
+~ 1.2
+SINH: Lại bài ấy à? Cả hồ thuộc rồi.
+LUYEN hien: Chàng cứ đọc đi.
+~ 1
+! mcu sinh
+SINH: Cói, ba đồng một bó. Đường, hai lạng một tạ…
+~ 1.4
+! full bachca
+N: Dưới mặt nước có hàng trăm cái đầu cá nổi lên nghe. Bài này không có vần, vậy mà lần nào đọc cũng có người khóc.
+~ 2
+== Mặt sông bây giờ | lt:I20 | night | O50 | 3
+@ bachca C buon boi
+sfx P015*.3
+! full bachca
+N: Trong sách, mẹ cô là bạch kí. Nhiều người nghĩ đó là loài cá heo trắng của sông Dương Tử, ngày trước hay vào hồ Động Đình.
+~ 1
+N: Năm hai nghìn không trăm linh bảy, người ta báo tin, coi như loài ấy không còn nữa.
+~ 2
+@ bachca ->OR buon boi
+~ 1.4
+! est
+N: Hôm nào bạn đi qua một khúc sông vắng, thử đọc một câu thơ xem. Nhớ đọc cho hết câu.
+~ 2.6

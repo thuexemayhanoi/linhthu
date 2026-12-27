@@ -19,7 +19,7 @@ lai | ng:F34/G08/H04 | N11 | ông lái đò |
 be | ng:F28/G03/H05 | N19 | con bé | o.s=.62
 == @intro | lt:J17 | night | O49 | 3
 @ thien C buon vay
-fx M21@thien*.4
+fx M21@thien*.35
 # Hồi một · Ba tiếng gõ
 ## Cửa không cài
 == Phòng trọ trong chùa hoang | lt:K03 | night | O18 | 4
@@ -102,7 +102,7 @@ THIEN: Dạ không. Con đi đây.
 ~ .8
 == Trước cửa phòng Ninh | lt:J17 | night | O49 | 5
 @ thien C nghiem dung ; ninh OR nghiem dung
-fx M21@thien*.6
+fx M21@thien*.35
 sfx P003*.4
 ! full thien
 N: Vì thế mà có ba tiếng gõ cửa.
@@ -209,7 +209,7 @@ N: Còn vì sao cô gái cứ phải đứng ngoài cửa mà đợi, là phần
 ## Gõ cửa lần thứ hai
 == Trước cửa phòng Ninh | lt:J17 | night | O49 | 5
 @ thien C lo dung ; ninh OR nghiem dung
-fx M21@thien*.6
+fx M21@thien*.35
 sfx P094 P003*.4
 ! full thien
 N: Đêm thứ ba. Lại ba tiếng gõ.
@@ -242,7 +242,7 @@ NINH: Cô tên gì?
 ~ 2.4
 == Ngoài cửa | lt:J17 | night | O50 | 5
 @ thien C ngac dung ; ninh OR nghiem dung
-fx M21@thien*.5
+fx M21@thien*.35
 sfx P003*.3
 ! cu thien
 N: Ngoài kia im lặng rất lâu. Anh tưởng cô đi rồi.
@@ -498,7 +498,7 @@ NINH: Thôi thì từ nay cô nghe tôi đọc sách cho đỡ buồn. Đọc sa
 N: Khấn xong anh quay về. Đi được mấy bước thì nghe sau lưng có người gọi.
 ~ 1
 @ thien R2 vui dung >ninh
-fx M21@thien*.4
+fx M21@thien*.35
 THIEN: Chờ em với!
 ~ 1.4
 @ ninh ngac dung >thien
@@ -972,7 +972,7 @@ N: Kênh kể thêm một chuyện nhỏ. Nhà ấy có một lệ lạ, đêm n
 sfx P094*.6
 ~ 1.4
 @ be R1 lo dung >thien
-fx M21@be*.5
+fx M21@be*.35
 ! two thien be
 N: Ngoài mưa có một đứa bé đứng. Áo nó không ướt.
 ~ 1.4

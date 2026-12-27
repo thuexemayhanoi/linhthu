@@ -356,7 +356,7 @@ for i, sc in enumerate(scenes):
     if not bs: add(i, T0, T1, 'est', move='push'); continue
     spoke = 0; listeners = None
     for j, b in enumerate(bs):
-        a = T0 if j == 0 else b['t0']; e = T1 if j == len(bs) - 1 else b['t1']; D_ = e - a; pres = on(i, a, e); mv = [m for m in dict.fromkeys(moving(i, a, e)) if m in pres]; w = b['who']; cz += 1; az = AZ1[(cz + H(sc['name'])) % 8]; move = ['push', '', 'push', 'pan', '', 'orbit', 'pull'][(cz * 3 + H(b['text'] or 'x')) % 7]; dr = 1 if cz % 2 else -1
+        a = T0 if j == 0 else b['t0']; e = T1 if j == len(bs) - 1 else b['t1']; D_ = e - a; pres = on(i, a, e); mv = [m for m in dict.fromkeys(moving(i, a, e)) if m in pres]; w = b['who']; ngoai = [c for c in pres if c not in mv and abs((xs(c, i, a + .1) or {'x': 0})['x']) > 7.5]; pres = [c for c in pres if c not in ngoai] or pres; w = None if w in ngoai and pres != ngoai and not b['shot'] else w; cz += 1; az = AZ1[(cz + H(sc['name'])) % 8]; move = ['push', '', 'push', 'pan', '', 'orbit', 'pull'][(cz * 3 + H(b['text'] or 'x')) % 7]; dr = 1 if cz % 2 else -1
         if b['shot']:
             sh = b['shot']; typ = sh[0]; sb = [x for x in sh[1:] if '=' not in x and x not in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]; kv = {x.split('=')[0]: float(x.split('=')[1]) for x in sh[1:] if '=' in x}; mvv = [x for x in sh[1:] if x in ('push', 'push2', 'pull', 'pan', 'orbit', 'crane', 'up')]
             if typ not in SHOT: die(0, f'khung lạ {typ}')
