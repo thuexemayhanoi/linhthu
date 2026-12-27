@@ -452,9 +452,9 @@ Tổng: **557 món, chia 16 nhóm (A–P)**. Tạo hình đều theo thiết k�
 - P091–P125 Đồ vật (35): chuông, trống, kiếm, xích, cửa gỗ, cửa đá, giấy, đàn, nến, giếng, đá va, cối chày, đồng hồ nước
 - P126–P150 Thần kỳ và nhấn cảnh (25): tiếng ngân, tiếng sáng lên, biến hình, mực loang, tiếng vọng, chuyển cảnh, tiếng nhấn
 
-## Bổ sung cho 37 phim mới (172)
+## Bổ sung cho 37 phim mới (181)
 
-Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 món theo kế hoạch và 23 món thêm lúc dựng. Sổ chi tiết: `DANH_MUC_TAI_SAN_37_PHIM.xlsx`.
+Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 món theo kế hoạch, 23 món thêm lúc dựng, 9 món bù sau khi đối chiếu cốt truyện từng phim. Sổ chi tiết: `DANH_MUC_TAI_SAN_37_PHIM.xlsx`.
 
 **Dạng thân (1)**
 - B7 Dạng thân chân đốt (rết, nhện, bọ cạp, dế, ong)
@@ -529,15 +529,16 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - G16 Mũ cao Vô Thường
 - G17 Mũ thần tướng
 
-**Địa hình (6)**
+**Địa hình (7)**
 - I16 Ruộng lúa
 - I17 Đường Hoàng Tuyền
 - I18 Sông Vong Xuyên
 - I19 Núi chó dữ
 - I20 Hồ Động Đình
 - I21 Sông Ngân
+- I22 Núi gà vàng
 
-**Kiến trúc (8)**
+**Kiến trúc (10)**
 - J13 Thiên đình, Nam Thiên Môn
 - J14 Quỷ Môn Quan
 - J15 Cầu Nại Hà
@@ -546,14 +547,17 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - J18 Thành và chợ biển La Sát
 - J19 Linh Sơn
 - J20 Sân đình làng Việt ngày Tết
+- J21 Chuồng gia súc (lợn, trâu)
+- J22 Nhà đầy hoa giữa núi
 
-**Nội thất (4)**
+**Nội thất (5)**
 - K16 Quán canh Mạnh Bà
 - K17 Động Bàn Tơ
 - K18 Cung Đâu Suất và lò bát quái
 - K19 Động Sư Đà
+- K20 Trong bụng yêu quái
 
-**Đạo cụ (31)**
+**Đạo cụ (33)**
 - L94 Bó lúa ngũ cốc
 - L95 Bè gỗ qua sông
 - L96 Sổ sinh tử
@@ -585,8 +589,10 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - L122 Cân công tội
 - L123 Cây nêu ngày Tết
 - L124 Bảng vàng 12 con giáp
+- L125 Bông hoa trời ban
+- L126 Nấm mộ cũ và bia
 
-**Hiệu ứng (18)**
+**Hiệu ứng (21)**
 - M21 Hồn người trong suốt
 - M22 Hoa bỉ ngạn nở
 - M23 Lửa ma lập lòe
@@ -605,6 +611,9 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - M36 Nước rẽ đôi
 - M37 Tiếng gáy thành sóng sáng
 - M38 Lúa trổ bông, mưa sáng
+- M39 Mặt trời mọc
+- M40 Hoa trời hóa mào gà
+- M41 Trăng giấy, đũa hóa tiên nữ
 
 **Giọng (8)**
 - N31 Giọng thú nhỏ lanh lợi
