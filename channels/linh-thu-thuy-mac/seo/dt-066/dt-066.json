@@ -3,13 +3,13 @@
  "film": "Hợi: Lợn từng là cậu ấm nhà giàu",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con lợn: cậu ấm chết đói bên mâm cỗ mười món",
  "title_alternatives": [
   "Năm Hợi: vì sao Lợn tới sau cùng?",
   "Mười một con vật ngồi đợi, không ai cầm đũa"
  ],
- "description": "Sự tích con lợn mở ra bên một mâm cỗ mười món còn nguyên, và người chủ nhà vừa chết đói.\nCậu Phúc kiện Diêm Vương ghi nhầm sổ. Ông Táo ra làm chứng, và chỉ nói đúng một câu lạ.\n\nThầy tướng bảo cậu cả đời ngồi ăn không hết. Vậy mà cậu chết đói, ngay bên cạnh thức ăn. Kiếp sau cậu phải làm lợn, ăn cám, và mang theo một câu mà cả đời chưa hỏi ai. Nhà trời gõ trống gọi đi thi, con lợn ấy tới muộn hơn tất cả.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể chuyện cậu ấm con nhà giàu lười biếng, ngồi ăn hết của rồi chết đói, xuống kiện Diêm Vương, sau phải làm kiếp lợn.\n\nPhần kênh sáng tác: Mâm cỗ còn nguyên, vú Năm và chuyện mười một con vật ngồi đợi do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamHoi #ConLon #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con lợn mở ra bên một mâm cỗ mười món còn nguyên, và người chủ nhà vừa chết đói.\nCậu Phúc kiện Diêm Vương ghi nhầm sổ. Ông Táo ra làm chứng, và chỉ nói đúng một câu lạ.\n\nThầy tướng bảo cậu cả đời ngồi ăn không hết. Vậy mà cậu chết đói, ngay bên cạnh thức ăn. Kiếp sau cậu phải làm lợn, ăn cám, và mang theo một câu mà cả đời chưa hỏi ai. Nhà trời gõ trống gọi đi thi, con lợn ấy tới muộn hơn tất cả.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể chuyện cậu ấm con nhà giàu lười biếng, ngồi ăn hết của rồi chết đói, xuống kiện Diêm Vương, sau phải làm kiếp lợn.\n\nPhần kênh sáng tác: Mâm cỗ còn nguyên, vú Năm và chuyện mười một con vật ngồi đợi do kênh kể thêm.\n\nChương:\n0:00 Mười món còn nguyên\n1:06 Ông Táo khai\n2:52 Một câu chưa hỏi\n3:49 Đặt tên là Phúc\n5:00 Củ khoai trong bếp\n6:37 Ăn chưa\n8:31 Chưa ai động đũa\n9:15 Thứ mười hai\n10:40 Mời vú\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamHoi #ConLon #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con lợn",
  "secondary_keywords": [
   "năm hợi",
@@ -49,8 +49,8 @@
   "ăn chưa?",
   "đợi ai thế?"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 691.38,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Mười món còn nguyên"
+  },
+  {
+   "start": 66,
+   "time": "1:06",
+   "title": "Ông Táo khai"
+  },
+  {
+   "start": 172,
+   "time": "2:52",
+   "title": "Một câu chưa hỏi"
+  },
+  {
+   "start": 229,
+   "time": "3:49",
+   "title": "Đặt tên là Phúc"
+  },
+  {
+   "start": 300,
+   "time": "5:00",
+   "title": "Củ khoai trong bếp"
+  },
+  {
+   "start": 397,
+   "time": "6:37",
+   "title": "Ăn chưa"
+  },
+  {
+   "start": 511,
+   "time": "8:31",
+   "title": "Chưa ai động đũa"
+  },
+  {
+   "start": 555,
+   "time": "9:15",
+   "title": "Thứ mười hai"
+  },
+  {
+   "start": 640,
+   "time": "10:40",
+   "title": "Mời vú"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
