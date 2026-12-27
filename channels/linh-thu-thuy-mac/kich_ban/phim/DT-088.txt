@@ -1,0 +1,473 @@
+title: Cấp bậc âm phủ|Ai mới là|trùm cuối?
+slug: dt-088
+ma: DT-088
+phut: 15
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ba | ng:F30/G14/H08 | N15 | bà Tám,bà cụ bán chè |
+quy | lt:E29 | N22 | quỷ sai,anh lính quỷ |
+tho | ng:F29/G04/H04 | N04 | ông Thổ Địa |
+trau | lt:E27 | N32 | Đầu Trâu |
+ngua | lt:E28 | N10 | Mặt Ngựa |
+hac | lt:E22 | N29 | Hắc Vô Thường |
+bach | lt:E23 | N02 | Bạch Vô Thường |
+phan | lt:E24 | N34 | Phán Quan |
+diem | lt:E25 | N33 | Diêm Vương |
+de | ng:F10/G06/H03 | N20 | Phong Đô Đại Đế |
+su | ng:F14/G01/H04 | N08 | ông sư ngồi dưới đáy,Địa Tạng |
+thinh | lt:D76 | N32 | Đế Thính |
+chau | ng:F27/G01/H01 | N12 | thằng cháu | o.s=.62
+== @intro | lt:J14 | night | O45 | 5
+@ thinh C nghiem nam
+# Hồi một · Bậc thấp nhất
+## Cái bếp
+== Đường Hoàng Tuyền | lt:I17 | night | O45 | 5
+fx M21@ba*.35
+@ ba C lo dung
+sfx P161*.4 P003*.4
+! full ba
+N: Bà Tám bán chè đi ngủ như mọi hôm. Lúc mở mắt ra, bà thấy mình đang đứng xếp hàng.
+~ 1
+! mcu ba
+N: Trước mặt là một cái cầu thang đá. Cao tít. Trên mỗi bậc có một người mặc áo quan đứng.
+~ .8
+BA: Ôi thôi chết rồi.
+~ 1
+BA: Tôi chưa tắt bếp!
+~ 2
+== Người đứng bậc một | lt:I17 | night | O36 | 6
+fx M21@ba*.35
+@ ba L1 lo dung >tho ; tho R1 vui dung >ba
+sfx P109*.3
+! two ba tho
+BA: Ông ơi, cho tôi về nhà nửa khắc. Nồi chè đậu còn trên bếp.
+THO: Bà Tám à? Tôi đây mà. Thổ Địa xóm mình đây.
+BA vui: Ôi ông! Hôm rằm tôi có cúng ông bát chè!
+~ .8
+! mcu tho
+THO: Chè ngon lắm. Nhưng tôi là chức bé nhất.
+THO: Tôi chỉ ghi được giờ bà đi, ghi tên bà vào sổ xóm, rồi đưa lên trên.
+~ .8
+BA: Thế ai cho tôi về được?
+~ .6
+THO: Người đứng trên tôi.
+~ 1.8
+## Đi lên
+== Người đứng sau trong hàng | lt:I17 | night | O31 | 6
+fx M21@-2,-1.6*.35 M21@2,-1.8*.35
+@ ba L1 lo dung ; tho R2 vui dung >ba
+sfx P109*.3
+! two ba tho
+BA: Thế ông không đi cùng tôi à?
+THO: Tôi chỉ đi được tới đây. Lên nữa là quá phận.
+~ .8
+BA: Làm quan mà cũng sợ à?
+~ .6
+THO: Quan bé thì sợ quan to. Quan to thì sợ quan to hơn.
+~ .8
+! mcu ba
+BA: Thế ông to nhất thì sợ ai?
+~ 1.2
+! mcu tho
+THO: Bà… bà hỏi tôi, tôi biết hỏi ai.
+~ 1.6
+== Lính quỷ cầm lệnh bài | lt:J14 | night | O36 | 5
+fx M31@0,-2*.8
+@ quy R1 nghiem gac >ba ; ba L1 lo dung >quy
+sfx P164*.7
+! two ba quy
+N: Bước lên một bậc, trên cửa hiện ra một dấu triện sáng. Cửa tự mở.
+QUY gian: Đi hàng một! Cấm chen!
+BA: Chú ơi, chú ăn cơm chưa mà gắt thế?
+~ .8
+! mcu quy
+QUY: Chưa… chưa ạ.
+~ .8
+! two quy ba
+QUY: Cháu chỉ là lính. Cháu cầm lệnh bài, đi theo người ta về đây cho khỏi lạc. Thả về thì cháu không dám.
+BA: Ai dám?
+QUY: Mấy anh gác cổng ạ.
+~ 1.8
+== Lính quỷ dắt bà qua ngõ | lt:J14 | night | O45 | 8
+fx M21@-1.8,-1.6*.35 M21@1.9,-1.8*.35
+@ ba L1 nghi dung >quy ; quy R1 lo dung >ba
+sfx P109*.3
+! two ba quy
+BA: Chú làm lính ở đây lâu chưa?
+QUY: Dạ, ba trăm năm.
+BA: Ba trăm năm mà chưa lên chức?
+~ .8
+QUY: Tại cháu hay để người ta đi chậm.
+~ .8
+! mcu ba
+BA: Sao lại để?
+~ .6
+! mcu quy
+QUY: Thì họ còn ngoái lại nhìn nhà. Cháu giục không nỡ.
+~ 1.6
+! two ba quy
+BA: Hôm nào chú ghé quán tôi. À quên… tôi chết rồi nhỉ.
+~ 2
+== Hai người gác cổng | lt:J14 | night | O36 | 6
+@ trau L2 nghiem gac ; ngua R2 nghiem gac ; ba C lo dung
+sfx P097*.5
+! two trau ngua
+TRAU: Tên.
+NGUA: Tuổi.
+TRAU: Quê.
+NGUA: Quán bán gì?
+~ .8
+! mcu ba
+BA: Chè đậu đen. Có cả chè bưởi.
+~ .8
+! two ngua trau
+NGUA: Có đá không bà?
+TRAU: Im. Đang làm việc.
+~ 1
+! mcu trau
+TRAU: Bọn tôi giữ cổng. Vào thì được. Ra thì phải có giấy. Giấy thì hỏi hai ông kia.
+~ 1.8
+== Tờ giấy ra cổng | lt:J14 | night | O47 | 9
+@ trau L2 nghi gac >ngua ; ngua R2 nghi gac >trau ; quy C lo dung
+sfx P097*.3
+! two trau ngua
+N: Bà cụ đi khuất rồi, hai người gác cổng vẫn còn bàn.
+NGUA: Này. Giấy ra cổng nó hình gì?
+TRAU: Vuông.
+NGUA: Anh thấy rồi à?
+~ .8
+! mcu trau
+TRAU: Chưa.
+~ .8
+! two ngua trau
+NGUA: Tôi gác cổng này lâu thế, chưa ai đưa tôi tờ nào.
+TRAU: Thì có ai ra đâu mà đưa.
+~ 1.6
+== Đen và Trắng | lt:I17 | night | O31 | 7
+@ hac L2 nghiem canhcong ; bach R2 vui cheo ; ba C nghi dung
+sfx P097*.4 P080*.2
+! two bach ba
+N: Bậc thứ tư có hai người gầy. Một người đội mũ đen, một người đội mũ trắng, lưỡi dài.
+BACH vui: Chào bà! Gặp tôi là có tiền đấy!
+BA: Tôi già rồi, lấy tiền làm gì. Tôi xin về tắt bếp.
+~ .8
+! mcu hac
+HAC: Chúng tôi đi đón. Chưa đưa ai về bao giờ.
+~ .8
+! two bach hac
+BACH: Có một lần chứ. Đón nhầm ông trùng tên.
+HAC: Đừng kể.
+~ .8
+BACH: Ông ấy về nhà, thấy người ta đang chia mâm bát —
+HAC: Đã bảo đừng kể.
+~ 1.8
+== Bà cụ nợ một bát chè | lt:I17 | night | O50 | 8
+@ bach L1 vui cheo >ba ; ba R1 nghi dung >bach ; hac L4 nghiem canhcong
+sfx P109*.3
+! two bach ba
+BACH: Bà bán chè ở gốc đa đầu xóm phải không?
+BA: Ừ. Sao cậu biết?
+BACH: Có đêm tôi đi đón người, trời rét lắm. Bà gọi vào cho một bát. Bà bảo —
+BA: Cậu gầy quá, ăn đi!
+~ 1.4
+! mcu bach
+BACH buon: Bà không hỏi tôi là ai. Mà lưỡi tôi thì dài thế này.
+~ 1
+! mcu ba
+BA: Tôi tưởng cậu bị bỏng.
+~ 1.6
+! mcu hac
+N: Người đội mũ đen quay đi. Vai rung lên. Ba nghìn năm nay, chưa ai thấy ông ấy cười.
+~ 2
+# Hồi hai · Những người có ghế
+## Quyển sổ
+== Bàn của Phán Quan | lt:K06 | night | O26 | 6
+p L96@0,.5*1.4
+@ phan C nghiem xetso ; ba L2 lo dung >phan
+fx M19@.8,.4
+sfx P114*.7 P113*.5
+! two phan ba
+N: Lên tới đây thì đã có bàn, có ghế, có đèn. Phán Quan giữ quyển sổ. Ai sống bao lâu, ghi cả trong này.
+PHAN: Lê Thị Tám. Tám mươi hai tuổi. Bán chè năm mươi năm, thiếu đường không lần nào.
+BA: Ông ghi cả cái ấy à?
+~ .8
+! mcu phan
+PHAN: Ghi hết. Nợ người ta bao nhiêu, người ta nợ bao nhiêu. Có mỗi cái bếp là không thấy ghi.
+~ .8
+BA: Thế ông ghi thêm vào!
+PHAN: Tôi chỉ được ghi việc đã xong.
+~ 1.8
+== Dòng cuối trong sổ | lt:K06 | night | O47 | 7
+p L96@0,.5*1.4
+@ phan R1 nghi xetso >ba ; ba L1 lo dung >phan
+sfx P114*.6
+! two phan ba
+PHAN: Trong sổ có ghi một thằng cháu. Tí. Bảy tuổi. Ở với bà.
+BA: Vâng. Bố mẹ nó đi làm xa, cuối năm mới về.
+~ .8
+PHAN: Đêm nay nó ngủ gian ngoài?
+BA: Gian trong. Sát bếp.
+~ 1.6
+! mcu phan
+N: Phán Quan dừng bút. Giọt mực rơi xuống trang giấy, loang ra. Ông không lau.
+~ 1.2
+PHAN: Bà đi nhanh lên. Lên gặp Diêm Vương. Bảo là tôi cho đi trước.
+~ 1.8
+== Mười cái ghế | lt:J16 | night | O47 | 4
+@ diem C nghiem ngutoa ; ba L3 lo dung >diem
+sfx P110*.7 P112*.4
+! full diem
+N: Trên Phán Quan là các Diêm Vương. Người ta hay gọi một Diêm Vương, thật ra có tới mười. Mười điện, mười cái ghế.
+~ .8
+! two diem ba
+DIEM: Bà có oan ức gì không?
+BA: Không ạ. Tôi đi trong giấc ngủ. Nhẹ lắm.
+DIEM: Có thù ai không?
+BA: Có con mẹ bán bún bên cạnh. Mà thôi, nó cũng khổ.
+~ 1
+! mcu diem
+DIEM: Vậy còn vướng cái gì?
+~ .6
+! mcu ba
+BA: Cái bếp.
+~ 1.6
+! mcu diem
+N: Ngài đã xử cả vạn vụ. Chưa có vụ nào nhỏ thế này. Vì thế ngài thấy khó.
+DIEM: Để ta viết giấy cho bà lên trên.
+~ 2
+== Mười người cãi nhau | lt:J16 | night | O31 | 8
+@ diem C nghi ngutoa ; phan L2 lo dung >diem ; quy R2 lo dung >diem
+sfx P110*.4
+! two diem phan
+DIEM: Điện của ta xét người có tội. Bà này không có tội. Vậy thuộc điện nào?
+PHAN: Dạ, điện thứ mười cho đi đầu thai —
+DIEM: Bà ấy đã chịu đi đâu.
+~ .8
+! mcu quy
+QUY: Bẩm, hay là… để con chạy lên tắt bếp ạ?
+~ .8
+! mcu diem
+DIEM: Quỷ vào nhà lúc nửa đêm, thằng bé tỉnh dậy thấy ngươi thì sao?
+~ 1.2
+! mcu quy
+QUY: Vâng. Con xấu thật.
+~ 1.8
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ thinh L3 nghiem nam
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Bảng cấp bậc này là chuyện dân gian và tôn giáo gom lại, mỗi nơi xếp một khác. Đạo giáo có Phong Đô Đại Đế, nhà Phật có Địa Tạng Bồ Tát và mười vị vua âm phủ.
+N: Còn bà Tám với nồi chè thì là kênh Chuyện Linh Thú bịa ra.
+~ 1.6
+## Phong Đô
+== Trước ngai cao nhất | lt:K10 | night | O24 | 6
+@ de BC nghiem ngoi ; ba C lo dung >de
+sfx P105*.5
+! full de
+N: Trên cả mười Diêm Vương, còn một người nữa. Phong Đô Đại Đế, coi sóc toàn bộ cõi này. Nếu hỏi ai ngồi cao nhất, thì là đây.
+~ 1
+! two ba de
+BA: Thưa ông, tôi leo mỏi gối quá. Ông cho tôi về tắt cái bếp.
+~ 1
+! mcu de
+DE: Ta trông núi, trông thành, trông chín tầng đất.
+~ 1
+DE: Ta không trông bếp.
+~ 1.6
+! mcu ba
+BA: Thế to như ông mà cũng không giúp được à?
+~ 1.6
+! mcu de
+N: Đại Đế im một lúc. Lâu lắm rồi, người ta tới trước mặt ngài chỉ để xin tha tội. Chưa ai nói với ngài câu ấy.
+~ 1
+DE: Có một người. Nhưng ông ấy không ở trên này.
+~ 1.4
+DE: Bà đi xuống đi. Xuống tới lúc hết bậc.
+~ 2.2
+== Bậc thềm ngoài điện | lt:J14 | night | O50 | 10
+@ ba C buon ngoi ; quy R2 lo dung >ba
+sfx P109*.3
+! full ba
+N: Bà Tám ngồi xuống bậc đá ngoài cổng. Bà không khóc. Bà đếm trên đầu ngón tay.
+~ .8
+BA: Nồi ấy đun được một canh rưỡi là cạn.
+~ .8
+! two quy ba
+QUY: Từ lúc bà đi… chắc cũng gần một canh.
+BA: Thế thì còn kịp. Dậy! Đi!
+QUY: Đi đâu ạ?
+~ .6
+BA: Xuống. Ông to nhất đã bảo thế.
+~ 1.8
+# Hồi ba · Đi xuống
+## Hết bậc
+== Cầu thang xuống | lt:K21 | night | O49 | 6
+fx M23@-1.4,-1 M23@1.2,-1.6
+@ ba C lo dung ; quy L2 lo dung >ba
+sfx P020*.5
+! two quy ba
+N: Bà cụ đi ngược trở lại. Qua mười cái ghế, qua cái bàn, qua cổng. Xuống dưới cả chỗ xếp hàng lúc đầu. Lửa ma đứng hai bên soi đường.
+QUY: Bà ơi, cháu đi cùng cho. Dưới này cháu cũng chưa xuống bao giờ.
+BA: Chú có sợ không?
+~ .8
+QUY: Cháu là quỷ mà bà.
+~ .8
+QUY be: Có ạ.
+~ 1.8
+== Người ngồi dưới đáy | lt:K09 | night | O49 | 5
+p L10@-.8,.4 L44@1.8,-.4
+@ su C nghiem ngoi ; thinh R3 hien nam ; ba OL lo dung ; quy OL lo dung
+@ ba ->L2 lo dung >su t=2
+sfx P109*.4 P020*.3
+! full su
+N: Dưới đáy không có ngai, không có cờ. Có một ông sư ngồi trên nền đất. Bên cạnh là một con thú già, nằm áp tai xuống đá.
+~ 1.2
+! two ba su
+BA: Ông ơi. Ông làm chức gì ở đây?
+~ .8
+SU: Tôi không có chức gì.
+BA: Thế sao họ bảo tôi xuống tìm ông?
+~ 1
+! mcu su
+SU: Chắc tại tôi rảnh. Bà ngồi xuống đây. Leo lên leo xuống, mỏi lắm nhỉ.
+~ 2
+== Cái ghế không ai ngồi | lt:K09 | night | O50 | 6
+p L10@-.8,.4
+@ su R1 vui ngoi >ba ; ba L1 nghi ngoi >su ; quy L4 nghi ngoi
+sfx P020*.3
+! two quy su
+QUY: Con nghe nói ngài được mời lên chỗ cao lắm. Lên hẳn cõi Phật. Sao ngài không đi?
+~ .8
+SU: Trên ấy đông người trông rồi.
+~ .8
+! mcu su
+N: Người ta kể ông có một lời hứa. Bao giờ dưới này còn người, thì ông chưa đi đâu cả.
+~ 1.4
+! mcu quy
+QUY: Thế thì… bao giờ mới hết người ạ?
+~ 1.2
+! mcu su
+SU: Hôm nay thêm một người. Bà Tám đây.
+~ 1
+SU: Bà kể tôi nghe chuyện cái bếp đi.
+~ 2.2
+## Con thú áp tai
+== Nồi đồng của mẹ | lt:K09 | night | O50 | 9
+p L10@-.8,.4
+@ ba L1 nghi ngoi >su ; su R1 vui ngoi >ba
+sfx P109*.3
+! two ba su
+SU: Bà nấu chè từ năm bao nhiêu tuổi?
+BA: Mười hai. Mẹ tôi ốm, tôi nấu thay. Mẻ đầu cháy đen.
+SU: Có ai mua không?
+~ .6
+BA: Mẹ tôi mua. Bà ấy ăn hết cả bát.
+~ 1.6
+! mcu ba
+BA nghen: Bà ấy bảo, hơi đắng, nhưng ấm.
+~ 1.8
+! mcu su
+SU: Vậy là bà nấu bảy mươi năm, cũng chỉ để giống bát ấy thôi.
+~ 2.2
+== Đế Thính nghe hộ | lt:K09 | night | O49 | 7
+@ thinh C nghiem nam ; ba L3 lo ngoi >thinh ; su R3 nghiem ngoi
+fx M16@thinh*.6
+sfx P077*.5
+! two ba thinh
+N: Bà kể. Đậu ngâm từ tối, lửa để riu riu, nồi đồng của mẹ bà để lại. Kể xong thì bà khóc.
+SU: Đế Thính. Con nghe hộ bà.
+~ .6
+@ thinh apdat
+! full thinh
+N: Con thú áp tai sát xuống đất. Nó nghe qua chín tầng đá, qua rễ cây, qua nền nhà của một cái xóm nhỏ.
+~ 1.6
+@ thinh nghiem ngoi
+! mcu thinh
+THINH: Bếp tắt rồi.
+~ 1.4
+! mcu ba
+BA: Ai tắt?
+~ 1.6
+== Trong bếp nhà bà Tám | lt:K03 | dawn | O50 | 8
+p L99@.8,-.3*.5
+@ chau L1 buon ngoi ; thinh OR nghiem ngoi
+sfx P021*.2 P081*.3
+! full chau
+THINH vong: Một thằng bé. Nó dậy lúc canh tư. Nó gọi bà không thấy, nó xuống bếp.
+~ 1.2
+! mcu chau
+THINH vong: Nó rút củi ra. Nó đậy vung lại. Rồi nó múc một bát, ngồi một mình.
+~ 1.4
+CHAU nghen: Bà ơi. Chè bà nấu… hôm nay ngọt lắm.
+~ 2.6
+== Bà cụ cười | lt:K09 | night | O49 | 6
+p L10@-.8,.4
+@ ba L1 vui ngoi >su ; su R1 vui ngoi >ba ; thinh R4 hien nam ; quy L4 khoc ngoi
+sfx P109*.3
+! mcu ba
+BA: Nó biết rút củi rồi cơ đấy. Hôm nọ còn sợ lửa.
+~ 1.4
+! two ba su
+SU: Bà còn muốn về không?
+~ 1.2
+BA: Thôi. Về nó lại giật mình.
+~ 1.6
+! mcu quy
+N: Anh lính quỷ quay mặt vào vách, bảo dưới này nhiều khói quá. Dưới này làm gì có khói.
+~ 2.2
+# Hồi bốn · Trùm cuối
+## Ai to nhất?
+== Hàng người trên đường | lt:I17 | dawn | O45 | 6
+fx M22
+@ ba C vui dung ; tho R2 vui dung >ba
+sfx P106*.3
+! two tho ba
+N: Bà Tám quay lại chỗ xếp hàng, thong thả lắm. Ông Thổ Địa hỏi nhỏ.
+THO: Thế rốt cuộc bà gặp ai? Ai là trùm cuối ở đây?
+~ 1
+! mcu ba
+BA: Ông ngồi cao nhất thì mặc áo đẹp nhất. Còn ông ngồi thấp nhất thì hỏi tôi có mỏi không.
+~ 1.6
+BA: Ông tự tính đi.
+~ 2.2
+== Bát canh cuối đường | lt:I17 | dawn | O50 | 9
+fx M22
+@ ba L1 vui dung >bach ; bach R1 vui cheo >ba ; hac R4 nghiem canhcong
+sfx P106*.3
+! two bach ba
+BACH: Bà đi thật à? Thế từ nay ai nấu chè cho xóm ấy?
+BA: Thằng Tí. Nó biết đậy vung rồi.
+~ 1
+! mcu hac
+HAC: Nó mà nấu cháy thì sao?
+~ .8
+! mcu ba
+BA: Thì tôi về, tôi mua.
+~ 2.4
+== Người lính với cái cầu thang | lt:J14 | night | O50 | 7
+@ quy C vui dung ; ngua R2 nghi gac >quy ; trau L2 nghiem gac
+sfx P164*.4
+! two ngua quy
+NGUA: Này, sao hôm nay chú không quát nữa?
+QUY: Có bác nào mới tới kia. Để em ra hỏi xem bác ấy quên cái gì ở nhà.
+~ 1.2
+! mcu trau
+TRAU: Việc ấy đâu phải việc của lính.
+~ .8
+! mcu quy
+QUY: Vâng. Em làm lúc rảnh.
+~ 2
+== Con thú dưới đáy | lt:K09 | night | O49 | 5
+p L10@-.8,.4
+@ thinh C hien nam ; su L2 nghiem ngoi
+sfx P109*.3 P077*.2
+! full thinh
+N: Đêm nay con thú già vẫn áp tai xuống đất. Nó nghe thấy mọi cái bếp trên đời.
+~ 1.4
+! ms thinh
+N: Trước khi đi ngủ, bạn nhớ xem bếp đã tắt chưa nhé. Có người ở xa lắm, đang lo hộ bạn đấy.
+~ 2.6
