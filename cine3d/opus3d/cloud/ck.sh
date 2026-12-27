@@ -44,7 +44,7 @@ P
 ck_dat() {   # thư mục phim từ kịch bản công khai
   mkdir -p "$F"; [ "$ID" = _ci ] || cp "$KB" "$F/film.txt"; [ -f "$F/index.html" ] || cp "$K/films/_ci/index.html" "$F/"; [ -e "$F/_kit" ] || ln -s ../.. "$F/_kit"; }
 
-chia() { local n p; n=$(so_khung); p=$(python3 -c "print(min(64,max(1,-(-$n//$KHUNG))))"); say "$n khung ($(python3 -c "print(round($n/1440,1))") phút) → $p phần"; ra so_phan "$p"; ra phan "$(python3 -c "print(list(range($p)))")"; }
+chia() { local n p; n=$(so_khung); p=$(python3 -c "print(min(64,max(1,-(-$n//$KHUNG)),max(1,$n//(24*$DOAN))))"); say "$n khung ($(python3 -c "print(round($n/1440,1))") phút) → $p phần"; ra so_phan "$p"; ra phan "$(python3 -c "print(list(range($p)))")"; }
 
 ck_tieng() {
   if [ -n "$(co_goi "ck-$ID-$H-tieng")" ] && lay_dan 2>> "$L"; then say "dùng lại phần tiếng đã làm"; ra moi false; chia; return 0; fi

@@ -164,7 +164,7 @@ sfx P067*.3
 N: Lúc nó đi, chỗ để chuông trống không.
 ## Lối tắt của Hổ
 == Rừng trước sông | lt:I02 | night | O23 | 6
-@ trau C di >FC ; chuot .05,.2 y=1.45 nghiem bam >FC ; ho BR3 rinh >trau
+@ trau C di >FC ; chuot C on=trau nghiem dungngong >FC ; ho BR3 rinh >trau
 sfx P005*.5 P032
 ! full trau
 CHUOT: Thẳng. Thẳng nữa. Cúi đầu, có cành cây!
@@ -229,7 +229,7 @@ TRAU ngac: Thế cái bè —
 CHUOT: Kệ cái bè! Cậu bơi, tôi nhìn. Đã bảo thế rồi cơ mà.
 ## Rồng nước
 == Nước dựng | lt:I06 | storm | O29 | 2
-@ trau C lo boi ; chuot .1,.5 y=.55 nghiem bam ; rong WC nghiem uonsong >trau
+@ trau C lo boi ; chuot .1,.5 y=.55 nghiem bam ; rong XC nghiem uonsong >trau
 fx M08
 fx M03
 sfx P009*.8 P160*.7
@@ -310,7 +310,7 @@ N: Mèo cắn đứt dây. Tới giữa dòng thì bè vỡ làm đôi, và nó 
 # Hồi bốn · Câu nói thật
 ## Vạch đích
 == Cổng trời | lt:I14+J13 | dawn | O10 | 7
-@ bach 3.6,-.6 nghiem dung >trau ; trau -2,-.2 vui dung >bach ; chuot -1.95,.3 y=1.4 ngac bam >bach
+@ bach 3.6,-.6 nghiem dung >trau ; trau -2,-.2 vui dung >bach ; chuot -2,-.2 on=trau ngac dungngong >bach
 p L124@3.6,-3.2
 sfx P143*.4 P112*.6
 ! est
@@ -321,10 +321,11 @@ TRAU vui: Đầu tiên á? Tôi á? Cả đời tôi chưa đứng trước ai b
 ! cu chuot
 CHUOT be: Mười bước nữa thôi, Trâu.
 TRAU: Ờ. Cậu ngồi cho chắc nhé.
-@ trau ->.2,-.2 di ; chuot ->.25,.3 y=1.4 bam
+@ trau ->.2,-.2 di
 ~ 1.3
 ! mcu chuot
 N: Năm bước. Ba bước. Trên lưng Trâu, có kẻ đứng thẳng dậy.
+@ chuot .3,.3 y=1.2 on=- nghiem
 @ chuot ->1.9,.7 y=0 nghiem nhay >bach
 fx! M17@chuot
 sfx P140 P146
@@ -438,7 +439,7 @@ sfx P107*.4
 N: Bên kia núi, người ta kể rằng Mèo trượt, và chỗ thứ tư là của Thỏ. Ở mình thì Mèo có tên. Chỉ có cái ổ rơm là từ hôm ấy nằm một mình.
 ## Đêm có tiếng chuông
 == Sân đình ngày Tết | lt:J20 | dusk | O42 | 8
-@ trau R1 vui dung >chuot ; chuot .8,.3 y=1.45 nghi ngoi
+@ trau R1 vui dung ; chuot R1 on=trau nghi dungngong
 sfx P159*.7 P125*.4
 ! est
 N: Tết đầu tiên của năm Tý, cả làng gọi tên Chuột. Gọi thật to, có trống, có pháo.

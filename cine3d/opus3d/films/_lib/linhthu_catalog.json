@@ -302,6 +302,7 @@
 "L124": {"id":"L124","ten":"Bảng vàng 12 con giáp","co":{"cao":2.7,"rong":3.64,"dai":0.4},"bam":[1.28,1.5,0.02],"ghi":["set down"]},
 "L125": {"id":"L125","ten":"Bông hoa trời ban","co":{"cao":0.57,"rong":0.36,"dai":0.34},"bam":[0.02,-0.02,0],"ghi":["set down"]},
 "L126": {"id":"L126","ten":"Nấm mộ cũ và bia","co":{"cao":1.37,"rong":3.35,"dai":4.02},"bam":[0,0,0],"ghi":["set down"]},
+"L127": {"id":"L127","ten":"Cây cổ thụ có cành ngang","co":{"cao":8.63,"rong":7.91,"dai":5.78},"bam":[0,0,0],"ghi":["set down"]},
 "L13": {"id":"L13","ten":"Bình phong","co":{"cao":1.95,"rong":3.5,"dai":0.22},"bam":[1.74,1,0],"ghi":["set down"]},
 "L14": {"id":"L14","ten":"Ấn ngọc","co":{"cao":0.14,"rong":0.53,"dai":0.18},"bam":[0,0,0],"ghi":["can hold"]},
 "L15": {"id":"L15","ten":"Cuộn lệnh trời","co":{"cao":0.48,"rong":1.07,"dai":0.1},"bam":[-0.52,0.21,0],"ghi":["can hold"]},

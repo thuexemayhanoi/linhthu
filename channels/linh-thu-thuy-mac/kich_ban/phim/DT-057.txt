@@ -1,0 +1,454 @@
+title: Sửu|Trâu vốn là|sứ giả nhà trời
+slug: dt-057
+ma: DT-057
+phut: 12
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+trau | lt:D57 | N32 | Trâu,con trâu |
+su | ng:F07/G05/H03 | N32 | anh sứ giả,người đưa tin | v.speed=1.06
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.25
+man | ng:F28/G03/H05 | N19 | bé Mận,con bé | o.s=.68
+ba | ng:F30/G14/H08 | N15 | bà cụ | o.s=.93
+da | ng:F01/G08/H03 | N03 | bác Đa | v.speed=1.08
+me | ng:F32/G02/H06 | N14 | mẹ thằng cu |
+cu | ng:F27/G01/H01 | N12 | thằng cu | o.s=.64
+== @intro | lt:I16 | dusk | O42 | 1
+@ trau C nghiem dung
+# Hồi một · Ba chữ bay nhầm
+## Cổng trời khép
+== Ruộng nứt | lt:I12 | dusk | O01 | 2
+@ trau C lo dung
+sfx P092*.6 P001*.3
+! full trau
+N: Trên cao, cổng trời đóng sập. Dưới ruộng nứt, một con trâu ngẩng đầu lên. Sáng nay nó còn có hai bàn tay.
+! mcu trau
+TRAU lo: Khoan. Khoan đã —
+sfx P041
+N: Nó gọi bằng tiếng người hẳn hoi. Cả cánh đồng chỉ nghe thấy tiếng rống.
+@ man L3 ngac dung >trau ; ba L4 so dung >man
+! two man ba
+MAN: Bà ơi, con gì to thế kia?
+BA so: Đừng lại gần!
+~ 1.2
+! cu trau
+N: Ba hôm trước, chính con bé ấy đã chia cho nó một nắm rơm. Vì nắm rơm ấy mà bây giờ nó có sừng.
+## Lời phải mang xuống
+== Cổng trời ba hôm trước | lt:I14+J13 | day | O33 | 3
+@ bach R1 nghiem dung >su ; su L1 nghiem hold=L15 >bach
+sfx P143*.4 P115*.6
+! est
+N: Ba hôm trước, con trâu ấy đội mũ, đi hia, là người đưa tin của nhà trời. Cả thiên đình chỉ có anh là chưa quên một câu nào.
+! two bach su
+BACH nghiem: Đọc lại lão nghe.
+SU: Ba ngày, ăn một bữa.
+BACH: Nữa.
+SU: Ba ngày, ăn một bữa. Dạ, tôi thuộc rồi cụ ạ.
+! ms su
+N: Đất dưới trần mới vỡ, lúa mọc lưa thưa. Nhà trời tính kỹ rồi, ăn chừng ấy thì vừa khít tới mùa sau.
+! mcu bach
+BACH: Chữ trong cuộn này viết bằng nắng. Gió to là nó xô. Đừng có mở ra chỗ gió.
+SU: Xô thì làm sao hả cụ?
+BACH nghiem: Lời trời đọc tới đâu, dưới ấy thành lệ tới đó. Ngươi đọc sai thì cả làng cả nước sống sai.
+~ .9
+fx M27@su
+@ su ->R3
+sfx P126*.6 P002*.3
+! full su
+N: Anh gật. Rồi anh cưỡi mây đi xuống, cuộn lời ôm trước ngực, giữ bằng cả hai tay.
+== Đầu ngõ | lt:I12+J01 | dusk | O35 | 4
+@ man C nghi ngoi+an ; su OL
+@ su ->L1 nghi hold=L15 >man
+sfx P066*.4 P001*.25
+! full man
+N: Người đầu tiên anh gặp là một con bé ngồi đầu ngõ, đang nhai rơm.
+! two man su
+SU nghi: Cháu ăn gì đấy?
+MAN: Rơm. Chú ăn không?
+SU ngac: Rơm mà cũng ăn được à?
+! mcu man
+MAN nghiem: Nhai nhanh thì đắng. Nhai lâu, lâu lắm ấy, là nó ngọt.
+@ man offer >su
+! ins man
+SU: Thế còn cơm?
+MAN: Hôm kia cháu ăn rồi.
+SU: Hôm nay thì sao?
+MAN: Hôm nay là hôm nhịn.
+SU: Mai?
+~ 1.2
+! cu man
+MAN: Mai cũng hôm nhịn. Chú lớn thế mà không biết đếm à?
+~ 1.4
+! cu su
+N: Anh biết đếm chứ. Anh nhìn nắm rơm trong tay con bé, rồi nhìn cuộn lời trong tay mình. Đếm kiểu gì cũng ra cùng một số.
+== Con trâu nhai rơm | lt:I12 | night | O01 | 2
+@ trau C buon nhailai
+sfx P030*.3
+! full trau
+N: Bây giờ, giữa ruộng, con trâu đang nhai một cọng rơm khô. Đắng ngắt. Nó nhớ lời dặn nên cứ nhai tiếp.
+! mcu trau
+N: Chuyện Trâu truyền nhầm lời trời là chuyện truyền miệng. Có nơi lại kể nó gieo nhầm hạt cỏ trước hạt lúa.
+~ .8
+! full trau
+N: Còn con bé, nắm rơm, và đôi tay anh sứ giả giấu trong ống áo là phần kênh Chuyện Linh Thú kể thêm.
+## Tiếng thìa trong bát
+== Nhà bà cụ | lt:K03 | night | O43 | 5
+@ ba R1 nghi ngoi hold=L52 ; man L2 nghi ngoi >ba ; su BL3 lo ngoi >ba
+sfx P003*.4
+! est
+N: Đêm ấy anh ngủ nhờ nhà con bé. Nói là ngủ, chứ cả nhà có mỗi manh chiếu.
+! two man ba
+MAN: Bà ăn chưa?
+BA cuoi: Bà đang ăn đây này.
+sfx P118*.6
+MAN: Bà ăn nhiều vào nhé.
+@ man ngu nam
+N: Tiếng thìa chạm vào bát, lách cách, lách cách. Con bé nghe thế thì yên bụng, quay mặt vào vách.
+~ 1.5
+sfx P118*.5
+! ins ba
+N: Trong bát chẳng có gì. Bà cụ gõ thìa vào bát không, gõ cho đều, cho cháu ngủ.
+@ su ->L1 lo >ba
+! two su ba
+SU be: Bà ơi —
+BA be: Suỵt. Nó sắp ngủ rồi.
+SU be: Bà nhịn mấy hôm rồi?
+! mcu ba
+BA be: Già thì ăn mấy. Anh nói khẽ thôi.
+~ 1.6
+== Ngoài sân gió | lt:I12+J01 | night | O08 | 4
+@ su C lo docsach hold=L15
+fx M19@.9,-.5
+sfx P004*.8 P126*.4
+! full su
+N: Anh ra sân, mở cuộn lời. Chữ viết bằng nắng, trong đêm sáng rực. Mà đêm ấy gió to lắm.
+~ 1.6
+## Một ngày
+== Sân làng buổi sớm | lt:I12+J05 | day | O24 | 6
+@ su C nghiem docsach hold=L15 ; man L2 nghi >su ; ba L3 nghi >su ; da R2 lo >su
+fx M19@.2,-1.4
+sfx P112*.7 P084*.5
+! est
+N: Sáng ra, cả làng đứng chật sân. Cuộn lời mở, chữ bay lên, và gió thốc tới.
+! thap su
+SU vong nghiem: Lời trời! Từ nay, dưới trần —
+sfx P140 P004*.7
+! full su
+N: Mấy chữ va vào nhau trên không. Chữ đứng sau nhảy lên trước, chữ đứng trước rơi xuống sau.
+~ 1.2
+! mcu su
+SU vong: Một ngày. Ăn ba bữa.
+~ 1.6
+! two da su
+DA ngac: Ba ngày một bữa chứ gì?
+SU: Một ngày. Ba bữa.
+DA: Ngày nào cũng thế?
+SU: Ngày nào cũng thế.
+sfx P085
+! two man ba
+MAN vui: Ba bữa thì mấy hôm nhịn hả bà?
+~ 1
+BA nghen: Không có hôm nhịn nào nữa đâu, con ạ.
+! cu su
+N: Cả sân reo ầm. Anh sứ giả cuộn tờ lời lại, rồi giấu cả hai bàn tay vào ống áo.
+# Hồi hai · Cái giá của ba bữa
+## Khói lên ba lần
+== Trở về cổng trời | lt:I14+J13 | day | O26 | 3
+@ bach R1 nghiem dung >su ; su L1 lo clasp >bach
+sfx P143*.35
+! two bach su
+BACH: Về nhanh thế. Đọc lại lão nghe.
+~ 1
+SU lo: Hôm ấy gió to quá cụ ạ.
+BACH: Lão hỏi câu. Lão có hỏi gió đâu.
+SU be: Một ngày, ăn ba bữa.
+~ 1.8
+! cu bach
+BACH: Gió khéo nhỉ.
+BACH nghiem: Lại đây. Nhìn xuống kia.
+== Làng có khói | lt:I16+J01 | day | O35 | 8
+@ man C vui ngoi+an hold=L52 ; ba R2 vui cook ; da L3 vui an
+sfx P055*.4 P079*.6
+! est
+N: Dưới ấy, khói bếp lên một ngày ba lần. Con bé đã tròn ra được một tí. Nó vừa nhai vừa hát.
+! mcu man
+~ 1.2
+== Bên mép mây | lt:I14+J13 | day | O26 | 3
+@ bach R1 nghiem dung >su ; su L1 vui look >bach
+! two su bach
+SU vui: Cụ thấy chưa? Nó béo lên kìa.
+BACH: Thấy. Giờ đếm thóc đi.
+~ 1.4
+! cu su
+SU lo: Hết rằm tháng Chạp.
+BACH: Thế từ hôm ấy tới mùa, họ nhai gì?
+~ 1.8
+SU: Tôi không nghĩ tới —
+BACH nghiem: Ngươi chỉ nghĩ tới bữa đầu.
+! ms bach
+BACH: Nếu tại gió thì dễ. Xuống đọc lại cho đúng, ba ngày một bữa. Gió chịu lỗi, ngươi vẫn đội mũ.
+SU: Nếu không tại gió?
+! mcu bach
+BACH: Thì đấy đâu còn là lời trời. Lời ai nói ra, người ấy phải nuôi cho nó thành thật.
+SU: Nuôi bằng gì ạ?
+BACH: Bằng ruộng. Ruộng ra thóc gấp chín bây giờ. Chẳng tay người nào cuốc nổi.
+~ 1.2
+! two bach su
+N: Ông cụ nhìn hai ống áo của anh, nhìn hơi lâu. Anh rụt tay vào sâu thêm chút nữa.
+BACH: Đi đi. Kẻo tối.
+## Nửa bát cơm
+== Bờ ruộng xế chiều | lt:I12 | dusk | O17 | 2
+@ su C lo hold=L15
+sfx P001*.3
+! full su
+N: Anh xuống tới bờ ruộng thì nắng đã xiên. Chỉ cần mở cuộn lời ra, đọc lại đúng năm chữ.
+@ man OL
+@ man ->L1 vui chay hold=L52 >su
+sfx P070*.4
+MAN het: Chú! Chú đưa tin ơi!
+@ su hold=- ngac >man
+! two man su
+SU ngac: Sao cháu lại ra đây?
+MAN: Cháu để phần chú. Ngày ba bữa, cháu để ba miếng.
+! ins man
+N: Nửa bát cơm nguội, nén thật chặt, còn in dấu mấy ngón tay bé tí.
+SU: Cháu không đói à?
+MAN vui: Cháu no. No là thế này này, chú xem bụng cháu đi!
+~ 1.4
+! cu su
+SU: Mận này. Nhỡ mai lại là hôm nhịn —
+MAN: Sao lại nhịn?
+~ 1.6
+! cu man
+MAN lo be: Chú đọc nhầm hả chú?
+~ 2
+! mcu su
+SU: Cháu về gọi bà ra đây. Chú có chuyện phải nói.
+MAN: Chú cầm lấy đã. Đừng làm đổ!
+@ man hold=- ->OL chay
+@ su hold=L52
+! full su
+N: Con bé chạy đi. Anh đứng giữa ruộng, một bên là cuộn lời, một bên là nửa bát cơm.
+## Vết bỏng
+== Giữa ruộng nứt | lt:I12 | dusk | O29 | 2
+@ su L1 nghiem dung ; bach XC nghiem cuoimay >su
+fx M27@bach
+sfx P130*.6 P004*.4
+! low su
+SU het: Cụ ơi! Không phải gió!
+~ 1.4
+! full bach
+BACH vong: Nói to lên.
+@ su haitay
+! mcu su
+SU het: Tay tôi đổi! Tôi đổi mấy chữ ấy!
+== Đêm gió hôm ấy | lt:I12+J01 | night | O08 | 4
+@ su C nghiem voi
+fx M19@.5,-.4
+sfx P126*.5 P022*.3
+! full su
+N: Đêm ấy, ngoài sân, anh đã nhấc từng chữ một, đặt lại. Chữ viết bằng nắng nên nóng như than. Hai lòng bàn tay anh bỏng tới giờ, bỏng đúng hình ba chữ.
+~ 1.2
+== Câu hỏi của trời | lt:I12 | dusk | O29 | 2
+@ su L1 nghiem dung >bach ; bach R2 nghiem dung >su
+! two su bach
+BACH: Thế ngươi lấy gì mà nuôi lời ấy?
+~ 1
+SU: Lấy lưng.
+BACH: Lưng người không đủ đâu.
+SU: Vậy cụ cho tôi cái lưng to hơn.
+~ 1.5
+! cu bach
+BACH buon: Có cái lưng ấy thì mất cái miệng này. Ngươi nói gì cũng chẳng ai nghe ra nữa.
+! cu su
+SU: Vâng. Tôi cũng nói hết rồi ạ.
+~ 1.2
+sfx P147*.7 P127
+@ -su
+@ trau L1 lo dung >bach
+fx! M17@trau
+! full trau
+N: Mũ rơi trước. Rồi tới áo, tan ra thành bụi. Hai bàn tay bỏng chụm lại, cứng dần, và thành móng.
+@ -bach
+sfx P092*.6
+@ man L3 lo dung >trau ; ba L4 lo dung >man
+! two man trau
+MAN lo: Bà ơi, chú đưa tin đâu mất rồi?
+BA: Về đi con. Tối rồi.
+@ man ->L2 lo >trau
+MAN be: Mày có thấy chú ấy không?
+! mcu trau
+TRAU buon: Chú đây. Chú đây mà —
+sfx P041*.8
+BA het: Mận! Nó gầm đấy!
+@ man ->OL chay ; ba ->OL
+~ 1.4
+! full trau
+N: Nửa bát cơm nằm lại trên bờ ruộng, không đổ một hạt nào.
+# Hồi ba · Cái lưng
+## Luống cày đầu tiên
+== Ruộng sớm | lt:I12 | dawn | O37 | 2
+@ da R1 lo cuoc hold=L58 ; trau L1 lo dung >da ; man OL
+sfx P055*.4
+! two trau da
+N: Sáng ra bác Đa đang cuốc ruộng thì có cái gì đẩy vào lưng.
+@ trau cui
+DA so het: Ối! Nó định ăn thịt tôi!
+TRAU: Tôi ăn cỏ. Bác đưa cái cuốc đây —
+sfx P041*.6
+DA: Nó gầm! Nó gầm vào mặt tôi này!
+@ man ->L3 nghi >trau
+! two man trau
+MAN: Bác Đa. Nó đòi cái cuốc.
+DA ngac: Trâu thì cuốc bằng gì?
+MAN: Bác buộc vào lưng nó xem.
+~ 1
+@ trau nam
+! full trau
+N: Con trâu quỳ xuống, tự chui đầu vào vòng dây. Nó nằm im cho người ta buộc, mắt nhìn đi chỗ khác.
+@ trau ->C keocay ; da hold=- ngac >trau
+p L120@-.9,-.6
+sfx P026*.35 P042
+! track trau
+N: Lưỡi gỗ cắm xuống. Đất nứt ba năm trời kêu rắc một tiếng, rồi lật lên, đen bóng.
+! ms da
+DA ngac: Mình nó bằng chín người.
+~ .8
+! full trau
+N: Gấp chín. Ở dưới này không ai biết con số ấy đã được đếm sẵn từ trên cao.
+## Rằm tháng Chạp
+== Chuồng trâu | lt:I16+J21 | night | O18 | 9
+@ trau C buon nhailai
+sfx P003*.4
+! full trau
+N: Nó cày hết mùa nước sang mùa khô. Mắt quen nhìn từ trời xuống, giờ nhìn ngang không quen, cứ tối đến là mờ tịt, trông cái gì cũng ra cái cây.
+! mcu trau
+N: Rồi tới rằm tháng Chạp. Kho thóc trơ đáy, đúng như đã đếm.
+== Trước bếp nguội | lt:K03 | night | O18 | 5
+@ da R1 gian dung >ba ; ba L1 lo ngoi >da
+sfx P091*.5
+! two da ba
+DA gian: Thôi! Lại ba ngày một bữa đi! Trời cho mà đất có cho đâu.
+BA: Lúa sắp trổ rồi, anh Đa.
+DA: Sắp là bao giờ? Bà nhai chữ sắp được không?
+~ 1
+! mcu ba
+BA be: Nói khẽ thôi. Con bé nghe thấy.
+@ da ->OR buon
+~ 1.2
+sfx P118*.6
+! ins ba
+N: Bà cụ với tay lấy cái bát. Khuya hôm ấy, tiếng thìa lại vang lên trong nhà.
+== Qua vách chuồng | lt:I16+J21 | night | O18 | 9
+@ trau C lo dung
+sfx P118*.35
+! cu trau
+N: Lách cách. Lách cách. Cả làng chỉ có một con trâu nghe ra tiếng ấy nghĩa là gì.
+~ 1.6
+@ trau ->OR gam huc
+sfx P095*.8 P042
+! full trau
+N: Nó húc bật then chuồng.
+== Ruộng đêm | lt:I16 | night | O16 | 10
+@ trau C nghiem keocay
+fx M04
+p L120@-.9,-.6
+sfx P042*.7 P001*.4
+! track trau
+N: Không ai cầm cày. Nó tự kéo, hết luống nọ sang luống kia, vấp bờ thì ngã, ngã rồi lại dậy, giữa một cánh đồng toàn những cái cây.
+~ 1
+## Chiếc áo cũ
+@ bach R2 nghiem dung >trau
+sfx P130*.4
+! two bach trau
+BACH be: Đủ rồi.
+TRAU nghi: Ai đấy? Cây à?
+BACH: Lão đây.
+~ 1.2
+! mcu trau
+TRAU ngac: Cụ nghe được tôi nói ạ?
+BACH: Nghe được. Giờ chỉ còn mình lão nghe được.
+! ms bach
+BACH: Lão xin cho ngươi rồi. Áo mũ vẫn treo chỗ cũ. Về thôi.
+~ 1.8
+TRAU: Tôi về thì ai kéo?
+BACH: Chẳng ai. Ngươi về thì lời ấy cũng hết.
+TRAU: Thế nếu tôi ở?
+! cu bach
+BACH buon: Ở thì sẽ quên. Quên cổng trời trước, rồi quên tên mình. Sau rốt, quên luôn cả vì sao mình cày.
+~ 2.2
+! cu trau
+TRAU: Thế thì càng dễ cày cụ ạ.
+~ 2
+BACH: Không tiếc à?
+TRAU: Có. Tôi muốn nói với con bé một câu đã. Xong rồi quên cũng được.
+BACH: Câu gì?
+TRAU cuoi: Bảo nó là rơm nhai lâu thì ngọt thật.
+~ 1.4
+== Bên vách nhà | lt:I16+J01 | night | O17 | 8
+@ trau C thuong cui ; bach R3 buon dung >OR
+sfx P030*.35
+! full trau
+N: Ông cụ quay mặt đi, làm như không nghe. Con trâu ghé vào vách, ậm ừ một câu dài.
+~ 1
+sfx P079*.35
+! mcu trau
+N: Trong nhà, con bé đang ngủ thì cười lên một tiếng. Nó nghe ra được mấy phần, không ai biết.
+# Hồi bốn · Bữa thứ ba
+## Lúa trổ
+== Đồng sáng | lt:I16 | day | O44 | 10
+@ trau C vui dung ; man L2 vui dung >trau ; da R2 vui dung >trau
+fx M38
+sfx P126*.5 P055*.5
+! est
+N: Chín hôm sau, lúa trổ. Kho thóc không kịp rỗng.
+! two da man
+DA: Nó cày lúc nào mà lắm thế nhỉ?
+MAN: Ban đêm. Nó nghe thấy tiếng thìa của bà cháu.
+DA: Thìa nào?
+~ 1.2
+! cu man
+MAN: Bát có cơm kêu khác bát không. Cháu biết từ hồi cháu bé cơ.
+~ 1.8
+! ms trau
+N: Hóa ra hôm con bé để dành ba miếng cơm, nó cũng đã biết đếm.
+## Người giữ cổng
+== Cổng trời ngày chọn | lt:I14+J13 | dawn | O10 | 7
+@ trau C nghi dung >bach ; bach R2 nghiem dung >trau
+p L124@3.6,-3.2
+sfx P112*.6 P143*.4
+! est
+N: Nhiều năm sau, nhà trời gọi muôn loài qua sông, chọn mười hai con giữ mười hai năm. Trâu chậm nên đi từ canh hai. Đêm ấy có những ai, phim trước kể rồi.
+! two bach trau
+BACH tuyenchi: Sửu. Đứng thứ hai.
+~ 1.4
+! mcu bach
+BACH be: Này. Ngươi có thấy cái cổng này quen không?
+~ 1
+! mcu trau
+TRAU: Ờ, không ạ. Cổng to nhỉ.
+~ 2
+! cu bach
+BACH buon: Ừ. To.
+! full trau
+N: Ông cụ giơ tay, định phủi bụi trên vai nó. Rồi thôi. Chỗ ấy giờ là vết hằn của cái ách.
+## Nhai lâu thì ngọt
+== Bờ ruộng chiều | lt:I16+J01 | dusk | O38 | 8
+@ trau R1 vui nhailai ; me L1 vui ngoi >trau ; cu L2 nghi ngoi >trau
+sfx P055*.3 P079*.3
+! two cu trau
+CU: Mẹ ơi, sao nó cứ nhai mãi thế?
+! ms me
+ME cuoi: Vì nhai lâu thì nó ngọt.
+CU: Ai bảo mẹ?
+~ 1.6
+! cu me
+ME: Có người bảo. Hồi mẹ ngủ.
+~ 1.8
+! full trau
+N: Khói bếp lên lần thứ ba trong ngày. Con trâu nhìn theo, thấy quen quen, nghĩ mãi không ra.
+~ 1.4
+! mcu trau
+N: Hôm nay nhà bạn ăn mấy bữa rồi? Bữa tới nhớ nhai chậm thôi nhé.

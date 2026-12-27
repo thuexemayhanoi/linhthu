@@ -591,6 +591,7 @@ Mã DT-056 tới DT-092: 12 con giáp, Liêu Trai, Tây Du Ký, cõi âm. 149 m�
 - L124 Bảng vàng 12 con giáp
 - L125 Bông hoa trời ban
 - L126 Nấm mộ cũ và bia
+- L127 Cây cổ thụ có cành ngang
 
 **Hiệu ứng (21)**
 - M21 Hồn người trong suốt

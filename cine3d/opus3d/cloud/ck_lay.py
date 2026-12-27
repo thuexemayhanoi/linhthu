@@ -36,6 +36,7 @@ def lay(ma, tu=''):
     for n in A:
         m = re.fullmatch(rf'ck-{ma}-{h}-(\d+x\d+)-p(\d+)v(\d+)', n); m and P.setdefault((m[1], int(m[3])), {}).setdefault(int(m[2]), n)
     du = [(k, v) for k, v in P.items() if len(v) == k[1]]
+    if not du and '--ep' in sys.argv: du = sorted(P.items(), key=lambda q: -len(q[1]))[:1]   # thử nối dù thiếu gói: đủ đoạn là được
     if not du or f'ck-{ma}-{h}-tieng' not in A: print(f'✗ {ma}: ' + (', '.join(f'có {len(v)}/{k[1]} phần hình' for k, v in P.items()) or 'chưa có phần hình')); return 1
     T = f'{NHA}/ck/{ma}'; shutil.rmtree(T, ignore_errors=True); os.makedirs(T); O = f'{NHA}/phim/{ma}'
     def zip_(n):

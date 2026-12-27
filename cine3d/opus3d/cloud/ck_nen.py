@@ -4,6 +4,8 @@ Mọi phần dùng cùng mức bit và cùng tham số (stitchable) nên phiên 
 import json, os, subprocess, sys
 F, MB = sys.argv[1], float(sys.argv[2]); R = os.path.abspath(f'{F}/renders'); P = json.load(open(f'{R}/doan.json')); FPS = P['fps']; giay = sum(j['n'] for j in P['jobs']) / FPS
 co = [j for j in P['jobs'] if os.path.exists(f"{R}/doan/{j['id']}.mp4.ok")]; KT = 160 if giay > 1500 else 192; muc = min(9000, int(MB * 1e6 * .962 * 8 / giay / 1000 - KT))
+os.makedirs(f'{R}/giao', exist_ok=True)
+if not co: print('phần này không có đoạn nào'); sys.exit(0)   # phim quá ngắn, ít đoạn hơn số phần
 def ff(*a): r = subprocess.run(['ffmpeg', '-hide_banner', '-v', 'error', '-y', *map(str, a)], capture_output=True, text=True); r.returncode and sys.exit(r.stderr[-2500:])
 open(f'{R}/noi.txt', 'w').write(''.join(f"file '{R}/doan/{j['id']}.mp4'\n" for j in co)); os.makedirs(f'{R}/giao', exist_ok=True); ranh, n = [], 0
 for j in co[:-1]: n += j['n']; ranh.append(n)

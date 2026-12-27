@@ -1,0 +1,512 @@
+title: Dần|Ai khắc chữ Vương|lên trán Hổ?
+slug: dt-058
+ma: DT-058
+phut: 13
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ho | lt:D58 | N21 | Hổ,con hổ |
+meo | lt:D59 | N13 | Mèo,con mèo | v.speed=.93
+lon | lt:D66 | N28 | Lợn Lòi,con lợn lòi | v.gam=.3
+luong | lt:D12 | N22 | Thuồng Luồng,con thuồng luồng |
+su | lt:D78 | N06 | Sư Tử,con sư tử | v.speed=.92 v.gam=.35
+bach | lt:E46 | N38 | Thái Bạch,ông cụ nhà trời | v.vang=.25
+be | ng:F27/G01/H01 | N12 | thằng bé | o.s=.66
+== @intro | lt:I02 | night | O42 | 1
+@ ho C nghiem dung
+# Hồi một · Ba vệt cào
+## Nhựa cây trên vách đá
+== Vách đá đầu rừng | lt:I04 | night | O05 | 2
+@ meo L1 so rinh ; ho BR3 lo rinh >meo
+sfx P001*.4 P058*.5
+! full meo
+N: Trên vách đá có ba vệt cào mới, vệt nào cũng sâu bằng một gang tay. Vệt thứ ba còn dính nhựa cây, chưa kịp khô.
+! mcu meo
+N: Con mèo ngửi chỗ nhựa ấy, và lông trên lưng nó dựng hết lên.
+@ ho ->R1 lo dung >meo
+sfx P005*.5
+HO be: Thầy.
+MEO gian: Ta không phải thầy ngươi.
+HO: Con gì cào?
+~ 1.2
+! cu meo
+MEO: Ngươi đừng hỏi. Ngươi đếm cho ta, dưới làng còn mấy ngọn đèn?
+== Làng dưới núi | lt:I16+J01 | night | O18 | 3
+@ be C lo dung hold=L09 ; ho WC lo ngoi >be
+sfx P030*.4 P035*.4
+! est
+N: Dưới chân núi có một cái làng, chín nhà, chín ngọn đèn. Con hổ này có một tật không dám kể với ai. Nó sợ tối.
+! full ho
+N: Đêm nào nó cũng ra mỏm đá đếm đủ chín ngọn rồi mới ngủ được. Tháng này, cứ vài hôm lại có một nhà không thắp đèn nữa.
+~ 1
+== Mỏm đá | lt:I04 | night | O05 | 2
+@ meo L1 nghi ngoi >ho ; ho R1 buon ngoi >meo
+! two meo ho
+HO: Năm.
+MEO: Hôm kia sáu cơ mà.
+HO: Năm thôi.
+~ 1.6
+! mcu meo
+MEO nghiem: Ba năm nay ngươi xin học, ta đuổi ba năm. Từ mai, trước khi gà gáy, ra gốc cây to.
+HO ngac: Thật à?
+MEO: Học cho nhanh vào. Còn năm ngọn đèn thôi.
+## Thầy Mèo dạy nghề
+== Gốc cây to | lt:I02 | dawn | O36 | 4
+p L127@-1.6,-2.4
+@ meo -.1,-2.4 y=2.42 nghi nam >ho ; ho .9,.2 nghiem dung >meo
+sfx P055*.5
+! est
+N: Mèo dạy bằng cách nằm. Nó nằm trên cành cây, hé một mắt, và chê.
+@ ho rinh
+! full ho
+MEO: Rình mà thở như bò thế à? Thở bằng bụng.
+@ ho chom
+MEO: Chân nào bước trước?
+HO: Trái.
+MEO: Sai. Chân nào êm hơn thì bước trước.
+@ ho lo dung >meo
+~ .8
+! two ho meo
+MEO: Đêm nay học rình trong tối.
+HO: Mai đi thầy.
+MEO: Sao phải mai?
+~ 1.2
+HO be: Tối.
+MEO: Rình thì chả trong tối, đồ ngốc! Lại đây. Nhắm mắt vào.
+@ ho ngu dung
+HO: Nhắm rồi.
+! cu meo
+MEO: Đấy. Ngươi tự nhắm thì cái tối ấy là của ngươi. Việc gì phải sợ đồ của mình.
+@ ho vo ->2,.4
+fx M32@ho
+sfx P100*.8 P133*.6
+! full ho
+N: Tháng đầu học rình. Tháng sau học vồ. Tháng thứ ba, nó vung một cái, gió từ móng bay ra xén đứt ngọn cỏ cách mười bước.
+fx -
+@ ho 0.9,.2 vui dung >meo
+! two ho meo
+HO vui: Còn gì nữa?
+~ 1
+MEO: Hết rồi. Ta dạy hết rồi.
+HO: Hết?
+! cu meo
+~ 1.4
+MEO: Hết.
+! full ho
+N: Con hổ gật. Nó không để ý mắt con mèo vừa liếc lên phía trên cành, chỗ có mấy vệt cào cũ, cao lắm.
+HO: Còn cây?
+MEO: Cây để gãi lưng. Ngươi hỏi lắm thế.
+@ meo .2,-2.4 y=2.42 nghiem ngoi >ho
+! mcu meo
+MEO nghiem: Nhớ một điều. Con nào ngã trước mặt ngươi, thì ngươi lùi lại ba bước. Đủ ba bước.
+HO: Sao phải lùi?
+~ 1.2
+MEO: Vì nó hôi.
+# Hồi hai · Ba vạch sáng
+## Vạch thứ nhất
+== Đầm lầy | lt:I09 | night | O28 | 5
+@ lon R2 gian rinh >ho ; ho L2 nghiem rinh >lon
+fx M04
+sfx P061*.4 P043
+! two lon ho
+LON: Hụ! Mèo con ở đâu ra thế này?
+HO: Hổ.
+LON cuoi: Hổ à? Hổ mà đứng co ro thế à? Ta húc một phát là ngươi bay sang làng bên!
+@ lon R2 gian gam >ho
+fx M28@lon*2.3
+sfx P135*.8 P043
+! full lon
+N: Lợn Lòi hít một hơi. Khói đen dưới bùn chui vào mũi nó, và nó phồng lên, to bằng cái đình.
+! mcu ho
+~ .8
+HO thitham: Chân nào êm hơn thì bước trước.
+@ ho ->L1 rinh
+! est
+N: Nó không nhìn con lợn. Nó nhìn bốn cái chân lợn, và chân sau bên trái đang lún.
+@ ho vo ->C
+fx M32@ho
+sfx P100 P133 P134*.8
+! full ho
+~ 1.2
+@ lon dau nam
+fx -
+sfx P155 P073*.8
+! two ho lon
+LON dau: Thôi! Thôi ta xin —
+HO: Đi.
+LON: Ngươi không ăn ta à?
+HO: Không. Sao ngươi phá làng?
+! mcu lon
+LON buon: Ta có định phá đâu. Khói ấy chui vào mũi thì bụng nó đói, đói tới mức nhìn cái nhà cũng ra củ khoai.
+HO: Khói ở đâu ra?
+LON: Ở con ngã trước ta. Ta đứng xem gần quá —
+~ .8
+HO: Đi xa vào.
+@ ho ->L3 nghiem dung >lon
+@ lon ->OR so chay
+! full ho
+N: Một bước. Hai bước. Ba bước. Nó lùi đúng như thầy dặn, và khói đen trên bùn tan đi, không bám vào đâu được.
+@ bach XC nghiem cuoimay >ho
+fx M16@ho*.5
+sfx P146 P130*.6
+! cu ho
+N: Trên trán nó hiện ra một vạch sáng, nằm ngang.
+BACH vong: Nhà trời ghi cho ngươi một.
+~ 1
+! mcu ho
+HO: Đèn. Mấy ngọn rồi?
+BACH ngac: Ngươi hỏi gì cơ?
+HO: Đèn dưới làng.
+BACH: Sáu. Có nhà vừa thắp lại.
+~ .9
+HO vui: Sáu.
+## Vạch thứ hai
+== Đường xuống bến | lt:I16+J01 | dusk | O36 | 3
+@ ho C vui di >FC ; be L4 ngac dung hold=L09 >ho
+sfx P085*.4
+! full ho
+N: Sáu ngọn. Đêm ấy nó ngủ ngon. Chuyện con hổ dẹp được Lợn Lòi lan đi, và lần đầu tiên có người gọi nó là Chúa Sơn Lâm.
+! two be ho
+BE: Chúa Sơn Lâm ơi! Ông cho cháu xem cái vạch với.
+HO: Đừng lại gần.
+BE: Cháu không sợ đâu. Ông khác mấy con kia mà.
+~ .8
+HO be: Nhà cháu ngọn nào?
+BE vui: Ngọn thứ sáu ạ! Mẹ cháu mới thắp lại hôm qua đấy.
+! ms be
+BE lo: Mà ông ơi, ở bến có con thuồng luồng. Nó quật chìm hết thuyền rồi. Chúa Sơn Lâm thì đánh được nó chứ?
+! cu ho
+~ 1.2
+N: Nó đứng nghe lại mấy chữ ấy thêm một lúc nữa. Nghe thích tai thật.
+== Bến sông nổi sóng | lt:I06 | storm | O29 | 6
+@ luong BR2 gian gam >ho ; ho L2 nghiem dung >luong ; be OL
+fx M08
+fx M03
+sfx P009*.7 P017*.5 P049
+! full luong
+LUONG gam: Con nào dám xuống nước của ta?
+HO: Ngươi lên.
+LUONG cuoi: Ha! Cả đời ta chưa phải lên bờ lần nào —
+fx M28@luong*1.5
+sfx P135*.7 P049*.8
+! low luong
+N: Thuồng Luồng vươn mình, cao dần, cao dần, nước chảy tràn trên lưng nó như suối.
+! mcu ho
+HO: Thế thì ta đợi.
+@ ho ngoi
+~ 1
+! two ho luong
+LUONG gian: Ngươi ngồi đấy làm gì?
+HO: Đợi.
+LUONG: Đợi cái gì!
+HO: Ngươi hết hơi.
+! full luong
+N: Thuồng Luồng thở bằng nước. Càng vươn cao thì càng khô. Một con mèo lười dạy nghề, nên học trò nó biết chờ.
+@ luong BR1 dau cao >ho
+@ ho vo ->.4,-.2
+fx M32@ho
+sfx P011*.6 P100 P134
+! full ho
+~ 1.3
+@ luong dau quan
+fx -
+sfx P049*.6 P016
+! two luong ho
+LUONG dau: Khô quá. Cho ta xuống —
+HO: Đi.
+@ luong ->OR buon bosat
+sfx P160*.7
+@ be ->L4 vui dung >ho
+@ ho ->R1 nghiem dung >be
+! two be ho
+BE vui: Thắng rồi! Chúa Sơn Lâm thắng rồi!
+sfx P085*.8
+! full ho
+N: Một bước. Cả bến reo lên. Nó đứng lại, ngẩng đầu cho người ta nhìn, ngay chỗ con thuồng luồng vừa nằm.
+~ 1.2
+fx M33@ho
+sfx P142*.6 P139*.6
+! mcu ho
+N: Khói đen từ vũng nước lặng lẽ bò lên bốn chân nó.
+fx -
+fx M16@ho*.7
+sfx P146
+! cu ho
+N: Vạch thứ hai hiện ra. Vạch này nóng.
+## Chuyện ông bà kể
+== Đêm trên cành cây | lt:I02 | night | O23 | 4
+p L127@-1.6,-2.4
+@ meo .2,-2.4 y=2.42 lo ngoi
+sfx P058*.4
+! full meo
+N: Chuyện Hổ học nghề của Mèo, rồi Mèo giấu miếng trèo cây, ông bà mình vẫn kể cho trẻ con nghe. Còn chuyện Hổ thắng ba con thú dữ, mỗi lần được một vạch trên trán, là chuyện truyền miệng bên Trung Hoa.
+! mcu meo
+N: Vết nhựa cây trên đá, chín ngọn đèn, và cái điều Mèo đang giấu là phần kênh Chuyện Linh Thú kể thêm.
+~ 1
+@ ho OR
+@ ho ->R2 nghiem dung >meo
+sfx P032*.6
+! two ho meo
+MEO: Ngươi lùi mấy bước?
+~ 1.4
+HO: Ba.
+MEO nghi: Ba thật không?
+! cu ho
+HO gam: Thầy không tin học trò của mình sao? Cả bến sông gọi ta là Chúa Sơn Lâm.
+HO gian: Chỉ còn mỗi thầy là cứ hỏi vặn ta từng bước chân một!
+~ 1.6
+! cu meo
+N: Con hổ này xưa nay nói câu nào cũng không quá bốn chữ.
+MEO lo: Đừng lên núi vội.
+HO: Còn một con nữa. Ta ngửi thấy nó rồi.
+@ ho ->OR chay
+! full meo
+MEO het: Này! Quay lại đây!
+# Hồi ba · Học trò trước
+## Kẻ trèo cây
+== Rừng khô trên núi | lt:I03 | night | O18 | 7
+p L127@-1.4,-2.6
+@ su .3,-2.6 y=2.42 nghiem nam >ho ; ho 1.2,.9 nghiem di
+fx M04
+sfx P003*.5 P057*.5
+! est
+N: Trên đỉnh núi không có vách hang nào. Chỉ có cây, và cây nào cũng có vệt cào từ gốc tới ngọn.
+@ ho rinh
+! full ho
+HO: Ra đây!
+~ 1.6
+! thap su
+SU: Ngẩng lên, em.
+sfx P173*.6
+! full su
+N: Nó nằm ngay trên đầu. Một con sư tử già, bờm rối, nằm vắt trên cành cây y hệt một con mèo.
+! cu ho
+HO ngac: Ngươi trèo cây —
+SU: Trèo chứ. Thầy vẫn dạy bằng cách nằm đấy à?
+~ 1.8
+! two ho su
+HO: Ngươi nói thầy nào?
+SU: Thở bằng bụng. Chân nào êm hơn thì bước trước. Ngã con nào thì lùi ba bước.
+~ 1.2
+! cu ho
+N: Từng chữ một, đúng như ở gốc cây.
+! mcu su
+SU: Thầy thương ta lắm. Ta là học trò đầu. Thầy dạy hết, cả miếng trèo cây.
+HO gian: Thế sao ngươi thành ra thế này?
+SU cuoi: Người ta gọi ta là Chúa. Ta đứng lại nghe.
+~ 1.6
+@ su ->.6,-.6 y=0 gam rungbom >ho
+sfx P173 P073*.5
+! full su
+N: Nó nhảy xuống. Dưới lớp bờm rối, trên trán nó có ba vạch, đen kịt.
+! two su ho
+SU: Ba vạch. Vạch nào cũng no. Rồi càng no lại càng đói.
+SU buon: Đêm nào ta cũng phải xuống làng. Mà ta có muốn xuống đâu.
+HO: Đèn làng —
+SU: Ừ. Ta đấy.
+~ 1.2
+! cu su
+SU be: Em làm nhanh lên. Ta giữ nó không được lâu.
+fx M28@su*1.7
+sfx P135 P173
+! low su
+N: Khói đen trào ra từ bờm. Con sư tử già lớn vọt lên, và trong mắt nó không còn ai nữa.
+@ ho gam
+fx M32@ho
+sfx P031 P101*.6
+! full ho
+N: Hai đứa học chung một thầy. Đòn nào tung ra, đứa kia cũng biết trước nửa nhịp.
+@ su ->R2 gian vo >ho ; ho ->L1 gian vo >su
+sfx P100 P134 P133
+! two ho su
+~ 1.4
+@ su ->1.4,-1.2 gam >ho
+! full su
+N: Cuối cùng, chính con sư tử hụt chân. Nó nhìn con hổ đang lao tới, và nó đứng yên.
+@ ho vo ->.9,-.4
+sfx P135 P134
+fx -
+@ su dau nam
+~ 1.6
+! two su ho
+SU thitham: Giỏi. Giờ lùi đi em.
+! cu ho
+~ 1.8
+! full ho
+N: Con hổ không lùi. Nó đang nghe trong tai tiếng cả bến sông reo.
+SU: Lùi —
+@ su buon ngu
+sfx P138*.6
+fx M33@su
+~ 1.4
+fx -
+fx M33@ho
+sfx P139*.8 P142*.6
+! mcu ho
+N: Tất cả khói đen trên núi đổ về một chỗ.
+fx -
+fx M16@ho
+sfx P147 P146
+! cu ho
+N: Vạch thứ ba.
+== Đỉnh núi lúc gần sáng | lt:I03 | night | O49 | 7
+@ su C buon nam ; meo OL
+@ meo ->L1 buon di >su
+sfx P001*.35
+! full meo
+N: Mèo lên tới nơi thì khói đã tan hết. Dưới gốc cây chỉ còn một con sư tử già, nhỏ thó, đang ngủ.
+! two meo su
+MEO be: Ta tới muộn rồi.
+SU be: Thầy lại mắng con à?
+~ 1.4
+MEO: Không mắng.
+SU: Nó không lùi thầy ạ.
+MEO: Ta biết.
+~ 1.2
+! mcu su
+SU: Thầy có giấu nó miếng nào không?
+~ 1
+! cu meo
+MEO: Có một miếng.
+SU cuoi: May quá.
+~ 2
+! full su
+N: Nó nói xong câu ấy thì ngủ hẳn. Mèo ngồi cạnh nó một lúc, rồi cắm đầu chạy xuống núi.
+# Hồi bốn · Nét cuối cùng
+## Chín ngọn đèn
+== Đầu làng đủ chín đèn | lt:I16+J01 | night | O42 | 3
+@ ho WC nghiem di >FC ; be L2 vui dung hold=L09
+p L09@-3,-2.2 L65@2.8,-2.6
+sfx P085*.5 P159*.4
+! est
+N: Đêm ấy làng thắp lại đủ chín ngọn. Người ta đứng cả ra đường, đợi Chúa Sơn Lâm.
+@ ho ->C nghiem dung
+fx M28@ho*1.8
+sfx P135*.7
+! low ho
+HO vong: Ta đã dẹp cả ba con thú dữ trong thiên hạ! Từ đêm nay, muôn loài phải cúi đầu trước ta!
+~ 1.4
+! ms be
+BE so: Mẹ ơi. Lại một con nữa.
+@ be ->OL chay
+sfx P092*.7 P095*.7
+! full ho
+N: Cửa đóng sầm. Một ngọn đèn tắt. Rồi ngọn nữa. Rồi ngọn nữa.
+p -L09
+p -L65
+~ 1.6
+! cu ho
+N: Nó đếm theo thói quen. Đếm tới ngọn thứ chín thì tối hẳn.
+HO: Sao lại tắt? Ta thắng rồi cơ mà.
+~ 1.8
+sfx P032 P077*.6
+! mcu ho
+N: Trong bụng nó có cái gì cựa mình. Đói quá. Nhà gần nhất chỉ cách bốn bước.
+@ ho rinh ->R1
+## Thiếu một nét
+== Trước hiên nhà cuối làng | lt:I16+J01 | night | O28 | 3
+p L127@-2.2,-2.5
+@ meo L1 nghiem dung >ho ; ho R1 gian rinh >meo
+fx M28@ho*1.6
+sfx P152*.7 P003*.4
+! two meo ho
+MEO nghiem: Lùi ba bước.
+HO gam: Tránh ra.
+MEO: Lùi. Đủ ba bước.
+! low ho
+HO gian: Ngươi là cái thá gì mà sai khiến ta? Ngươi nhìn cho kỹ trán ta đi! Ta là vua của khắp núi rừng này!
+~ 1.2
+! cu meo
+MEO: Ta nhìn kỹ rồi. Ba vạch nằm ngang. Đấy là chữ Tam.
+MEO: Chữ Vương nó phải thêm một nét nữa cơ.
+~ 1.4
+@ ho vo ->C
+sfx P031 P100
+! full ho
+N: Con hổ vồ.
+@ meo ->-.6,.3 gian vo
+fx! M17@ho
+fx M32@meo
+sfx P152 P133 P136*.7
+! mcu meo
+N: Con mèo không né. Nó nhảy thẳng vào mặt học trò, cào một đường, từ trên xuống dưới.
+fx -
+@ meo -.7,-2.5 y=2.42 so congLung >ho
+@ ho -.3,.2 dau gam >meo
+sfx P005*.8
+! two ho meo
+N: Rồi nó phóng lên cây.
+@ ho cao
+sfx P005*.6 P073*.5
+! full ho
+N: Con hổ cào vào thân cây. Trượt. Nhảy lên. Lại trượt. Lần thứ ba thì nó ngồi phịch xuống gốc.
+@ ho -.3,.2 dau ngoi >meo
+~ 1.4
+! cu ho
+HO: Thầy giấu ta.
+! cu meo
+MEO: Ừ. Giấu một miếng.
+HO: Sao lại giấu?
+~ 2
+! mcu meo
+MEO buon: Đứa trước, ta dạy hết. Lúc nó hỏng, chẳng ai có chỗ nào mà chạy. Kể cả ta.
+~ 1.8
+fx M33@ho
+sfx P128 P075*.7
+! full ho
+N: Từ vết cào trên trán, khói đen rỉ ra, rồi phun ra, rồi tan vào đêm. Con hổ nhỏ dần lại, đúng bằng cỡ cũ.
+fx -
+~ 1.2
+! two ho meo
+HO: Thầy.
+MEO: Gì?
+HO: Mấy bước?
+~ 1
+MEO: Ba.
+@ ho ->R3 buon di >meo
+! full ho
+N: Một bước. Hai bước. Ba bước.
+## Người khắc nét thứ tư
+== Rạng đông đầu làng | lt:I16+J01 | dawn | O38 | 3
+@ ho C buon ngoi >bach ; bach R2 nghiem dung >ho ; meo L2 nghi ngoi >ho
+fx M16@ho*.5
+sfx P143*.5 P055*.4
+! two bach ho
+BACH: Ba nét của nhà trời, thêm một nét này nữa là thành chữ Vương. Nét ấy ai khắc?
+HO: Thầy ta.
+BACH: Con mèo kia?
+MEO: Tiện tay thôi.
+BACH: Tiện tay mà cào đúng chính giữa?
+MEO nghi: Thì đã dạy, phải dạy cho thẳng hàng chứ.
+~ 1
+! mcu bach
+BACH: Không có nét ấy thì ba nét kia chỉ là ba cái sẹo. Lão trông thấy một lần rồi.
+BACH nghiem: Ngươi muốn làm vua ở đâu?
+! cu ho
+~ 1.8
+HO: Xa.
+BACH: Xa là bao xa?
+HO: Chỗ nào đèn không tắt.
+~ 1.6
+! ms meo
+N: Mèo cũng bỏ núi. Nó xin vào một kho thóc nằm ngủ, ngủ rất say, vì từ nay chẳng còn đứa nào phải trông.
+! full ho
+N: Mãi về sau, hai thầy trò gặp lại nhau ở một bến sông, sáng hôm nhà trời chọn mười hai con giáp. Hổ gọi: này, con kia. Mèo cũng làm như không quen.
+## Đếm lại
+== Mỏm đá xa | lt:I04 | night | O40 | 2
+@ ho C nghi nam
+sfx P001*.3 P030*.3
+! full ho
+N: Từ đó hổ ở tít trong rừng sâu. Người ta bảo vì nó dữ. Đêm nào nó cũng ra mỏm đá, nhìn xuống chỗ có mấy đốm sáng bé tí.
+~ 1.2
+! mcu ho
+HO be: Bảy. Tám.
+~ 1.8
+! cu ho
+HO: Chín.
+@ ho ngu nam
+~ 1.4
+! full ho
+N: Nhà bạn còn sáng đèn không? Cứ để thêm một lúc nữa nhé. Trên núi có kẻ chưa đếm xong đâu.

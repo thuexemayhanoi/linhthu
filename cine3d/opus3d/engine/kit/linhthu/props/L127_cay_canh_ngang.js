@@ -1,0 +1,16 @@
+// L127 · Cây cổ thụ có cành ngang: thân to xù xì, rễ bạnh, một cành khỏe chìa ngang bên phải cao 2,4 m cho thú đứng; tán lá ở trên cao, không che kẻ ngồi trên cành.
+// Đứng trên cành: đặt vai ở x+1.5 (tới x+2.4), y=2.42, cùng z với gốc cây.
+import { vat, V, R1, THREE, mat } from './_vat.js'; import { cay, matLa, Gom } from '../core/canh.js';
+const PI = Math.PI;
+export const asset = vat('L127', 'Cây cổ thụ có cành ngang', (K, S) => {
+  const G = new Gom(), F = new Gom(), ong = (P, r, L = .5, n = 9, x = 0) => G.ong(P.map(p => V(...p)), r, L, n, x), go = mat(S, .34, { det: 'wood', ds: .8, da: .6, bump: .05, vc: 1, rim: .8 });
+  ong([[0, 0, 0], [.03, .7, .02], [-.05, 1.5, 0], [.02, 2.3, -.04], [-.08, 3.3, -.1], [.05, 4.4, -.06], [.2, 5.5, -.2]], u => .46 * (1 - .55 * u) * (u < .14 ? 1.45 - 3.2 * u : 1), .5, 14, .14);
+  for (let i = 0; i < 8; i++) { const a = i * .785 + .5 * R1(i), l = 1.1 + .7 * R1(i + 4); ong([[Math.cos(a) * .22, .62, Math.sin(a) * .22], [Math.cos(a) * .55, .2, Math.sin(a) * .55], [Math.cos(a) * l * .8, .06, Math.sin(a) * l * .8], [Math.cos(a) * l * 1.1, .01, Math.sin(a) * l * 1.1]], u => .19 * (1 - u * .82), .45, 7); }
+  ong([[.05, 1.86, .02], [.55, 2.16, .05], [1.15, 2.26, .03], [1.8, 2.27, -.02], [2.5, 2.31, -.06], [3.15, 2.5, -.14], [3.6, 2.8, -.2]], u => .2 * (1 - .62 * u) * (u < .12 ? 1.5 - 4 * u : 1), .55, 11, .06);   // cành ngang
+  ong([[2.6, 2.34, -.06], [3.0, 2.42, .25], [3.5, 2.75, .5]], u => .075 * (1 - u * .7), .5, 6); ong([[-.04, 2.6, -.05], [-.6, 3.0, .05], [-1.3, 3.25, .1], [-2.0, 3.8, .05]], u => .15 * (1 - u * .72), .5, 9, .05);
+  ong([[0, 3.5, -.1], [.7, 4.2, -.2], [1.5, 4.7, -.35], [2.4, 5.3, -.5]], u => .15 * (1 - u * .75), .5, 8, .05); ong([[-.02, 4.0, -.08], [-.5, 4.8, -.5], [-1.0, 5.4, -1.0]], u => .13 * (1 - u * .7), .5, 8); ong([[.1, 4.6, -.1], [.2, 5.3, .5], [.5, 5.9, 1.0]], u => .11 * (1 - u * .7), .5, 7);
+  for (let i = 0; i < 9; i++) { const y = .5 + i * .22, a = i * 2.1; ong([[Math.cos(a) * .4, y, Math.sin(a) * .4], [Math.cos(a) * .47, y + .1, Math.sin(a) * .47], [Math.cos(a + .3) * .41, y + .24, Math.sin(a + .3) * .41]], .035, .6, 5); }   // bướu vỏ
+  const chum = (x, y, z, r, n, L, k = 0) => { for (let i = 0; i < n; i++) { const q = j => R1(x * 7.1 + y * 3.3 + i * 5.7 + j) * 2 - 1, d = V(q(1), q(2) * .7 + .2, q(3)).normalize(), o = V(x + q(4) * r * .75, y + q(5) * r * .5, z + q(6) * r * .75), X = V(q(7), q(8) * .5, q(9)).normalize(), Y = X.clone().cross(d).normalize(), s = r * (.5 + .4 * R1(i + x)); F.tam(o.clone().addScaledVector(Y, -s), X.multiplyScalar(s), Y.multiplyScalar(2 * s), V(o.x - x, o.y - y + .7, o.z - z).normalize(), L * (.7 + .5 * R1(i * 3 + y)) * (.8 + .3 * (o.y > y))); } };
+  for (const [x, y, z, r, n] of [[.2, 6.2, -.2, 1.5, 16], [1.7, 5.6, -.4, 1.2, 12], [2.8, 5.6, -.6, 1.0, 10], [-1.1, 5.9, -1.0, 1.2, 12], [.6, 6.2, 1.1, 1.0, 9], [-2.1, 4.1, .05, .95, 11], [-1.4, 4.9, 0, .9, 8], [3.75, 3.05, -.2, .55, 9], [3.6, 2.95, .55, .45, 7]]) chum(x, y, z, r, n, .8);
+  const m = new THREE.Mesh(G.geo(), go), l = new THREE.Mesh(F.geo(), matLa(S, 'la', .4)); m.castShadow = m.receiveShadow = true; l.castShadow = false; if (l.material.capNhat) l.onBeforeRender = l.material.capNhat; l.raycast = () => {}; return [m, l];
+}, { views: [{ az: .25, el: .12 }, { az: -.6, el: .2, nhan: 'cành ngang' }, { az: 2.4, el: .2, nhan: 'phía sau' }], floor: 1 });
