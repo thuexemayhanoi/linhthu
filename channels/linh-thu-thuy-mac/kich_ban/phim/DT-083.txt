@@ -1,0 +1,600 @@
+title: Bảy yêu nhện|Nghìn con mắt|không thấy một người
+slug: dt-083
+ma: DT-083
+phut: 21
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ca | ng:F33/G11/H07 | N18 | chị cả |
+ut | ng:F32/G02/H06 | N19 | em út | o.s=.82
+nam | ng:F38/G02/H06 | N14 | chị năm |
+nhen | lt:D75 | N18 | nhện tinh | o.s=.9
+ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
+thay | lt:E06 | N30 | Đường Tăng,sư phụ |
+bat | lt:E08 | N28 | Bát Giới |
+sa | lt:E09 | N29 | Sa Tăng |
+ma | lt:E41 | N07 | đạo sĩ,sư huynh | v.vang=.1
+ret | lt:D67 | N07 | con rết nghìn mắt | o.s=1.1
+lam | lt:E44 | N15 | Tỳ Lam Bà,bà cụ |
+tho | ng:F29/G04/H04 | N04 | ông thổ địa |
+== @intro | lt:K17 | night | O28 | 5
+@ nhen C nghiem giangto
+# Hồi một · Bát cơm của thầy
+## Đường phủ tơ
+== Con đường trắng | lt:I02 | dusk | O31 | 6
+fx M25@0,-1.4*1.3
+@ ngo C nghi vacgay ; ut OR vui dung ; ca OR vui dung ; nhen XL nghiem treo
+sfx P170*.5 P079*.4
+! full ngo
+N: Con đường này sáng nay còn đi được. Bây giờ thì tơ trắng phủ kín, từ gốc cây tới ngọn cây.
+~ 1
+! ms nhen
+N: Tít bên trong có tiếng con gái cười. Bảy tiếng cười, cao thấp khác nhau.
+~ 1.2
+! mcu ngo
+N: Tôn Ngộ Không lấy ngón tay ấn vào sợi tơ. Mềm. Dính. Giằng không đứt.
+~ .8
+NGO: Thầy ơi. Con bảo để con đi xin cơm cơ mà.
+~ 2.2
+== Dưới bóng cây, buổi trưa | lt:I02 | day | O36 | 7
+@ thay C vui dung ; ngo L2 nghi vacgay >thay ; bat R2 vui xoabung ; sa R4 nghiem ganh
+sfx P055*.4
+! two thay ngo
+THAY: Hôm nào các con cũng đi xin cơm cho ta. Hôm nay nhà gần, để ta đi.
+NGO: Thầy có biết xin đâu.
+THAY: Xin mà cũng phải biết à?
+~ .8
+! mcu bat
+BAT: Phải biết chứ thầy! Phải đứng xa ba bước, bụng thì hóp vào, mắt thì nhìn cái nồi.
+~ .8
+! mcu thay
+THAY: Ta chỉ chắp tay thôi.
+~ .8
+! two thay ngo
+N: Ông cầm bát, đi một mình. Lần đầu tiên sau mười mấy năm. Dáng đi vui lắm.
+@ thay ->OR vui t=3
+~ 1
+! mcu sa
+SA: Thầy quên cái mũ.
+~ 1.8
+## Bảy chị em
+== Trong động Bàn Tơ | lt:K17 | day | O22 | 6
+@ ut L1 vui dung ; ca BC vui ngoi ; nam R2 vui dung ; thay OL lo dung
+@ thay ->L3 lo dung t=2
+sfx P079*.5
+! two ca ut
+N: Trong nhà có bảy cô gái. Bốn cô ngồi thêu, ba cô đá cầu.
+UT vui: Chị ơi! Có ông sư! Ông sư trắng như bột!
+CA: Mời ông vào.
+~ .8
+! mcu thay
+THAY: Bần tăng chỉ xin bát cơm chay, đứng ngoài cũng được.
+~ .6
+! two nam thay
+NAM: Ai lại để khách đứng ngoài. Cơm chay có ngay. Đậu phụ rán, ông nhé?
+~ .8
+! mcu thay
+N: Đường Tăng nhìn đĩa đậu phụ. Nó hơi đỏ. Ông niệm Phật một câu, đứng dậy.
+THAY: Bần tăng no rồi.
+~ .8
+! mcu ca
+CA: Khách vào nhà tôi thì dễ. Khách ra thì chưa có ai ra.
+~ 2
+== Thầy hỏi chuyện | lt:K17 | day | O24 | 7
+p L53@0,.4*1.3
+@ thay L1 vui ngoi >ut ; ut R1 vui ngoi >thay ; ca BR3 nghiem dung
+sfx P118*.3
+! two ut thay
+UT: Ông ơi, ông đi đâu mà xa thế?
+THAY: Bần tăng đi về phía tây, thỉnh kinh.
+UT: Kinh có nặng không? Có cần gói không? Em gói giỏi lắm.
+~ .8
+THAY: Cháu gói cái gì mà giỏi?
+UT: Em gói… em gói ruồi.
+~ 1
+! mcu thay
+N: Đường Tăng cười. Ông nghĩ là tên một thứ bánh.
+~ 1
+! two ut thay
+UT: Mấy anh học trò của ông có hay cãi nhau không?
+THAY: Có. Suốt ngày.
+UT: Nhà em cũng thế! Mà tối vẫn ngủ chung một giường.
+~ 2
+== Buộc khách | lt:K17 | dusk | O28 | 7
+@ thay C so dung ; ca L2 nghiem dung ; ut R2 vui dung ; nam R4 vui dung
+fx M25@thay
+sfx P170*.8 P137*.4
+! full thay
+N: Từ tay bảy người bay ra bảy sợi tơ. Sợi buộc chân, sợi buộc tay, sợi treo lên xà nhà.
+THAY so: Thí chủ… thí chủ làm gì thế?
+~ .8
+! two ut ca
+UT: Chị ơi, buộc nơ được không? Cho đẹp.
+CA: Buộc chặt vào. Đừng có nghịch.
+~ .8
+! mcu ut
+UT: Chặt thì ông ấy đau.
+~ 1.2
+! mcu ca
+CA: Em út. Nhà mình không có ai che cho. Có mỗi sợi tơ này. Buộc lỏng một lần là hết.
+~ 2
+== Đợi tới chiều | lt:I02 | dusk | O50 | 8
+@ ngo C lo dung ; bat L2 buon ngoi ; sa R2 lo dung hold=-
+sfx P005*.4 P057*.4
+! two bat ngo
+BAT: Thầy xin cơm mà lâu thế. Hay thầy ăn luôn ở đấy rồi?
+NGO: Thầy mà ăn trước chú à?
+BAT: Ừ nhỉ. Thế thì có chuyện thật.
+~ .8
+! mcu sa
+SA: Đại sư huynh. Lúc trưa anh nói thầy không biết xin.
+~ .8
+! mcu ngo
+NGO: Thì sao?
+SA: Chắc thầy đang cố xin cho được.
+~ 1.4
+! mcu ngo
+N: Ngộ Không không ngồi yên được nữa. Anh trèo lên ngọn cây, che tay nhìn. Phía ấy, cả khu rừng đang sáng loáng lên, trắng như sương.
+~ 2
+# Hồi hai · Bảy cái áo
+## Con chim cắp áo
+== Thổ địa kể chuyện | lt:I02 | dusk | O36 | 8
+@ ngo L1 nghi vacgay >tho ; tho R1 so quyviet >ngo
+sfx P112*.3
+! two ngo tho
+NGO: Nhà ai mà chăng dây khắp đường thế này?
+THO: Dạ, bảy cô ở động Bàn Tơ. Mỗi ngày ba bận, các cô ra suối nước nóng giặt áo.
+NGO: Đánh nhau giỏi không?
+THO: Dạ không giỏi. Nhưng đi đâu cũng bảy người.
+~ .8
+! mcu ngo
+NGO: Bảy người thì sao?
+THO: Đánh một cô là sáu cô kia khóc. Khóc to lắm ạ.
+~ 1.8
+== Trên đường ra suối | lt:I02 | dusk | O22 | 8
+@ ca L1 nghiem dung ; ut C vui dung >ca ; nam R2 vui dung
+sfx P079*.4 P066*.3
+! two ut ca
+UT: Chị ơi, ông sư ấy ăn vào thì sống lâu thật à?
+CA: Người ta bảo thế.
+UT: Sống lâu để làm gì ạ?
+~ 1
+! mcu ca
+CA: Để không phải trốn nữa. Sống đủ lâu thì không ai dám giẫm lên mình.
+~ 1.2
+! two ut nam
+UT: Thế ăn xong thì mình có còn phải đi giặt áo ba lần một ngày không?
+NAM: Có chứ. Em lúc nào cũng dính mứt.
+~ 2
+== Bên suối nước nóng | lt:I06 | dusk | O22 | 7
+@ ut L1 vui ngoi ; nam R1 vui ngoi >ut ; ca R3 vui dung
+fx M04
+sfx P012*.5 P060*.5
+! two ut nam
+N: Bảy cái áo treo trên sào tre. Có một con chim ưng từ trên trời lao xuống, cắp sạch cả bảy cái.
+UT: Ơ! Áo của em! Áo em vừa thêu xong con bướm!
+NAM gian: Con chim mất dạy!
+~ .8
+! mcu ca
+N: Chị cả không mắng chim. Chị nhìn theo hướng nó bay, mặt tái đi.
+CA: Chim nào lại đi cắp áo. Người ta tìm tới đấy.
+~ 1
+CA: Về. Lấy tơ. Chạy sang nhà sư huynh.
+~ 2
+== Bát Giới vướng tơ | lt:I02 | dusk | O36 | 6
+fx M25@.4,-.8
+@ bat C so dung ; ngo L3 vui dung ; sa R3 nghiem dungsan
+sfx P170*.7 P073*.7
+! two bat ngo
+N: Bát Giới bảo để anh ấy vào trước, đánh nhanh cho xong bữa tối.
+@ bat dau ngoi
+~ .8
+N: Anh ngã sấp. Đứng lên, ngã ngửa. Quay sang trái thì vướng bên phải.
+~ .8
+BAT: Anh ơi! Cái dây này nó thích em!
+~ .8
+! mcu ngo
+NGO: Chú đứng im thì nó thôi thích.
+~ .8
+! mcu sa
+SA: Đại sư huynh. Trong nhà không còn ai. Chỉ còn thầy, treo trên xà.
+~ 1.2
+! mcu ngo
+NGO: Thầy có sao không?
+SA: Thầy bảo là đói.
+~ 2
+== Cởi dây cho thầy | lt:K17 | night | O49 | 7
+@ thay C buon ngoi ; ngo L1 vui quyviet >thay ; bat R2 lo dung
+sfx P170*.3
+! two thay ngo
+THAY: Ta xin cơm. Ta đứng cách ba bước. Ta có nhìn cái nồi.
+NGO: Thầy làm đúng cả rồi. Tại nhà này không nấu cơm.
+~ 1
+! mcu thay
+N: Trên cổ tay ông có một sợi tơ buộc thành hình cái nơ. Lỏng thôi, rút nhẹ là tuột.
+~ 1.2
+THAY: Có một cô bé buộc cho ta đấy.
+~ 2
+# Hồi ba · Chén trà có táo
+## Quán Hoàng Hoa
+== Sân quán Hoàng Hoa | lt:J05+I02 | day | O24 | 6
+@ ma R1 nghiem dung >thay ; thay L1 vui dung >ma ; ngo L3 nghi vacgay ; bat R3 vui xoabung
+sfx P107*.4 P055*.3
+! two thay ma
+N: Đi thêm một quãng, thầy trò gặp một quán đạo sĩ rất sạch sẽ. Ông chủ quán đang vê thuốc.
+MA: Quý khách từ xa tới. Mời vào dùng trà.
+THAY: Đa tạ đạo trưởng.
+~ .6
+! mcu ma
+MA: Mắt tôi kém. Quý khách ngồi gần cho tôi nhìn rõ mặt.
+~ .8
+! mcu ngo
+N: Ngộ Không để ý. Mắt ông ta không kém chút nào. Lúc nói câu ấy, ông ta nhìn cả bốn người cùng một lúc.
+~ 2
+== Đếm táo | lt:K08 | day | O31 | 8
+@ ma C nghiem dung
+sfx P118*.3 P106*.3
+! full ma
+N: Ông đạo sĩ này có một tật. Vào phòng nào, ông cũng biết ngay thiếu cái gì. Trên giá có ba trăm lọ thuốc, xê đi một lọ là ông nhìn thấy.
+~ 1
+! mcu ma
+N: Ngày xưa học đạo, bảy đứa em gái ngồi hàng sau. Thầy giảng xong hỏi có mấy đứa ngủ gật, ông không cần quay lại, đáp luôn, ba.
+~ 1
+MA: Phân nửa phân thuốc. Ba quả táo. Bốn người.
+~ 1
+N: Ông nhìn thấy hết. Vì thế ông không nhìn vào cái gì bao giờ.
+~ 2.2
+== Sau tấm rèm | lt:K08 | day | O31 | 7
+@ ca L1 khoc quyviet >ma ; ma R1 nghiem dung ; ut L3 khoc quyviet >ma
+sfx P081*.5
+! two ca ma
+CA: Sư huynh! Chính mấy người ấy! Họ cắp áo của chúng em, phá nhà của chúng em!
+MA: Khóc bé thôi. Khách nghe thấy.
+~ .8
+! mcu ut
+UT: Sư huynh ơi, em bị xước tay.
+~ 1
+! mcu ma
+N: Ông đạo sĩ đang đếm táo, bỏ vào chén. Mỗi chén ba quả. Ông ta không ngẩng lên.
+MA: Ừ. Để đấy.
+~ 1.2
+! cu ut
+N: Cô bé giơ tay ra một lúc. Rồi tự thổi.
+~ 2.2
+== Bốn chén trà | lt:K08 | day | O31 | 6
+p L54@.1,.4 L53@0,.4*1.2
+@ thay L1 vui ngoi ; ma R1 nghiem dung ; bat L3 vui ngoi ; sa R3 nghiem ngoi ; ngo BL2 nghi dung
+sfx P117*.6 P118*.4
+! two ma thay
+MA: Trà nhà. Có ba quả táo cho ngọt.
+~ .6
+! mcu ngo
+NGO: Đạo trưởng. Sao chén của ông táo đen, chén của chúng tôi táo đỏ?
+~ 1
+! mcu ma
+MA: Táo đỏ hiếm, để mời khách.
+~ .8
+NGO: Thế mình đổi chén đi.
+~ .8
+! mcu thay
+THAY: Ngộ Không. Người ta mời thật lòng. Đừng xét nét.
+~ .8
+! mcu bat
+N: Bát Giới thì không xét nét. Bát Giới uống xong từ lâu.
+sfx P119*.8
+@ bat dau nam
+@ sa dau nam
+@ thay dau nam
+~ 1.4
+! mcu ngo
+N: Ba cái chén rơi xuống đất. Sau đấy là ba người.
+~ 2.4
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ nhen L3 nghiem dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Trong Tây Du Ký, bảy cô gái ở động Bàn Tơ là bảy con nhện tinh. Ông đạo sĩ ở quán Hoàng Hoa là sư huynh của họ. Chén trà táo đỏ, tấm áo có nghìn con mắt, sách đều có.
+N: Cô em út hay thắt nơ thì kênh Chuyện Linh Thú vẽ thêm.
+~ 1.6
+## Đổi người
+== Bảy con nhện | lt:J05+I02 | dusk | O28 | 7
+fx M25@1.6,-1.2*1.2
+@ nhen R2 gian giangto ; ngo L2 gian muagay >nhen
+sfx P170*.9 P104*.8
+! two nhen ngo
+N: Bảy chị em hiện nguyên hình, chăng tơ kín cả sân quán, muốn trùm con khỉ vào trong.
+~ .8
+fx M29@ngo
+sfx P126*.8
+! full ngo
+N: Ngộ Không nhổ một nắm lông, thổi ra bảy mươi con khỉ, mỗi con một cái gậy có chạc. Quấn tơ như quấn mì.
+~ 1.4
+@ nhen so nhato
+! ms nhen
+N: Tơ hết, thì lộ ra bảy con nhện co vào nhau. Con to che con bé.
+~ 2
+== Bảy mươi con khỉ nhỏ | lt:J05+I02 | dusk | O36 | 7
+@ ngo C vui vacgay ; ut R2 khoc dung >ngo
+sfx P045*.5 P170*.3
+! two ut ngo
+UT khoc: Trả áo cho em!
+NGO: Trả thầy đây thì trả áo.
+UT: Thầy anh ở trong kia. Em có buộc lỏng cho rồi mà!
+~ 1
+! mcu ngo
+N: Ngộ Không khựng lại. Anh nhớ sợi tơ thắt nơ trên cổ tay thầy.
+~ .8
+NGO: Là ngươi à?
+~ .8
+! mcu ut
+UT: Chị mắng em mãi đấy. Chị bảo là —
+~ 2
+== Lời mặc cả | lt:J05+I02 | dusk | O31 | 8
+@ ngo L1 gian vacgay >ma ; ma R2 nghiem dung >ngo ; nhen XL so dung ; ca OL so dung
+sfx P076*.6
+! two ngo ma
+NGO: Trả thầy ta với hai em ta đây. Ta trả ông bảy đứa em gái!
+~ .8
+! ms nhen
+CA vong: Sư huynh ơi! Cứu chúng em!
+~ 1.4
+! mcu ma
+N: Ông đạo sĩ nhìn. Nghìn con mắt cùng nhìn. Nhìn con khỉ, nhìn cây gậy, nhìn cửa phòng có ba người nằm.
+~ 1.2
+MA: Thịt Đường Tăng ăn một miếng sống nghìn năm.
+~ .8
+MA: Em gái thì… nhận người khác cũng được.
+~ 2
+! ms nhen
+N: Từ đấy không có tiếng khóc nào nữa.
+~ 2.4
+# Hồi bốn · Nghìn con mắt
+## Ánh sáng không có cửa
+== Cởi áo | lt:J05+I02 | night | O28 | 6
+@ ma R1 gian mophep ; ngo L2 so muagay
+fx M26@ma
+sfx P145*1 P130*.8
+! full ma
+N: Ông đạo sĩ cởi áo ra. Hai bên sườn có nghìn con mắt. Tất cả cùng mở.
+~ 1
+! ms ngo
+N: Ánh sáng tràn ra như cái chuông úp xuống. Ngộ Không nhảy lên thì va đầu. Chạy ngang thì va vai. Đi đâu cũng sáng, mà không thấy lối nào.
+~ 1.2
+NGO: Sáng thế này… thì khác gì tối!
+~ 2.2
+== Đi đâu cũng sáng | lt:J05+I02 | night | O31 | 7
+@ ngo C so dung ; ma OR nghiem dung
+fx M26@2.4,-1
+sfx P130*.6 P076*.5
+! full ngo
+N: Trong ánh sáng ấy không có bóng. Không có trên, không có dưới. Anh giơ gậy lên đánh, không biết mình đang đánh vào đâu.
+~ .8
+MA vong: Ta nhìn thấy ngươi. Từ trước. Từ sau. Từ trên đỉnh đầu.
+~ .8
+! mcu ngo
+NGO: Thế ông có nhìn thấy bảy đứa em ông không?
+~ 1.6
+N: Ánh sáng rung lên một cái. Chỉ một cái thôi. Đủ để anh biết là ông ta có nghe.
+~ 2
+== Con tê tê | lt:K21 | night | O31 | 6
+@ ngo C dau ngoi
+sfx P026*.5 P074*.7
+! full ngo
+N: Trên trời không ra được, thì anh chui xuống đất. Anh hóa thành con tê tê, đào một mạch hai mươi dặm.
+~ 1
+! mcu ngo
+N: Lúc ngoi lên, mười đầu ngón tay đau rát. Chung quanh vắng tanh. Anh ngồi bệt xuống.
+~ .8
+NGO: Thầy ơi. Chén trà ấy con nhìn thấy rồi mà. Con thấy mà con không hất đi.
+~ 2.4
+== Tiếng khâu áo | lt:I04 | dawn | O24 | 8
+@ lam R1 nghiem theu ; ngo L1 buon quyviet >lam
+sfx P071*.4 P055*.3
+! two ngo lam
+N: Có người mách anh tới núi Tử Vân tìm Tỳ Lam Bà. Tới nơi, chỉ thấy một bà cụ đang ngồi khâu áo.
+NGO: Bà ơi. Có con yêu nghìn mắt. Đánh thế nào cũng không vào được.
+LAM: Nghìn mắt cơ à? Thế thì nó mù rồi.
+~ 1.2
+! mcu ngo
+NGO: Mù? Nó nhìn thấy hết ấy chứ!
+~ .8
+! mcu lam
+LAM: Con có thử nhìn nghìn thứ một lúc chưa? Có thấy cái gì đâu.
+~ 1.6
+! two ngo lam
+LAM: Đợi bà xâu xong cái kim này đã.
+~ 2
+== Câu hỏi của bà cụ | lt:I04 | dawn | O24 | 7
+@ lam R1 vui ngoi >ngo ; ngo L1 lo ngoi >lam
+sfx P055*.3
+! two lam ngo
+LAM: Con có mấy người thân?
+NGO: Thầy con. Hai thằng em. Con ngựa.
+LAM: Lúc này con đang nghĩ tới ai?
+~ 1
+! mcu ngo
+NGO: Tới… thầy. Rồi thằng Lợn. Nó uống hết cả chén, chắc nó nặng nhất.
+~ 1
+! mcu lam
+LAM: Đấy. Có bốn mà còn phải nghĩ từng người một. Nghìn con mắt thì nghĩ cho ai?
+~ 1.8
+! two lam ngo
+N: Bà cụ cắn đứt sợi chỉ, đứng lên, phủi áo.
+LAM: Đi thôi. Để nguội trà, thuốc nó ngấm.
+~ 2
+== Cái kim | lt:I14 | dawn | O33 | 6
+@ lam R1 nghiem namkim >ngo ; ngo L1 nghi dung >lam
+fx M27@lam M27@ngo
+sfx P001*.4
+! two ngo lam
+NGO: Bà mang binh khí gì đi thế?
+LAM: Cái kim.
+NGO: Kim khâu? Lão Tôn có cả thùng!
+~ .8
+! mcu lam
+LAM: Kim này không phải sắt, không phải vàng. Con trai bà luyện cho, luyện ở trong mắt nó.
+~ .8
+NGO: Con trai bà là ai ạ?
+LAM: Mão Nhật. Sáng nào cũng gọi mặt trời ấy.
+~ 1
+! mcu ngo
+NGO: À! Cái ông quàng khăn!
+~ .8
+! mcu lam
+LAM: Nó có quàng à? Ngoan.
+~ 2.2
+## Kim xâu qua ánh sáng
+== Trước quán Hoàng Hoa | lt:J05+I02 | dawn | O24 | 7
+@ ma R2 gian mophep ; lam L1 nghiem nemkim >ma ; ngo L3 nghi vacgay
+fx M26@ma
+sfx P130*.7 P145*.5
+! full lam
+N: Bà cụ không che mắt. Bà giơ cái kim lên, nheo một bên, ngắm như người xâu chỉ.
+~ 1.2
+! ms lam
+LAM: Chỉ cần nhìn một chỗ thôi.
+~ .6
+sfx P136*.8 P128*.8
+fx -
+! full ma
+N: Cái kim bay đi. Có một tiếng tách rất khẽ. Rồi nghìn con mắt cùng tắt.
+~ 1.4
+fx! M17@ma
+@ -ma
+@ ret R2 dau dung
+sfx P127*.8
+! full ret
+N: Dưới đất có một con rết dài bảy thước, nằm im, mắt nhắm cả lại.
+~ 2.4
+== Ba viên thuốc | lt:K08 | day | O41 | 7
+@ lam C nghiem dung ; bat L1 dau ngoi >lam ; thay R1 hien ngoi ; sa R3 nghiem ngoi ; ngo L3 lo dung
+sfx P118*.4
+! two lam bat
+N: Tỳ Lam Bà cho ba viên thuốc. Bát Giới tỉnh đầu tiên.
+BAT: Ọe! Trà gì mà đắng thế! Còn chén nào ngọt hơn không —
+~ .8
+! mcu ngo
+N: Ngộ Không quay đi, dụi mắt. Anh bảo tại hôm qua sáng quá.
+~ 1
+! mcu thay
+THAY: Ngộ Không. Hôm qua con bảo đổi chén.
+~ .8
+NGO: Vâng.
+THAY: Lần sau con cứ hất đi cho ta.
+~ 2.2
+# Hồi năm · Bảy cái áo
+## Người gác cửa
+== Con rết xin đi theo | lt:J05+I02 | day | O50 | 7
+@ ret R1 buon doa >lam ; lam L1 nghiem dung >ret
+sfx P051*.3
+! two lam ret
+LAM: Con về núi trông cửa cho bà.
+~ .8
+RET: Mắt con hỏng rồi. Con trông làm sao được?
+LAM: Trông bằng tai. Có người gọi thì ra mở.
+~ 1.4
+! ms ret
+RET: Hôm qua… hôm qua cũng có người gọi con.
+~ 1.6
+! mcu lam
+LAM: Bà biết.
+~ 2.4
+== Nồi cháo ở quán | lt:K02 | day | O41 | 8
+@ thay C vui dung ; bat L2 vui ngoi >thay ; sa R2 vui ngoi ; ngo R4 nghi dung
+sfx P163*.4 P118*.4
+! two thay bat
+N: Trưa ấy, Đường Tăng vào bếp quán Hoàng Hoa, tự tay nấu một nồi cháo.
+BAT: Thầy nấu à? Thầy biết nấu từ bao giờ?
+THAY: Vừa xong.
+~ .8
+! mcu bat
+N: Cháo khê. Bát Giới ăn sáu bát.
+~ .8
+! two sa ngo
+SA: Đại sư huynh không ăn ạ?
+NGO: Ta đang nhìn.
+SA: Nhìn gì?
+~ 1
+! mcu ngo
+NGO: Nhìn từng người một.
+~ 2.2
+== Áo treo trên cành | lt:I02 | day | O50 | 7
+@ ngo C buon dung ; thay L2 nghiem niemkinh ; sa R3 lo dung
+sfx P005*.4 P109*.3
+! full ngo
+N: Trong sách, bảy con nhện không qua được đêm hôm ấy. Ngộ Không giận quá, đánh cả bảy.
+~ 1.4
+! two thay ngo
+N: Kênh kể khác đi một chút. Sáng ra, anh tìm thấy bảy cái áo mình cắp hôm nọ, vẫn vắt trên cành. Có một cái thêu con bướm, thêu còn vụng.
+~ 1.2
+THAY: Con định làm gì với nó?
+~ .8
+NGO: Trả ạ.
+~ 2.2
+== Trên xà nhà | lt:K17 | dusk | O49 | 6
+fx M25@-1.4,-1.2
+@ ut C buon ngoi ; ca L2 lo dung >ut ; ngo OR lo dung
+@ ngo ->R2 lo dung t=1.6
+sfx P170*.4
+! two ut ngo
+N: Trong động Bàn Tơ, bảy chị em đang vá lại cái nhà. Thấy con khỉ, chị cả bước ra đứng chắn.
+CA: Ngươi còn muốn lấy gì?
+NGO: Trả áo. Đủ bảy cái.
+~ 1
+! mcu ut
+UT: Con bướm của em! Ơ, cánh bên này ai khâu thêm thế?
+~ 1
+! mcu ngo
+NGO: Thầy ta khâu đấy. Thầy bảo bị rách lúc ta cắp.
+~ 1.4
+! cu ut
+UT: Mũi dài mũi ngắn.
+~ .8
+UT vui: Đẹp!
+~ 2.2
+== Dây chỉ của Tỳ Lam Bà | lt:I04 | dusk | O49 | 8
+@ lam C nghiem theu ; ret R3 nghiem dung ; ut L2 vui ngoi >lam
+sfx P071*.4 P106*.3
+! two lam ut
+N: Nghe nói về sau núi Tử Vân có thêm một cô bé tới học thêu. Cứ ba hôm lại tới một lần, lần nào cũng gọi to từ ngoài cổng.
+~ .8
+UT het: Sư huynh ơi! Mở cửa!
+~ 1
+! ms ret
+N: Con rết già bò ra. Nó đã nghe tiếng chân từ dưới dốc.
+RET: Tay còn xước không?
+~ 2.4
+== Tập xâu kim | lt:I04 | dusk | O49 | 7
+@ lam R1 vui theu >ut ; ut L1 nghi ngoi >lam
+sfx P071*.4
+! two ut lam
+UT: Bà ơi, sao cháu xâu mãi không được?
+LAM: Cháu đang nhìn cái gì?
+UT: Nhìn sợi chỉ. Nhìn cái kim. Nhìn tay bà. Với lại nhìn ra cổng xem sư huynh có ngủ gật không.
+~ .8
+LAM cuoi: Nhìn một thứ thôi.
+~ 1.2
+! mcu ut
+N: Cô bé nheo một mắt. Sợi chỉ chui tọt qua lỗ kim.
+~ .8
+UT vui: Được rồi! Thế bà ơi, muốn nhìn cả bảy chị em thì sao?
+~ 1
+! mcu lam
+LAM: Thì nhìn bảy lần.
+~ 2.2
+== Con đường ra khỏi rừng | lt:I02 | day | O41 | 6
+@ bat C vui dung ; ngo L2 vui vacgay ; thay R2 vui dung ; sa R4 nghiem ganh
+sfx P055*.4
+! two bat thay
+BAT: Thầy ơi, trưa nay ai đi xin cơm?
+THAY: Để ta —
+NGO: Để con!
+BAT: Để con!
+SA: Để con.
+~ 1.6
+! est
+N: Hôm nay bạn nhìn bao nhiêu thứ trên màn hình rồi? Tắt đi một lúc, quay sang nhìn kỹ một người thôi nhé.
+~ 2.6

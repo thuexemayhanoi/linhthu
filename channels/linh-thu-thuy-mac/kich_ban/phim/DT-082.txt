@@ -1,7 +1,7 @@
 title: Con trâu xanh|Chiếc vòng|nuốt cả gậy Như Ý
 slug: dt-082
 ma: DT-082
-phut: 20.9
+phut: 21.2
 look: silver-bw
 nguoi: 2
 thoai: 2

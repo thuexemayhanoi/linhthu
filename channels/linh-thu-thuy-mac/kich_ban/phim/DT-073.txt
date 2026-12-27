@@ -161,7 +161,7 @@ DUNGQ be: Điều ba nghe hay nhất.
 THANH: Điều một khó nhất. Rồi anh xem.
 ~ 1.6
 == Mặt hồ, thuyền khách qua lại | lt:I20 | day | O22 | 5
-p L91@0,-3*.9
+p L91@1.5,-7.5*.9
 @ doi XC vui vongtren ; thanh R2 vui bay ; dungq L2 lo bay
 sfx P053*.7 P169*.8 P015*.4
 ! est
@@ -215,7 +215,7 @@ N: Từ trong bếp miếu, có miếng đậu bay vèo ra, trúng ngay giữa t
 ~ 2
 ## Nửa cái bánh
 == Thuyền ông lái buôn | lt:I20 | day | O49 | 5
-p L90@-.8,-.6*1.5
+p L90@-.6,-1.9*1.5
 @ lai L1 buon ngoi >dungq ; dungq R1 nghi dau >lai
 sfx P121*.4 P015*.3
 ! two lai dungq
