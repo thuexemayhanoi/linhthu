@@ -3,13 +3,13 @@
  "film": "Đạo sĩ núi Lao và bức tường biết mở",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Đạo sĩ núi Lao: học ba tháng, về nhà đâm đầu vào tường",
  "title_alternatives": [
   "Anh học trò và bức tường chỉ mở một lần",
   "Mặt trăng cắt bằng giấy trên núi Lao"
  ],
- "description": "Đạo sĩ núi Lao dạy học trò đi xuyên tường. Về tới nhà, anh ta gọi cả xóm ra xem.\nLùi bảy bước, xắn tay áo, cúi đầu, rồi chạy. Đầu đi trước.\n\nVương Sinh lên núi học phép tiên, thầy đưa cho một cái rìu. Bổ củi một tháng, hai tháng, ba tháng. Tối nọ thầy cắt tờ giấy tròn dán lên vách, và nó sáng như trăng thật. Anh chỉ xin học đúng một phép trước khi về.\n\nSách cổ và dân gian ghi gì: Mặt trăng cắt bằng giấy, chiếc đũa hóa thành cô tiên và cú đâm đầu vào tường đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Con thỏ đi nhầm và chuyện kho rơm cháy ở cuối phim là kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoSiNuiLao #LieuTrai #ChuyenLinhThu",
+ "description": "Đạo sĩ núi Lao dạy học trò đi xuyên tường. Về tới nhà, anh ta gọi cả xóm ra xem.\nLùi bảy bước, xắn tay áo, cúi đầu, rồi chạy. Đầu đi trước.\n\nVương Sinh lên núi học phép tiên, thầy đưa cho một cái rìu. Bổ củi một tháng, hai tháng, ba tháng. Tối nọ thầy cắt tờ giấy tròn dán lên vách, và nó sáng như trăng thật. Anh chỉ xin học đúng một phép trước khi về.\n\nSách cổ và dân gian ghi gì: Mặt trăng cắt bằng giấy, chiếc đũa hóa thành cô tiên và cú đâm đầu vào tường đều có trong Liêu Trai chí dị.\n\nPhần kênh sáng tác: Con thỏ đi nhầm và chuyện kho rơm cháy ở cuối phim là kênh vẽ thêm.\n\nChương:\n0:00 Đầu trước, chân sau\n1:35 Sợ anh không chịu được khổ\n3:34 Một tháng củi\n4:04 Ba người uống rượu\n7:18 Xin một phép nhỏ\n10:03 Về nhà khoe\n12:25 Củi\n14:36 Bên kia bức tường\n16:05 Trăng trên vách\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DaoSiNuiLao #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "đạo sĩ núi lao",
  "secondary_keywords": [
   "phép xuyên tường",
@@ -47,8 +47,8 @@
   "ba tháng bổ củi",
   "trăng bằng giấy"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1084.96,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Đầu trước, chân sau"
+  },
+  {
+   "start": 95,
+   "time": "1:35",
+   "title": "Sợ anh không chịu được khổ"
+  },
+  {
+   "start": 214,
+   "time": "3:34",
+   "title": "Một tháng củi"
+  },
+  {
+   "start": 244,
+   "time": "4:04",
+   "title": "Ba người uống rượu"
+  },
+  {
+   "start": 438,
+   "time": "7:18",
+   "title": "Xin một phép nhỏ"
+  },
+  {
+   "start": 603,
+   "time": "10:03",
+   "title": "Về nhà khoe"
+  },
+  {
+   "start": 745,
+   "time": "12:25",
+   "title": "Củi"
+  },
+  {
+   "start": 876,
+   "time": "14:36",
+   "title": "Bên kia bức tường"
+  },
+  {
+   "start": 965,
+   "time": "16:05",
+   "title": "Trăng trên vách"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
