@@ -182,7 +182,7 @@ for it in items:
             tk = part.split(); cid = tk[0]
             if cid.startswith('-'): close_seg(cid[1:], t0 if t0 != scenes[si]['t0'] else t0); cur.pop(cid[1:], None); continue
             if cid not in cast: die(n, f'vai lạ: {cid}')
-            c0 = cur.get(cid) or {}; kw = {'scene': si}; mods = []; mv = None; fast = False
+            c0 = cur.get(cid) or {}; kw = {'scene': si}; mods = []; mv = None; fast = False; Tdi = None
             for x in tk[1:]:
                 p = posxz(x, n)
                 if p: kw['x'], kw['z'] = p
@@ -195,6 +195,7 @@ for it in items:
                         else: h_ in PROPS or die(n, 'đạo cụ lạ ' + h_)
                 elif x.startswith('on='): kw['on'] = '' if x[3:] == '-' else x[3:]
                 elif x.startswith('y='): kw['y'] = float(x[2:])
+                elif re.fullmatch(r't=[\d.]+', x): Tdi = float(x[2:])   # số giây đi hết quãng đường của lệnh ->
                 elif x.startswith('ts='): tsphim[cid] = {a: float(b) for a, b in (y.split(':') for y in x[3:].split(','))} if x[3:] != '-' else {}
                 elif x.startswith('yaw='): kw['yaw'] = None if x[4:] == '-' else float(x[4:]) * math.pi / 180
                 else: mods.append(x)
@@ -203,8 +204,9 @@ for it in items:
             if 'pose' in kw: kw['seat'] = 1 if 'ngoi' in ps and not cast[cid].get('animal') else 0
             if LTF and cast[cid].get('ng') and 'on' in kw and 'pose' not in kw: kw['seat'] = 1 if CT.get((cast.get(kw['on']) or {}).get('lt') or '') else 0   # người ghép cưỡi thú: dùng bản ngồi
             if mv:
-                x0, z0 = kw.get('x', c0.get('x')), kw.get('z', c0.get('z')); d = math.hypot(mv[0] - x0, mv[1] - z0); fast = 'chay' in ps or cast[cid].get('animal') and 'chay' in ps
-                T = max(.6, d / (WALK * (2.3 if fast else 1) * (.8 if cast[cid]['type'] in ('be', 'begai', 'tbe', 'tbegai', 'ba', 'ong') or CT.get((cast[cid].get('ng') or {}).get('F') or '', {}).get('be') else 1))); T = min(T, 7.5); kw.update(x0=x0, z0=z0, x=mv[0], z=mv[1], mv=fr(T)); 
+                x0, z0 = kw.get('x', c0.get('x')), kw.get('z', c0.get('z')); d = math.hypot(mv[0] - x0, mv[1] - z0); fast = 'chay' in ps or cast[cid].get('animal') and 'phi' in ps
+                if fast and cast[cid].get('animal') and 'look' not in kw: kw['look'] = None   # đang phi thì nhìn theo hướng phi
+                T = max(.6, d / (WALK * (2.3 if fast else 1) * (.8 if cast[cid]['type'] in ('be', 'begai', 'tbe', 'tbegai', 'ba', 'ong') or CT.get((cast[cid].get('ng') or {}).get('F') or '', {}).get('be') else 1))); T = min(Tdi or T, 12 if Tdi else 7.5); kw.update(x0=x0, z0=z0, x=mv[0], z=mv[1], mv=fr(T)); 
                 if 'pose' not in kw and c0.get('seat'): kw.update(pose='', seat=0)
                 pend_end = max(pend_end, t0 + T)
             sx, sz = kw.get('x', c0.get('x')), kw.get('z', c0.get('z'))

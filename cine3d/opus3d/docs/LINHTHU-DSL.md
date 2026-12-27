@@ -83,7 +83,7 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 | M42 khói đen quấn | `M42@vai` | khói sẫm bò sát đất tới rồi leo lên người; `*.4` là khói từ người tan ra |
 
 - `fx M03`: tia sét đánh ở giây 0,5 · 6,1 · 12,7 · 17,3 kể từ lúc gọi; tiếng sấm đặt bằng `sfx` ngay dưới dòng `fx` là khớp tia đầu. `M15` dưới 3 giây thì mực phủ kín khung (chuyển cảnh), dài hơn thì chỉ loang một phần. `M08 M09` cần cảnh có nước.
-- Người ghép cưỡi thú: `@ nga on=long`, máy tự cho ngồi. `->R1 chay`: chạy tới chỗ.
+- Người ghép cưỡi thú: `@ nga on=long`, máy tự cho ngồi. `->R1 chay`: chạy tới chỗ. Thêm `t=5` là đi hết quãng ấy trong năm giây; phi hay chạy băng ngang khung hình thì đặt `OL` rồi `->OR phi t=5`.
 - Ảnh bìa `thumb=1`: chỉ giữ nhân vật lớn nhất của cảnh `@intro`, tên phim nằm phía con vật nhìn. Vì vậy cảnh `@intro` phải có linh thú chính của phim.
 
 ### Máy quay và diễn xuất tự động (thêm 25/12, kịch bản không phải sửa)

@@ -74,7 +74,8 @@ def soi(f, phut=None, rieng=None):
                     c['v'][k[2:]] = x
                 elif k == 'o.s':
                     tren = 2.2 if c.get('ma') and (DM.get(c['ma'], {}).get('co') or [0, 9])[1] < .6 else 1.3   # con vật bé (ếch, chuột) được phóng to cho dễ thấy
-                    if not .6 <= x <= tren: E(n, f'o.s trong khoảng .6..{tren}')
+                    duoi = .3 if str(c.get('ma', '')).startswith('D') else .6   # con non của linh thú
+                    if not duoi <= x <= tren: E(n, f'o.s trong khoảng {duoi}..{tren}')
                 else: E(n, f'tuỳ chọn lạ {k}')
             if p[0] in cast: E(n, f'vai {p[0]} khai hai lần')
             cast[p[0]] = c; continue
@@ -105,7 +106,7 @@ def soi(f, phut=None, rieng=None):
                         for h in filter(None, x[5:].strip('-').split('+')):
                             if h not in DM or h[0] != 'L': E(n, f'đạo cụ cầm lạ {h}')
                             elif h not in CAM: E(n, f"{h} {DM[h]['ten']} không cầm được, đặt bằng dòng p {h}@…")
-                    elif re.fullmatch(rf'(y|yaw)={SO}|yaw=-|ts=(-|[a-zA-Z]+:{SO}(,[a-zA-Z]+:{SO})*)', x): pass
+                    elif re.fullmatch(rf'(y|yaw|t)={SO}|yaw=-|ts=(-|[a-zA-Z]+:{SO}(,[a-zA-Z]+:{SO})*)', x): pass
                     elif x.startswith('on='):
                         if x != 'on=-' and x[3:] not in cast: E(n, f'on= phải là vai đang có mặt: {x}')
                     else: tm.append(x)
