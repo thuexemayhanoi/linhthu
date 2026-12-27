@@ -2,17 +2,22 @@
 
 Repo này chỉ dựng phim dài. Phần short (bộ dựng 2D, rig, storyboard, SEO của 30 short đã đăng) còn nguyên ở repo `thuexemayhanoi/video-youtube`.
 
-## Hiện trạng (25/12/2026)
-- 557/557 tài sản đã QA (`DANH_MUC_TAI_SAN_557.xlsx`, ảnh ở `qa/assets/`, mã ở `cine3d/opus3d/engine/kit/linhthu/`).
-- Master Matrix: 55 phim, thời lượng 12–40 phút, tổng 985 phút (`MASTER_MATRIX_55_PHIM.xlsx`).
-  - 26 phim 12–15 phút, 20 phim 16–20 phút, 7 phim 21–30 phút, 2 phim 40 phút (DT-039 Bạch Xà, DT-041 Ngưu Ma Vương).
-- Nhạc O01–O40 trong `music/audio/`; tiếng động (`sfx/`); 30 giọng (`voices/`), giọng kể là Ngọc Linh (xem `AGENTS.md`).
-- Chưa dựng phim nào. Cả 55 phim đang ở trạng thái "Chờ làm".
+## Hiện trạng (27/12/2026)
+- **Xong 55/55 phim**, tổng khoảng 982 phút. MP4 đã gửi chủ kênh trong khung chat, không nằm trong repo.
+- `seo/<mã phim>/`: đủ `.srt`, `.jpg`, `.json` cho cả 55 phim. Kiểm lại bằng `seo/kiem_seo.py`.
+- Master Matrix: 55 phim ghi "Đã giao", kèm QA, phút render và chi phí API.
+- Claude API đã tiêu 82,76/100 USD (`ledger/`).
+- 557/557 tài sản đã QA (`DANH_MUC_TAI_SAN_557.xlsx`).
 
-## Việc tiếp theo
-1. Thêm secret `CINE3D_RUN_KEY` cho repo.
-2. Dựng phim thử DT-001 Cửu Vĩ Hồ (18 phút): cảnh đinh 30–45 giây để duyệt hình trước, rồi bản đủ.
-3. Pilot 5 phim (DT-001, DT-012, DT-027, DT-034, DT-045), rồi 5 lô mỗi lô 10 phim.
+## Dựng lại hoặc sửa phim
+- Kịch bản: `kich_ban/kich_ban_55.tar.gz.enc`. Định nghĩa sửa hình từng phim và công cụ vá: `kich_ban/sua_hinh.tar.gz.enc`. Cả hai mở bằng hàm `mo_niem` trong `cine3d/opus3d/cloud/chung.sh`, cần khoá `CINE3D_RUN_KEY`.
+- Dựng cả phim trên GitHub: `cine3d/opus3d/cloud/`. Vá vài đoạn: workflow `linhthu-va.yml`, gói đặt ở `cine3d-va/`.
+- Công tắc sửa râu, ô, quạt, sách che mặt: cuối `cine3d/opus3d/docs/LINHTHU-DSL.md`.
+
+## Lỗi nhỏ đã biết, chấp nhận để nguyên
+- DT-018: bình phong che một phần khung khoảng 10 giây.
+- DT-036: đuốc lướt ngang khoảng 1 giây ở giây thứ 5.
+- DT-015, DT-027: giấy của cuốn sách phát sáng thoáng qua mặt vài giây.
 
 ## Quy tắc
 - Kịch bản phim không commit (repo công khai); gửi cho máy dựng bằng gói mã hoá (`cine3d/opus3d/cloud/`).
