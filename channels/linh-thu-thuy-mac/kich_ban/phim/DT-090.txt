@@ -367,7 +367,7 @@ N: Mạnh Bà ngồi nghe hết. Bà không hỏi câu nào. Chỉ có lúc ch�
 ## Uống canh
 == Hai cái bát | lt:K16 | dawn | O50 | 13
 p L99@-2.2,-1*.5
-fx M33@lanh*.6
+fx! M23@0,-1.2*.4
 @ lanh L1 hien dung >be ; be C hien dung >lanh ; manh R2 hien moicanh
 sfx P163*.4
 ! two lanh be
