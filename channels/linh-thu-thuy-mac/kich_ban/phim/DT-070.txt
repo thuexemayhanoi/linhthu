@@ -1,0 +1,624 @@
+title: Chợ biển La Sát|Đẹp trai|thì bị đuổi
+slug: dt-070
+ma: DT-070
+phut: 21
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+ky | ng:F05/G01/H02 | N02 | Mã Ký,anh lái buôn |
+cha | ng:F20/G09/H04 | N03 | cha Mã Ký,ông cụ |
+da | ng:F04/G09/H09 | N11 | bác Đá,người làng núi |
+dan | lt:E31 | N28 | dân La Sát |
+lao | lt:E31 | N04 | ông quan già | o.s=.92
+te | lt:E31 | N34 | quan Tể tướng | o.s=1.08
+tesach | ng:F39/G01/H02 | N34 | quan Tể tướng,người đàn ông bên giếng |
+vua | lt:E31 | N22 | vua La Sát | o.s=1.15
+long | lt:E45 | N16 | Long nữ,công chúa | v.vang=.3
+vuong | lt:E01 | N26 | Long Vương |
+thai | ng:F08/G07/H02 | N05 | thái tử,người cưỡi ngựa |
+ngua | lt:D61 | N20 | con ngựa biển |
+trai | ng:F27/G01/H01 | N12 | thằng bé | o.s=.6
+gai | ng:F28/G02/H05 | N19 | con bé | o.s=.6
+co | ng:F32/G09/H06 | N14 | cô bán cá |
+mua | lt:E31 | N10 | ông bán mặt nạ |
+== @intro | lt:J06+I13 | night | O33 | 4
+@ long C nghiem nangngoc
+# Hồi một · Xứ người ta sợ mình
+## Cả phố bỏ chạy
+== Cổng thành đá đen | lt:J18 | dawn | O36 | 3
+@ ky OL lo dung
+@ ky ->L1 lo t=4
+@ dan R2 vui chao >ky
+sfx P015*.3 P084*.4
+! full ky
+N: Một chàng trai đẹp đi vào cổng thành. Áo rách, tóc còn dính muối biển.
+~ .8
+KY: Bác ơi, cho cháu hỏi đây là đâu ạ?
+~ .6
+@ dan so ngacnhien >ky
+! full dan
+DAN het: Quái vật!
+sfx P085*.8 P119*.7
+~ .8
+@ dan ->OR so di
+! two ky dan
+N: Cả phố bỏ chạy. Sạp hàng đổ, chum vại vỡ. Có người chạy được một quãng thì quay lại, bế đứa con quên trên sạp.
+~ 1
+! mcu ky
+N: Chàng trai ngoảnh ra sau lưng, xem con quái vật ở đâu.
+~ 1.4
+N: Đằng sau chẳng có ai.
+~ 1.8
+== Nhà buôn họ Mã, một tháng trước | lt:K05 | day | O36 | 4
+@ ky R1 vui dung >cha ; cha L1 nghiem dung >ky
+sfx P108*.3
+! two cha ky
+N: Chàng trai ấy tên là Mã Ký, con nhà buôn. Ở quê anh, đi tới đâu người ta nhìn theo tới đấy.
+CHA: Con đẹp trai, con hát hay. Cha biết. Nhưng mặt mũi có đem nấu cháo được không?
+KY cuoi: Nhìn mặt con là người ta mua hàng rồi mà cha.
+CHA: Cha già rồi. Con theo thuyền đi buôn một chuyến. Xem chỗ người ta không biết mặt con thì con bán bằng cái gì.
+~ 1.2
+! mcu ky
+N: Mã Ký đi. Anh có đem theo một cái gương đồng, sợ dọc đường nắng gió nó sạm đi mất.
+~ 1.4
+== Bão ngoài khơi | lt:I05 | storm | O30 | 7
+p L91@0,-3*1.2
+@ ky L2 so dung
+fx M08
+sfx P017*.8 P009*.7 P016*.5
+! est
+N: Thuyền gặp bão. Cái gương rơi xuống biển trước. Người rơi sau.
+~ 1.6
+! full ky
+N: Mấy ngày mấy đêm, anh ôm một tấm ván. Tới lúc chân chạm cát thì đã ở một xứ chẳng có trên bản đồ nào.
+~ 1.4
+## Làng của những người xấu xí
+== Xóm núi nghèo | lt:I04 | dusk | O35 | 5
+@ da R1 so dung >ky ; ky L1 buon dung >da
+sfx P003*.4 P021*.3
+! two ky da
+N: Bị đuổi ra khỏi thành, Mã Ký chạy lên núi. Ở đấy có một xóm nhỏ. Người trong xóm thì mắt ra mắt, mũi ra mũi, y như người ở quê anh.
+KY: Bác đừng chạy! Cháu không ăn thịt ai đâu!
+DA nghi: Nói xong câu ấy là hay ăn lắm.
+~ 1
+KY: Cháu đói quá, bác ạ.
+~ .8
+! mcu da
+DA hien: Đói thì ngồi đấy. Đợi tôi lấy khoai.
+~ 1.2
+== Bếp lửa nhà bác Đá | lt:K09 | night | O35 | 6
+@ da R1 buon ngoi >ky ; ky L1 nghi ngoi >da
+sfx P021*.6
+! two ky da
+KY: Sao trong thành người ta sợ cháu thế bác?
+DA: Vì cậu xấu quá.
+~ 1
+KY ngac: Cháu… cháu xấu?
+DA: Cậu đừng buồn. Xóm này ai cũng xấu cả. Đẻ ra đã xấu, chẳng ai cho làm quan.
+~ .8
+! mcu da
+DA: Nước tôi quý cái mặt. Xấu nhất thì làm thượng khanh. À không. Đẹp nhất thì làm thượng khanh.
+DA: Kém đẹp thì làm quan huyện. Còn cỡ như tôi, đi vào chợ là trẻ con khóc.
+~ 1
+KY: Thế quan to nhất nước bác, mặt mũi trông thế nào?
+~ .8
+! two ky da
+DA nghiem: Ôi, đẹp lắm. Hai tai mọc ngược. Mũi ba lỗ. Lông mi che kín mắt như cái rèm.
+~ 2
+! mcu ky
+N: Mã Ký ngồi ngẩn ra. Cả đời anh chưa bao giờ nghe thấy câu nào lạ như câu ấy.
+~ 1.4
+== Trên dốc nhìn xuống cổng thành | lt:J18 | dawn | O36 | 3
+@ da R1 vui dung >ky ; ky L1 nghi dung >da ; dan BC nghiem di ; lao BR3 nghiem di
+sfx P112*.5 P087*.4
+! two da ky
+N: Sáng hôm sau, bác Đá dắt anh ra đầu dốc, xem các quan tan chầu.
+DA: Kia kìa. Ông đi đầu là Tể tướng. Đẹp nghiêng thành.
+~ .6
+! full dan
+DA: Ông sau mắt lồi, đẹp vừa vừa, nên chỉ được làm quan coi kho. Ông sau nữa răng vẩu, thì làm thị lang.
+KY: Thế ông cuối hàng, trông cũng được đấy chứ?
+DA buon: Ông ấy hả? Mũi thẳng quá. Hỏng. Chắc mua chức.
+~ 1
+! two da ky
+N: Quan nào đi qua, dân cũng xuýt xoa. Mã Ký nhìn đám đông, rồi nhìn bác Đá. Mắt bác sáng lên, thèm thuồng.
+DA be: Vợ tôi có mang. Tôi cứ cầu cho thằng bé đẻ ra lệch đi được một bên mắt.
+~ 1.8
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ long L2 nghi dung
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Xứ La Sát chê đẹp khen xấu này do Bồ Tùng Linh viết trong Liêu Trai chí dị. Ông viết để cười cái thói đời ưa mặt nạ.
+N: Quan có ba lỗ mũi, chợ giữa biển, con ngựa rẽ nước, và nàng con gái vua rồng, đều có trong sách. Còn cái giếng ở phần sau là của kênh Chuyện Linh Thú đặt thêm vào.
+~ 1.2
+# Hồi hai · Bôi than lên mặt
+## Bài hát trong đêm
+== Nhà ông quan già | lt:K10 | night | O25 | 5
+@ lao R1 vui cuoi >ky ; ky L1 vui dung >lao
+sfx P118*.4
+! two ky lao
+N: Trong thành có một ông quan già, từng đi sứ nhiều nơi. Ông nghe nói có quái vật biết hát, bèn cho người mời tới.
+LAO: Lão sống trăm hai mươi tuổi rồi. Người nước ngoài thì lão gặp nhiều. Xấu như ngươi thì mới thấy có một.
+KY: Dạ… Cháu cảm ơn cụ.
+~ .8
+LAO cuoi: Nhưng mà hát hay! Hát lại lão nghe!
+sfx P143*.5
+~ 1
+@ -lao
+! full ky
+N: Hôm ấy uống say, Mã Ký nghịch. Anh lấy than trong bếp bôi đen sì cả mặt, vẽ lông mày xếch ngược, nhảy ra múa, giả làm tướng dữ.
+~ 1
+@ lao R1 ngac ngacnhien >ky
+! full lao
+LAO ngac: Trời ơi!
+~ 1.2
+LAO vui: Sao mà đẹp thế này!
+~ 1.6
+! two ky lao
+LAO vui: Cậu cứ để nguyên cái mặt ấy, mai lão đưa vào chầu vua. Bổng lộc bao nhiêu mà chẳng có!
+KY cuoi: Cụ ơi, đấy là cháu đùa. Ai lại vác cái mặt vẽ đi kiếm ăn.
+~ .8
+! mcu lao
+LAO: Đùa? Con ơi. Lão làm quan tám mươi năm, chưa thấy ai kiếm ăn bằng mặt thật bao giờ.
+~ 2.2
+## Được khen
+== Điện vua La Sát | lt:K10 | day | O24 | 6
+@ vua BC vui dung >ky ; ky L1 nghiem dung >vua ; te R2 nghi binhpham >ky
+sfx P112*.7 P108*.4
+! two vua ky
+N: Mã Ký tặc lưỡi. Anh nghĩ, một hôm thôi mà. Sáng ra anh bôi than, vào chầu.
+VUA vui: Người đâu mà đẹp thế! Sao hôm nọ trẫm nghe nói là xấu lắm?
+KY: Tâu, hôm nọ thần… chưa rửa mặt ạ.
+~ 1
+! mcu te
+TE nghi: Tâu, đẹp thì có đẹp. Nhưng thần trông cái đẹp này hơi… mới.
+~ 1
+! two vua ky
+N: Mã Ký hát một bài. Vua phong anh làm quan ngay hôm ấy.
+sfx P085*.6
+~ 1.4
+== Nhà mới của Mã Ký | lt:K04 | night | O18 | 5
+p L75@.1,.5*1.3
+@ ky L1 nghi ngoi
+sfx P071*.3
+! full ky
+N: Anh có nhà mới, áo mới, kẻ hầu người hạ. Ra đường ai cũng ngoái nhìn. Y như hồi ở quê.
+~ 1
+! mcu ky
+N: Có mỗi cái khác, là tối về anh không dám rửa mặt. Sợ sáng mai vẽ lại không giống.
+~ 1.4
+KY be: Một hôm nữa thôi.
+~ 1
+N: Đêm hôm sau anh cũng nói câu ấy. Đêm hôm sau nữa cũng thế.
+~ 2
+== Trước cửa nhà mới | lt:J18 | dusk | O50 | 5
+@ da R1 lo dung >ky ; ky L1 vui dung >da
+sfx P094*.6
+! two da ky
+N: Có hôm bác Đá xuống thành, đội một rổ khoai tới tìm anh. Bác đứng ngoài cổng, không dám bước lên thềm.
+KY vui: Bác Đá! Bác vào đây! Vào ăn cơm với —
+@ da so cui
+DA so: Dạ bẩm quan lớn, con không dám ạ!
+~ 1.2
+KY: Bác ơi, bác nhìn kỹ đi, cháu Ký đây mà.
+~ .8
+! mcu da
+N: Bác ngẩng lên, nhìn một lúc. Rồi bác lắc đầu.
+DA: Quan lớn đẹp lắm. Cậu Ký nhà tôi xấu. Tôi quen cậu ấy, tôi biết.
+~ 2
+! cu ky
+N: Bác đặt rổ khoai xuống thềm rồi đi. Khoai vẫn còn ấm. Đêm ấy Mã Ký ngồi ăn khoai một mình, than dính đầy vào củ khoai.
+~ 2.4
+## Ai đẹp thì đúng
+== Công đường của Mã Ký | lt:K06 | day | O26 | 5
+@ ky BC nghiem dung y=.55 >co ; co L1 buon quyviet >ky ; mua R2 gian dung >co
+sfx P112*.5 P084*.3
+! full ky
+N: Làm quan thì phải xử kiện. Hôm ấy có một cô bán cá bị kéo tới, mặt mũi rất dễ nhìn. Kiện cô là một ông bán mặt nạ, trán có ba cái bướu.
+~ .6
+! two mua co
+MUA: Bẩm quan! Nó ăn cắp tiền của tôi!
+KY: Có ai trông thấy không?
+MUA: Cần gì ai trông thấy! Quan nhìn mặt nó mà xem, rồi nhìn mặt tôi!
+~ 1.2
+! mcu ky
+N: Cả công đường gật gù. Lính đã cầm sẵn gông.
+KY: Cô kia. Cô có lấy không?
+~ .6
+! mcu co
+CO: Bẩm, con không lấy.
+KY: Sao cô không kêu oan?
+~ 1
+CO: Kêu với ai ạ? Ngài đẹp như thế thì ngài nói gì cũng đúng.
+~ 2
+! cu ky
+N: Mồ hôi chảy trên trán Mã Ký. Một giọt than rơi xuống tờ giấy. Anh vội lấy tay áo che.
+~ 1.4
+! two mua co
+KY vong: Tha cho cô ấy. Ông kia về tìm lại trong túi mình đi.
+~ .8
+N: Tiền nằm trong ống tay áo ông bán mặt nạ thật. Ông ta quên. Cả thành khen quan mới xử giỏi, vì mặt quan đẹp.
+~ 2
+## Cái giếng sau dinh
+== Giếng cổ sau dinh Tể tướng | lt:J09+I02 | night | O49 | 5
+@ tesach R1 lo cui ; ky OL nghi dung
+sfx P117*.5 P030*.3
+@ ky ->L2 nghi t=3
+! full tesach
+N: Nửa đêm, Mã Ký đi tìm chỗ vắng để rửa mặt. Tới cái giếng sau dinh Tể tướng thì thấy có người tới trước.
+~ .8
+N: Người ấy đang kỳ cọ. Than, sáp, lông dán, ba cái lỗ mũi giả, trôi hết xuống nước.
+~ 1.6
+@ tesach ngac dung >ky
+! mcu tesach
+N: Rồi người ấy quay lại. Mắt sáng, mũi thẳng. Một người đàn ông rất đẹp.
+~ 1.8
+! two ky tesach
+KY ngac: Ông là… Tể tướng?
+TESACH so: Suỵt! Nói khẽ thôi! Cậu muốn cả nhà tôi chết à?
+~ 1.2
+KY: Mặt ông có làm sao đâu mà phải giấu!
+TESACH: Làm sao chứ! Đẻ ra đã thế. Cha tôi thế, ông nội tôi cũng thế.
+TESACH: Ba đời nhà tôi làm Tể tướng, ba đời chưa ai dám rửa mặt ban ngày.
+~ 2
+! mcu ky
+KY: Thế… vợ ông có biết không?
+~ 1.4
+! mcu tesach
+TESACH buon: Bà ấy khen tôi đẹp suốt hai mươi năm nay. Đêm nào tôi cũng tắt đèn trước.
+~ 2.6
+! two ky tesach
+TESACH: Tôi nhìn cậu là biết ngay. Than của cậu bôi vụng lắm.
+TESACH: Lại đây, tôi bày cho. Phải trộn với sáp ong thì mới không trôi.
+~ 1.4
+! cu ky
+N: Mã Ký nhìn cục than trong tay người ta chìa ra. Anh nghĩ tới hai mươi năm.
+~ 1.8
+KY: Thưa ông, thôi ạ.
+~ 1
+KY: Ông có nghe thấy không? Ngứa lắm. Tôi ngứa mấy hôm nay rồi.
+~ 1.4
+N: Đêm ấy anh múc nước giếng, rửa sạch mặt. Sáng ra anh xin từ quan.
+~ 2.2
+# Hồi ba · Chợ giữa biển
+## Đám mây có lầu
+== Bờ biển | lt:I05 | day | O33 | 7
+@ ky L1 vui dung >da ; da R1 vui dung >ky
+sfx P015*.6
+! two ky da
+N: Vua cho vàng, anh đem chia hết cho xóm núi. Bác Đá cầm thỏi vàng, cắn thử một cái.
+DA: Cậu cho tôi thật à? Thế để tôi trả ơn. Mai tôi đi chợ biển, mua ngọc cho cậu.
+KY: Chợ biển là chợ gì hả bác?
+~ .8
+! mcu da
+DA: Chợ của người cá bốn biển. Mười hai nước kéo tới buôn. Có cả thần tiên.
+DA: Nhưng cậu đừng đi. Sóng to lắm. Người như mình ra đấy người ta cười cho.
+KY cuoi: Bị cười thì cháu quen rồi. Cho cháu theo với!
+~ 1.4
+== Chợ biển La Sát | lt:J18 | day | O36 | 6
+@ dan L3 vui chao ; ky L1 ngac dung ; da R2 vui dung >ky
+fx M20
+sfx P084*.6 P015*.4 P106*.4
+! est
+N: Chèo ba ngày thì thấy lầu gác hiện lên giữa mây với nước. Thuyền đậu san sát. Người bán ngọc, người bán ánh trăng, người bán tiếng sóng đựng trong vỏ ốc.
+~ 1.6
+! two ky da
+KY ngac: Bác ơi, ở đây không ai bỏ chạy cả!
+DA: Ở đây ai trông cũng lạ. Lạ cả thì thành ra quen.
+~ 1.6
+== Sạp mặt nạ | lt:J18 | day | O36 | 6
+p L80@-.5,.4*1.3 L83@.2,.4*1.3 L86@.9,.4*1.3
+@ mua R1 vui dung >ky ; ky L1 nghi dung >mua
+sfx P084*.5
+! two mua ky
+MUA vui: Vị khách này mặt mũi trống trơn, tội quá! Mua một cái đi.
+MUA vui: Có cái cười, có cái khóc, có cái nghiêm trang để đi họp họ.
+KY: Đeo vào rồi có tháo ra được không?
+~ .6
+MUA cuoi: Tháo thì được. Nhưng xưa nay chưa có ai đem trả.
+~ 1.4
+! ins L83
+MUA: Cái này đắt nhất. Đeo vào thì ai nhìn cũng tưởng mình đang nghe họ nói.
+~ 1.2
+! mcu ky
+KY cuoi: Cái ấy thì cho tôi xin… thôi ạ. Tôi mới cai được.
+~ 1.6
+## Con ngựa đi xuống nước
+== Giữa chợ | lt:J18 | day | O24 | 6
+@ thai R1 vui dung >ky ; ky L1 nghi dung >thai ; ngua R3 nghiem dung
+sfx P040*.6 P038*.5
+! two thai ky
+N: Người ta dạt sang hai bên. Có một chàng trai mặc giáp cưỡi ngựa đi tới. Anh ta dừng ngay trước mặt Mã Ký.
+THAI vui: Người này không phải dân La Sát. Mặt không vẽ gì cả.
+KY: Vâng. Tôi vừa rửa sạch.
+~ .8
+THAI cuoi: Hiếm lắm! Đi với ta. Cha ta đang tìm một người nói thật.
+KY: Đi đâu ạ?
+~ .6
+! mcu thai
+THAI: Xuống nhà ta. Ở dưới kia.
+~ .8
+N: Tay anh ta chỉ thẳng xuống biển.
+~ 1.6
+== Biển rẽ đôi | lt:I05 | day | O09 | 7
+@ thai R2 vui dung >ky ; ky L1 so dung ; ngua OL nghiem phi
+fx M36
+sfx P017*.8 P133*.6
+! est
+N: Con ngựa nhảy xuống nước. Mã Ký nhắm tịt mắt, hét lên.
+@ ngua ->OR nghiem phi t=5
+~ 1.6
+! full ky
+N: Không ướt. Anh hé một mắt. Biển rẽ ra hai bên, dựng thành hai bức tường. Ở giữa là một con đường sáng, đi mãi xuống dưới.
+~ 2
+# Hồi bốn · Rể vua rồng
+## Bài phú
+== Long Cung | lt:J06+I13 | night | O32 | 4
+@ vuong BC vui dung >ky ; ky L1 nghiem dung >vuong ; long R2 nghi dung >ky
+sfx P018*.4 P143*.5
+! two vuong ky
+N: Long Vương ngồi trên điện, mái lợp bằng mai đồi mồi. Ông đưa cho Mã Ký bút với giấy.
+VUONG: Nghe nói ngươi vừa ở xứ La Sát về. Viết cho ta xem cái chợ biển ấy ra sao.
+KY: Viết cho hay, hay là viết cho thật ạ?
+~ 1
+VUONG cuoi: Lâu lắm mới có người hỏi ta câu ấy. Viết cho thật.
+~ 1.2
+! mcu long
+N: Sau rèm có một nàng công chúa, tay nâng viên ngọc soi cho anh viết. Nàng nhìn rất kỹ. Nhìn vết than còn sót sau tai anh.
+~ 1.6
+@ long ->R1 vui dung >ky
+! two ky long
+LONG: Sau tai chàng có vết gì kia?
+KY lo: Dạ, than. Hồi ở La Sát tôi bôi. Rửa mãi không hết.
+LONG: Sao chàng phải bôi?
+~ 1
+KY: Để người ta khen.
+~ 1.4
+! mcu long
+LONG hien: Thế người ta khen ai?
+~ 2
+! cu ky
+N: Mã Ký đứng ngẩn người. Anh trả lời không được. Từ bé tới giờ được khen bao nhiêu câu, chưa bao giờ anh nghĩ người ta đang khen ai.
+~ 2.2
+== Vườn Long Cung | lt:J06+I13 | night | O49 | 5
+@ long R1 vui dangngoc >ky ; ky L1 vui dung >long
+fx M20
+sfx P106*.4 P126*.4
+! two ky long
+N: Bài phú viết đủ thứ. Có chợ, có vua, có quan ba lỗ mũi. Chỉ có một chỗ anh để trống mấy dòng. Long Vương hỏi, anh thưa là có chuyện của một người, chưa xin phép nên không dám kể.
+~ 1.2
+N: Đọc tới chỗ trống ấy thì Long Vương gật đầu.
+~ 1
+N: Bài viết xong, truyền khắp bốn biển. Long Vương gả con gái cho anh. Trong cung có cây ngọc, thân trong suốt như thủy tinh, hoa rụng xuống kêu leng keng.
+~ 1
+LONG vui: Hôm nay thiếp không trang điểm gì cả. Chàng thấy có được không?
+KY: Được. Nàng thấy tôi thế nào?
+LONG cuoi: Lem luốc.
+~ .8
+! mcu ky
+KY cuoi: Lại dính than à?
+LONG cuoi: Không. Dính mực.
+~ 2
+== Buồng cưới dưới biển | lt:J06+I13 | night | O36 | 7
+@ ky L1 ngac ngoi >long ; long R1 cuoi dung >ky ; ngua L4 nghiem dung
+sfx P018*.6
+! two ky long
+N: Lấy vợ dưới nước, cái gì cũng phải học lại. Đêm đầu tiên anh không ngủ được, vì ngoài cửa sổ có đàn cá đứng xem.
+KY: Nàng bảo chúng nó đi chỗ khác được không?
+LONG cuoi: Chúng nó nghe nói chàng hát hay. Chúng nó đợi từ chiều.
+KY: Đông thế kia, có bao nhiêu —
+LONG: Dạ, mới có tám vạn thôi.
+~ 1.4
+! mcu ky
+N: Anh hắng giọng, hát một bài ru của quê nhà. Tám vạn con cá ngủ mất. Công chúa cũng ngủ mất. Chỉ còn mình anh thức.
+~ 2
+## Con chim biết kêu tiếng nhà
+== Vườn Long Cung, ba năm sau | lt:J06+I13 | dusk | O50 | 5
+@ ky L1 buon ngoi ; long R2 lo dung >ky
+sfx P055*.5 P018*.3
+! full ky
+N: Ba năm. Danh vang bốn biển. Ngày nào trên cây ngọc cũng có con chim lạ tới hót. Cứ nghe nó hót là anh lại buồn.
+~ 1.4
+@ long ->R1 hien ngoi >ky
+! two ky long
+LONG: Nó hót tiếng gì mà chàng khóc?
+KY buon: Giống tiếng cửa nhà tôi. Cửa nhà tôi lâu ngày không tra dầu, cứ kẽo kẹt như thế.
+~ 1.4
+KY: Cha tôi hay ngồi ngay sau cánh cửa ấy.
+~ 1.8
+! mcu long
+LONG: Chàng muốn —
+~ .6
+LONG: Chàng muốn về.
+~ 1.2
+KY lo: Nàng về cùng tôi được không?
+~ 1.6
+! cu long
+LONG buon: Thiếp là người dưới nước. Lên bờ thì được mấy hôm thôi.
+~ 1.6
+LONG: Đi hay ở, chàng cứ nói thật. Thiếp lấy chàng cũng vì cái mặt không vẽ ấy.
+~ 2
+! two ky long
+KY nghen: Tôi nhớ cha.
+~ 2
+LONG hien: Vâng. Thế thì chàng về đi.
+~ 2.6
+## Hẹn mồng tám tháng tư
+== Bến nước lúc chia tay | lt:I05 | dawn | O50 | 7
+@ long R1 buon dangngoc >ky ; ky L1 buon dung >long
+fx M36
+sfx P015*.5
+! two ky long
+LONG: Ba năm nữa, mồng tám tháng tư, chàng ra đảo Nam. Thiếp gửi chàng một thứ.
+KY: Thứ gì?
+LONG: Thứ này thì chàng không vẽ lên mặt được đâu.
+~ 1.4
+! mcu long
+LONG: Chàng ở trên ấy, có gặp ai tốt thì cứ lấy.
+LONG: Thiếp ở đây thì vẫn là vợ chàng. Hai nhà cách nhau có mỗi mặt nước thôi mà.
+~ 2
+! cu ky
+KY nghen: Tôi không lấy ai đâu.
+~ 1.4
+LONG cuoi: Chàng nói thật đấy à?
+KY nghen: Nàng nhìn xem. Có vẽ tí nào không?
+~ 3
+# Hồi năm · Hai đứa trẻ trên mặt nước
+## Về tới nhà
+== Nhà buôn họ Mã | lt:K05 | dusk | O49 | 4
+@ cha R1 buon ngoi ; ky OL lo dung
+sfx P091*.9
+! mcu cha
+N: Nhà ai cũng bảo Mã Ký chết ngoài biển rồi. Chỉ có ông cụ là không chịu tra dầu cánh cửa.
+CHA: Để nó kêu. Nó có về thì tôi nghe thấy.
+~ 1.6
+@ ky ->L1 khoc quyviet >cha
+! two cha ky
+KY nghen: Cha ơi.
+~ 1.6
+@ cha ngac dung >ky
+CHA nghen: Gầy thế này. Đen thế này.
+~ 1.2
+CHA cuoi: Trông xấu hẳn đi.
+~ 1
+KY cuoi: Vâng. Cha không biết đấy, có nơi người ta quý lắm.
+~ 2.4
+== Sân nhà họ Mã, năm thứ hai | lt:I16+J01 | day | O36 | 8
+@ cha R1 vui dung >ky ; ky L1 nghi dung >cha
+sfx P153*.3 P055*.4
+! two cha ky
+N: Ở quê, bà mối tới dẫm mòn cả ngưỡng cửa. Mã Ký lần nào cũng pha trà, rồi tiễn về.
+CHA: Hôm nay đám thứ mấy rồi?
+KY: Mười bốn ạ. Con bảo con có vợ rồi.
+CHA: Vợ con đâu, người ta hỏi, cha biết chỉ đi đâu?
+~ .8
+KY cuoi: Cha cứ chỉ ra biển.
+~ 1.4
+! mcu cha
+CHA nghi: Này. Nó có thật không con?
+~ 1.8
+! cu ky
+N: Câu ấy có đêm chính anh cũng tự hỏi mình. Những lúc như thế anh sờ ra sau tai. Vết than vẫn còn ở đấy.
+~ 1
+KY: Có thật ạ.
+~ 2.2
+## Mồng tám tháng tư
+== Đảo Nam | lt:I05 | day | O49 | 7
+@ ky L1 lo dung ; trai R2 vui ngoi >ky ; gai R1 vui ngoi >ky
+sfx P015*.6 P079*.5
+! full ky
+N: Ba năm sau, đúng ngày hẹn, anh chèo thuyền ra đảo Nam. Chẳng thấy thuyền nào. Chỉ nghe có tiếng trẻ con cười.
+~ 1.2
+! two trai gai
+N: Hai đứa bé ngồi trên mặt nước, không chìm, đang vỗ nước vào nhau.
+~ 1.4
+@ gai vui dung >ky
+! two ky gai
+GAI: Chú ơi, chú có phải là cha không?
+~ 2
+! cu ky
+N: Anh định trả lời, mà cổ nghẹn lại.
+~ 1.4
+! two trai gai
+TRAI: Mẹ dặn, ai mà vừa khóc vừa cười, mặt lem luốc, thì là cha.
+~ 1.4
+GAI vui: Thế thì đúng rồi còn gì!
+~ 2.2
+== Trên thuyền về | lt:I06 | dusk | O50 | 5
+p L33@.1,.5*1.6
+@ ky C buon ngoi
+sfx P115*.6 P121*.4
+! full ky
+N: Trong áo con bé có khâu một bức thư.
+~ 1
+@ long OR hien dung
+! mcu ky
+LONG vong: Chúng nó biết ăn táo, biết ăn lê rồi, không cần mẹ nữa. Thiếp gửi chàng nuôi.
+LONG vong: Cành ngọc trên mũ là quà của chàng ngày trước, chàng nhìn thì nhận ra.
+~ 1.4
+LONG vong: Chàng giữ lời, thiếp vui lắm. Thiếp ở dưới này soi gương, không còn vẽ lông mày nữa. Vẽ cho ai xem đâu.
+~ 2.4
+! cu ky
+LONG vong: Thỉnh thoảng thiếp vẫn lem luốc. Chàng đừng cười.
+~ 3
+## Nhà có người ở dưới nước
+== Nhà buôn họ Mã, đêm mưa | lt:K05 | night | O49 | 4
+@ cha L1 vui ngoi >gai ; gai R1 lo dung >cha ; trai R3 vui ngoi ; ky L3 hien dung
+sfx P007*.5 P010*.4
+! two cha gai
+N: Ông cụ có cháu, trẻ ra cả chục tuổi. Thằng anh thì ngồi yên được. Con em cứ hôm nào mưa to là đứng ngóng ở cửa.
+GAI: Ông ơi, mưa có phải nước của mẹ cháu không?
+CHA: Phải. Mẹ cháu gửi lên đấy.
+GAI: Thế sao mẹ không gửi mẹ lên?
+~ 2
+! mcu ky
+N: Mã Ký quay mặt đi.
+~ 1.2
+@ gai buon dung
+! mcu gai
+N: Đêm ấy con bé trốn ra bờ biển, định bơi về. Vừa ra tới mép nước thì trời đang mưa bỗng tối sầm lại.
+sfx P009*.6
+~ 1.4
+== Bờ biển trong mưa | lt:I05 | storm | O50 | 7
+@ long C hien dung >gai ; gai R1 khoc dung >long ; ky OL lo dung
+fx M02
+sfx P015*.6 P007*.5
+! two long gai
+LONG hien: Con gái đã có nhà rồi, sao còn khóc?
+GAI khoc: Con muốn mẹ!
+~ 1.4
+LONG: Mẹ vẫn ở đây. Con nhìn xuống nước thì thấy mẹ. Mẹ nhìn lên thì thấy con. Có xa đâu.
+~ 1.6
+@ ky ->L2 ngac >long
+! two ky long
+N: Mã Ký chạy ra tới nơi. Hai người nhìn nhau qua màn mưa.
+~ 1.6
+KY nghen: Nàng gầy đi.
+LONG cuoi: Chàng thì vẫn lem luốc.
+~ 1.4
+N: Sấm nổ một tiếng. Mưa tạnh. Trên bờ chỉ còn hai cha con, ướt như chuột lột.
+@ long ->OR hien di
+sfx P011*.6
+~ 2.4
+## Rửa mặt ban ngày
+== Chợ biển, nhiều năm sau | lt:J18 | day | O41 | 6
+@ ky L1 vui dung >tesach ; tesach R1 vui dung >ky ; gai L3 vui dung ; trai L2 vui dung
+sfx P084*.5 P015*.4
+! full ky
+N: Nhiều năm sau, Mã Ký đem hai con ra chợ biển. Có người vỗ vai anh từ đằng sau.
+~ 1
+! two ky tesach
+TESACH vui: Cậu còn nhớ tôi không?
+~ .6
+KY ngac: Tể tướng! Ông… Ông đi chợ ban ngày à?
+TESACH: Tôi thôi làm quan rồi.
+~ 1
+! mcu tesach
+TESACH: Có đêm tôi quên tắt đèn. Vợ tôi nhìn tôi một lúc lâu lắm. Tôi nghĩ thế là hết.
+~ 1.8
+KY: Bà ấy bảo sao?
+~ 1.2
+TESACH nghen: Bà ấy đứng dậy, ra chậu nước, rửa mặt.
+~ 2
+! two ky tesach
+N: Mã Ký chưa hiểu.
+~ .8
+TESACH cuoi: Bà ấy cũng vẽ. Hai mươi năm.
+~ 3
+! two trai gai
+GAI: Cha ơi, sao ở kia có chú kia lại bôi đen mặt thế?
+~ 1.4
+! mcu ky
+KY hien: Chú ấy đang đợi ai đấy hỏi đấy con.
+~ 1.6
+== Long Cung về đêm | lt:J06+I13 | night | O49 | 4
+@ long C vui nangngoc
+sfx P018*.4
+! full long
+N: Sách chép hai cha con họ sau này vẫn còn gặp nàng, vào những ngày sóng to. Còn tối nay trước khi ngủ, bạn rửa mặt xong, thử nhìn vào gương thêm một lúc.
+~ 1
+N: Người trong ấy cũng được đấy chứ.
+~ 2.4

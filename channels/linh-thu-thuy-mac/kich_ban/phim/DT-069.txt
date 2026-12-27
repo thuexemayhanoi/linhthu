@@ -1,0 +1,718 @@
+title: Anh Ninh|Vì sao cô ấy|cứ cười mãi?
+slug: dt-069
+ma: DT-069
+phut: 23
+look: silver-bw
+nguoi: 2
+thoai: 2
+narrator: N01
+cast:
+anh | ng:F32/G02/H06 | N17 | Anh Ninh,cô gái |
+phuc | ng:F06/G01/H02 | N02 | Vương Tử Phục,anh Phục |
+di | ng:F30/G14/H08 | N15 | bà dì,bà cụ | v.speed=.95
+me | ng:F33/G02/H07 | N14 | mẹ anh Phục |
+ngo | ng:F20/G09/H03 | N10 | anh họ Ngô,ông Ngô |
+xom | ng:F01/G01/H12 | N28 | anh hàng xóm |
+thim | ng:F33/G14/H08 | N35 | bà thím | v.vang=.1
+quan | ng:F07/G05/H04 | N34 | quan huyện |
+cao | lt:D50 | N31 | con cáo |
+== @intro | lt:J22+I02 | dusk | O49 | 3
+@ cao C nghiem dung
+# Hồi một · Cành mai rơi
+## Tiếng cười không có đường vào
+== Thung lũng không có đường | lt:I02 | dusk | O49 | 5
+@ phuc OL lo dung
+@ phuc ->C lo t=5
+sfx P005*.5 P012*.4
+! track phuc
+N: Giữa núi có người đang cười.
+sfx P079*.5
+~ 1.2
+! full phuc
+N: Tiếng con gái, trong veo, cười không dứt ra được. Mà quanh đây ba mươi dặm không có nhà ai. Tới con đường mòn cũng không.
+~ 1
+@ cao BR3 nghiem ngoi >phuc
+! ms cao
+N: Trên mỏm đá, có một con cáo ngồi nhìn anh. Nó không chạy.
+~ 1.2
+! mcu phuc
+PHUC be: Có ai ở đấy không?
+sfx P079*.5
+~ 1.4
+N: Tiếng cười to hơn một chút. Như thể người ta vừa nghe thấy một chuyện hay lắm.
+~ 1.4
+== Hội rằm tháng Giêng | lt:J08+I06 | day | O41 | 4
+p L09@-1.6,-.6 L09@1.6,-.6
+@ phuc R1 vui dung ; ngo R3 vui dung >phuc
+sfx P084*.4 P159*.3
+! two phuc ngo
+N: Chuyện bắt đầu từ rằm tháng Giêng năm ấy. Vương Tử Phục là anh học trò nhà mồ côi cha, mẹ quý lắm, chẳng mấy khi cho ra khỏi cửa.
+~ .6
+@ anh OL vui dung
+@ anh ->L1 cuoi t=4
+! full anh
+N: Có một cô gái đi qua, tay cầm cành mai, vừa đi vừa cười. Anh Phục nhìn theo, quên cả chớp mắt.
+~ 1.4
+@ anh ranh dung >phuc
+! two anh phuc
+ANH cuoi: Trông kìa. Mắt anh kia sáng quắc, y như kẻ trộm!
+~ .8
+N: Cô đánh rơi cành mai xuống đất, rồi cười khanh khách bỏ đi.
+@ anh ->OL cuoi
+sfx P079*.6
+~ 1.2
+! mcu phuc
+N: Anh Phục nhặt cành hoa lên. Tới lúc về nhà anh mới nhớ ra là mình chưa nói được câu nào.
+~ 1.4
+## Ốm vì một cành hoa
+== Phòng anh Phục | lt:K04 | day | O18 | 6
+@ phuc C buon nam ; me L2 lo dung >phuc
+sfx P075*.5
+! two me phuc
+N: Anh giấu cành mai dưới gối, rồi nằm bẹp. Không ăn, không nói. Thầy lang tới ba lượt, chẳng tìm ra bệnh gì.
+ME lo: Con nói cho mẹ nghe đi. Con đau ở đâu?
+~ .8
+N: Anh không nói. Anh chỉ quay mặt vào tường.
+~ 1
+@ -me
+@ ngo L1 vui dung >phuc
+! two ngo phuc
+NGO: Thím cứ để cháu. Này, cậu ốm vì cái cô cầm cành mai chứ gì?
+~ .6
+@ phuc ngac ngoi >ngo
+PHUC ngac: Sao anh biết?
+NGO cuoi: Tôi đứng ngay cạnh cậu lúc ấy. Đến con chó cũng biết.
+~ 1
+! mcu phuc
+PHUC lo: Anh tìm cô ấy cho em với. Không thì em chết mất.
+~ .8
+! two ngo phuc
+N: Ông Ngô đi hỏi khắp nơi, chẳng ai biết. Về tới cửa, thấy cậu em gầy rộc, ông bèn nói bừa.
+NGO: Tìm ra rồi! Tưởng ai xa lạ, hóa ra là em họ cậu, con nhà dì.
+NGO: Ở núi tây nam, cách đây… ba mươi dặm.
+~ .6
+PHUC vui: Thật hả anh?
+NGO: Thật! Tôi nói dối cậu bao giờ —
+~ .8
+! mcu ngo
+N: Ông Ngô nói dối rất trơn tru. Núi tây nam là ông chỉ đại. Ba mươi dặm là ông đếm đại.
+~ .8
+N: Vấn đề là mọi thứ ông bịa ra đều đúng.
+~ 1.8
+## Trong sách có chép
+== Trang sách cũ | lt:K12 | night | O49 | 4
+@ cao L2 nghiem ngoi
+p L21@.6,.4*1.6
+sfx P114*.7
+! ins L21
+N: Cô gái hay cười này là nhân vật trong Liêu Trai chí dị của Bồ Tùng Linh. Cành mai, câu nói đùa của ông anh họ, cái thung lũng đầy hoa, trong sách đều có cả.
+~ .6
+! full cao
+N: Sách còn chép cô là con của một con cáo. Nhưng vì sao cô cười, thì sách để người đọc tự nghĩ. Kênh Chuyện Linh Thú xin kể theo cách mình nghĩ.
+~ 1.2
+# Hồi hai · Ngôi nhà đầy hoa
+## Bà cụ nặng tai
+== Trước ngôi nhà giữa núi | lt:J22+I02 | day | O49 | 3
+@ phuc OL nghi dung
+@ phuc ->L1 nghi t=4
+sfx P055*.6 P005*.3
+! est
+N: Đợi mãi không thấy ông Ngô dắt đi, anh Phục tự đi một mình. Anh nhét cành mai khô vào tay áo, cứ nhằm hướng tây nam mà bước.
+N: Tới ba mươi dặm thì hết núi, hiện ra một ngôi nhà. Hoa nở kín từ cổng vào tới cửa sổ.
+~ 1.4
+@ di R1 nghi dung >phuc
+! two di phuc
+DI: Cậu kia đứng đấy từ sáng tới giờ. Không đói à?
+PHUC: Dạ, cháu đi tìm người nhà ạ.
+DI: Hả? Tìm cái gà à?
+PHUC het: Dạ, tìm người nhà!
+~ .8
+! mcu di
+DI: Nói to lên. Tai tôi nghễnh ngãng, trời gầm còn không biết.
+~ .8
+! two di phuc
+DI: Thế người nhà họ gì?
+~ .6
+N: Anh Phục há miệng, rồi ngậm lại. Anh quên chưa hỏi họ gì.
+~ 1
+DI cuoi: Đi thăm người nhà mà không biết người ta họ gì.
+DI cuoi: Cậu đúng là đọc sách nhiều quá rồi. Thôi vào đây, ăn cơm đã.
+~ 1.2
+== Trong nhà | lt:K04 | day | O36 | 5
+p L53@.1,.6*1.4
+@ di L1 hien ngoi >phuc ; phuc R1 nghi ngoi >di
+sfx P118*.4
+! two di phuc
+N: Hỏi qua hỏi lại một hồi, bà cụ vỗ đùi đánh đét.
+DI ngac: Thế thì cậu là con trai chị tôi còn gì! Bao nhiêu năm không đi lại, cháu lớn bằng này rồi!
+PHUC ngac: Dì ạ?
+~ .6
+! mcu phuc
+N: Vậy là có dì thật, có núi tây nam thật, ba mươi dặm thật. Anh Phục nghĩ bụng, ông Ngô giỏi quá.
+~ 1.2
+! two di phuc
+DI: Dì không có con đẻ. Có một đứa con gái, mẹ nó gửi dì nuôi.
+DI: Nó cũng không đến nỗi ngu, chỉ phải cái —
+sfx P079*.6
+~ .8
+DI: Đấy. Nó đấy.
+~ 1.2
+## Gái lớn mà cười thế à
+== Trong nhà | lt:K04 | day | O41 | 5
+@ di L1 nghiem ngoi >anh ; phuc L3 ngac dung >anh ; anh OR cuoi dung
+@ anh ->R1 cuoi >di
+sfx P079*.6
+! full anh
+N: Cô gái cầm cành mai đi vào. Cô bịt miệng cười. Bà cụ lừ mắt, cô nín. Nín được chừng ba nhịp thở.
+~ 1
+ANH cuoi: Mẹ ơi, sao… sao mắt anh ấy vẫn thế? Vẫn như kẻ trộm!
+~ .8
+! two di anh
+DI gian: Có khách ở đây! Con gái lớn mà cười hí hí như thế, còn ra làm sao?
+ANH: Vâng, con không cười nữa.
+~ 1.2
+! mcu anh
+N: Cô mím môi. Hai má phồng lên. Vai rung bần bật.
+~ .8
+ANH cuoi: Không được mẹ ơi! Con ra ngoài cười đã nhé!
+@ anh ->OR cuoi
+sfx P079*.8
+~ 1
+! two di phuc
+N: Cô chạy ra tới cửa thì tiếng cười òa ra, vang khắp cả thung lũng.
+~ .8
+DI: Tên nó là Anh Ninh. Mười sáu rồi mà cứ như đứa lên ba. Cháu đừng chấp.
+PHUC: Dạ không… Cháu có chấp đâu ạ.
+~ .6
+! mcu di
+N: Bà cụ nghiêng đầu về phía cửa. Bà không nghe thấy trời gầm, nhưng tiếng cười ấy thì bà nghe được. Mặt bà dãn hẳn ra.
+~ 1.8
+== Hiên nhà giữa núi, đêm | lt:J22+I02 | night | O49 | 3
+@ phuc L1 nghi dung >di ; di R1 hien ngoi >phuc
+sfx P030*.4 P079*.3
+! two phuc di
+N: Đêm ấy anh Phục ngủ lại. Nửa đêm tỉnh dậy, vẫn thấy bà cụ ngồi ngoài hiên.
+PHUC: Dì chưa ngủ ạ?
+DI: Hả? Chưa mua gì cả.
+PHUC het: Cháu hỏi sao dì chưa ngủ!
+~ .6
+DI hien: À. Dì ngồi nghe nó.
+~ 1
+! mcu phuc
+N: Anh Phục lắng tai. Trong buồng, Anh Ninh đang ngủ, mà vẫn cười khe khẽ.
+PHUC ngac: Ngủ mà cũng cười hả dì?
+~ .8
+! two phuc di
+DI: Từ hồi bé tí. Hôm nào nó quên, dì lại thức cả đêm. Dì cứ phải sờ xem nó còn thở không.
+~ 1.8
+## Hoa khô với hoa tươi
+== Vườn sau nhà | lt:J22+I02 | dawn | O41 | 6
+p L127@-1.9,-2.1
+@ anh -.55,-2.1 vui ngoi y=2.42 ; phuc R1 ngac dung >anh
+fx M20
+sfx P055*.6 P079*.4
+! two anh phuc
+N: Sáng hôm sau, anh Phục ra vườn thì nghe trên đầu có tiếng cười. Anh Ninh ngồi vắt vẻo trên cành cây.
+PHUC so: Đừng cười nữa! Em ngã bây giờ!
+ANH cuoi: Em có cười đâu… Tại cái cây nó rung đấy chứ!
+sfx P073*.7
+@ anh L1 y=0 cuoi ngoi >phuc
+~ .8
+N: Nói chưa dứt câu thì cô rơi bịch xuống đất. Ngồi dưới đất, cô lại cười tiếp.
+~ 1.2
+@ phuc lo dung >anh
+@ anh vui dung >phuc
+! two anh phuc
+PHUC: Anh cho em xem cái này.
+~ .6
+N: Anh rút trong tay áo ra cành mai. Hoa khô cong, rụng mất một nửa.
+~ 1
+ANH ngac: Hoa héo thế này, anh giữ làm gì?
+PHUC: Của em đánh rơi hôm rằm. Anh giữ, vì anh… Anh không quên được.
+~ 1.4
+! mcu anh
+ANH: Ôi dào, người nhà cả mà. Anh thích hoa thì hôm nào về, em bảo người bẻ cho anh một gánh thật to!
+~ 1
+! two anh phuc
+PHUC: Anh không thích hoa. Anh thích người cầm hoa.
+~ .8
+ANH: Thì người nhà ai chẳng thích nhau.
+PHUC lo: Không. Đây là… thích để lấy làm vợ chồng ấy.
+~ .6
+ANH nghi: Khác nhau chỗ nào?
+~ .8
+PHUC be: Vợ chồng thì… ở chung một nhà. Ăn chung. Ngủ chung một phòng.
+~ 1.6
+! mcu anh
+N: Cô cúi đầu nghĩ. Nghĩ kỹ lắm.
+~ 1
+ANH nghiem: Em không quen ngủ với người lạ.
+~ 1.8
+== Bữa cơm trưa | lt:K04 | day | O36 | 5
+p L53@.1,.6*1.4
+@ di L1 nghi ngoi >anh ; anh R1 vui ngoi >di ; phuc R3 vui ngoi
+! two di anh
+DI: Hai đứa ở ngoài vườn nói chuyện gì mà lâu thế?
+ANH: Anh Phục bảo muốn ngủ chung —
+@ phuc so dung >anh
+sfx P119*.7
+~ .8
+! mcu phuc
+N: Anh Phục đánh rơi cái bát.
+~ .8
+PHUC het: Cháu bảo cơm chung! Cơm chung ạ!
+~ .6
+! two di anh
+DI: Hả? Cơm cháy?
+~ .6
+N: May mà bà cụ nặng tai.
+~ 1.4
+! mcu anh
+ANH be: Câu ấy không được nói ạ?
+PHUC thitham: Không được nói trước mặt người lớn!
+ANH be: Nhưng đấy là mẹ em mà. Em có giấu mẹ cái gì bao giờ đâu.
+~ 1.6
+# Hồi ba · Người đã mất
+## Đi theo người ta mà học
+== Trước ngôi nhà giữa núi | lt:J22+I02 | dusk | O50 | 3
+@ di L1 hien dung >anh ; anh R1 vui dung >di ; phuc R3 nghiem dung
+sfx P005*.4
+! two di anh
+N: Nhà cho người dắt lừa đi tìm anh Phục. Bà cụ bảo Anh Ninh thu xếp quần áo, theo anh về ra mắt.
+DI: Con về bên ấy mà học lấy ít chữ, ít phép tắc. Nhà bác ruộng nhiều, nuôi thêm một miệng ăn cũng được.
+ANH vui: Mẹ cũng đi chứ?
+~ 1.2
+! mcu di
+DI: Mẹ già rồi. Mẹ ở đây trông vườn.
+~ 1.2
+! two di anh
+ANH nghi: Thế ai cười cho mẹ nghe?
+~ 1.6
+DI hien: Thì con cứ cười ở bên ấy. Cười to vào. Mẹ nghe được.
+~ 2
+@ anh ->OR vui
+@ phuc ->OR vui
+~ 1
+! full di
+N: Hai anh em đi tới tận khe núi, ngoảnh lại vẫn thấy bà cụ đứng tựa cửa. Bà nghiêng một bên tai về phía họ.
+~ 1.4
+@ cao BR2 nghiem ngoi >di
+! two di cao
+N: Bên cạnh bà, có con cáo ngồi.
+~ 2
+== Trên đường về | lt:I06 | dusk | O21 | 5
+@ phuc L1 vui dung >anh ; anh R1 vui dung >phuc
+sfx P013*.3 P079*.4
+! two phuc anh
+N: Dọc đường cái gì cô cũng thấy lạ. Thấy con sông cô cười. Thấy cái cầu cô cũng cười.
+PHUC: Em cười cái cầu làm gì?
+ANH cuoi: Nó đứng dạng chân giữa sông, trông như ông nào quên mặc quần!
+~ 1
+! mcu phuc
+N: Anh Phục đi qua cái cầu ấy hai mươi năm. Từ hôm đó trở đi, lần nào qua anh cũng phải nhịn.
+~ 1
+@ anh nghiem dung
+! mcu anh
+N: Tới chỗ rẽ cuối cùng, cô dừng lại, bắc tay lên miệng.
+ANH het: Mẹ ơi! Con tới sông rồi!
+sfx P079*.9
+~ 1.6
+N: Cô gọi về phía núi, rồi cười một tràng thật to. Anh Phục tưởng cô đùa.
+~ 1.8
+## Dì nào cơ?
+== Nhà anh Phục | lt:K04 | dusk | O36 | 6
+@ me L1 ngac dung >anh ; anh R1 cuoi dung >me ; phuc R3 vui dung >me
+sfx P079*.4
+! two me anh
+ME ngac: Con cái nhà ai mà xinh thế này?
+PHUC vui: Con gái dì đấy mẹ. Dì ở núi tây nam!
+~ 1.4
+! mcu me
+ME lo: Con nói dì nào?
+~ .8
+ME: Mẹ chỉ có một người em gái. Dì con mất lâu rồi.
+~ 2
+! two me phuc
+PHUC ngac: Mất… Nhưng con vừa ăn cơm với dì mà. Dì nặng tai, dì hỏi con họ gì —
+~ .8
+ME so: Dì con ngày trước đúng là nặng tai.
+~ 2
+@ -phuc
+@ ngo R3 lo dung >me
+! two me ngo
+N: Ông anh họ Ngô nghe chuyện chạy sang. Mặt ông tái mét.
+NGO so: Cháu bịa! Hôm ấy cháu bịa ra để cậu ấy chịu ăn cơm thôi mà!
+~ 1
+ME: Bịa mà sao trúng cả?
+~ 1
+! mcu ngo
+NGO lo: Khoan đã. Cháu nhớ ra rồi. Hồi dì mất, dượng ở một mình, có một nàng hồ ly đến ở cùng.
+NGO lo: Nghe đâu sinh được đứa con gái, tên là Anh Ninh.
+NGO: Rồi dượng cũng mất. Nàng hồ bế con đi, không ai biết đi đâu.
+~ 1.6
+! full anh
+N: Cả nhà quay ra nhìn cô gái. Cô đang cười khúc khích với con mèo.
+sfx P152*.6
+~ 2
+## Soi dưới nắng
+== Sân nhà anh Phục | lt:I16+J01 | day | O49 | 7
+@ anh C vui dung ; me L3 lo dung >anh ; ngo L4 so dung >anh
+sfx P055*.5
+! full anh
+N: Người ta bảo ma thì không có bóng. Trưa hôm sau, mẹ anh Phục rủ cô ra sân phơi thóc.
+~ 1
+! two me ngo
+NGO thitham: Có bóng không thím?
+ME thitham: Có. Bóng đậm hẳn hoi.
+NGO thitham: Thế có đuôi không?
+~ 1
+! mcu me
+ME: Cháu ra mà hỏi.
+~ 1.4
+@ ngo ->L1 lo >anh
+! two ngo anh
+NGO: Cô… cô Anh Ninh này. Cô có biết mẹ cô là gì không?
+ANH cuoi: Mẹ em là mẹ em, chứ là gì ạ?
+~ 1
+NGO: Tôi hỏi thật đấy. Mẹ cô mất rồi. Người ở trên núi ấy, là… là ma.
+~ 1.8
+! cu anh
+N: Ông Ngô chờ cô khóc. Hoặc chờ cô hiện nguyên hình. Cô nhìn ông một lúc.
+~ 1.4
+ANH: Thế ạ.
+~ 1
+ANH vui: Thảo nào mẹ nấu cơm chẳng bao giờ tốn củi.
+sfx P079*.6
+~ 1.6
+N: Rồi cô lại cười. Người ta không hiểu cô ngốc thật, hay là cô biết hết.
+~ 1.8
+== Thung lũng lúc ông Ngô tới | lt:I02 | dusk | O49 | 5
+p L126@.8,-1.6*.7
+@ ngo L1 so dung ; cao R3 nghiem ngoi >ngo
+fx M20
+sfx P003*.4
+! est
+N: Ông Ngô lần theo đường cũ đi xem cho rõ. Tới nơi không có nhà, không có vườn. Chỉ có hoa rụng đầy đất, với một nấm mộ thấp lè tè.
+~ 1.6
+! two ngo cao
+N: Con cáo ngồi trên mộ nhìn ông. Ông Ngô chắp tay vái nó ba cái, rồi chạy một mạch về nhà.
+~ 1.8
+# Hồi bốn · Nhà có tiếng cười
+## Đám cưới không lạy được
+== Ngày cưới | lt:K10 | night | O42 | 5
+p L08@-1.6,.2 L08@1.6,.2
+@ phuc L1 vui dung >anh ; anh R1 cuoi dung >phuc ; me R3 vui dung
+sfx P085*.4 P079*.6
+! two phuc anh
+N: Mẹ anh Phục nghĩ ba đêm. Đêm thứ tư bà bảo, có bóng là được rồi. Thế là làm đám cưới.
+~ 1
+! full anh
+N: Tới lúc cô dâu chú rể lạy trời đất, cô dâu cười gập cả người, không sao lạy nổi.
+ANH cuoi: Đợi em một tí! Đợi em cười nốt đã!
+~ .8
+! mcu me
+N: Khách khứa cười theo. Ông thầy cúng cũng cười. Lễ ấy đành thôi, không lạy nữa.
+~ 1.6
+== Khách tới nhà | lt:K04 | day | O36 | 6
+p L54@.1,.6*1.4
+@ thim L1 khoc ngoi >me ; me R1 lo ngoi >thim ; anh R3 vui dung >thim
+sfx P081*.4
+! two thim me
+N: Có hôm bà thím sang chơi, vừa vào tới cửa đã khóc. Bà kể ông chồng bà đi vắng nửa tháng, chẳng thèm nhắn về một câu.
+THIM khoc: Tôi khổ quá chị ơi! Tôi ăn không ngon, tôi ngủ không yên…
+~ .6
+! mcu anh
+ANH vui: Thím ơi, thế ai ăn hết đĩa bánh rồi ạ?
+~ 1.2
+! two thim me
+N: Bà mẹ chồng tái mặt. Bà thím nhìn xuống tay mình. Trong tay bà còn nửa cái bánh.
+~ 1.2
+THIM cuoi: Ờ… Thì khóc cũng phải có sức chứ!
+sfx P079*.5
+~ .8
+N: Từ đấy cứ buồn là bà thím lại sang. Bà bảo sang đây khóc cho nó nhanh hết.
+~ 1.6
+== Nhà bếp, năm sau | lt:K02 | dusk | O35 | 3
+@ me L1 gian dung ; anh R1 vui dung >me
+sfx P021*.4
+! two me anh
+N: Về làm dâu, cô thêu rất khéo, dậy rất sớm. Chỉ có mỗi tật cười thì không bỏ được. Mà cũng lạ, cả nhà dần dần quen mất.
+ME gian: Vỡ mất cái chum tương rồi! Đứa nào làm vỡ?
+ANH: Con ạ!
+ME gian: Còn cười à?
+ANH: Con xin lỗi mẹ. Nhưng mẹ có thấy con mèo không? Nó ngồi trong đống tương, nó tưởng nó là cục thịt kho.
+~ 1.6
+! mcu me
+N: Bà mẹ mím môi. Hai má bà phồng lên.
+~ 1
+ME cuoi: Cái con này!
+sfx P079*.5
+~ 1.2
+! two me anh
+N: Người làm trong nhà mà trót phạm lỗi thì cứ chạy tới tìm mợ Anh Ninh trước. Có mợ đứng cạnh, bà cụ không mắng được ai quá ba câu.
+~ 1.6
+## Leo tường
+== Vườn sau, giáp nhà hàng xóm | lt:J22+I02 | dusk | O36 | 6
+p L127@-1.9,-2.1
+@ anh -.55,-2.1 vui ngoi y=2.42 ; xom R3 ngu dung >anh
+sfx P055*.3
+! two anh xom
+N: Cô trồng hoa khắp nhà, trồng ra tới tận tường rào. Bên kia tường có anh hàng xóm, hay nhìn trộm sang.
+XOM: Mợ ơi! Mợ cười với tôi đấy à?
+ANH cuoi: Tôi cười cái mũ của anh! Anh đội ngược!
+~ 1
+! mcu xom
+N: Người đang mê thì tai cũng như điếc. Anh ta nghe câu ấy ra thành một câu hẹn hò.
+~ 1.4
+== Góc vườn ban đêm | lt:J22+I02 | night | O31 | 6
+@ xom L1 ranh dung ; cao R3 nghiem ngoi >xom
+p L127@1.2,-1.4*.8
+sfx P030*.4
+! full xom
+N: Nửa đêm, anh ta trèo tường sang. Trong bóng tối có người đứng dựa vào gốc cây, dáng thon thon.
+XOM thitham: Mợ đấy à? Tôi đến rồi đây.
+~ .8
+@ xom ->.7,-.9 vui
+sfx P062*.6
+~ .8
+@ xom so nhay
+XOM het: Ối! Ối trời ơi!
+~ .8
+! two xom cao
+N: Anh ta vừa ôm chầm lấy một khúc gỗ mục. Trong khúc gỗ có một con bọ cạp to bằng bàn tay, đang ngủ.
+~ 1
+! ms cao
+N: Trên đầu tường, con cáo nheo mắt lại. Trông rất giống đang cười.
+~ 1.8
+## Trước mặt quan
+== Công đường | lt:K06 | day | O26 | 5
+@ quan BC nghiem dung y=.55 >anh ; xom L2 gian quyviet >quan ; anh R1 vui dung >quan ; me R3 lo dung >anh
+sfx P112*.6
+! two quan xom
+N: Nhà bên ấy đi kiện, bảo Anh Ninh là yêu quái, hại con người ta sưng vù cả tay.
+QUAN: Nửa đêm, ngươi ở vườn nhà người ta làm gì?
+XOM: Dạ bẩm, con đi… đi dạo.
+QUAN: Đi dạo trên tường à?
+~ 1.2
+! full quan
+QUAN: Thư sinh họ Vương là người tử tế, bản quan biết.
+QUAN: Vợ hắn hay cười thì có tội gì. Còn ngươi, về mà bôi vôi vào.
+sfx P165*.7
+~ 1.4
+! mcu me
+N: Quan tha. Nhưng mẹ anh Phục từ lúc ấy không nói một câu nào nữa.
+~ 1.8
+# Hồi năm · Ngôi nhà im
+## Con thề
+== Nhà anh Phục, tối hôm ấy | lt:K04 | night | O50 | 6
+p L10@-1,.4
+@ me L1 nghiem ngoi >anh ; anh R1 vui quyviet >me
+sfx P003*.3
+! two me anh
+ME: Mẹ biết con không có ý gì. Nhưng cười nhiều quá thì sinh chuyện.
+ME: Gặp phải ông quan hồ đồ, hôm nay con đã bị lôi ra giữa phố rồi.
+~ 1
+ME: Lúc ấy con trai mẹ còn mặt mũi nào mà nhìn họ hàng?
+~ 1.8
+! mcu anh
+N: Lần đầu tiên, trên mặt cô không còn nụ cười.
+~ 1.4
+@ anh nghiem quyviet >me
+ANH nghiem: Con xin thề. Từ nay con không cười nữa.
+~ 1.6
+! two me anh
+ME: Mẹ có bảo thôi hẳn đâu. Ai mà chẳng cười. Phải có lúc có nơi thôi —
+~ .8
+ANH: Con không biết lúc nào là đúng lúc. Thôi thì con không cười nữa.
+~ 2.4
+== Sân nhà mùa thu | lt:I16+J01 | dusk | O50 | 7
+@ anh C nghiem dung
+fx M20
+sfx P003*.4
+! full anh
+N: Cô giữ lời. Ai chọc cô cũng không cười. Con mèo rơi xuống ao cô cũng không cười.
+~ 1.4
+! est
+N: Bà thím sang khóc, khóc mãi không hết, đành đi về. Cả nhà tưởng thế là yên. Được một tháng, bà mẹ chồng bắt đầu mất ngủ. Bà bảo, nhà mình dạo này làm sao ấy. Im quá.
+~ 2.2
+== Nhà bếp tháng thứ hai | lt:K02 | dusk | O50 | 3
+@ me L1 lo dung >anh ; anh R1 nghiem dung
+sfx P119*.8
+! two me anh
+ME: Ối trời! Lại vỡ cái chum tương rồi!
+~ 1
+ANH: Mẹ đứng yên kẻo giẫm phải mảnh. Để con dọn.
+~ 1.2
+ME: Con mèo… Con nhìn con mèo kìa. Nó ngồi vào đống tương rồi kìa.
+~ 1.4
+ANH: Vâng. Để con tắm cho nó.
+~ 1.8
+! mcu me
+N: Bà cụ đứng nhìn theo con dâu. Cái chum ấy là bà tự tay đẩy đổ. Con mèo cũng là bà bế đặt vào.
+~ 2.4
+== Trên thung lũng | lt:I02 | night | O49 | 5
+p L126@.8,-1.6*.7
+@ cao C buon ngoi
+sfx P003*.5
+! full cao
+N: Trong núi tây nam, đêm nào con cáo cũng ngồi trên nấm mộ, vểnh tai về phía làng.
+~ 1.4
+! mcu cao
+N: Không có tiếng gì vọng tới.
+~ 2.4
+## Lần đầu tiên cô khóc
+== Buồng hai vợ chồng | lt:K04 | night | O50 | 8
+p L10@.1,.5
+@ anh R1 khoc ngoi ; phuc L1 lo ngoi >anh
+sfx P081*.6
+! two phuc anh
+N: Rồi một đêm, anh Phục giật mình tỉnh dậy. Bên cạnh có người đang khóc.
+PHUC so: Em làm sao thế? Đau ở đâu?
+~ 1.4
+! cu anh
+ANH nghen: Trước giờ em không dám nói. Em mới về, sợ mọi người hoảng.
+~ 1
+ANH nghen: Bây giờ mẹ với anh thương em thật rồi, em mới dám xin.
+~ 1.4
+! two phuc anh
+PHUC: Em xin gì anh cũng chịu.
+~ 1
+ANH: Em là con của cáo, anh biết rồi. Mẹ đẻ em lúc đi đã gửi em cho mẹ ma nuôi.
+ANH: Hơn mười năm, em chỉ có một mình mẹ.
+~ .8
+ANH: Mẹ nằm trên núi có một mình. Không ai chôn mẹ cạnh cha.
+~ 2
+! mcu phuc
+PHUC: Sao em không bảo anh sớm?
+~ 1.2
+! cu anh
+ANH nghen: Anh có biết vì sao em hay cười không?
+~ 2.4
+== Ngôi nhà giữa núi ngày xưa | lt:J22+I02 | dusk | O49 | 3
+@ di L1 buon ngoi ; cao R3 nghiem ngoi >di
+sfx P003*.4
+! full di
+N: Mẹ em bị điếc. Trên núi lại vắng. Mẹ không nghe được tiếng chim, cũng không nghe được tiếng suối.
+~ 1
+N: Hồi em bé tí, có lần em ngã, em khóc. Khóc to lắm. Mẹ ngồi ngay đấy mà không biết.
+~ 1.8
+! mcu di
+N: Rồi có lần em cười. Mẹ quay lại ngay. Mẹ bảo, ơ, mẹ nghe thấy con rồi.
+~ 2.4
+== Buồng hai vợ chồng | lt:K04 | night | O50 | 8
+p L10@.1,.5
+@ anh R1 khoc ngoi ; phuc L1 buon ngoi >anh
+! cu anh
+ANH nghen: Cả thế gian này, mẹ chỉ nghe được có mỗi tiếng em cười.
+~ 2.6
+ANH nghen: Nên em cười to. Em về đây rồi em vẫn cười thật to, để trên ấy mẹ biết là em vẫn còn.
+~ 2.4
+! two phuc anh
+N: Anh Phục không nói được câu nào. Anh nhớ ra, đã ba tháng nay cô không cười.
+~ 1.4
+ANH nghen: Chắc mẹ tưởng em chết rồi.
+~ 3
+# Hồi sáu · Cười to lên
+## Bới trong bụi gai
+== Thung lũng mùa đông | lt:I02 | dawn | O17 | 5
+p L126@.8,-1.6*.7
+@ phuc L2 nghiem dung ; me L4 buon dung ; anh R1 buon quyviet
+sfx P003*.4
+! est
+N: Sáng hôm sau, cả nhà đi vào núi. Bà mẹ chồng cũng đi. Không ai bắt bà đi cả.
+~ 1.2
+! full anh
+N: Cỏ gai mọc kín. Anh Ninh chỉ đúng một chỗ. Người ta đào lên, bà cụ nằm trong ấy, nét mặt vẫn còn như đang nghiêng tai nghe.
+~ 2
+! mcu anh
+N: Cô ôm lấy mẹ mà khóc. Khóc từ sáng tới trưa.
+~ 1.6
+@ me ->L1 buon >anh
+! two me anh
+ME: Con ơi. Mẹ xin lỗi con.
+~ 1.4
+ANH nghen: Mẹ có lỗi gì đâu ạ.
+~ 1
+ME nghen: Chị ấy nằm đây nghe ngóng ba tháng trời. Tại mẹ cả.
+~ 1.8
+! mcu me
+ME: Con khóc thế này, bà ấy có nghe được không?
+~ 2.4
+! cu anh
+N: Anh Ninh ngẩng lên. Cô quên mất.
+~ 1.6
+N: Mẹ không nghe được tiếng khóc.
+~ 2.4
+## Ba tiếng
+== Bên hai ngôi mộ | lt:I03 | dusk | O49 | 4
+p L126@.9,-1.4*.7 L126@-1,-1.5*.7
+@ anh C khoc quyviet ; phuc L3 buon dung >anh ; me R3 buon dung >anh ; cao XR nghiem ngoi >anh
+sfx P003*.3
+! est
+N: Họ đưa bà cụ về, chôn cạnh chồng. Trời sắp tối. Người ta thắp hương, lạy xong, định về.
+~ 1
+! full anh
+N: Anh Ninh còn quỳ lại. Mặt cô ướt đẫm. Cô hít một hơi, rồi mở miệng ra.
+~ 2
+! cu anh
+@ anh cuoi quyviet
+ANH nghen cuoi: Ha…
+~ 1.6
+N: Tiếng đầu tiên nghe như nấc.
+~ 1
+ANH cuoi: Ha ha…
+~ 1.2
+@ anh cuoi dung
+! full anh
+ANH cuoi het: Mẹ ơi! Con đây này!
+sfx P079*1.1
+~ 1.4
+N: Rồi cô cười. Cười to như hồi ngồi trên cây, như hồi ngã bịch xuống đất. Nước mắt vẫn chảy, mà cô vẫn cười. Cả cánh đồng nghe thấy.
+~ 2.4
+! mcu me
+N: Bà mẹ chồng đứng bên cạnh, không biết nên khóc hay nên cười. Cuối cùng bà làm cả hai.
+~ 2
+! full cao
+N: Ở bìa rừng, con cáo đứng dậy. Nó nghe hết tiếng cười ấy, rồi mới quay đi.
+@ cao ->OR nghiem di
+~ 2.4
+## Dì tới chơi
+== Buồng anh Phục đêm ấy | lt:K04 | night | O49 | 8
+@ phuc L1 ngac ngoi >di ; di R2 vui dung >phuc
+fx M21@di*.5
+sfx P130*.3
+! two phuc di
+N: Đêm ấy, anh Phục nằm mơ thấy bà cụ tới. Áo quần tươm tất, tóc chải gọn gàng.
+DI vui: Dì tới cảm ơn cháu.
+PHUC ngac: Dì! Để cháu gọi Anh Ninh dậy —
+DI hien: Đừng. Dì gặp nó rồi. Nó đang ngủ, dì đắp lại chăn cho nó.
+~ 1.6
+PHUC: Dì ơi, hôm nay dì có nghe thấy không?
+~ 1.2
+! mcu di
+DI cuoi: Nghe thấy gì cơ? Nói to lên, dì nặng tai.
+~ 2
+! two phuc di
+PHUC het: Cô ấy cười ạ!
+~ 1
+DI vui: À. Cái ấy thì dì nghe rõ lắm.
+~ 3
+== Sân nhà năm sau | lt:J22+I02 | day | O41 | 6
+@ anh L1 cuoi ngoi ; me R1 vui ngoi >anh ; phuc R3 vui dung >anh
+fx M20
+sfx P079*.7 P055*.5
+! two anh me
+N: Năm sau Anh Ninh sinh một thằng bé. Sách chép rằng nó chẳng biết sợ ai, gặp người lạ nào cũng cười.
+~ 1
+ME vui: Nó cười suốt ngày. Giống ai không biết?
+ANH cuoi: Giống bà nội ạ!
+~ 1.2
+! est
+N: Bây giờ nhà ấy có ba người cười. Tính cả con mèo thì là bốn.
+~ 1.8
+== Ngoài vườn lúc chiều | lt:J22+I02 | dusk | O49 | 3
+@ cao C vui ngoi
+sfx P079*.3
+! full cao
+N: Nếu ở nhà bạn có người nặng tai, thì hôm nay thử cười to lên một chút. Biết đâu người ta nghe được đấy.
+~ 2.4

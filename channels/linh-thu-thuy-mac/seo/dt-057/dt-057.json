@@ -3,13 +3,13 @@
  "film": "Sửu: Trâu vốn là sứ giả nhà trời",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sự tích con trâu: sứ giả nhà trời nói sai một câu",
  "title_alternatives": [
   "Năm Sửu: vì một nắm rơm mà có sừng",
   "Ăn ba bữa một ngày, lời nhắn làm đổi cả nhà trời"
  ],
- "description": "Sự tích con trâu bắt đầu từ một người đưa tin của nhà trời, chưa từng quên câu nào.\nAnh mang lời dặn xuống trần, gặp một con bé đang nhai rơm, rồi đọc sai đúng một chữ.\n\nTrên trời dặn sao, anh sứ giả chỉ việc đọc lại y như thế. Nhưng người đầu tiên anh gặp dưới trần là một đứa trẻ đang đói. Cổng trời đóng lại sau lưng anh. Giữa ruộng nứt, anh cúi nhìn đôi tay mình, và chúng không còn là tay nữa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa có truyện kể vị thần trên trời đưa nhầm lời về số bữa ăn của người trần, nên phải xuống làm trâu cày ruộng.\n\nPhần kênh sáng tác: Con bé, nắm rơm và đôi tay giấu trong ống áo do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamSuu #ConTrau #12ConGiap #ChuyenLinhThu",
+ "description": "Sự tích con trâu bắt đầu từ một người đưa tin của nhà trời, chưa từng quên câu nào.\nAnh mang lời dặn xuống trần, gặp một con bé đang nhai rơm, rồi đọc sai đúng một chữ.\n\nTrên trời dặn sao, anh sứ giả chỉ việc đọc lại y như thế. Nhưng người đầu tiên anh gặp dưới trần là một đứa trẻ đang đói. Cổng trời đóng lại sau lưng anh. Giữa ruộng nứt, anh cúi nhìn đôi tay mình, và chúng không còn là tay nữa.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa có truyện kể vị thần trên trời đưa nhầm lời về số bữa ăn của người trần, nên phải xuống làm trâu cày ruộng.\n\nPhần kênh sáng tác: Con bé, nắm rơm và đôi tay giấu trong ống áo do kênh kể thêm.\n\nChương:\n0:00 Cổng trời khép\n0:31 Lời phải mang xuống\n2:21 Tiếng thìa trong bát\n3:10 Một ngày\n3:55 Khói lên ba lần\n5:10 Nửa bát cơm\n5:56 Vết bỏng\n7:09 Luống cày đầu tiên\n7:49 Rằm tháng Chạp\n9:47 Chiếc áo cũ\n10:03 Lúa trổ\n10:25 Người giữ cổng\n11:00 Nhai lâu thì ngọt\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamSuu #ConTrau #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "sự tích con trâu",
  "secondary_keywords": [
   "năm sửu",
@@ -49,8 +49,8 @@
   "nắm rơm ấy",
   "mất đôi tay"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,74 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 692.29,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cổng trời khép"
+  },
+  {
+   "start": 31,
+   "time": "0:31",
+   "title": "Lời phải mang xuống"
+  },
+  {
+   "start": 141,
+   "time": "2:21",
+   "title": "Tiếng thìa trong bát"
+  },
+  {
+   "start": 190,
+   "time": "3:10",
+   "title": "Một ngày"
+  },
+  {
+   "start": 235,
+   "time": "3:55",
+   "title": "Khói lên ba lần"
+  },
+  {
+   "start": 310,
+   "time": "5:10",
+   "title": "Nửa bát cơm"
+  },
+  {
+   "start": 356,
+   "time": "5:56",
+   "title": "Vết bỏng"
+  },
+  {
+   "start": 429,
+   "time": "7:09",
+   "title": "Luống cày đầu tiên"
+  },
+  {
+   "start": 469,
+   "time": "7:49",
+   "title": "Rằm tháng Chạp"
+  },
+  {
+   "start": 587,
+   "time": "9:47",
+   "title": "Chiếc áo cũ"
+  },
+  {
+   "start": 603,
+   "time": "10:03",
+   "title": "Lúa trổ"
+  },
+  {
+   "start": 625,
+   "time": "10:25",
+   "title": "Người giữ cổng"
+  },
+  {
+   "start": 660,
+   "time": "11:00",
+   "title": "Nhai lâu thì ngọt"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
