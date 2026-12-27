@@ -7,7 +7,7 @@ nguoi: 2
 thoai: 2
 narrator: N01
 cast:
-hong | lt:E33 | N36 | Hồng Hài Nhi,đứa bé |
+hong | lt:E33 | N36 | Hồng Hài Nhi,đứa bé | o.s=.72
 ngo | lt:E07 | N27 | Ngộ Không,lão Tôn |
 thay | lt:E06 | N30 | Đường Tăng,sư phụ |
 bat | lt:E08 | N28 | Bát Giới |
@@ -467,7 +467,7 @@ SA: Chắc nó nghe câu ấy quen rồi.
 # Hồi bốn · Tòa sen
 ## Bồ Tát nổi giận
 == Nam Hải | lt:J12+I14 | day | O24 | 6
-@ quan BC nghiem ngoi ; ngo C buon quyviet >quan
+@ quan R1 nghiem ngoi ; ngo L2 buon quyviet >quan
 sfx P106*.4 P015*.3
 ! two ngo quan
 NGO: Nó giả làm ngài, lừa em con.
