@@ -48,7 +48,7 @@ export async function makeLinhThu(S, F, { used, look }) {
   function nguoiLT(id, c, ngoi) {   // người ghép F/G/H, hoặc nhân vật E dạng người
     const o = c.over?.o || {}, s = +(o.s ?? o.height ?? 1), x = ngoi ? { seated: 1, dongtac: undefined } : {}; let h;
     if (c.ng) { const f = TS[c.ng.F].sp, g = c.ng.G && TS[c.ng.G].sp, m = c.ng.H && TS[c.ng.H].sp; h = makeNguoi(S, ghepNguoi(f, g, m, { h: (f.h ?? 1) * s, name: id }, x, F.khongrau?.includes(id) ? { rau: undefined } : null)); }
-    else { try { h = TS[c.lt].tao(S, x); } catch (e) { if (!ngoi) throw e; return null; } if (!h.folk) return null; h.root.scale.multiplyScalar(s); }
+    else { try { h = TS[c.lt].tao(S, o.vi != null ? { ...x, vi: +o.vi } : x); } catch (e) { if (!ngoi) throw e; return null; } if (!h.folk) return null; h.root.scale.multiplyScalar(s); }
     const f = h.folk, a = { ...f, root: h.root, h, lt: 1, human: true, folk: true, kid: !!h.spec.kid, sc: (h.spec.h ?? 1) * (c.lt ? s : 1), hatH: f.hatH, sway() {} };
     a.pose = p => h.pose({ ...p, f: {} }, S._tn || 0); a.face = q => { f.face(q); h.head?.pose({ talk: q.talk, blink: q.blink, lookX: q.lookX, lookY: q.lookY }); }; a.act = (n, lt) => typeof h.ACT[n] === 'function' ? h.ACT[n](lt) : null; if (h.head) a.hatH = Math.max(a.hatH || 0, .12); if (h.head?.g) { h.pose({}, 0); a.root.updateMatrixWorld(true); const b = hop(h.head.g), y = f.J.head.getWorldPosition(V3()).y + .1; if (!b.isEmpty() && b.max.y - b.min.y > .55) a.dauTo = { up: b.max.y - y, dn: Math.max(.1, y - b.min.y), w: Math.min(.9, (b.max.x - b.min.x) / 2) }; } a.root.visible = false; S.scene.add(a.root); return a;
   }

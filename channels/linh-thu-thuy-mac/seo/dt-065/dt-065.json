@@ -3,13 +3,13 @@
  "film": "Tuất: vụ kiện giữa Chó và Mèo",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Chó kiện Mèo lên tận Ngọc Hoàng vì một cái bát sạch trơn",
  "title_alternatives": [
   "Năm Tuất: bảy đêm đi tuần, bảy cái bát rỗng",
   "Hai kẻ kiện nhau phải đi chung một đường"
  ],
- "description": "Chó kiện Mèo vì bảy đêm liền đi tuần về, bát cơm của nó đều bị ăn sạch.\nTrời chỉ có một đường lên, thành ra bên nguyên với bên bị phải đi chung, chung cả nắm cơm.\n\nMèo không cãi. Hỏi có ăn không, nó bảo có. Nhưng trong điện Ngọc Hoàng có làn khói bay ra từ miệng kẻ nói dối, và hôm ấy khói bay ra thật. Con mèo đang nhận một tội mà nó không làm.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể chó và mèo tranh công trước Ngọc Hoàng. Hỏi mỗi bữa ăn bao nhiêu, chó thật thà thưa một chậu, mèo khôn khéo thưa một chén đèn.\n\nPhần kênh sáng tác: Bức vách trong điện, làn khói và cu Tèo do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamTuat #ChoVaMeo #12ConGiap #ChuyenLinhThu",
+ "description": "Chó kiện Mèo vì bảy đêm liền đi tuần về, bát cơm của nó đều bị ăn sạch.\nTrời chỉ có một đường lên, thành ra bên nguyên với bên bị phải đi chung, chung cả nắm cơm.\n\nMèo không cãi. Hỏi có ăn không, nó bảo có. Nhưng trong điện Ngọc Hoàng có làn khói bay ra từ miệng kẻ nói dối, và hôm ấy khói bay ra thật. Con mèo đang nhận một tội mà nó không làm.\n\nSách cổ và dân gian ghi gì: Dân gian Trung Hoa kể chó và mèo tranh công trước Ngọc Hoàng. Hỏi mỗi bữa ăn bao nhiêu, chó thật thà thưa một chậu, mèo khôn khéo thưa một chén đèn.\n\nPhần kênh sáng tác: Bức vách trong điện, làn khói và cu Tèo do kênh kể thêm.\n\nChương:\n0:00 Một cái sạch trơn\n1:18 Đi chung đường\n2:49 Đứa nào kiện\n4:23 Nhân chứng\n5:25 Con ăn đấy\n6:31 Tèo ăn rồi\n7:53 Xin rút đơn\n9:39 Cùng ăn vậy\n\nNguồn: Truyện dân gian về mười hai con giáp.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#NamTuat #ChoVaMeo #12ConGiap #ChuyenLinhThu",
  "primary_keyword": "chó kiện mèo",
  "secondary_keywords": [
   "năm tuất",
@@ -50,8 +50,8 @@
   "nhận tội thay",
   "cái bát rỗng"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -59,8 +59,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 692.29,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Một cái sạch trơn"
+  },
+  {
+   "start": 78,
+   "time": "1:18",
+   "title": "Đi chung đường"
+  },
+  {
+   "start": 169,
+   "time": "2:49",
+   "title": "Đứa nào kiện"
+  },
+  {
+   "start": 263,
+   "time": "4:23",
+   "title": "Nhân chứng"
+  },
+  {
+   "start": 325,
+   "time": "5:25",
+   "title": "Con ăn đấy"
+  },
+  {
+   "start": 391,
+   "time": "6:31",
+   "title": "Tèo ăn rồi"
+  },
+  {
+   "start": 473,
+   "time": "7:53",
+   "title": "Xin rút đơn"
+  },
+  {
+   "start": 579,
+   "time": "9:39",
+   "title": "Cùng ăn vậy"
+  }
+ ],
  "playlist": "12 con giáp",
  "end_screen": [
   {
