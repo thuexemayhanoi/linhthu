@@ -3,13 +3,13 @@
  "film": "Chàng thư sinh hóa thành quạ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Trúc Thanh Liêu Trai: anh học trò khoác áo đen hóa thành quạ",
  "title_alternatives": [
   "Đói thì phải kêu lên, chuyện chàng hóa quạ",
   "Thò tay cài khuy áo, chỉ thấy một cái cánh"
  ],
- "description": "Trúc Thanh Liêu Trai kể chuyện anh thư sinh mặc một chiếc áo đen, rồi không thấy tay mình đâu nữa.\nThi trượt, hết tiền, bụng kêu to tới mức con chó dưới thuyền cũng vểnh tai. Vậy mà ai hỏi anh cũng bảo no rồi.\n\nNgư Dung ngủ quên trong miếu bên hồ, chỗ quạ đậu đen cả mái. Tỉnh ra thì anh đã có cánh. Khách đi thuyền hay ném thịt lên trời cho quạ, chỉ cần kêu một tiếng là có phần. Cả đàn đều kêu. Anh thì không.\n\nSách cổ và dân gian ghi gì: Miếu Ngô Vương bên hồ, đội quạ áo đen và khách ném thịt lên trời đều có trong truyện Trúc Thanh của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Lý do anh học trò không chịu kêu đói là phần kênh nghĩ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrucThanh #LieuTrai #ChuyenLinhThu",
+ "description": "Trúc Thanh Liêu Trai kể chuyện anh thư sinh mặc một chiếc áo đen, rồi không thấy tay mình đâu nữa.\nThi trượt, hết tiền, bụng kêu to tới mức con chó dưới thuyền cũng vểnh tai. Vậy mà ai hỏi anh cũng bảo no rồi.\n\nNgư Dung ngủ quên trong miếu bên hồ, chỗ quạ đậu đen cả mái. Tỉnh ra thì anh đã có cánh. Khách đi thuyền hay ném thịt lên trời cho quạ, chỉ cần kêu một tiếng là có phần. Cả đàn đều kêu. Anh thì không.\n\nSách cổ và dân gian ghi gì: Miếu Ngô Vương bên hồ, đội quạ áo đen và khách ném thịt lên trời đều có trong truyện Trúc Thanh của Liêu Trai chí dị.\n\nPhần kênh sáng tác: Lý do anh học trò không chịu kêu đói là phần kênh nghĩ thêm.\n\nChương:\n0:00 Chiếc áo đen\n2:14 Mắng thần\n3:17 Kêu đi\n6:02 Nửa cái bánh\n6:54 Trong sách có chép\n7:16 Bay thấp quá\n8:27 Miếng mồi trong mỏ\n10:28 Ba năm\n12:36 Về nhà ai\n13:59 Lúc cánh, lúc tay\n18:24 Cậu học trò gầy\n\nNguồn: Liêu Trai chí dị, Bồ Tùng Linh.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#TrucThanh #LieuTrai #ChuyenLinhThu",
  "primary_keyword": "trúc thanh liêu trai",
  "secondary_keywords": [
   "người hóa quạ",
@@ -47,8 +47,8 @@
   "đói thì phải kêu",
   "áo đen hóa cánh"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,64 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1183.17,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Chiếc áo đen"
+  },
+  {
+   "start": 134,
+   "time": "2:14",
+   "title": "Mắng thần"
+  },
+  {
+   "start": 197,
+   "time": "3:17",
+   "title": "Kêu đi"
+  },
+  {
+   "start": 362,
+   "time": "6:02",
+   "title": "Nửa cái bánh"
+  },
+  {
+   "start": 414,
+   "time": "6:54",
+   "title": "Trong sách có chép"
+  },
+  {
+   "start": 436,
+   "time": "7:16",
+   "title": "Bay thấp quá"
+  },
+  {
+   "start": 507,
+   "time": "8:27",
+   "title": "Miếng mồi trong mỏ"
+  },
+  {
+   "start": 628,
+   "time": "10:28",
+   "title": "Ba năm"
+  },
+  {
+   "start": 756,
+   "time": "12:36",
+   "title": "Về nhà ai"
+  },
+  {
+   "start": 839,
+   "time": "13:59",
+   "title": "Lúc cánh, lúc tay"
+  },
+  {
+   "start": 1104,
+   "time": "18:24",
+   "title": "Cậu học trò gầy"
+  }
+ ],
  "playlist": "Liêu Trai",
  "end_screen": [
   {
