@@ -135,9 +135,10 @@ sfx = []; t = 0.0; cur = {}; tracks = {k: [] for k in cast}; lines, props, fxs, 
 def close_seg(cid, tt):
     k = cur.get(cid)
     if k and k.get('open'): k['t1'] = fr(tt); k['open'] = False; tracks[cid].append({a: b for a, b in k.items() if a != 'open'})
+tsphim = {}   # ts=vuong:.25,sang:0 — thông số tạo hình của con thú (chữ trên trán, sừng, mào…), giữ tới khi đổi, qua cả các cảnh sau; ts=- để bỏ
 def new_seg(cid, tt, **kw):
     old = cur.get(cid) or {}; close_seg(cid, tt); k = {a: b for a, b in old.items() if a in ('x', 'z', 'y', 'pose', 'expr', 'look', 'hold', 'on', 'yaw', 'seat', 'scene', 'id', 'vis')}
-    k.update(kw); k.update(t0=fr(tt), open=True, id=cid); cur[cid] = k; return k
+    k.update(kw); cid in tsphim and k.setdefault('ts', tsphim[cid]); k.update(t0=fr(tt), open=True, id=cid); cur[cid] = k; return k
 def end_scene(tt):
     global openfx, opencrowd, openprop
     for cid in list(cur): close_seg(cid, tt)
@@ -194,6 +195,7 @@ for it in items:
                         else: h_ in PROPS or die(n, 'đạo cụ lạ ' + h_)
                 elif x.startswith('on='): kw['on'] = '' if x[3:] == '-' else x[3:]
                 elif x.startswith('y='): kw['y'] = float(x[2:])
+                elif x.startswith('ts='): tsphim[cid] = {a: float(b) for a, b in (y.split(':') for y in x[3:].split(','))} if x[3:] != '-' else {}
                 elif x.startswith('yaw='): kw['yaw'] = None if x[4:] == '-' else float(x[4:]) * math.pi / 180
                 else: mods.append(x)
             if 'x' not in kw and 'x' not in c0: kw['x'], kw['z'] = posxz(['C', 'L1', 'R1', 'L2', 'R2', 'BC'][len(cur) % 6], n)

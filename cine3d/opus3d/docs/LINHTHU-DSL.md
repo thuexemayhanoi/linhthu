@@ -50,11 +50,12 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 - **Tra tên động tác, cỡ và ghi chú** ở `films/_lib/linhthu_catalog.json` (sinh lại bằng `node films/_lib/catalog.mjs`). Mỗi mã D/E có `act` (mọi động tác dùng được), `rieng` (động tác riêng), `goc` (tư thế mặc định), `thay` (từ chung → động tác thật: `chay ngoi nam ngu boi an cui…`), `co` (cao, rộng, dài theo mét), `ghi` (`indoor`, `needs water`, `can hold`, `pole`, `set down`…).
 - `hold=L..` chỉ nhận đạo cụ có ghi chú `can hold` và chỉ cho vai có tay. Đạo cụ khác đặt bằng `p`.
 - `fx M16@cao*1.2`: số sau `*` là cỡ hiệu ứng.
+- `@ ho ts=vuong:.25`: đặt thông số tạo hình riêng của con thú (chữ trên trán hổ, `mao`/`sung` của gà…). Giữ tới khi đổi, qua cả các cảnh sau; đổi giữa cảnh thì chuyển dần 1,4 giây; `ts=-` để bỏ. Tên thông số xem trong tệp của con thú (`p.vuong`, `p.mao`…).
 - Khoảng cách `L`/`R` tự giãn theo cỡ con vật; muốn gần hơn thì ghi toạ độ như phim cũ.
 - Địa hình `I` là nền chính, `J` đứng phía sau sân khấu. Chỉ ghi `J` thì dùng khu đất riêng của kiến trúc đó. `K` là phòng kín, không cộng với I/J.
 - Bầu sáng lấy theo tài sản, cột thời gian (`day dawn dusk night storm`) đổi sáng tối. `storm` không tự có mưa: thêm `fx M02` và `fx M03`.
-- Hiệu ứng theo chỗ: `M05 M06 M09 M12 M16 M17 M19 M20` nhận `@vai`, `@đạo cụ` hoặc `@x,z`. Hiệu ứng phủ cả cảnh: `M01 M02 M03 M04 M07 M08 M10 M11 M13 M14 M15`. `M18` (bóng tường) cần cảnh `K` và một vai.
-- **Phép thuật M21–M41** (dùng được trong phim từ 27/12/2026; trước đó gọi mà máy không vẽ):
+- Hiệu ứng theo chỗ: `M05 M06 M09 M12 M16 M17 M19 M20 M42` nhận `@vai`, `@đạo cụ` hoặc `@x,z`. Hiệu ứng phủ cả cảnh: `M01 M02 M03 M04 M07 M08 M10 M11 M13 M14 M15`. `M18` (bóng tường) cần cảnh `K` và một vai.
+- **Phép thuật M21–M42** (dùng được trong phim từ 27/12/2026; trước đó gọi mà máy không vẽ):
 
 | Mã | Cách gọi | Ghi chú |
 |---|---|---|
@@ -79,6 +80,7 @@ sfx P045*.6                                tiếng động P.. tại điểm nà
 | M39 mặt trời mọc | `M39` | cảnh `night` hoặc `dawn`, quay `est`; trời sáng dần trong 7 giây |
 | M40 hoa hóa mào | `M40@ga` | hoa chạm đầu ở giây 2,4: đổi `ga` sang `nhanmao` lúc đó |
 | M41 trăng giấy, tiên nữ | `M41` | giấy dán tường 2,4 giây, tiên nữ lớn bằng người ở giây 4,6 |
+| M42 khói đen quấn | `M42@vai` | khói sẫm bò sát đất tới rồi leo lên người; `*.4` là khói từ người tan ra |
 
 - `fx M03`: tia sét đánh ở giây 0,5 · 6,1 · 12,7 · 17,3 kể từ lúc gọi; tiếng sấm đặt bằng `sfx` ngay dưới dòng `fx` là khớp tia đầu. `M15` dưới 3 giây thì mực phủ kín khung (chuyển cảnh), dài hơn thì chỉ loang một phần. `M08 M09` cần cảnh có nước.
 - Người ghép cưỡi thú: `@ nga on=long`, máy tự cho ngồi. `->R1 chay`: chạy tới chỗ.

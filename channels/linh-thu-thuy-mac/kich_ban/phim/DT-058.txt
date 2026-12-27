@@ -19,7 +19,7 @@ be | ng:F27/G01/H01 | N12 | thằng bé | o.s=.66
 # Hồi một · Ba vệt cào
 ## Nhựa cây trên vách đá
 == Vách đá đầu rừng | lt:I04 | night | O05 | 2
-@ meo L1 so rinh ; ho BR3 lo rinh >meo
+@ meo L1 so rinh ; ho BR3 lo rinh >meo ts=vuong:0,sang:0
 sfx P001*.4 P058*.5
 ! full meo
 N: Trên vách đá có ba vệt cào mới, vệt nào cũng sâu bằng một gang tay. Vệt thứ ba còn dính nhựa cây, chưa kịp khô.
@@ -150,10 +150,12 @@ HO: Đi xa vào.
 N: Một bước. Hai bước. Ba bước. Nó lùi đúng như thầy dặn, và khói đen trên bùn tan đi, không bám vào đâu được.
 @ bach XC nghiem cuoimay >ho
 fx M16@ho*.5
+@ ho ts=vuong:.25,sang:1
 sfx P146 P130*.6
 ! cu ho
 N: Trên trán nó hiện ra một vạch sáng, nằm ngang.
 BACH vong: Nhà trời ghi cho ngươi một.
+@ ho ts=vuong:.25,sang:0
 ~ 1
 ! mcu ho
 HO: Đèn. Mấy ngọn rồi?
@@ -226,12 +228,13 @@ sfx P085*.8
 ! full ho
 N: Một bước. Cả bến reo lên. Nó đứng lại, ngẩng đầu cho người ta nhìn, ngay chỗ con thuồng luồng vừa nằm.
 ~ 1.2
-fx M33@ho
+fx M42@ho
 sfx P142*.6 P139*.6
-! mcu ho
+! full ho
 N: Khói đen từ vũng nước lặng lẽ bò lên bốn chân nó.
 fx -
 fx M16@ho*.7
+@ ho ts=vuong:.5,sang:1
 sfx P146
 ! cu ho
 N: Vạch thứ hai hiện ra. Vạch này nóng.
@@ -245,7 +248,7 @@ N: Chuyện Hổ học nghề của Mèo, rồi Mèo giấu miếng trèo cây, 
 ! mcu meo
 N: Vết nhựa cây trên đá, chín ngọn đèn, và cái điều Mèo đang giấu là phần kênh Chuyện Linh Thú kể thêm.
 ~ 1
-@ ho OR
+@ ho OR ts=vuong:.5,sang:0
 @ ho ->R2 nghiem dung >meo
 sfx P032*.6
 ! two ho meo
@@ -342,12 +345,13 @@ sfx P138*.6
 fx M33@su
 ~ 1.4
 fx -
-fx M33@ho
+fx M42@ho*1.2
 sfx P139*.8 P142*.6
-! mcu ho
+! full ho
 N: Tất cả khói đen trên núi đổ về một chỗ.
 fx -
 fx M16@ho
+@ ho ts=vuong:.75,sang:1
 sfx P147 P146
 ! cu ho
 N: Vạch thứ ba.
@@ -377,7 +381,7 @@ N: Nó nói xong câu ấy thì ngủ hẳn. Mèo ngồi cạnh nó một lúc, 
 # Hồi bốn · Nét cuối cùng
 ## Chín ngọn đèn
 == Đầu làng đủ chín đèn | lt:I16+J01 | night | O42 | 3
-@ ho WC nghiem di >FC ; be L2 vui dung hold=L09
+@ ho WC nghiem di >FC ts=vuong:.75,sang:0 ; be L2 vui dung hold=L09
 p L09@-3,-2.2 L65@2.8,-2.6
 sfx P085*.5 P159*.4
 ! est
@@ -388,6 +392,7 @@ sfx P135*.7
 ! low ho
 HO vong: Ta đã dẹp cả ba con thú dữ trong thiên hạ! Từ đêm nay, muôn loài phải cúi đầu trước ta!
 ~ 1.4
+@ be ->L3 so >ho
 ! ms be
 BE so: Mẹ ơi. Lại một con nữa.
 @ be ->OL chay
@@ -434,7 +439,7 @@ sfx P152 P133 P136*.7
 N: Con mèo không né. Nó nhảy thẳng vào mặt học trò, cào một đường, từ trên xuống dưới.
 fx -
 @ meo -.7,-2.5 y=2.42 so congLung >ho
-@ ho -.3,.2 dau gam >meo
+@ ho -.3,.2 dau gam >meo ts=vuong:1,sang:.6
 sfx P005*.8
 ! two ho meo
 N: Rồi nó phóng lên cây.
@@ -453,7 +458,8 @@ HO: Sao lại giấu?
 ! mcu meo
 MEO buon: Đứa trước, ta dạy hết. Lúc nó hỏng, chẳng ai có chỗ nào mà chạy. Kể cả ta.
 ~ 1.8
-fx M33@ho
+fx M42@ho*.45
+@ ho ts=vuong:1,sang:0
 sfx P128 P075*.7
 ! full ho
 N: Từ vết cào trên trán, khói đen rỉ ra, rồi phun ra, rồi tan vào đêm. Con hổ nhỏ dần lại, đúng bằng cỡ cũ.

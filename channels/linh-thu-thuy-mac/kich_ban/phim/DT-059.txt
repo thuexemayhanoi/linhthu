@@ -1,7 +1,7 @@
 title: Mão|Ta có Mèo|bên kia có Thỏ
 slug: dt-059
 ma: DT-059
-phut: 14
+phut: 13
 look: silver-bw
 nguoi: 2
 thoai: 2
@@ -70,6 +70,41 @@ BACH: Thì cứ mười hai năm có một năm không ai trông. Chuột vào k
 ~ 1.4
 ! two meo tho
 N: Giờ Mão ngắn lắm. Từ lúc trời hửng cho tới lúc nắng chạm tới bậc đá là hết.
+## Tranh nhau thua
+== Sân thi trước cổng | lt:I14+J13 | dawn | O25 | 7
+@ bach L4 nghiem dung >meo ; quan R4 nghiem dung >tho ; meo L1 nghi ngoi ; tho R1 lo dunghai
+sfx P112*.6
+! two quan bach
+QUAN: Thi đi cho nhanh. Chạy một vòng quanh cột đá, đứa nào về trước thì được.
+BACH: Chạy thì thỏ nó ăn đứt mèo rồi còn gì!
+QUAN cuoi: Thì đã sao.
+! two meo tho
+@ tho ->R2 lo nhaynho
+sfx P070*.4
+N: Thỏ chạy nhanh lắm. Chạy tới gần vạch thì tự nhiên nó vấp, vấp vào chỗ chẳng có hòn đá nào.
+@ meo ->C nghi di
+! ms meo
+N: Mèo đi bộ. Đi được nửa vòng thì nằm xuống liếm chân.
+@ meo lietm
+~ 1
+! two bach quan
+QUAN gian: Chúng nó làm trò gì thế?
+BACH: Thôi, thi thứ khác. Thi canh. Đứa nào nghe tiếng chuột trước thì được.
+QUAN: Canh chuột thì mèo nó —
+BACH cuoi: Thì đã sao.
+sfx P151*.7
+! ms meo
+N: Có tiếng chuột chạy ngay sau lưng. Mèo ngáp một cái.
+MEO: Tiếng gì đâu? Ta có nghe thấy gì đâu.
+! cu tho
+THO: Tôi cũng không nghe thấy ạ.
+~ .8
+MEO nghi: Tai ngươi dài bằng nửa người mà bảo không nghe thấy?
+THO lo: Tại nó dài nên nó hay nghe nhầm.
+~ 1.2
+! two bach quan
+BACH: Lão giữ cổng này bao nhiêu năm, thấy người ta giẫm lên nhau để thắng thì nhiều.
+BACH: Chứ tranh nhau thua thì đây là lần đầu.
 # Hồi hai · Tai dài và mắt sáng
 ## Thỏ kể
 == Mép bậc đá | lt:I14 | dawn | O15 | 4
@@ -82,20 +117,21 @@ THO: Tôi ướt. Tôi có biết bơi đâu.
 MEO nghi: Không biết bơi mà qua được sông à?
 THO: Dạ, tôi nhảy đá.
 == Tảng đá giữa sông | lt:I06 | dawn | O29 | 5
-@ tho C so dunghai
+p L129@0,-.1
+@ tho C y=.72 so dunghai
 sfx P013*.8 P160*.5
 ! full tho
 N: Thỏ nhảy từ hòn đá này sang hòn đá kia. Nhảy tới giữa sông thì hết đá.
 ! mcu tho
 THO so: Lùi không được. Tiến cũng không. Có ai không ạ?
 ~ 1.4
-p L95@-.2,-1.9*.6
+p L95@1.7,.1*.6
 sfx P122*.6
 ! full tho
 N: Rồi có nửa cái bè trôi tới. Đúng một nửa, gãy ngang, dây buộc còn lòng thòng.
-@ tho ->-.2,-1.6 y=.3 lo nhaynho
+@ tho ->1.7,.1 y=.2 lo nhaynho
 sfx P063*.6 P001*.7
-! est
+! full tho
 N: Nó nhảy lên. Bè cứ quay tròn, chẳng chịu vào bờ. Thế mà từ trên cao có một luồng gió thổi xuống, thổi rất khéo, đẩy nó tới tận chân cổng trời.
 == Thỏ nhìn lên trời | lt:I14 | dawn | O15 | 4
 @ meo L1 nghi nam >tho ; tho R1 nghi dung >meo
@@ -121,6 +157,27 @@ N: Trong ô cửa có một con bé, ngồi quấn chăn, ho húng hắng. Nó �
 MIEN: Thỏ ơi. Cậu bảo có năm của cậu thì tớ khỏi ốm. Cậu tới nơi chưa?
 ~ 1.6
 ! mcu mien
+== Mùa đông năm ngoái | lt:K04 | day | O49 | 6
+@ mien L1 nghi ngoi >tho ; tho R1 nghi nhai >mien
+sfx P078*.4 P001*.25
+! two mien tho
+MIEN: Cậu ở trong vườn nhà tớ từ hôm nào thế?
+THO: Từ hôm có tuyết. Tôi ăn trộm cải nhà cậu. Xin lỗi.
+MIEN cuoi: Cứ ăn đi. Tớ có ăn được đâu, cái gì cũng đắng.
+~ .8
+! cu tho
+THO lo: Đắng thì phải giã nhỏ ra. Để tôi giã thuốc cho.
+@ tho giathuoc
+sfx P109*.6
+! full tho
+N: Nó giã lá suốt mùa đông. Con bé uống, đỡ được mấy hôm, rồi lại ho.
+! two mien tho
+MIEN: Thầy lang bảo năm nay là năm không ai trông. Phải đợi năm nào có người trông thì tớ mới khỏi.
+THO: Thế thì tôi đi trông.
+MIEN: Cậu á? Cậu sợ cả cái lá rụng.
+~ 1.2
+! cu tho
+THO nghiem: Thì tôi vừa sợ vừa đi.
 == Lời nói dối thứ nhất | lt:I14 | dawn | O15 | 4
 @ meo L1 nghi ngoi >tho ; tho R1 lo dung >meo
 fx M14
@@ -173,6 +230,17 @@ TI be: Miu ơi. Chúng nó khoét thủng vách rồi. Miu đi đâu thế?
 ~ 1.6
 sfx P151*.6
 ! mcu ti
+== Con mèo ướt ở cửa kho | lt:I16+J01 | dusk | O35 | 8
+@ meo R1 nghi dung >ti ; ti L1 vui ngoi hold=L52 >meo
+sfx P055*.25
+! two ti meo
+N: Con mèo ấy đến xứ này mới có ba hôm. Nó gầy, nó ướt, nó cáu, và nó không cho ai sờ vào.
+TI: Tớ đặt tên cho cậu nhé. Miu.
+MEO gian: Ta có tên rồi.
+TI: Miu ăn cá không, Miu?
+~ 1
+! cu meo
+N: Nó không trả lời. Nhưng đêm ấy nó nằm ngay bậc cửa kho, và lần đầu tiên trong tháng, thóc không vơi hạt nào.
 == Lời nói dối thứ hai | lt:I14 | dawn | O23 | 4
 @ meo L1 nghi ngoi >OL ; tho R1 nghi dunghai >meo
 fx M14
@@ -197,18 +265,28 @@ sfx P114*.8
 ! two do sinh
 N: Chuyện đêm ấy hai con vật bàn nhau thế nào, không sách nào chép lại. Thành ra người đời sau phải ngồi cãi nhau hộ.
 DO: Mão đọc lên nghe gần như mèo. Người mình nghe chữ Mão, gọi luôn là con Mèo. Xong!
+! mcu sinh
 SINH: Thưa thầy, thế sao có quyển cũ của ta lại chép là Thỏ?
 ~ 1
 ! cu do
 DO: Đưa đây xem nào.
 ! ms sinh
-SINH: Con thì nghĩ tại ruộng lúa. Ruộng thì lắm chuột, lắm chuột thì phải có mèo. Bên kia nhiều đồng cỏ, ra ngõ là gặp thỏ.
+SINH: Con thì nghĩ tại ruộng lúa. Ruộng lắm chuột thì nhà nào cũng phải nuôi mèo.
+DO: Thế bên kia không có ruộng à?
+! ms sinh
+SINH: Có ạ. Nhưng họ còn nhiều đồng cỏ, ra khỏi ngõ là gặp thỏ.
 DO gam: Hừ. Nghe cũng được —
+! ms sinh
 SINH: Lại có người bảo Thỏ với Chuột nom giống nhau quá, một vòng mười hai con chẳng cần tới hai.
 ! two sinh do
 DO: Rốt cuộc là đổi từ bao giờ?
 ~ 1.4
+! mcu sinh
 SINH: Dạ. Chưa ai dám chắc.
+! ms do
+DO gian: Học cả đời mà không dám chắc à?
+! mcu sinh
+SINH: Thưa, chính vì học cả đời nên mới không dám ạ.
 ! full meo
 N: Mấy lẽ ấy đều là phỏng đoán, có người tin, có người cãi. Còn chuyện hai cánh cửa, nửa cái bè và lời hứa bên cửa sổ là phần kênh Chuyện Linh Thú nghĩ ra.
 ~ .8
@@ -223,6 +301,8 @@ fx M14
 sfx P019*.3 P126*.3
 ! est
 N: Bên cổng trời có một cái hồ. Giờ ấy lạ lắm, trăng chưa kịp lặn mà mặt trời đã hửng, trên trời cùng lúc có cả hai.
+@ quan XC nghiem dung >meo
+QUAN vong: Nắng tới bậc thứ hai rồi đấy!
 ! two meo tho
 MEO: Hết giờ đến nơi rồi. Ngươi lấy đi!
 THO: Chị lấy đi ạ!
@@ -230,6 +310,9 @@ MEO: Ta bảo lấy thì lấy —
 THO: Nó ngồi ôm gối kìa chị!
 MEO: Còn đứa kia nó ho!
 ~ 1.6
+QUAN vong: Bậc cuối cùng! Có quyết được không thì bảo?
+MEO gian: Im đi cho người ta cãi nhau!
+@ -quan
 @ meo ->FL1 gian dung
 ! mcu meo
 N: Mèo quay phắt ra hồ cho đỡ bực. Nó cúi nhìn cái bóng của mình.
@@ -278,6 +361,9 @@ BACH: Giờ Mão. Lúc trăng chưa lặn mà trời đã hửng. Nhìn xuống 
 ~ 1.4
 THO: Có nghe được không ạ?
 BACH buon: Không.
+~ 1.4
+THO: Thế có chạm được không ạ?
+BACH: Chạm vào thì nước vỡ. Nước vỡ thì chẳng thấy ai nữa.
 ~ 1.6
 ! two meo tho
 MEO: Ngươi bơi kém lắm. Đừng có bén mảng ra sông nữa.
@@ -302,7 +388,52 @@ fx -
 N: Bên cạnh Mèo không còn ai nữa.
 ! mcu meo
 MEO be: Đồ tai dài.
+== Hai quyển sổ | lt:I14+J13 | day | O26 | 7
+@ bach L1 nghiem dung >quan ; quan R1 nghi docsach hold=L29 >bach
+sfx P113*.8
+! two quan bach
+QUAN: Thế tôi ghi vào sổ là con gì?
+BACH: Ghi chữ Mão.
+QUAN: Mão là con gì mới được chứ?
+~ 1
+! mcu bach
+BACH: Chữ Mão nó có vẽ tai vẽ đuôi đâu. Nó chỉ là một chữ. Ai cần con nào thì cứ nhìn ra con ấy.
+~ 1
+! cu quan
+QUAN: Nhưng con cháu sau này chúng nó cãi nhau thì sao?
+BACH cuoi: Thì cho chúng nó cãi. Có cãi nhau thì mới nhớ.
 ## Hai năm Mão
+== Bờ ao buổi sớm đầu tiên | lt:I16 | dawn | O49 | 9
+@ meo C lo cui
+fx M14
+sfx P153*.35 P061*.3
+! full meo
+N: Sáng hôm sau, giờ Mão, Mèo ra bờ ao. Nó đợi trăng nhạt đi, rồi cúi xuống.
+~ 1
+! mcu meo
+MEO: Này! Tai dài! Có đấy không?
+~ 1.4
+== Bên kia mặt nước | lt:I20 | dawn | O49 | 1
+@ tho C vui dunghai
+fx M14
+! full tho
+THO vui: Chị! Chị ơi! Con bé ăn được cháo rồi!
+THO: Nó còn đòi thêm bát nữa —
+~ 1.2
+! mcu tho
+N: Môi nó mấp máy. Bên này chỉ thấy nước lăn tăn.
+== Hai bờ | lt:I16 | dawn | O49 | 9
+@ meo C nghi ngoi
+fx M14
+! cu meo
+MEO: Ngươi nói cái gì? Ta có nghe thấy gì đâu.
+~ 1.6
+! full meo
+N: Lần này thì nó không nói dối.
+~ 1
+! ms meo
+N: Nó ngồi bên bờ ao, nghĩ mãi xem không nói được thì phải làm thế nào.
+~ 1.2
 == Cửa sổ mùa xuân | lt:K04 | day | O44 | 6
 @ mien C vui dung ; tho R1 vui nhaynho >mien
 sfx P055*.5 P079*.5

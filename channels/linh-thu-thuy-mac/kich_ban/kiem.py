@@ -104,7 +104,7 @@ def soi(f, phut=None, rieng=None):
                         for h in filter(None, x[5:].strip('-').split('+')):
                             if h not in DM or h[0] != 'L': E(n, f'đạo cụ cầm lạ {h}')
                             elif h not in CAM: E(n, f"{h} {DM[h]['ten']} không cầm được, đặt bằng dòng p {h}@…")
-                    elif re.fullmatch(rf'(y|yaw)={SO}|yaw=-', x): pass
+                    elif re.fullmatch(rf'(y|yaw)={SO}|yaw=-|ts=(-|[a-zA-Z]+:{SO}(,[a-zA-Z]+:{SO})*)', x): pass
                     elif x.startswith('on='):
                         if x != 'on=-' and x[3:] not in cast: E(n, f'on= phải là vai đang có mặt: {x}')
                     else: tm.append(x)
