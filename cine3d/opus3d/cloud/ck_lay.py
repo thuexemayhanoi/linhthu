@@ -67,7 +67,7 @@ def lay(ma, tu=''):
     open(f'{O}/tom_tat.txt', 'w').write(t + '\n'); print(f'✓ {ma} → {O} · {t}'); return 0
 
 def tt(ma):
-    for r in gh(f'repos/{REPO}/actions/workflows/linhthu-cong-khai.yml/runs?per_page=12')['workflow_runs']:
+    for r in gh(f'repos/{REPO}/actions/workflows/linhthu-cong-khai.yml/runs?per_page=40')['workflow_runs']:
         J = [j for p in range(1, 6) for j in gh(f"repos/{REPO}/actions/runs/{r['id']}/jobs?per_page=100&page={p}")['jobs']] if r['status'] != 'completed' or r['conclusion'] != 'success' or r is None else []
         print(f"— lần {r['id']} · {r['created_at'][5:16]} · {r['status']} {r['conclusion'] or ''}"); B = {}
         for j in J:
