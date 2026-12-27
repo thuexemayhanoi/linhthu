@@ -685,6 +685,7 @@
 "E44":{"ten": "Tỳ Lam Bà", "phim": "DT-083", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "namkim", "nemkim", "theu", "chao"], "co": [0.62, 1.87, 0.56]},
 "E45":{"ten": "Long nữ", "phim": "DT-070", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "nangngoc", "boi", "khoc", "dangngoc"], "co": [0.6, 1.92, 0.54]},
 "E46":{"ten": "Thái Bạch Kim Tinh", "phim": "DT-056, DT-078", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "cuoi", "tuyenchi", "cuoimay"], "co": [0.96, 1.82, 0.78]},
+"E47":{"ten": "Linh Cát Bồ Tát", "phim": "DT-087", "dongtac": ["dung", "di", "noi", "vai", "chi", "danh", "so", "gam", "ngoi", "cam", "thiphap", "chao"], "co": [0.73, 2.07, 0.92]},
 "L125":{"ten": "Bông hoa trời ban", "phim": "DT-064", "nhom": "Phim con giáp, Liêu Trai, Tây Du, cõi âm", "co": [0.33, 0.66, 0.33]},
 "L126":{"ten": "Nấm mộ cũ và bia", "phim": "DT-068, DT-069", "nhom": "Phim con giáp, Liêu Trai, Tây Du, cõi âm", "co": [3.3, 1.35, 3.6]},
 "L127": {"ten": "Cây cổ thụ có cành ngang", "phim": "DT-058, DT-063", "nhom": "Phim con giáp, Liêu Trai, Tây Du, cõi âm", "ta": "Đặt lùi z ≤ -1.8. Thú đứng trên cành: x+1.5 tới x+2.4, y=2.42, cùng z.", "co": [7, 7, 3.4]},

@@ -15,7 +15,7 @@ thay | lt:E06 | N30 | Đường Tăng,sư phụ |
 gia | ng:F29/G04/H04 | N04 | ông lão bán thuốc mắt |
 chau | ng:F28/G03/H05 | N19 | cháu gái ông lão | o.s=.62
 kim | lt:E46 | N38 | ông cụ chỉ đường,Thái Bạch Kim Tinh | v.vang=.2
-linh | lt:E37 | N03 | Linh Cát Bồ Tát | v.vang=.3 o.vi=0
+linh | lt:E47 | N03 | Linh Cát Bồ Tát | v.vang=.3 
 tieu | lt:D56 | N31 | lính chuột | o.s=1.1
 rong | lt:D13 | N20 | rồng vàng |
 == @intro | lt:I10 | dusk | O30 | 5
@@ -47,7 +47,7 @@ N: Anh mở mắt ra. Rồi anh hỏi một câu mà cả đời chưa phải h�
 NGO: Chú Lợn. Trời tối rồi à?
 ~ 2.4
 == Con đường, sáng hôm ấy | lt:I04 | day | O36 | 6
-@ ngo L2 vui vacgay ; bat R1 lo dung >ngo ; thay C vui dung
+@ ngo L2 vui vacgay ; bat R1 lo dung >ngo ; thay R4 vui dung
 sfx P066*.5 P055*.4
 ! two ngo bat
 N: Sáng hôm ấy mọi thứ còn sáng lắm. Bát Giới mới vào đoàn được ít hôm, gánh hành lý chưa quen vai.
@@ -446,7 +446,7 @@ NGO: Ừ. Ta thấy rồi.
 NGO: Nhưng chú thấy trước.
 ~ 2
 == Núi Tiểu Tu Di | lt:J12+I14 | day | O24 | 5
-@ linh BC nghiem ngoi ; ngo C lo quyviet >linh
+@ linh R1 nghiem ngoi >ngo ; ngo L2 lo quyviet >linh
 sfx P105*.5 P106*.3
 ! two ngo linh
 NGO: Bồ Tát, có con yêu nó thổi gió vàng.
@@ -591,8 +591,8 @@ LINH: Mỗi đêm con ra rót dầu một lần. Rót xong, muốn ngồi lại 
 N: Sách không chép sau này nó thế nào. Kênh kể thêm rằng, từ ấy ngọn đèn ở Linh Sơn chưa lu đi hôm nào.
 ~ 2.4
 == Cởi trói cho thầy | lt:K09 | night | O41 | 7
-p L08@-1,.3 L08@1,.3
-@ thay C vui dung ; ngo L1 lo quyviet >thay ; bat R1 vui dung
+p L08@-1.9,-.4 L08@2,-.4
+@ thay C vui dung ; ngo L2 lo quyviet >thay ; bat R3 vui dung
 sfx P022*.3
 ! two thay ngo
 THAY: Mắt con làm sao mà đỏ thế?
