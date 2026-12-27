@@ -190,7 +190,7 @@ for it in items:
                 elif x.startswith('hold='):
                     kw['hold'] = '' if x[5:] == '-' else x[5:]
                     for h_ in filter(None, kw['hold'].split('+')):
-                        if re.fullmatch(r'L\d\d', h_): ma_(h_, 'L', n, 'đạo cụ'); 'can hold' in CT[h_]['ghi'] or die(n, f"{h_} {CT[h_]['ten']} chỉ đặt xuống được, dùng dòng p {h_}@…"); (cast[cid].get('ng') or CT.get(cast[cid].get('lt') or '', {}).get('nguoi')) or die(n, f'{cid} không có tay để cầm {h_}')
+                        if re.fullmatch(r'L\d{2,3}', h_): ma_(h_, 'L', n, 'đạo cụ'); 'can hold' in CT[h_]['ghi'] or die(n, f"{h_} {CT[h_]['ten']} chỉ đặt xuống được, dùng dòng p {h_}@…"); (cast[cid].get('ng') or CT.get(cast[cid].get('lt') or '', {}).get('nguoi')) or die(n, f'{cid} không có tay để cầm {h_}')
                         else: h_ in PROPS or die(n, 'đạo cụ lạ ' + h_)
                 elif x.startswith('on='): kw['on'] = '' if x[3:] == '-' else x[3:]
                 elif x.startswith('y='): kw['y'] = float(x[2:])

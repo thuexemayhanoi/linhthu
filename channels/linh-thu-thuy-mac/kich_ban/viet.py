@@ -105,7 +105,7 @@ def khoi(s, ten): m = re.search(rf'<<<{ten}>>>\n?(.*?)(?=\n<<<[A-Z_]+>>>|\Z)', s
 def sach(s): return '\n'.join(l.rstrip() for l in rac(s).split('\n') if not re.match(r'\s*(```|<<<|>>>)', l)).strip('\n') + '\n'
 def chuan(t):   # sửa lặt vặt không cần hỏi máy: thiếu lt: ở bối cảnh, cầm món không cầm được
     t = re.sub(r'(?m)^(==[^|\n]*\| *)(?=[IK]\d\d)', r'\1lt:', t); t = re.sub(r'(?m)^(==[^|\n]*\| *lt:)([^|\n]*)', lambda m: m[1] + m[2].replace('lt:', ''), t)
-    return re.sub(r' ?hold=(L\d\d)\b(?!\+)', lambda m: m[0] if m[1] in kiem.CAM or m[1] not in DM else '', t)
+    return re.sub(r' ?hold=(L\d{2,3})\b(?!\+)', lambda m: m[0] if m[1] in kiem.CAM or m[1] not in DM else '', t)
 def danh_so(t): return '\n'.join(f'{i}\t{l}' for i, l in enumerate(t.split('\n'), 1))
 def va(t, r):   # áp các khối sửa <<<SUA a-b … >>> / <<<CHEN n … >>>, từ dưới lên
     L = t.split('\n'); V = []

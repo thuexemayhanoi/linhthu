@@ -38,7 +38,7 @@ def soi(f, phut=None, rieng=None):
             for k in ks:
                 if k not in DM or k[0] not in 'IJK': E(n, f'mã bối cảnh lạ {k or p[1]}')
             i = [k for k in ks if k[0] == 'I']; kk = [k for k in ks if k[0] == 'K']
-            if not ((len(i) == 1 and not kk) or (len(kk) == 1 and len(ks) == 1)): E(n, 'bối cảnh phải là một I.. (cộng tối đa hai J..) hoặc đúng một K..')
+            if not ((len(i) == 1 and not kk) or (len(kk) == 1 and len(ks) == 1) or ks[0] in ('J14', 'J16', 'J17', 'J18', 'J20') and len(ks) == 1): E(n, 'bối cảnh phải là một I.. (cộng tối đa hai J..) hoặc đúng một K..')
             if len([k for k in ks if k[0] == 'J']) > 2: E(n, 'tối đa hai J.. trong một cảnh')
             if p[2] not in TIMES: E(n, f'giờ lạ {p[2]}')
             if p[3] not in DM or p[3][0] != 'O': E(n, f'nhạc lạ {p[3]}')
@@ -143,7 +143,7 @@ def soi(f, phut=None, rieng=None):
                 if x.startswith('-'):
                     if x[1:] not in dao: E(n, f'cất đạo cụ chưa đặt: {x}')
                     continue
-                m = re.fullmatch(r'(L\d\d)@([\w.,-]+?)(?:\*([\d.]+))?(?:\^([\d.]+))?(?:/(-?\d+))?', x)
+                m = re.fullmatch(r'(L\d{2,3})@([\w.,-]+?)(?:\*([\d.]+))?(?:\^([\d.]+))?(?:/(-?\d+))?', x)
                 if not m or m[1] not in DM: E(n, f'đạo cụ lạ {x}')
                 elif not cho(m[2]): E(n, f'chỗ đặt lạ {x}')
                 else: dao.add(m[1])

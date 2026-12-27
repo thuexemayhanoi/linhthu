@@ -59,7 +59,7 @@ cast:
 chieu | ng:F20/G09/H10 | N10 | anh hàng chiếu | v.speed=1.05
 ba    | ng:F30/G14/H08 | N15 | bà cụ đầu dốc  | o.s=.92 v.run=.3
 ```
-Cột: mã vai (chữ thường không dấu, ngắn, viết HOA khi nói) | `lt:<mã D.. hoặc E..>` cho linh thú và nhân vật thần thoại, hoặc `ng:<F trang phục>/<G tóc mũ>/<H mặt>` cho người | giọng N02–N30 (không N01, không N25) | tên gọi | tuỳ chọn. Tuỳ chọn: `o.s` cỡ người .6–1.3 (trẻ con .62–.78; người lớn 1); `v.speed` .85–1.15, `v.tone` −3..3 (nửa cung), `v.khan v.gam v.run v.vang` 0..1. Chỉ chỉnh giọng khi vai cần, một đến hai nét. Các vai chính khác hẳn giọng nhau; không hai vai nào trong phim chung một mã giọng trừ khi là một người hoá hình (hai mã vai, cùng tên, cùng giọng; đổi hình bằng `@ -cu` rồi `@ moi C` kèm `fx! M17@moi`).
+Cột: mã vai (chữ thường không dấu, ngắn, viết HOA khi nói) | `lt:<mã D.. hoặc E..>` cho linh thú và nhân vật thần thoại, hoặc `ng:<F trang phục>/<G tóc mũ>/<H mặt>` cho người | giọng N02–N38 (không N01, không N25) | tên gọi | tuỳ chọn. Tuỳ chọn: `o.s` cỡ người .6–1.3 (trẻ con .62–.78; người lớn 1); `v.speed` .85–1.15, `v.tone` −3..3 (nửa cung), `v.khan v.gam v.run v.vang` 0..1. Chỉ chỉnh giọng khi vai cần, một đến hai nét. Các vai chính khác hẳn giọng nhau; không hai vai nào trong phim chung một mã giọng trừ khi là một người hoá hình (hai mã vai, cùng tên, cùng giọng; đổi hình bằng `@ -cu` rồi `@ moi C` kèm `fx! M17@moi`).
 
 Cấu trúc:
 ```
@@ -68,7 +68,7 @@ Cấu trúc:
 == @intro | lt:I06+J11 | night | O05 | 1   cảnh đầu tiên bắt buộc: thẻ tựa 2,8 giây, không lời, có linh thú chính của phim
 == Quán bên dốc | lt:I06+J01 | dusk | O14 | 7
 ```
-Đầu cảnh: `== Tên cảnh | bối cảnh | giờ | nhạc | số gieo (nguyên)`. Bối cảnh: `lt:` + đúng một địa hình I.. cộng tối đa hai kiến trúc J.. ; hoặc đúng một nội thất K.. đứng riêng. Cùng một nơi quay lại thì giữ nguyên mã và số gieo. Giờ: `day dawn dusk night storm`. Nhạc: O01–O40, đổi theo không khí của cảnh, hai cảnh liền nhau cùng mạch có thể giữ một mã.
+Đầu cảnh: `== Tên cảnh | bối cảnh | giờ | nhạc | số gieo (nguyên)`. Bối cảnh: `lt:` + đúng một địa hình I.. cộng tối đa hai kiến trúc J.. ; hoặc đúng một nội thất K.. đứng riêng, hoặc đúng một trong J14, J16, J17, J18, J20 đứng riêng. J13, J15, J19 luôn đi với địa hình (I14+J13, I18+J15, I14+J19). Cùng một nơi quay lại thì giữ nguyên mã và số gieo. Giờ: `day dawn dusk night storm`. Nhạc: O01–O50 (O41–O44 Tết, O45–O48 cõi âm, O49–O50 tình buồn), đổi theo không khí của cảnh, hai cảnh liền nhau cùng mạch có thể giữ một mã.
 
 Trong cảnh, mỗi dòng một lệnh:
 ```
