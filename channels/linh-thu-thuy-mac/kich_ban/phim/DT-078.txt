@@ -352,7 +352,7 @@ NGO: Thử tới cái thứ hai mươi?
 BAT: Độc nó hay nằm ở cái cuối.
 ~ 2
 == Trại nghỉ đêm | lt:I02 | night | O49 | 8
-fx M06@0,.6*.6
+fx M06@0,-1.6*.5
 @ sa L1 nghi ngoi >ngo ; ngo R1 nghi ngoi >sa ; bat R4 vui nam
 sfx P021*.5 P030*.3
 ! two sa ngo
@@ -542,7 +542,7 @@ N: Ông cúi xuống, đọc kinh tiếp. Đọc sai mất một câu.
 # Hồi năm · Người nhà của Phật
 ## Linh Sơn
 == Linh Sơn | lt:J19+I14 | dawn | O24 | 5
-@ phat BC nghiem ngoi ; ngo C khoc quyviet >phat
+@ phat R1 nghiem ngoi >ngo ; ngo L2 khoc quyviet >phat
 sfx P105*.6 P143*.4
 ! two phat ngo
 NGO khoc: Thầy con chết rồi. Kinh không lấy nữa. Ngài tháo cái vòng trên đầu con ra, cho con về núi.

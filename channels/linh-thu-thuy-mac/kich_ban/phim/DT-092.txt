@@ -23,7 +23,7 @@ bach | lt:D61 | N10 | con ngựa |
 # Hồi một · Tiếng móng gõ
 ## Trước cửa một ngôi nhà
 == Tiếng móng trên nền đá | lt:I21 | night | O45 | 5
-fx M02@0,-2
+fx M04
 @ trau L1 nghiem dung ; ngua R1 nghiem dung
 sfx P040*.3 P097*.6
 ! full trau

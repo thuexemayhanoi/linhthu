@@ -116,7 +116,7 @@ MOC: Em cứ ném cơm đã. Xin sau.
 ~ 1.8
 ## Lên núi
 == Ông phú hộ đi trước | lt:I19 | night | O31 | 5
-fx M02@0,-3
+fx M04
 @ giau L1 vui dung >den ; den R3 gian chodu >giau
 sfx P154*.8
 ! two giau den
@@ -202,7 +202,7 @@ MOC run: Mình cứ đi thật khẽ. Đi khẽ là được —
 sfx P154*1
 ~ 1.6
 == Con thứ một trăm | lt:I19 | night | O36 | 9
-fx M02@den
+fx M42@den
 @ den R1 gian chodu >moc ; moc L3 so dung >den
 sfx P004*.5 P110*.6
 ! two den moc
@@ -307,7 +307,7 @@ MOC: Vện.
 N: Hai cái tai vểnh lên.
 ~ 1.6
 == Con chó già | lt:I19 | night | O50 | 12
-fx M02@ven*.6
+fx M04
 @ ven R1 nghi ngoi >moc ; moc L1 khoc ngoi >ven
 sfx P106*.3
 ! two moc ven

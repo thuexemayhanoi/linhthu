@@ -488,7 +488,7 @@ NGO: Chú vẽ cái gì đấy?
 BAT: Vẽ nhà.
 ~ 2.4
 == Sân nhà họ Cao | lt:I16+J01 | dawn | O24 | 8
-@ bat C buon quyviet >thay ; thay R1 vui dung >bat ; ngo L3 vui vacgay ; cao R4 lo dung
+@ bat L1 buon quyviet >thay ; thay R2 vui dung >bat ; ngo L4 vui vacgay ; cao R4 lo dung
 sfx P153*.5
 ! two thay bat
 THAY: Con tên gì?
@@ -574,7 +574,7 @@ BAT: Cái ấy thì thật.
 N: Ông tướng tám vạn quân nhấc gánh lên vai. Hai đầu gánh kêu kẽo kẹt, nghe hơi giống tiếng thuyền.
 ~ 2
 == Đêm đầu tiên trên đường | lt:I04 | night | O49 | 7
-fx M06@0,.7*.5
+fx M06@0,-1.5*.45
 @ bat L1 vui ngoi ; ngo R1 nghi ngoi >bat ; thay R4 hien ngoi
 sfx P021*.5 P030*.3
 ! two ngo bat
