@@ -32,13 +32,15 @@ def cum(P):   # cụm chữ 2–5 tiếng, thời điểm theo câu đo được
     return R
 def ts(t): t=max(0,t); return f'{int(t//3600)}:{int(t//60)%60:02d}:{t%60:05.2f}'
 def st(t): return f'{int(t//3600):02d}:{int(t//60)%60:02d}:{int(t%60):02d},{int(round(t*1000))%1000:03d}'
+MOC_THAP=set('059 060 064 066 067 068 069 070 071 072 073 074 075 076 078 083 089'.split())   # cảnh mở toàn thân, mặt nằm cao: đặt chữ mở đầu xuống ngang thân
 def chu(P,kb,phimten):
+    ym=850 if P['n'] in MOC_THAP else 165
     C=cum(P); L=[]; e=P['dur']; cuoi=P['seg'][-1]; ke_=[c for c in C if c[0]>=cuoi['at']]
     bia=next((c[0] for c in ke_ if re.search('phim|đầy đủ',c[2].lower())),cuoi['at']+cuoi['dur']*.4)   # lúc nói "phim đầy đủ" thì hiện bìa cuối
     m=[x.strip().upper() for x in kb['moc_chu'].split('|')][:2]
     cỡ=lambda x,to,rong=940:int(min(to,rong/(max(len(x),1)*.45)))
-    L.append(f'Dialogue: 3,{ts(0)},{ts(2.7)},Moc,,0,0,0,,{{\\an8\\pos(540,250)\\fs{cỡ(m[0],240)}\\fad(0,180)\\fscx112\\fscy112\\t(0,160,\\fscx100\\fscy100)}}{m[0]}')
-    if len(m)>1: L.append(f'Dialogue: 3,{ts(0)},{ts(2.7)},MocDo,,0,0,0,,{{\\an8\\pos(540,{250+int(cỡ(m[0],240)*1.08)+22})\\fs{cỡ(m[1],240)}\\fad(0,180)}} {m[1]} ')
+    L.append(f'Dialogue: 3,{ts(0)},{ts(2.7)},Moc,,0,0,0,,{{\\an8\\pos(540,{ym})\\fs{cỡ(m[0],240)}\\fad(0,180)\\fscx112\\fscy112\\t(0,160,\\fscx100\\fscy100)}}{m[0]}')
+    if len(m)>1: L.append(f'Dialogue: 3,{ts(0)},{ts(2.7)},MocDo,,0,0,0,,{{\\an8\\pos(540,{ym+int(cỡ(m[0],240)*1.08)+22})\\fs{cỡ(m[1],240)}\\fad(0,180)}} {m[1]} ')
     L.append(f'Dialogue: 1,{ts(2.8)},{ts(bia)},Hieu,,0,0,0,,{{\\an8\\pos(540,120)\\fad(200,200)}}CHUYỆN LINH THÚ')
     for a,b,x,k in C:
         if a>=bia-.02: break

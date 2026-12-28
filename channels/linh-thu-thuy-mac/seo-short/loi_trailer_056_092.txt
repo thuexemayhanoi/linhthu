@@ -1,0 +1,555 @@
+@056
+moc: CÓ RUNG|RUNG KHẼ
+title: Chuột đứng đầu 12 con giáp vì đã rung chuông thật khẽ
+desc: Chuột đứng đầu 12 con giáp, nhưng trong kho thóc vẫn còn một con mèo tin lời hứa mà ngủ say. Cái chuông Mèo đưa, Chuột có rung thật, chỉ là rung rất khẽ.
+tags: chuột đứng đầu 12 con giáp, sự tích 12 con giáp, tuổi tý, vì sao mèo ghét chuột, chuột và mèo, chuột và trâu qua sông, 12 con giáp, hoạt hình 3d
+hash: ChuotVaMeo 12ConGiap ChuyenLinhThu
+pin: Nếu là Mèo, bạn có tha cho Chuột không?
+0,1,95 > Chuột về nhất, vì nó đã không gọi bạn dậy.
+9,12 > Trời mở cuộc thi: mười hai con tới trước, mỗi con được giữ một năm.
+31,25@meo > Đêm ấy, Mèo đưa Chuột cái chuông đồng, dặn gà chưa gáy thì rung cho thật to.
+59,60 > Chuột có rung. Chỉ là rung khẽ, rồi cầm luôn cái chuông đi.
+95,96,102 > Giữa dòng, nước dựng lên thành một con rồng, chắn ngang đường nó.
+T111
+126,138 > Muốn giữ ngôi đầu, Chuột phải nói một câu thật, nói cho đủ. Nó có dám không?
+139,144 > Câu thật ấy là gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@057
+moc: HAI BÀN TAY|HÓA MÓNG
+title: Sự tích con trâu: chú đọc nhầm hả chú?
+desc: Sự tích con trâu bắt đầu từ một anh sứ giả nhà trời chưa bao giờ quên một câu nào. Vậy mà trước cả làng đang đói, anh đọc sai đúng một câu.
+tags: sự tích con trâu, vì sao có con trâu, tuổi sửu, 12 con giáp, truyện cổ tích con trâu, sứ giả nhà trời, một ngày ba bữa, hoạt hình 3d
+hash: SuTichConTrau TuoiSuu ChuyenLinhThu
+pin: Ở vào chỗ anh sứ giả, bạn có đọc lại cho đúng không?
+0,1 > Sáng nay, con trâu này còn có hai bàn tay.
+6,10 > Nó từng là sứ giả nhà trời, người chưa bao giờ quên một câu nào.
+8,14@bach > Lời trời dặn: ba ngày, ăn một bữa. Đọc sai thì cả nước sống sai.
+16,18,26 > Rồi anh gặp một con bé ngồi đầu ngõ, nhai rơm thay cơm.
+43,45 > Sáng hôm sau, trước cả làng, anh đọc: một ngày, ăn ba bữa.
+T82
+66,85,28@trau > Đổ tại gió thì anh vẫn đội mũ quan. Nhận lỗi thì mất tất cả. Anh sẽ nói gì?
+71,1@trau > Câu trả lời có trong phim đầy đủ trên kênh Chuyện Linh Thú.
+@058
+moc: LÙI ĐỦ|BA BƯỚC
+title: Sự tích con hổ: chúa rừng mà sợ tối
+desc: Sự tích con hổ học nghề của thầy Mèo, dưới một ngôi làng cứ tắt dần từng ngọn đèn. Thầy dặn đánh ngã con nào cũng phải lùi đủ ba bước, và nó đã quên.
+tags: sự tích con hổ, hổ học võ mèo, chữ vương trên trán hổ, tuổi dần, 12 con giáp, mèo dạy hổ, chúa sơn lâm, hoạt hình 3d
+hash: SuTichConHo TuoiDan ChuyenLinhThu
+pin: Theo bạn, Mèo có nên giấu Hổ miếng trèo cây không?
+6,8@ho > Chúa sơn lâm có một tật không dám kể: sợ tối.
+7,9 > Dưới làng có chín ngọn đèn. Cứ vài hôm, một nhà không thắp đèn nữa.
+23@meo,14 > Mèo dạy hổ rình, dạy vồ, rồi dặn: con nào ngã thì lùi lại đủ ba bước.
+42,51,40@lon > Thắng một con thú dữ, trên trán hổ hiện một vạch sáng.
+80,81,72@luong > Lần thứ hai, nó mải nghe người ta tung hô, chỉ lùi một bước. Khói đen bò lên chân.
+94,95 > Trên đỉnh núi, kẻ thứ ba đã đợi sẵn trên cành cây.
+T96
+106@su,112,92@ho > Ai khắc chữ Vương lên trán hổ, phim đầy đủ trên kênh Chuyện Linh Thú.
+@059
+moc: MÈO HAY THỎ|AI NHƯỜNG AI
+title: Vì sao Việt Nam có Mèo mà không có Thỏ?
+desc: Vì sao Việt Nam có mèo trong mười hai con giáp, còn phương Bắc lại có thỏ? Sáng hôm ấy cả hai con cùng đứng trước cổng trời, và con nào cũng nhất định đòi thua.
+tags: vì sao việt nam có mèo, năm mão mèo hay thỏ, mèo và thỏ 12 con giáp, tuổi mão, 12 con giáp việt nam, sự tích con mèo, hoạt hình 3d
+hash: TuoiMao 12ConGiap ChuyenLinhThu
+pin: Bạn về phe Mèo hay phe Thỏ?
+2,3,6 > Cùng một giờ, hai cửa trời gọi tên hai con vật khác nhau.
+9@quan,13 > Cửa phương Nam ghi Mèo. Cửa phương Bắc ghi Thỏ. Cả hai đều đứng thứ tư.
+14@bach > Sổ thì hai quyển, mà con dấu chỉ có một.
+19,20@meo > Hết giờ Mão mà còn đủ hai đứa, chỗ ấy sẽ bỏ trống mãi.
+26@tho,27@meo > Thi chạy thì Thỏ vấp vào chỗ chẳng có hòn đá nào. Mèo thì nằm liếm chân.
+T66
+53,85,86 > Phương Bắc có con bé ốm đợi Thỏ. Phương Nam có thằng cu canh kho thóc gọi Mèo.
+96@tho,97@meo > Chỗ thứ tư về tay ai, phim đầy đủ trên kênh Chuyện Linh Thú.
+@060
+moc: TRẢ SỪNG|HAY THẤT HỨA
+title: Rồng mượn sừng gà: đội lên rồi mới nghe thấy
+desc: Rồng mượn sừng gà đúng một hôm để lên trời dự thi. Nhưng con rồng điếc ấy vừa đội sừng lên thì nghe thấy có người gọi mưa đã ba tháng.
+tags: rồng mượn sừng gà, vì sao gà gáy buổi sáng, sự tích con rồng, tuổi thìn, 12 con giáp, gà đòi sừng, rồng và gà trống, hoạt hình 3d
+hash: RongMuonSungGa TuoiThin ChuyenLinhThu
+pin: Nếu là Rồng, bạn trả sừng hay giữ lại để nghe người ta gọi mưa?
+1,0@ga > Sáng nào gà cũng gáy ra biển, để đòi lại đôi sừng.
+14@ga,17 > Ngày ấy gà có sừng, còn con rồng dưới chân thác thì điếc.
+26,24@rongt > Thiếu sừng thì rồng không lên trời được, nên nó sang hỏi mượn đúng một hôm.
+53,62 > Vừa đội sừng lên, lần đầu tiên nó nghe thấy cả thế gian gọi nhau.
+70,71 > Nghe được cả con bé làng hạn, gọi mưa suốt ba tháng nay.
+T88
+99@ga,108@ga > Trưa ấy Gà đứng đợi ngoài mỏm đá. Trả sừng, hay thất hứa?
+104@rong,11@rong > Rồng chọn gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@061
+moc: BỐN CHÂN|CỦA AI?
+title: Sự tích con rắn: ngày trước nó chạy nhanh nhất vùng
+desc: Sự tích con rắn kể rằng ngày trước nó có bốn cái chân khỏe nhất vùng mà chẳng bao giờ chạy. Đêm đê sắp vỡ, kẻ lên đường lại là một con ếch không chân.
+tags: sự tích con rắn, vì sao rắn không có chân, rắn và ếch, tuổi tỵ, 12 con giáp, truyện cổ tích con rắn, hoạt hình 3d
+hash: SuTichConRan TuoiTy ChuyenLinhThu
+pin: Bạn có hay nói "để mai" giống bác Rắn không?
+8,0 > Ngày trước rắn có bốn chân, chạy một mạch qua ba quả đồi.
+9,23,14 > Nhưng ai bảo chạy, nó cũng chỉ đáp một chữ: mai.
+35,40 > Rồi một đêm mưa, đê sắp vỡ. Cả làng chỉ trông vào bốn cái chân ấy.
+45@ran,48@ech > Rắn bảo đợi tạnh đã. Kẻ xin đi thay là con ếch không chân.
+50@ech,52@ech > Nó lết bụng qua ba quả đồi, hết trọn một đêm.
+T62
+66@ech,67@ran > Sáng ra, ếch có bốn chân mới tinh, còn rắn trườn giữa bờ ao.
+80@ran,94@ran > Rắn có đòi lại được không, phim đầy đủ trên kênh Chuyện Linh Thú.
+@062
+moc: ĐẾM TỚI BA|MẤT ĐÔI CÁNH
+title: Sự tích con ngựa: nó không chịu đợi tới sáng mai
+desc: Sự tích con ngựa kể rằng ngày trước nó có cánh, và chưa cái cửa nào nó không vào được. Rồi nó gặp con rùa gác cổng Long Cung, người chỉ xin nó đợi tới sáng mai.
+tags: sự tích con ngựa, thiên mã mất cánh, ngựa trời, tuổi ngọ, 12 con giáp, long cung, núi côn lôn, con rùa gác cổng, hoạt hình 3d
+hash: SuTichConNgua TuoiNgo ChuyenLinhThu
+pin: Bạn từng nóng vội rồi phải hối hận chuyện gì chưa?
+35,2@ngua > Đôi cánh ngựa trời rơi xuống biển, chỉ vì một cánh cửa.
+3@ngua,4 > Ngày ấy ngựa có cánh, chưa cái cửa nào nó không vào được.
+6@rua,15@rua > Cho tới khi con rùa gác cổng Long Cung xin nó đợi tới sáng mai.
+18@ngua,22 > Nó đếm tới ba, mà chưa đếm hết thì cổng đã đổ.
+40,42,36 > Ba trăm năm nằm dưới núi Côn Lôn, nó đếm từng tiếng bước chân đi ngang.
+45,48@rua > Rồi có kẻ dừng lại. Trên mai nó là một vết nứt.
+T50
+53@rua,49@ngua > Con rùa mang tới thứ gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@063
+moc: VUA RỪNG|BỊ TREO
+title: Sự tích con khỉ: thấy bẫy sập mà không kêu
+desc: Sự tích con khỉ bắt đầu khi vua của cả khu rừng bị treo ngược trong lưới, giữa đêm. Con khỉ ngồi ngay trên cành, thấy hết từ đầu, mà nó im lặng.
+tags: sự tích con khỉ, khỉ và hổ, tuổi thân, 12 con giáp, khỉ làm vua rừng, chúa sơn lâm, truyện con khỉ, hoạt hình 3d
+hash: SuTichConKhi TuoiThan ChuyenLinhThu
+pin: Nếu là Khỉ, bạn có gỡ ba lá bùa ấy không?
+0@ho,3@ho > Vua của cả khu rừng đang bị treo ngược trong một túi lưới.
+16@ho,18 > Kẻ đặt bẫy biết hổ sợ tối, đêm nào cũng đếm đủ chín ngọn đèn.
+26@khi,25 > Khỉ bèn ngồi lên mỏm đá, xưng làm vua, gọi cả đàn về mừng.
+27,33@khi > Nhưng cả đàn khỉ ấy, hình như chỉ có chung một giọng.
+20,79@ho > Ba lá bùa giữ miệng lưới. Gỡ một lá, phải để lại một cái bóng.
+11@khi,46@khi > Con khỉ thấy lưới sập ngay từ đầu, mà nó không kêu một tiếng.
+T12
+76@khi,81 > Khỉ có dám gỡ bùa không, phim đầy đủ trên kênh Chuyện Linh Thú.
+@064
+moc: NGÀY MAI|BIẾN MẤT
+title: Sự tích con gà trống: có sừng rồi thì thôi gáy
+desc: Sự tích con gà trống kể về một đêm dài mãi không sáng, vì con gà vừa đòi lại được đôi sừng. Nó hẹn sáng mai sẽ trả, mà nó không gáy thì làm gì có sáng mai.
+tags: sự tích con gà trống, vì sao gà gáy sáng, gà gọi mặt trời, tuổi dậu, 12 con giáp, gà mất sừng, quạ ba chân, hoạt hình 3d
+hash: SuTichGaTrong TuoiDau ChuyenLinhThu
+pin: Bạn có đang nợ ai một câu "nhờ" chưa nói ra không?
+6@ga,16@ga > Hôm ấy gà không gáy, và cả làng không thấy sáng.
+0@chau,1@chau > Thằng bé ngủ dậy ba lần, ăn trưa rồi, mà ngoài sân vẫn tối đen.
+5@chau,3@chau > Mẹ nó hẹn sáng mai sẽ về. Mà sáng mai thì mãi không tới.
+19@ga,14 > Con gà vừa đòi lại được đôi sừng, và nó hẹn: sáng mai sẽ trả.
+33@ga,22@ga > Nó không gáy thì trời không sáng. Trời không sáng thì nó chưa phải trả.
+T36
+64@ga,65@ga > Tới lúc nó chịu vươn cổ lên gáy, thì không có tiếng nào ra cả.
+39@qua,71@ga > Ai gọi được mặt trời dậy, phim đầy đủ trên kênh Chuyện Linh Thú.
+@065
+moc: NHẬN TỘI|KHÓI VẪN BAY
+title: Chó kiện mèo: bảy đêm mất cơm và làn khói đen
+desc: Chó kiện mèo lên tận Ngọc Hoàng vì bảy đêm liền bát cơm sạch trơn. Mèo nhận tội ngay, mà làn khói chỉ bay ra khi có người nói dối lại trào ra khỏi miệng nó.
+tags: chó kiện mèo, vì sao chó ghét mèo, tuổi tuất, 12 con giáp, sự tích con chó, ngọc hoàng xử kiện, chó và mèo, hoạt hình 3d
+hash: ChoKienMeo TuoiTuat ChuyenLinhThu
+pin: Theo bạn, bảy bát cơm ấy đã đi đâu?
+3@cho,2@cho > Bảy đêm liền, bát cơm của con chó đều sạch trơn.
+1@meo,4@meo > Ngồi ngay cạnh cái bát là con mèo, mép còn dính hai hạt cơm.
+28@cho,29@cho > Chó dắt Mèo lên tận trời, đeo cái bát ở cổ làm tang vật.
+65@chuot,66@chuot > Trong điện ấy, ai nói dối thì khói đen phụt ra từ miệng.
+76@hoang,78@meo > Ngọc Hoàng hỏi: ngươi có ăn cơm của con chó không? Mèo nhận là có.
+79@meo,85@meo > Vậy mà khói đen vẫn trào ra, quấn kín cả người nó.
+T83
+91,87,89@cho > Thế thì bảy bát cơm ấy về tay ai, phim đầy đủ trên kênh Chuyện Linh Thú.
+@066
+moc: CHẾT ĐÓI|BÊN MÂM CỖ
+title: Sự tích con lợn: cậu ấm ngồi đợi khách bốn hôm
+desc: Sự tích con lợn kể về một cậu ấm chết đói ngay bên mâm cỗ mười món còn nguyên. Cậu không hết cơm ăn, cậu chỉ ngồi đợi khách.
+tags: sự tích con lợn, tuổi hợi, 12 con giáp, vì sao có con lợn, diêm vương xử án, kiếp lợn, truyện dân gian con lợn, hoạt hình 3d
+hash: SuTichConLon TuoiHoi ChuyenLinhThu
+pin: Hôm nay bạn đã hỏi ai câu "ăn cơm chưa?" chưa?
+0,2,3@phuc > Cậu ấm chết đói, ngay bên mâm cỗ mười món còn nguyên.
+13@tao,5@phuc > Cả đời cậu chưa tự cầm đũa bao giờ, đã có vú Năm đút.
+26@phuc,22@phuc > Hết tiền, cậu bán cái tủ cuối cùng, bày cỗ, mời mười người bạn.
+28@phuc,29 > Cậu ngồi đợi khách, đũa xếp ngay ngắn, không chịu gắp trước một miếng.
+T23
+31@phuc,29@phuc > Bốn hôm. Cửa vẫn mở, ghế vẫn trống.
+47@lon,49,44 > Kiếp sau cậu thành con lợn, và nghe lại một giọng nói rất quen.
+57@lon,71@lon > Câu cậu chưa từng hỏi ai là gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@067
+moc: NGẬM CHẶT|NĂM HẠT
+title: Sự tích con dê: ngậm miệng suốt đêm qua cổng trời
+desc: Sự tích con dê kể về đêm nó lẻn vào ruộng nhà trời, giấu năm hạt giống trong miệng để cứu một ngôi làng đói. Ra tới cổng thì có người đứng chặn và hỏi chuyện.
+tags: sự tích con dê, tuổi mùi, 12 con giáp, dê lấy trộm ngũ cốc, sự tích hạt lúa, ngũ cốc nhà trời, truyện con dê, hoạt hình 3d
+hash: SuTichConDe TuoiMui ChuyenLinhThu
+pin: Cả làng đang đói, bạn sẽ ăn năm hạt ấy hay đem gieo?
+0@de,42@de > Một con dê ngậm miệng suốt đêm, không dám ngáp, không dám ho.
+19@hoang,21@hoang > Kho thóc nhà trời đầy tràn, mà Ngọc Hoàng trồng lúa chỉ để ngắm.
+14@na,5@na,15@de > Dưới trần, con bé đói bẻ đôi nắm cỏ, chia cho dê một nửa.
+36@de,34@gac > Nửa đêm, dê lẻn vào ruộng, giấu năm hạt giống trong miệng.
+41@gac,43@de > Ra tới cổng thì bác giữ ruộng đứng chặn. Mở miệng ra là rơi hết.
+T45
+54@de,57@na > Mang xuống được rồi, cả làng đói lại đứng nhìn đúng năm hạt.
+67@na,59@de > Ăn hay đem gieo, phim đầy đủ trên kênh Chuyện Linh Thú.
+@068
+moc: AI GÕ CỬA|LÚC NỬA ĐÊM
+title: Nhiếp Tiểu Thiến: ba tiếng gõ cửa trong chùa hoang
+desc: Nhiếp Tiểu Thiến gõ cửa phòng anh học trò lúc nửa đêm, gọi đúng họ của anh. Cửa không cài then, mà cô cứ đứng ngoài đợi được mời.
+tags: nhiếp tiểu thiến, chùa lan nhược, ninh thái thần, yến xích hà, liêu trai chí dị, thiện nữ u hồn, truyện ma liêu trai, hoạt hình 3d
+hash: NhiepTieuThien LieuTrai ChuyenLinhThu
+pin: Nửa đêm có người gọi đúng tên bạn ngoài cửa, bạn có trả lời không?
+2@thien,0 > Nửa đêm, có người gõ cửa, gọi đúng họ của anh.
+3@ninh,1 > Ngôi chùa này bỏ hoang mười năm. Anh mới tới lúc chiều, chưa nói tên với ai.
+6@thien,5@thien > Cửa không cài then, mà cô gái cứ đứng yên ngoài ấy, đợi được mời.
+52@khe,54@khe > Cậu trọ phòng bên thì mở cửa, pha trà mời cô vào.
+59@yen,57,60 > Sáng ra, cậu ấy lạnh ngắt. Giữa lòng bàn chân có một cái lỗ.
+70@thien,74@ninh > Đêm thứ ba, lại ba tiếng gõ. Anh cầm đèn, đứng sát cánh cửa.
+T78
+121@lao,122@lao,84@thien > Thứ gì đang đứng sau lưng cô ấy, phim đầy đủ trên kênh Chuyện Linh Thú.
+@069
+moc: AI CƯỜI|GIỮA NÚI?
+title: Anh Ninh Liêu Trai: ba mươi dặm núi, một tiếng cười
+desc: Anh Ninh Liêu Trai là cô gái cười mãi không dứt giữa vùng núi ba mươi dặm không một nếp nhà. Anh học trò tìm được cô nhờ một địa chỉ bịa, mà câu nào cũng trúng.
+tags: anh ninh liêu trai, anh ninh, liêu trai chí dị, bồ tùng linh, hồ ly, vương tử phục, truyện liêu trai, hoạt hình 3d
+hash: AnhNinh LieuTrai ChuyenLinhThu
+pin: Theo bạn, vì sao cô gái ấy cứ cười mãi?
+0,3@phuc > Giữa núi vắng, có tiếng con gái cười mãi, cười không dứt.
+2@cao,1 > Quanh đây ba mươi dặm không có lấy một nếp nhà, tới con đường mòn cũng không.
+6@anh,9@phuc > Anh học trò đi tìm cô gái đánh rơi cành mai đêm hội.
+18@ngo,22@ngo > Ông anh họ bịa bừa một địa chỉ. Lạ thay, câu nào cũng trúng.
+45@anh,28@di,40@phuc > Anh gặp được cô, ăn cơm với bà dì nặng tai, rồi về khoe mẹ.
+T104
+107@me,114@anh > Dì mất từ lâu rồi. Vậy ai đã nuôi cô gái hay cười?
+94@cao,94 > Con cáo trên mỏm đá biết điều gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@070
+moc: CÀNG XẤU|CÀNG TO
+title: La Sát hải thị: bôi than lên mặt để được làm quan
+desc: La Sát hải thị kể về một chàng trai đẹp vừa vào thành đã bị cả phố gọi là quái vật. Anh bôi than kín mặt cho vui, và hôm sau được phong làm quan.
+tags: la sát hải thị, mã ký, liêu trai chí dị, bồ tùng linh, xứ la sát, con gái long vương, truyện liêu trai, hoạt hình 3d
+hash: LaSatHaiThi LieuTrai ChuyenLinhThu
+pin: Nếu phải đeo mặt nạ mới có việc làm, bạn có đeo không?
+2@dan,0@ky,3 > Chàng trai đẹp vừa bước vào thành, cả phố hét lên: quái vật!
+22@da,25@da > Ở xứ La Sát, mặt càng xấu thì quan càng to.
+28,31@da,32 > Tể tướng đẹp nhất nước có hai tai mọc ngược, mũi ba lỗ.
+40@ky,43@lao > Anh bôi than kín mặt cho vui, hôm sau được phong làm quan.
+52@ky,53@ky > Từ đó, đêm nào về nhà anh cũng không dám rửa mặt thật sạch.
+74@ky,75@tesach > Rồi một đêm, bên giếng, anh gặp người khác cũng đang lén rửa mặt.
+T79
+80@tesach,81@tesach > Người dưới lớp mặt nạ ấy là ai, phim đầy đủ trên kênh Chuyện Linh Thú.
+@071
+moc: NỬA CÂU|SINH BỆNH
+title: Bạch Thu Luyện: ai đứng nghe thơ giữa hồ đêm trăng?
+desc: Bạch Thu Luyện mê tiếng đọc thơ của anh học trò tới mức bỏ ăn bỏ ngủ, mà anh thì toàn đọc nửa câu. Đêm ấy cát dưới đáy hồ đùn lên, giữ chặt lấy chiếc thuyền.
+tags: bạch thu luyện, liêu trai chí dị, bồ tùng linh, nàng cá, hồ động đình, tình yêu người và cá, truyện liêu trai, hoạt hình 3d
+hash: BachThuLuyen LieuTrai ChuyenLinhThu
+pin: Có câu thơ nào bạn chỉ nhớ đúng một nửa không?
+5@sinh,1,0@sinh > Giữa hồ, đêm trăng, có người đứng ngoài thuyền nghe đọc thơ.
+4@luyen,3@sinh > Anh học trò thò đầu ra. Không có ai, chỉ có một vòng nước đang loang.
+15@bach,16@bach > Rồi một bà cụ tóc bạc tới mắng: cậu đọc nửa câu rồi ngủ, con tôi nghe mà ốm.
+24,25@bachca,25 > Đêm ấy cát dưới đáy hồ đùn lên, giữ chặt lấy thuyền anh.
+33@luyen,34@sinh > Cô gái được dìu tới, thở thoi thóp. Nghe đủ ba lượt thơ thì khỏi.
+T45
+43@luyen,47@sinh > Câu thơ ấy, cô chưa từng được nghe nửa sau.
+82,48@luyen > Nửa câu còn lại là gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@072
+moc: ĐỪNG|NGOẢNH LẠI
+title: Hoa Cô Tử: hai đốm sáng đứng đợi giữa núi khuya
+desc: Hoa Cô Tử sống với cha mẹ trong một khe núi, nơi ai cũng dặn khách đừng ngoảnh lại. Người khách ấy không hề nhớ vì sao cả nhà cô đã đợi anh suốt năm năm.
+tags: hoa cô tử, liêu trai chí dị, bồ tùng linh, hươu xạ trả ơn, núi hoa sơn, truyện ma liêu trai, truyện liêu trai, hoạt hình 3d
+hash: HoaCoTu LieuTrai ChuyenLinhThu
+pin: Bạn từng giúp ai rồi quên bẵng đi chưa?
+0,1,2@an > Giữa núi khuya, hai đốm sáng đứng nhìn anh, không hề chớp.
+5@an,2@an > Anh tưởng nhà ai thắp đèn, suýt nữa thì bước tới.
+6@lao,7@lao > Một ông lão lưng còng chặn lại, dặn đi khẽ, đừng ngoảnh lại.
+11@lao,10@ba,12@an > Về tới nhà, hai ông bà nhìn anh cười mãi, như đã đợi từ lâu.
+14@hoa,20@hoa > Cô con gái mải bện búp bê, người thơm như rừng sau mưa.
+53@huou,54 > Trên vách đá ngoài kia, có kẻ gạch từng ngày, suốt năm năm.
+T36
+39@huou,45@huou > Anh đã quên mất điều gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@073
+moc: ĐÓI|THÌ KÊU
+title: Trúc Thanh Liêu Trai: đói mà không kêu thì hóa quạ
+desc: Trúc Thanh Liêu Trai mở ra khi một anh học trò khoác áo đen lên vai rồi không thấy tay mình đâu nữa. Đội quạ của Ngô Vương dạy anh điều lệ đầu tiên: đói thì kêu.
+tags: trúc thanh liêu trai, trúc thanh, người hóa quạ, miếu ngô vương, liêu trai chí dị, bồ tùng linh, truyện liêu trai, hoạt hình 3d
+hash: TrucThanh LieuTrai ChuyenLinhThu
+pin: Có lần nào bạn đói mà vẫn bảo "tôi ăn rồi" không?
+0@dung,1@dung > Khoác chiếc áo đen lên vai, anh không thấy tay mình đâu nữa.
+2@dungq,33@dungq > Chỉ còn một đôi cánh, và cả đàn quạ đang nhìn anh.
+12@dung,14@dung > Mới hôm qua, anh còn là học trò thi trượt, đói mà cứ bảo ăn rồi.
+24@dung,22@dung > Trong miếu, anh trách thần: lũ quạ nhà ngài còn sướng hơn tôi.
+30@vuong,27@vuong > Thần nghe thấy, và cho anh đúng cái anh vừa ước.
+45@doi,41@doi > Đội quạ có ba điều lệ. Điều đầu tiên: đói thì kêu.
+T47
+88@thanh,85@dungq > Anh có bay về làm người được không, phim đầy đủ trên kênh Chuyện Linh Thú.
+@074
+moc: ĐỪNG MỞ|CÁI CHẬU
+title: Xúc Chức Liêu Trai: thằng bé lỡ tay với con dế quý
+desc: Xúc Chức Liêu Trai kể về năm nhà vua thích chọi dế, và cả nước phải đi bắt dế nộp. Trong góc nhà nọ có một cái chậu đất, cha dặn không được mở.
+tags: xúc chức liêu trai, xúc chức, con dế, vua chọi dế, liêu trai chí dị, bồ tùng linh, truyện liêu trai, hoạt hình 3d
+hash: XucChuc LieuTrai ChuyenLinhThu
+pin: Hồi bé bạn từng lỡ tay làm hỏng thứ gì mà không dám về nhà?
+2@co,0@co > Cả nhà sống hay chết, đều trông vào một cái chậu đất.
+6@quan,5 > Nhà vua thích chọi dế, nên cả nước phải đi bắt dế nộp.
+20@quan,24@thanh > Nộp dế gầy thì bị đánh. Cha nó đau tới không ngồi được.
+41@thanh,44@co > Huýt một điệu ru cũ, hai cha con mới bắt được con dế quý.
+46@co,47@thanh > Con dế đáng giá bằng cả nhà, nằm trong cái chậu dặn không được mở.
+52@co,61@co > Thằng bé chỉ hé nắp nhìn một tí. Rồi nó chạy vào mưa.
+T60
+87@de,89@de > Sáng ra, con dế nào gáy trước cửa, phim đầy đủ trên kênh Chuyện Linh Thú.
+@075
+moc: HỔ TỰ ĐI|NHẬN TỘI
+title: Triệu Thành hổ: con hổ cúi đầu cho người buộc dây
+desc: Triệu Thành hổ là chuyện một bà cụ chống gậy lên huyện, kiện con hổ đã ăn thịt đứa con duy nhất của mình. Và con hổ ấy tự đi vào công đường.
+tags: triệu thành hổ, con hổ ở triệu thành, hổ nhận tội, liêu trai chí dị, bồ tùng linh, bà cụ kiện hổ, truyện liêu trai, hoạt hình 3d
+hash: TrieuThanhHo LieuTrai ChuyenLinhThu
+pin: Nếu là quan huyện, bạn xử con hổ này thế nào?
+0@ho,1@ho > Sáng sớm, một con hổ tự đi vào cổng huyện.
+5@ba,10@ba > Bà cụ hơn bảy mươi tuổi kiện nó, vì nó ăn thịt đứa con duy nhất của bà.
+9@quan,16@ba > Cả công đường cười. Bà hỏi: quan chưa gọi, sao biết nó không tới?
+22@nang,48@nang > Chú lính say nhận trát, đi tìm cả tháng trời, rồi quỳ khóc trong miếu.
+49@ho,52@ho > Con hổ bước ra từ trong sương, cúi đầu cho chú buộc dây.
+T60
+71@ho,74@ho > Trước công đường, nó gật đầu nhận tội, rồi duỗi cổ ra đợi chém.
+75@quan,78@ho > Quan đã phán điều gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@076
+moc: LAO ĐẦU|VÀO TƯỜNG
+title: Đạo sĩ núi Lao: ba tháng chẻ củi học đi xuyên tường
+desc: Đạo sĩ núi Lao dạy anh học trò lười một phép đi xuyên tường, kèm đúng một lời dặn. Về tới nhà, anh lùi lại bảy bước và cúi đầu xuống.
+tags: đạo sĩ núi lao, đi xuyên tường, lao sơn đạo sĩ, liêu trai chí dị, bồ tùng linh, vương sinh, truyện liêu trai, hoạt hình 3d
+hash: DaoSiNuiLao LieuTrai ChuyenLinhThu
+pin: Nếu học được đúng một phép, bạn chọn phép gì?
+2@sinh,3@sinh > Anh này sắp lao đầu vào bức tường nhà mình.
+108@sinh,107@sinh > Vì mấy hôm trước, trên núi Lao, anh đã đi xuyên qua một bức tường thật.
+12@sinh,24@dao > Anh lên núi tu tiên, để về nhà khỏi phải làm gì nữa.
+32@dao,37@luc > Thầy đưa cho cái rìu. Ba tháng trời, ngày nào cũng chẻ củi.
+58@dao,69@nga,67@nga > Có đêm, thầy cắt giấy làm trăng, và cô tiên từ trong trăng bước ra.
+101@dao,105@dao > Rồi thầy dạy anh phép đi xuyên tường, kèm đúng một lời dặn.
+T104
+125@sinh,75@tho > Anh đã quên lời dặn nào, phim đầy đủ trên kênh Chuyện Linh Thú.
+@077
+moc: ĐỪNG|HUÝT SÁO
+title: Lục Y Nữ: bài hát chỉ được hát thật khẽ
+desc: Lục Y Nữ là cô gái áo xanh đêm nào cũng tới phòng anh học trò, nhưng hát một câu cũng phải hát thật khẽ. Nhà cô ngày trước, ai hát hay thì hôm sau không về nữa.
+tags: lục y nữ, cô gái áo xanh, con ong, liêu trai chí dị, bồ tùng linh, nhện tinh, truyện liêu trai, hoạt hình 3d
+hash: LucYNu LieuTrai ChuyenLinhThu
+pin: Có bài hát nào bạn chỉ dám hát thầm một mình không?
+31@luc,33@luc > Cô gái áo xanh này chỉ dám hát thật khẽ.
+16@luc,14@luc > Đêm nào cô cũng tới phòng anh học trò, gà gáy thì về.
+73@luc,75@luc > Nhà cô ngày trước ai cũng hát. Cứ ai hát hay, hôm sau không về nữa.
+59@tieu,60@ong,62@ong > Chú tiểu ghé mắt qua cửa rách. Ngồi trước mặt anh là một con ong.
+94@luc,84@to > Cô dặn anh đừng đem bài hát ra ngoài. Huýt sáo cũng đừng.
+100@vu,99@vu > Ngày thứ mười trời đẹp, anh huýt sáo, đúng bài ấy.
+T104
+103@nhen,131@ong > Ai đã nghe thấy tiếng huýt sáo ấy, phim đầy đủ trên kênh Chuyện Linh Thú.
+@078
+moc: AI NÓI|LÀ CHÁY
+title: Sư Đà Lĩnh: Tôn Ngộ Không bị nhốt trong bình báu
+desc: Sư Đà Lĩnh có ba đại vương, và con thứ ba là đại bàng chỉ im lặng nhìn. Phía sau ngọn núi là một thành phố sáng đèn, nơi cả nghìn người không ai có bóng.
+tags: sư đà lĩnh, tôn ngộ không, đại bàng kim sí điểu, tây du ký, yêu quái tây du ký, bình âm dương, phim tây du ký, hoạt hình 3d
+hash: SuDaLinh TayDuKy ChuyenLinhThu
+pin: Trong ba đại vương, bạn sợ con nào nhất?
+2@ngo,0@ngo > Cả thành phố sáng đèn, mà không ai có bóng.
+3@be,4 > Tôn Ngộ Không đứng giữa phố, hỏi một đứa bé: bóng của cháu đâu?
+8@kim,7@ngo > Ba ngày trước, có người dặn anh: trên núi này có ba đại vương.
+74@su,92@voi > Con sư tử há miệng nuốt mười vạn lính trời. Con voi cuốn vòi là xong đời.
+47@bang,94@bang > Con thứ ba là đại bàng. Nó không ồn ào, nó chỉ nhìn.
+56@ngo,58@ngo > Nó nhốt Ngộ Không vào bình. Ai mở miệng nói là bình bốc cháy.
+T54
+97@bang,87@ngo > Thành phố không bóng kia là nhà ai, phim đầy đủ trên kênh Chuyện Linh Thú.
+@079
+moc: HAI NGỘ KHÔNG|MỘT KẺ GIẢ
+title: Lục Nhĩ Mỹ Hầu: con khỉ sáu tai nghe được hết
+desc: Lục Nhĩ Mỹ Hầu ở cách nghìn dặm mà nghe rõ sư phụ đuổi Tôn Ngộ Không đi. Nó soi bóng xuống nước, tập gãi tai, tập cười, rồi dựng cả một đoàn lấy kinh thứ hai.
+tags: lục nhĩ mỹ hầu, tôn ngộ không thật giả, mỹ hầu vương giả, tây du ký, hai tôn ngộ không, phim tây du ký, hoạt hình 3d
+hash: LucNhiMyHau TayDuKy ChuyenLinhThu
+pin: Bạn nhận ra ai là Ngộ Không thật nhờ điều gì?
+1@ngo,2@gia > Hai Tôn Ngộ Không đứng nhìn nhau, chớp mắt cùng một lúc.
+11@thay,16@ngo > Năm ngày trước, sư phụ vừa đuổi Ngộ Không đi, không nhận anh nữa.
+20@luc,21@luc > Cách đó nghìn dặm, một con khỉ sáu tai nghe được hết.
+31@luc,33@luc > Nó soi bóng xuống nước, tập gãi tai, tập cười cho thật giống.
+42@gia,64@gia > Rồi nó đánh sư phụ, cướp hành lý, dựng cả một đoàn lấy kinh giả.
+87@ngo,88@gia > Vòng kim cô, cây gậy, giọng nói, thứ gì cũng y hệt.
+T84
+5,3@ngo,4@gia > Có người biết ai thật ai giả mà không dám nói, phim đầy đủ trên kênh Chuyện Linh Thú.
+@080
+moc: MƯA CÀNG TO|LỬA CÀNG CHÁY
+title: Hồng Hài Nhi: đứa bé khóc trên cây mà mắt ráo hoảnh
+desc: Hồng Hài Nhi bị trói trên ngọn cây, khóc khản cả cổ, mà dưới gốc không có một dấu chân. Sư phụ thương nó, còn Tôn Ngộ Không thì không tin.
+tags: hồng hài nhi, lửa tam muội, tôn ngộ không, ngưu ma vương, động hỏa vân, tây du ký, phim tây du ký, hoạt hình 3d
+hash: HongHaiNhi TayDuKy ChuyenLinhThu
+pin: Theo bạn, Hồng Hài Nhi giận ai nhất?
+0@hong,5@hong > Trên ngọn cây có một đứa bé bị trói, khóc xin cứu.
+4@ngo,3@ngo > Tôn Ngộ Không nhìn xuống gốc cây. Đất mềm như bột, không một dấu chân.
+17@ngo,18@hong > Sư phụ bắt anh cõng nó. Đi trăm bước, nó nặng bằng quả núi.
+20,25@ngo > Gió tắt, sư phụ mất tích, chỉ còn cái mũ trên đường.
+54@ngo,56@ngo > Ngộ Không gọi nó là cháu, vì từng kết nghĩa với cha nó.
+T55
+60@hong,72@hong,75@long > Rồi đứa bé phun lửa. Long Vương làm mưa, mưa càng to, lửa càng cháy.
+64@hong,49@hong > Dập lửa ấy bằng gì, phim đầy đủ trên kênh Chuyện Linh Thú.
+@081
+moc: CHẠM VÀO|LÀ HỎNG
+title: Bọ cạp tinh: chủ nhà không dám chạm vào khách
+desc: Bọ cạp tinh bắt Đường Tăng về động rồi tự tay nặn bánh chay mời ông. Cô không bẻ bánh, không cầm tay ai, vì chạm vào thứ gì cũng hay hỏng.
+tags: bọ cạp tinh, nữ nhi quốc, tây lương nữ quốc, đường tăng, tôn ngộ không, động tỳ bà, tây du ký, hoạt hình 3d
+hash: BoCapTinh TayDuKy ChuyenLinhThu
+pin: Bạn thấy bọ cạp tinh đáng sợ hay đáng thương hơn?
+3@co,4 > Giữa đám đông tiễn đưa, một cơn gió cuốn mất đúng một người.
+5@ngo,16@ngo > Tôn Ngộ Không đứng cách ba bước, mà không kịp.
+14@vuong,15@thay > Nữ vương muốn giữ Đường Tăng lại làm vua, giữ không được.
+47@co,51@co > Kẻ bắt ông đi lại tự tay nặn bánh chay mời khách.
+54@co,45@co > Cô ta không bẻ bánh, không cầm tay, vì chạm vào thứ gì cũng hay hỏng.
+67@ngo,69@ngo > Đầu Ngộ Không búa bổ không sứt, vậy mà đau vì một vết bé bằng đầu tăm.
+T73
+84@co,66@co > Cô ta từng đốt ai ở chùa Lôi Âm, phim đầy đủ trên kênh Chuyện Linh Thú.
+@082
+moc: MẤT GẬY|TAY KHÔNG
+title: Thanh Ngưu Tinh: chiếc vòng bé tí thu cả binh khí trời
+desc: Thanh Ngưu Tinh tung lên một chiếc vòng bé bằng vòng đeo tay, và gậy Như Ý của Tôn Ngộ Không biến mất. Na Tra tới, thiên binh tới, cát vàng của Phật cũng tới, thứ gì cũng mất.
+tags: thanh ngưu tinh, độc giác đại vương, kim cương trác, gậy như ý, tôn ngộ không, na tra, tây du ký, hoạt hình 3d
+hash: ThanhNguuTinh TayDuKy ChuyenLinhThu
+pin: Theo bạn, vì sao con trâu ấy cứ gom đồ của người khác?
+2@ngo,3@ngo > Một tiếng kêu khẽ, và Tôn Ngộ Không nhìn xuống hai bàn tay trống không.
+0@trau,36@trau > Cây gậy Như Ý chui vào một chiếc vòng, bé bằng vòng đeo tay.
+63@na,64@na > Na Tra tới, sáu thứ binh khí, mất cả sáu.
+75@ly,79@ly > Nghìn quân nhà trời ra trận, mất giáo, mất đao, mất cả lửa.
+106@trau,103@phat > Phật cho mượn cát vàng đổ xuống là ngập. Cát cũng mất.
+94@thay,95@trau > Nhưng khi thấy vòng kim cô trên đầu Ngộ Không, con yêu quái lại nổi giận.
+T97
+88@ngo,86@trau > Nó là ai trên trời, phim đầy đủ trên kênh Chuyện Linh Thú.
+@083
+moc: BẢY CÔ GÁI|NGHÌN CON MẮT
+title: Nhện tinh Bàn Tơ động: chén trà ba quả táo đỏ
+desc: Nhện tinh Bàn Tơ động có bảy chị em, khách vào nhà thì dễ mà ra thì chưa có ai. Thoát được bảy sợi tơ, thầy trò Đường Tăng lại ghé quán của ông đạo sĩ sư huynh họ.
+tags: nhện tinh bàn tơ động, nhện tinh, động bàn tơ, bảy con nhện, rết tinh, bách nhãn ma quân, tây du ký, hoạt hình 3d
+hash: NhenTinh TayDuKy ChuyenLinhThu
+pin: Trong bảy chị em nhà nhện, bạn thương ai nhất?
+0,2@ngo > Con đường sáng nay còn đi được, giờ tơ trắng phủ kín.
+8@thay,5@ngo > Hôm ấy, lần đầu tiên Đường Tăng tự mình đi xin cơm.
+18@ca,13@ca,27@ut > Trong nhà có bảy cô gái. Khách vào thì dễ, khách ra thì chưa có ai.
+37@ut,38@thay > Chỉ có cô em út lén nới lỏng sợi tơ, thắt thành cái nơ.
+105@ma,110@bat > Thoát ra rồi, thầy trò lại ghé quán ông đạo sĩ, uống chén trà táo đỏ.
+T107
+125@ret,136@ngo,88@ma > Dưới tấm áo đạo sĩ là nghìn con mắt, nhìn thấy hết mọi thứ.
+117@nhen,119@nhen,122@ut > Ai cứu được thầy, phim đầy đủ trên kênh Chuyện Linh Thú.
+@084
+moc: CÁCH NÀNG|MƯỜI BƯỚC
+title: Kim Mao Hống: ba năm chỉ dám nói chuyện thời tiết
+desc: Kim Mao Hống đeo ba quả chuông lửa, khói và cát vàng, bắt hoàng hậu nước Chu Tử về núi. Áo nàng mọc gai, nên ba năm trời con thú chỉ ngồi cách nàng mười bước.
+tags: kim mao hống, tái thái tuế, thú cưỡi của quan âm, nước chu tử, kim thánh cung, tôn ngộ không, tây du ký, hoạt hình 3d
+hash: KimMaoHong TayDuKy ChuyenLinhThu
+pin: Bạn nghĩ con thú này đáng trách hay đáng thương?
+0@hong,2 > Chuông thứ nhất là lửa. Chuông thứ hai là khói. Chuông thứ ba là cát vàng.
+32@hong,33 > Con thú đeo ba quả chuông ấy tới trước thành, đòi bắt hoàng hậu.
+40@hau,43@vua > Nàng tự đi, để cả thành khỏi cháy. Ba năm sau, vua ốm không dậy nổi.
+21@ngo,23@ngo > Tôn Ngộ Không bắt mạch bằng sợi tơ, nghe ra bệnh của đôi chim lạc nhau.
+47@hong,46@hong > Trên núi, áo nàng mọc gai. Con thú cứ ngồi cách đúng mười bước.
+T111
+61@vua,55@hong > Rồi nó gửi thư cho ông vua, hỏi nàng thích ăn gì.
+144@hong,145@ngo > Ai lấy được ba quả chuông, phim đầy đủ trên kênh Chuyện Linh Thú.
+@085
+moc: CON NHÀ AI|DƯỚI ĐẤT?
+title: Chuột tinh động Không Đáy: nén hương thờ người còn sống
+desc: Chuột tinh động Không Đáy thắp hương mỗi ngày hai lần, trước bài vị của một người vẫn còn sống trên trời. Tôn Ngộ Không đọc xong, dụi mắt, rồi đọc lại.
+tags: chuột tinh động không đáy, chuột tinh, lý thiên vương, na tra, động không đáy, tôn ngộ không, tây du ký, hoạt hình 3d
+hash: ChuotTinh TayDuKy ChuyenLinhThu
+pin: Người cha ấy có nên nhận lại con không?
+137@ngo,0@ngo > Dưới lòng đất ba trăm dặm, có nén hương đang cháy trước hai bài vị.
+2@ngo,1@ngo > Người được thờ còn sống sờ sờ trên trời.
+4@nu,5@thay > Bảy hôm trước, Đường Tăng cứu một cô gái bị trói giữa rừng.
+8@ngo,7@thay > Ngộ Không bảo cô ta là yêu. Thầy không tin, còn giận anh.
+47@ngo,45@su > Rồi ngôi chùa họ ngủ nhờ mất người, chỉ còn lại những đôi dép.
+79@nu,76@nhat > Ở dưới động sâu, cô ta lau nhà ba lượt, nấu cơm chay đãi khách.
+T103
+104@nhat,109@nu > Người cha ấy là ai, phim đầy đủ trên kênh Chuyện Linh Thú.
+@086
+moc: TƯỚNG TRỜI|CHUỒNG LỢN
+title: Thiên Bồng Nguyên Soái: vị tướng thuộc tên từng vì sao
+desc: Thiên Bồng Nguyên Soái cai quản sông Ngân và thuộc tên từng ngôi sao một. Sau một đêm say, ông tỉnh dậy trong chuồng lợn, nhìn xuống tay mình là hai cái móng.
+tags: thiên bồng nguyên soái, trư bát giới, bát giới kiếp trước, hằng nga, sông ngân, cao lão trang, tây du ký, hoạt hình 3d
+hash: TruBatGioi TayDuKy ChuyenLinhThu
+pin: Bạn thích Bát Giới ở điểm nào nhất?
+5@lon,4@lon > Vị tướng của nhà trời tỉnh dậy, thấy tay mình là hai cái móng.
+10@tuong,8@tuong > Ngày trước, ông cai quản sông Ngân, biết tên từng ngôi sao một.
+17@tuong,18@tuong > Có một ngôi bé nằm lệch, ông không cho ai kéo lại.
+28@tuong,27@nga > Rồi một đêm say, ông nắm tay áo Hằng Nga, không chịu buông.
+43@ngoc,49@tuong > Bị đày xuống trần, ông thấy một nhà sáng đèn, bèn lao vào.
+51@lon,53@lon > Đèn ấy treo ở chuồng lợn. Đêm nào con lợn con cũng nhìn lên trời.
+T55
+68@bat,69@bat > Ai sẽ gọi lại tên ông, phim đầy đủ trên kênh Chuyện Linh Thú.
+@087
+moc: MẮT LỬA|TỐI ĐEN
+title: Hoàng Phong Quái: lần đầu Ngộ Không phải nhờ người dắt
+desc: Hoàng Phong Quái thổi một hơi gió vàng, và đôi mắt lửa của Tôn Ngộ Không không còn thấy gì nữa. Người dắt anh xuống núi lại là Bát Giới, kẻ hôm nào cũng cãi nhau với anh.
+tags: hoàng phong quái, tam muội thần phong, gió vàng, tôn ngộ không mù mắt, trư bát giới, tây du ký, phim tây du ký, hoạt hình 3d
+hash: HoangPhongQuai TayDuKy ChuyenLinhThu
+pin: Ai từng dắt bạn đi qua lúc tối nhất?
+4@ngo,5@ngo > Tôn Ngộ Không mở mắt ra, mà không thấy gì nữa.
+3@ngo,2 > Đôi mắt lửa nhìn xuyên đá, xuyên mây, hỏng vì một hơi gió vàng.
+53@chon,0@chon > Kẻ thổi gió là con chồn ở động Hoàng Phong.
+58@chon,42@chon,46@chon > Nó thổi cho cả nghìn dặm tối đen, mà chính nó lại sợ tối.
+80@bat,76@bat > Người dắt Ngộ Không xuống núi là Bát Giới, kẻ hôm nào cũng cãi nhau với anh.
+T6
+101@ngo,103@ngo > Thuốc chữa chỉ có một đêm, và phải nhắm mắt thật yên tới sáng.
+115@chon,133@ngo > Mắt có sáng lại không, phim đầy đủ trên kênh Chuyện Linh Thú.
+@088
+moc: CHẾT RỒI|MÀ QUÊN BẾP
+title: Cấp bậc âm phủ: bà bán chè xin về tắt bếp
+desc: Cấp bậc âm phủ có đủ Thổ Địa, lính quỷ, Đầu Trâu Mặt Ngựa, Hắc Bạch Vô Thường, Phán Quan và mười vị vua. Bà Tám phải leo từng bậc một, chỉ để xin về nhà nửa khắc.
+tags: cấp bậc âm phủ, diêm vương, hắc bạch vô thường, đầu trâu mặt ngựa, phán quan, địa ngục, cõi âm, hoạt hình 3d
+hash: AmPhu DiemVuong ChuyenLinhThu
+pin: Nếu được về nhà nửa khắc, bạn sẽ làm việc gì?
+3@ba,2@ba > Bà Tám chết trong giấc ngủ, mà quên chưa tắt bếp.
+5@tho,6@ba > Bà xin Thổ Địa cho về nhà nửa khắc. Chức bé nhất, ông không dám.
+20@quy,31@trau,48@bach > Lính quỷ không dám. Đầu Trâu Mặt Ngựa không có giấy. Hắc Bạch Vô Thường chỉ đón, không đưa về.
+62@phan,65@ba > Lên tới Phán Quan, trong sổ ghi rõ: bà còn một thằng cháu bảy tuổi.
+69@phan,71@phan > Ông dừng bút, hỏi: đêm nay thằng bé ngủ ở đâu?
+T70
+78@diem,74@diem > Mười vị vua âm phủ nhìn nhau, chưa ai dám cho bà về.
+87@quy,79@ba > Ai mới dám gật đầu, phim đầy đủ trên kênh Chuyện Linh Thú.
+@089
+moc: MỘT CON DẤU|MỘT OAN HỒN
+title: Thập Điện Diêm Vương: con dấu đóng nhầm một người câm
+desc: Thập Điện Diêm Vương ngày xưa chỉ có một ông vua, xử mỗi người đúng một câu rồi gọi người tiếp theo. Cho tới hôm ngài đóng dấu lên một người đàn bà không nói được.
+tags: thập điện diêm vương, mười vua âm phủ, diêm vương, diêm la vương, phán quan, địa ngục, cõi âm, hoạt hình 3d
+hash: ThapDienDiemVuong AmPhu ChuyenLinhThu
+pin: Bạn từng bị trách oan mà không kịp nói chưa?
+17@la,16@quy > Ngày xưa, cõi âm chỉ có một ông vua.
+22@la,21@la > Người chết xếp hàng tới tận bờ sông. Ngài xử mỗi người đúng một câu.
+26@phan,25@la > Có người đàn bà bị bảo là đốt kho thóc. Hỏi, chị chỉ lắc đầu.
+T29
+35@phan,36@la > Chị bị dẫn đi rồi, Phán Quan mới dám thưa: chị ấy câm.
+44@la,43@la > Ngài soi gương, và thấy đêm ấy chị cầm đuốc để làm gì.
+66@so,67@tong > Sáng hôm sau, cõi âm không còn một ông vua nữa.
+75@la,77@la > Vì sao phải có tới mười ông, phim đầy đủ trên kênh Chuyện Linh Thú.
+@090
+moc: ÚP BÁT|KHÔNG QUÊN
+title: Canh Mạnh Bà: thằng bé rửa bát và câu hát ru
+desc: Canh Mạnh Bà uống vào là quên sạch một đời, ai qua cầu cũng phải uống. Chỉ có một người úp bát xuống, rồi ngồi hát ru bên bờ sông.
+tags: canh mạnh bà, mạnh bà, bát canh quên, sông vong xuyên, cầu nại hà, đầu thai, cõi âm, hoạt hình 3d
+hash: ManhBa CoiAm ChuyenLinhThu
+pin: Có điều gì bạn nhất định không muốn quên?
+6@lanh,4@lanh > Ai qua cầu cũng uống bát canh quên. Chỉ một người úp bát xuống.
+9@giau,12@giau > Ông nhà giàu uống một hơi, quên luôn chỗ chôn vàng.
+15@linh,17@linh > Anh lính đánh trận mười chín năm xin hẳn hai bát.
+22@ong,20@ong > Ông lão chê vợ nấu nhạt, nếm một thìa rồi bỗng thèm bát canh nhạt.
+27@lanh,31@lanh > Còn chị thì giữ chặt tay trên ngực, nhất định không uống.
+T30
+44@be,42@be,45@manh > Đêm ấy chị hát ru bên bờ sông. Thằng bé rửa bát bảo, con nghe rồi.
+59@be,64@be > Nó đã nghe ở đâu, phim đầy đủ trên kênh Chuyện Linh Thú.
+@091
+moc: CÀNG SỢ|NÓ CÀNG TO
+title: Cầu Nại Hà: con chó to bằng đúng nỗi sợ của anh
+desc: Cầu Nại Hà nằm sau một ngọn núi chỉ toàn chó, và càng sợ thì chúng càng to. Anh Mộc sợ chó từ bé, vậy mà anh cho đi nắm cơm duy nhất của mình.
+tags: cầu nại hà, ác cẩu lĩnh, núi chó dữ, nắm cơm cho người chết, âm phủ, cõi âm, chuyện tâm linh, hoạt hình 3d
+hash: CauNaiHa CoiAm ChuyenLinhThu
+pin: Nỗi sợ hồi bé nào vẫn theo bạn tới giờ?
+55@den,1 > Muốn tới cầu Nại Hà, phải qua một ngọn núi chỉ toàn chó.
+2@quy,5@quy > Lính quỷ dặn: ném cơm rồi đi. Đừng chạy, càng sợ nó càng to.
+7@moc,11@moc > Anh Mộc sợ chó từ năm mười tuổi, trong tay có đúng một nắm cơm.
+22@moc,20@be > Vậy mà anh đưa nắm cơm ấy cho con bé không có ai.
+31@giau,32@ven > Ông phú hộ có cả rổ cơm, chó lại không thèm ăn.
+54@moc,53 > Mọi người qua hết, chỉ còn anh đứng trên đỉnh núi, hai tay không.
+T56
+59@den,60@moc > Anh có chạy thoát không, phim đầy đủ trên kênh Chuyện Linh Thú.
+@092
+moc: QUỶ SAI|ĐAU CHÂN
+title: Đầu Trâu Mặt Ngựa: ông lão mù không hề sợ quỷ sai
+desc: Đầu Trâu Mặt Ngựa tới đón một ông lão mù, và ông chỉ nghe tiếng chân đã biết quỷ sai đang đau. Ông xin họ đợi một canh, vì con trâu trong chuồng sắp đẻ.
+tags: đầu trâu mặt ngựa, quỷ sai, diêm vương, âm phủ, địa ngục, cõi âm, ông lão mù, hoạt hình 3d
+hash: DauTrauMatNgua CoiAm ChuyenLinhThu
+pin: Hôm nay đã có ai hỏi bạn "có đau không" chưa?
+2@trau,3@ngua > Tiếng móng của Đầu Trâu Mặt Ngựa dừng trước cửa nhà ai, nhà ấy sợ.
+14@ngua,13@trau > Có người trèo lên nóc tủ, có người chui vào chum.
+7@luc,6@luc > Riêng ông lão mù này ngồi vá dây thừng, nghe tiếng chân mà hỏi.
+9@luc,8@trau > Ông bảo, chân sau bên trái, đau lâu chưa?
+T11
+24@luc,25@luc > Ông xin hai quỷ sai đợi một canh, vì con trâu nhà ông sắp đẻ.
+35@ngua,33@ngua > Trễ một khắc là phải khai với Diêm Vương. Vậy mà họ xắn tay áo.
+46@con,48@con > Ngày trước họ từng là ai, phim đầy đủ trên kênh Chuyện Linh Thú.

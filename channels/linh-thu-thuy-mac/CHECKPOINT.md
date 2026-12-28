@@ -11,6 +11,13 @@ Repo này dựng 55 phim dài và 55 short trailer 3D của chúng. 30 short 2D 
 - Liêu Trai và Tây Du Ký dài khoảng 20 phút (DT-068 31 phút, DT-069 22 phút), con giáp 11–14 phút, Cõi Âm 12–14 phút.
 - Đợt này chưa dùng Claude API; kịch bản và SEO viết trong phiên.
 
+## 37 trailer dọc của đợt 37 phim, chủ kênh giao 28/12/2026
+- **Xong 37/37** (ST-056 … ST-092): 1080×1920, 24 fps, 32–35 giây, khoảng −14 LUFS. Chưa đăng YouTube.
+- Drive: Linh Thú / **4. Trailer dọc 37 phim mới**, có hai thư mục `Video` (37 MP4, nén dưới 7 MB vì giới hạn của kết nối) và `SEO và phụ đề` (bảng tính, 37 SRT, một zip JSON). Số thứ tự trên Drive = mã phim trừ 55.
+- Repo: `seo-short/st-056…092.{json,srt}`; lời đọc và nhãn cảnh ở `seo-short/loi_trailer_056_092.txt`. Không dùng Claude API.
+- Làm thêm trailer (trong `cine3d/opus3d/short/`, thư mục làm việc đặt bằng `LT_SHORT`, mặc định `~/.cine3d/trailer`): viết `kb.txt` → `soan.py` (tự chọn cảnh, kiểm lời) → `giong.sh` → `dung.py ke` → `goi.py` (đóng lô, đẩy lên GitHub dựng bằng `linhthu-short.yml`) → `lam.sh <lô>` (tải khúc, ghép) → `xem.sh` (soát) → `seo.py` → `chuan_drive.py`. Lô đã dựng: s1a, s1b.
+- Chữ mở đầu che mặt thì thêm mã phim vào `MOC_THAP` trong `ghep.py`.
+
 ## Hiện trạng (27/12/2026)
 - **Xong 55/55 phim**, tổng khoảng 982 phút. MP4 đã gửi chủ kênh trong khung chat, không nằm trong repo.
 - `seo/<mã phim>/`: đủ `.srt`, `.jpg`, `.json` cho cả 55 phim. Kiểm lại bằng `cine3d/opus3d/seo/kiem_seo.py`.
