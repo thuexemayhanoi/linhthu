@@ -3,13 +3,13 @@
  "film": "Bảy yêu nhện và con rết nghìn mắt",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Nhện tinh động Bàn Tơ và con rết có nghìn con mắt",
  "title_alternatives": [
   "Bảy tiếng cười sau bức màn tơ trắng",
   "Bốn chén trà táo đỏ, một chén táo đen"
  ],
- "description": "Nhện tinh Bàn Tơ Động phủ trắng một con đường mà sáng nay còn đi được.\nĐường Tăng bưng bát đi xin cơm một mình, dáng đi vui lắm. Trong nhà có bảy cô gái, bốn cô ngồi thêu.\n\nTơ mềm, dính, giằng không đứt. Cứu được thầy ra thì cả đoàn vào nghỉ ở quán Hoàng Hoa. Ông đạo sĩ rót trà, đếm táo rất kỹ. Ngộ Không để ý thấy chén của chủ nhà khác chén của khách. Rồi ông ta cởi áo ra.\n\nSách cổ và dân gian ghi gì: Tây Du Ký có bảy con nhện tinh, ông đạo sĩ rết tinh là sư huynh của họ, chén trà táo đỏ và tấm thân nghìn con mắt.\n\nPhần kênh sáng tác: Cô em út hay thắt nơ là do kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongBanTo #TayDuKy #ChuyenLinhThu",
+ "description": "Nhện tinh Bàn Tơ Động phủ trắng một con đường mà sáng nay còn đi được.\nĐường Tăng bưng bát đi xin cơm một mình, dáng đi vui lắm. Trong nhà có bảy cô gái, bốn cô ngồi thêu.\n\nTơ mềm, dính, giằng không đứt. Cứu được thầy ra thì cả đoàn vào nghỉ ở quán Hoàng Hoa. Ông đạo sĩ rót trà, đếm táo rất kỹ. Ngộ Không để ý thấy chén của chủ nhà khác chén của khách. Rồi ông ta cởi áo ra.\n\nSách cổ và dân gian ghi gì: Tây Du Ký có bảy con nhện tinh, ông đạo sĩ rết tinh là sư huynh của họ, chén trà táo đỏ và tấm thân nghìn con mắt.\n\nPhần kênh sáng tác: Cô em út hay thắt nơ là do kênh vẽ thêm.\n\nChương:\n0:00 Đường phủ tơ\n1:03 Bảy chị em\n4:09 Con chim cắp áo\n6:28 Quán Hoàng Hoa\n9:51 Đổi người\n11:52 Ánh sáng không có cửa\n15:50 Kim xâu qua ánh sáng\n16:48 Người gác cửa\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DongBanTo #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "nhện tinh bàn tơ động",
  "secondary_keywords": [
   "động bàn tơ",
@@ -49,8 +49,8 @@
   "nghìn con mắt",
   "bảy tiếng cười"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,49 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1209.67,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Đường phủ tơ"
+  },
+  {
+   "start": 63,
+   "time": "1:03",
+   "title": "Bảy chị em"
+  },
+  {
+   "start": 249,
+   "time": "4:09",
+   "title": "Con chim cắp áo"
+  },
+  {
+   "start": 388,
+   "time": "6:28",
+   "title": "Quán Hoàng Hoa"
+  },
+  {
+   "start": 591,
+   "time": "9:51",
+   "title": "Đổi người"
+  },
+  {
+   "start": 712,
+   "time": "11:52",
+   "title": "Ánh sáng không có cửa"
+  },
+  {
+   "start": 950,
+   "time": "15:50",
+   "title": "Kim xâu qua ánh sáng"
+  },
+  {
+   "start": 1008,
+   "time": "16:48",
+   "title": "Người gác cửa"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
