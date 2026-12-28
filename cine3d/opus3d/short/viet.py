@@ -1,11 +1,11 @@
-"""viet.py 001 [002 …] : kịch bản trailer dọc 30–50 giây + SEO short cho từng phim → $S/short/kb/0XX.json"""
+"""viet.py 001 [002 …] : kịch bản trailer dọc 30–50 giây + SEO short cho từng phim → $S/kb/0XX.json"""
 import sys,os,json,re,glob
 from concurrent.futures import ThreadPoolExecutor
-S='/tmp/claude-0/s/811610144171/scratchpad'; KENH='/home/user/linhthu/channels/linh-thu-thuy-mac'; sys.path.insert(0,KENH+'/ledger'); import claude
-os.makedirs(S+'/short/kb',exist_ok=True); H=os.path.expanduser('~')
+S=os.path.expanduser(os.environ.get('LT_SHORT','~/.cine3d/trailer')); R=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../../..'); KENH=R+'/channels/linh-thu-thuy-mac'; sys.path.insert(0,KENH+'/ledger'); import claude
+os.makedirs(S+'/kb',exist_ok=True); H=os.path.expanduser('~')
 LOAI={'cu':'cận mặt','mcu':'cận vai','ms':'nửa người','full':'toàn thân','low':'máy thấp ngước lên','group':'thú toàn thân','thap':'máy sát đất','track':'máy đi theo','est':'toàn cảnh','cau':'máy từ trên','bam':'bám sau lưng'}
 def phim(n):
-    for p in (f'{H}/.cine3d/phim/dt-{n}',f'{S}/giao/dt-{n}',f'{S}/dung1b/giao/dt-{n}'):
+    for p in (f'{H}/.cine3d/ck/dt-{n}',f'{H}/.cine3d/phim/dt-{n}'):
         if os.path.exists(p+'/film.json'): return p,json.load(open(p+'/film.json'))
 def ten(F,k):
     v=F['cast'].get(k); return (v.get('ten') or v.get('name') or k) if isinstance(v,dict) else k
@@ -77,7 +77,7 @@ def soi(K,F):
     if re.search('Ngọc Linh|Thiện Minh|Trúc Ly|Quỳnh Anh|Ngọc Huyền',t): E.append('có tên giọng máy')
     return E
 def lam(n):
-    o=f'{S}/short/kb/{n}.json'
+    o=f'{S}/kb/{n}.json'
     if os.path.exists(o): return n,'có sẵn'
     p,F=phim(n); J=json.load(open(f'{KENH}/seo/dt-{n}/dt-{n}.json')); goc=f"""PHIM {n}: {J['film']}
 Tiêu đề phim dài: {J['title']}

@@ -1,0 +1,52 @@
+name: Linh Thú · trailer dọc (công khai)
+
+# Đẩy cine3d-cong-khai/short/<lô>.json + <lô>.tar.gz lên nhánh claude/** thì dựng các khúc hình 1080x1920. Kết quả khoá bằng khoá công khai ck_khoa.pub, phiên làm việc tải về bằng cine3d/opus3d/short/lay_ck.py.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["cine3d-cong-khai/short/*.json"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  ke-hoach:
+    if: github.repository == 'thuexemayhanoi/linhthu'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs: { lo: "${{ steps.k.outputs.lo }}", so: "${{ steps.k.outputs.so }}", phan: "${{ steps.k.outputs.phan }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: k
+        run: bash cine3d/opus3d/cloud/ck_short.sh ke-hoach
+  dung:
+    needs: ke-hoach
+    name: trailer ${{ matrix.phan }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { phan: "${{ fromJSON(needs.ke-hoach.outputs.phan) }}" } }
+    env:
+      LEMO_REF: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+      LO: ${{ needs.ke-hoach.outputs.lo }}
+      PHAN: ${{ matrix.phan }}
+      SO_PHAN: ${{ needs.ke-hoach.outputs.so }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/lemo-opuscar
+            ~/.cache/ms-playwright
+            ~/.cache/lt-cc0
+            ~/.cache/lt-deb
+          key: ck-dung-${{ env.LEMO_REF }}-${{ hashFiles('cine3d/opus3d/assets/manifest.json') }}-v1
+      - name: Cài máy dựng hình
+        timeout-minutes: 50
+        run: LT_W="$GITHUB_WORKSPACE" bash cine3d/opus3d/cloud/may.sh cai dung
+      - name: Dựng khúc dọc
+        run: bash cine3d/opus3d/cloud/ck_short.sh dung
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "ck-short-${{ env.LO }}-${{ matrix.phan }}", path: "${{ runner.temp }}/ra/hinh", compression-level: 0, retention-days: 14, overwrite: true, if-no-files-found: warn }

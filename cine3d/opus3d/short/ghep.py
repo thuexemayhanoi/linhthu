@@ -1,9 +1,12 @@
 """Ghép một short: hình + lời kể + câu thoại gốc + nhạc hai nhịp + tiếng nhấn + chữ in liền → ra/0XX.mp4, srt/0XX.srt"""
 import os,json,re,subprocess as sp,sys
 import numpy as np
-from dung import S,X,KENH,FONT,SR,FPS,doc,mp4,ten,dem,run
+from dung import S,X,TR,KENH,FONT,SR,FPS,doc,mp4,ten,dem,run
 AM=[f'O{i:02d}' for i in range(1,9)]; MANH=[f'O{i:02d}' for i in (9,10,11,12,13,14,28,29,30,31)]
 db=lambda x:10**(x/20)
+# phim 56 trở đi: mỗi bộ có nhóm nhạc riêng (nhịp dẫn, nhịp dồn), xoay theo số phim để hai trailer liền nhau không trùng nhạc
+BO=[(56,67,'O01 O03 O05 O08 O18 O19 O16','O42 O29 O12 O23 O10 O28 O11 O13'),(68,77,'O49 O07 O04 O50 O02 O18','O31 O23 O28 O12 O30'),(78,87,'O01 O08 O02 O06 O04','O28 O31 O30 O29 O09 O14 O10'),(88,92,'O45 O46 O48','O47 O29')]
+def doi_nhac(n): return next(((A.split()[(n-x)%len(A.split())],B.split()[(n-x)%len(B.split())]) for x,y,A,B in BO if x<=n<=y),None)
 def chon(m,ds,mac): return next((k for k,_ in m if k in ds),mac)
 def phu(x,at,y,g=1.):
     i=int(at*SR); 
@@ -13,7 +16,7 @@ def phu(x,at,y,g=1.):
 def rms(y): 
     b=np.sqrt((y**2).mean(1)); b=b[b>.01]; return float(np.sqrt((b**2).mean())) if len(b) else 1e-3
 def cum(P):   # cụm chữ 2–5 tiếng, thời điểm theo câu đo được khi thu giọng
-    n=P['n']; R=[]; parts=json.load(open(f'/home/user/linhthu/cine3d/opus3d/films/_tr{n}/voice/parts.json'))
+    n=P['n']; R=[]; parts=json.load(open(f'{TR}{n}/voice/parts.json'))
     for s in P['seg']:
         if s['k']=='loi': C=parts[f"l{s['j']:03d}"]
         else:
@@ -84,7 +87,7 @@ def tieng(P,bia):
         y=doc(f'{KENH}/music/audio/{ma}.ogg'); y=y*db(-19)/rms(y); L=int((b-a)*SR); 
         d=0 if ma in AM else max(0,int(np.argmax([np.abs(y[i:i+SR*8]).mean() for i in range(0,max(1,len(y)-L-SR),SR)]))*SR)   # nhạc mạnh lấy từ quãng dày nhất
         y=np.tile(y[d:],(1+L//max(1,len(y)-d),1))[:L].copy(); v,r=int(vao*SR),int(rao*SR); y[:v]*=np.linspace(0,1,v)[:,None]; y[-r:]*=np.linspace(1,0,r)[:,None]; phu(nh,a,y)
-    a,b=chon(m,AM,'O01'),chon(m,MANH,'O12'); nhac(a,0,doi+.25,.05,.7); nhac(b,doi-.05,P['dur'],.08,1.3)
+    a,b=doi_nhac(int(P['n'])) or (chon(m,AM,'O01'),chon(m,MANH,'O12')); nhac(a,0,doi+.25,.05,.7); nhac(b,doi-.05,P['dur'],.08,1.3)
     def nhan(ma,at,g): y=doc(f'{KENH}/sfx/mau/{ma}.mp3'); phu(fx,at,y*db(g)/max(1e-3,np.abs(y).max())); return len(y)/SR
     nhan('P135',0,-7); r=doc(f'{KENH}/sfx/mau/P137.mp3'); rl=len(r)/SR; nhan('P137',doi-min(rl,2.2) if rl<=2.2 else doi-rl,-15); nhan('P135',doi,-6); nhan('P140',bia-.25,-15); nhan('P135',bia,-11)
     if 'O04' in dict(m) or True: nhan('P076',P['seg'][min(2,td)]['at'],-22)

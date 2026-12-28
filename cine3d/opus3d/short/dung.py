@@ -3,25 +3,25 @@ dung.py hinh 0XX : dựng các khúc tại máy này (thử)   ·   dung.py ghep
 import sys,os,json,shutil,subprocess as sp,collections,re,glob
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor
-S='/tmp/claude-0/s/811610144171/scratchpad'; X=S+'/short'; sys.path.insert(0,X); R='/home/user/linhthu'; KENH=R+'/channels/linh-thu-thuy-mac'; K=S+'/dung1b/cine3d/opus3d'; TR=R+'/cine3d/opus3d/films/_tr'; SR=48000; FPS=24
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from viet import S,R,KENH; X=S; K=R+'/cine3d/opus3d'; TR=R+'/cine3d/opus3d/films/_tr'; SR=48000; FPS=24
 from viet import phim,canh_dung
 FONT=K+'/assets/fonts'; run=lambda *a,**k: sp.run(list(map(str,a)),check=True,**k)
-for d in ('plan','khuc','ra','srt'): os.makedirs(f'{X}/{d}',exist_ok=True)
+for d in ('plan','khuc','ra','srt','nhe','seo','soi'): os.makedirs(f'{X}/{d}',exist_ok=True)
 def doc(f,sr=SR,**k):
     t=[]; 
     if 'ss' in k: t=['-ss',k['ss'],'-t',k['t']]
     return np.frombuffer(sp.run(list(map(str,['ffmpeg','-v','error',*t,'-i',f,'-vn','-ac','2','-ar',sr,'-f','f32le','-'])),capture_output=True,check=True).stdout,'f4').reshape(-1,2).copy()
-def mp4(n): return glob.glob(f'{S}/giao_lai/{int(n):02d} - *.mp4')[0]
-def ke(n):
+def mp4(n): return os.path.expanduser(f'~/.cine3d/phim/dt-{n}/dt-{n}.mp4')
+def ke(n,them=0):   # them: giãn thêm mỗi nhịp khi trailer ngắn hơn 32 giây
     kb=json.load(open(f'{X}/kb/{n}.json')); p,F=phim(n); LL={l['id']:l for l in F['lines']}; V=f'{TR}{n}/voice'; parts=json.load(open(V+'/parts.json')); dung_={c for d in kb['doan'] for c in d['canh']}; t=.25; seg=[]; clip=[]; j=0; N=len(kb['doan'])
     for i,d in enumerate(kb['doan']):
         t0=0 if i==0 else t
         if d.get('loi'):
-            w=f'{V}/l{j:03d}.wav'; dur=float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',w],capture_output=True,text=True).stdout); gap=.55 if i==N-2 else .3
+            w=f'{V}/l{j:03d}.wav'; dur=float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',w],capture_output=True,text=True).stdout); gap=(.55 if i==N-2 else .3)+them
             s=dict(k='loi',at=t,dur=dur,wav=w,text=d['loi'],j=j); j+=1; t1=t+dur+gap
             if i==N-1: t1=t+dur+2.1
         else:
-            l=LL[d['thoai']]; s=dict(k='thoai',at=t+.12,dur=l['dur'],film=l['at'],text=l['text'],chunks=l.get('chunks')); t1=t+.12+l['dur']+.4
+            l=LL[d['thoai']]; s=dict(k='thoai',at=t+.12,dur=l['dur'],film=l['at'],text=l['text'],chunks=l.get('chunks')); t1=t+.12+l['dur']+.4+them
         t1=round(t1*FPS)/FPS; can=round((t1-t0)*FPS); s['t0']=t0; s['t1']=t1; seg.append(s)
         if s['k']=='thoai': a=round((l['at']-.12)*FPS); clip.append(dict(seg=i,a=a,b=a+can,can=can))
         else:
@@ -40,6 +40,7 @@ def ke(n):
             for q,(a,b) in enumerate(W):
                 c_=L[q]+(du if q==len(W)-1 and du>0 else 0); clip.append(dict(seg=i,a=a,b=a+L[q],can=c_))   # can>khung dựng: làm chậm nhẹ
         t=t1
+    if t<32 and not them: return ke(n,(32.2-t)/(N-1))
     tong=sum(c['can'] for c in clip); assert tong==round(t*FPS),(tong,t*FPS)
     ch=max(c['can']/(c['b']-c['a']) for c in clip); P=dict(n=n,dur=tong/FPS,seg=seg,clip=clip,mood=collections.Counter(s.get('mood') for s in F['scenes']).most_common(9)); json.dump(P,open(f'{X}/plan/{n}.json','w'),ensure_ascii=False,indent=1)
     D=f'{K}/films/_sh{n}'; os.makedirs(D,exist_ok=True); F['khongchu']=1; json.dump(F,open(D+'/film.json','w'),ensure_ascii=False); shutil.copy(R+'/cine3d/opus3d/films/_ci2/index.html',D)
