@@ -3,13 +3,13 @@
  "film": "Sư Đà Lĩnh: con đại bàng nuốt cả một vương quốc",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Sư Đà Lĩnh: cả nghìn người đi trên phố, không ai có bóng",
  "title_alternatives": [
   "Con đại bàng nuốt cả một vương quốc",
   "Thành phố sáng đèn mà dưới đất trống trơn"
  ],
- "description": "Sư Đà Lĩnh là chặng đáng sợ nhất Tây Du Ký: thành phố đông người mà không ai có bóng.\nTôn Ngộ Không đứng giữa phố sáng đèn, nhìn xuống đất. Rồi anh thấy lạnh gáy.\n\nBa con yêu canh một ngọn núi: con sư tử, con voi và con đại bàng. Có cái bình nhốt được Ngộ Không, có cái lồng hấp bốn tầng đang chờ người. Trong tòa thành sau núi, một con bé bán đèn gọi khách. Đèn của nó sáng lắm, mà chân nó thì không có bóng.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép rằng năm trăm năm trước con đại bàng đã ăn hết vua quan và dân cả thành Sư Đà, rồi cho yêu quái vào ở.\n\nPhần kênh sáng tác: Con bé bán đèn không có trong sách, do kênh đặt vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#SuDaLinh #TayDuKy #ChuyenLinhThu",
+ "description": "Sư Đà Lĩnh là chặng đáng sợ nhất Tây Du Ký: thành phố đông người mà không ai có bóng.\nTôn Ngộ Không đứng giữa phố sáng đèn, nhìn xuống đất. Rồi anh thấy lạnh gáy.\n\nBa con yêu canh một ngọn núi: con sư tử, con voi và con đại bàng. Có cái bình nhốt được Ngộ Không, có cái lồng hấp bốn tầng đang chờ người. Trong tòa thành sau núi, một con bé bán đèn gọi khách. Đèn của nó sáng lắm, mà chân nó thì không có bóng.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép rằng năm trăm năm trước con đại bàng đã ăn hết vua quan và dân cả thành Sư Đà, rồi cho yêu quái vào ở.\n\nPhần kênh sáng tác: Con bé bán đèn không có trong sách, do kênh đặt vào.\n\nChương:\n0:00 Mua đèn không, chú khỉ?\n1:48 Lính tuần núi\n3:19 Cái đuôi\n6:01 Trong bụng sư tử\n7:43 Mười sáu người khênh kiệu\n10:14 Cổng mở\n12:37 Con bé bán đèn\n14:03 Khóc trên mây\n15:10 Linh Sơn\n16:14 Thịt trên đầu Phật\n17:27 Tắt đèn\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#SuDaLinh #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "sư đà lĩnh",
  "secondary_keywords": [
   "đại bàng tây du ký",
@@ -47,8 +47,8 @@
   "phố của yêu quái",
   "ăn hết cả thành"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,64 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1204.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Mua đèn không, chú khỉ?"
+  },
+  {
+   "start": 108,
+   "time": "1:48",
+   "title": "Lính tuần núi"
+  },
+  {
+   "start": 199,
+   "time": "3:19",
+   "title": "Cái đuôi"
+  },
+  {
+   "start": 361,
+   "time": "6:01",
+   "title": "Trong bụng sư tử"
+  },
+  {
+   "start": 463,
+   "time": "7:43",
+   "title": "Mười sáu người khênh kiệu"
+  },
+  {
+   "start": 614,
+   "time": "10:14",
+   "title": "Cổng mở"
+  },
+  {
+   "start": 757,
+   "time": "12:37",
+   "title": "Con bé bán đèn"
+  },
+  {
+   "start": 843,
+   "time": "14:03",
+   "title": "Khóc trên mây"
+  },
+  {
+   "start": 910,
+   "time": "15:10",
+   "title": "Linh Sơn"
+  },
+  {
+   "start": 974,
+   "time": "16:14",
+   "title": "Thịt trên đầu Phật"
+  },
+  {
+   "start": 1047,
+   "time": "17:27",
+   "title": "Tắt đèn"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
