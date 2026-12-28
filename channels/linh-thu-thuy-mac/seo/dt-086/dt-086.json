@@ -3,13 +3,13 @@
  "film": "Thiên Bồng Nguyên Soái: trước khi là con lợn",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Thiên Bồng Nguyên Soái: Trư Bát Giới trước khi là con lợn",
  "title_alternatives": [
   "Tỉnh dậy trong chuồng, nghe thấy tiếng mình eng éc",
   "Ông tướng thuộc tên từng ngôi sao"
  ],
- "description": "Thiên Bồng Nguyên Soái tỉnh dậy, thấy ấm, thấy mùi rơm, rồi nhìn xuống tay mình.\nHai cái móng. Chín tháng trước, dưới tay ông còn có tám vạn thủy quân.\n\nÔng coi giữ sông Ngân, thuộc tên từng ngôi sao một, mà chuyện ấy chẳng ai khen. Rồi có một bữa tiệc, mười chén rượu, và một tay áo ông không nên nắm. Xuống trần, ông làm rể nhà họ Cao, cày ba năm không nghỉ, cho tới hôm trời nổi gió.\n\nSách cổ và dân gian ghi gì: Trong Tây Du Ký, Bát Giới vốn cai quản sông Ngân, say rượu vô lễ với Hằng Nga nên bị đày, đầu thai nhầm vào chuồng lợn, rồi làm rể nhà họ Cao.\n\nPhần kênh sáng tác: Ngôi sao bé ở khúc quanh là kênh đặt vào.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThienBong #TruBatGioi #TayDuKy #ChuyenLinhThu",
+ "description": "Thiên Bồng Nguyên Soái tỉnh dậy, thấy ấm, thấy mùi rơm, rồi nhìn xuống tay mình.\nHai cái móng. Chín tháng trước, dưới tay ông còn có tám vạn thủy quân.\n\nÔng coi giữ sông Ngân, thuộc tên từng ngôi sao một, mà chuyện ấy chẳng ai khen. Rồi có một bữa tiệc, mười chén rượu, và một tay áo ông không nên nắm. Xuống trần, ông làm rể nhà họ Cao, cày ba năm không nghỉ, cho tới hôm trời nổi gió.\n\nSách cổ và dân gian ghi gì: Trong Tây Du Ký, Bát Giới vốn cai quản sông Ngân, say rượu vô lễ với Hằng Nga nên bị đày, đầu thai nhầm vào chuồng lợn, rồi làm rể nhà họ Cao.\n\nPhần kênh sáng tác: Ngôi sao bé ở khúc quanh là kênh đặt vào.\n\nChương:\n0:00 Tỉnh dậy ở đâu thế này?\n2:00 Tiệc bàn đào\n4:12 Hồn đi lạc\n6:03 Bồ Tát hỏi đường\n7:54 Người làm khỏe nhất\n10:36 Cái mặt\n12:23 Người đi ngang\n14:23 Đợi ai?\n15:23 Gặp thầy\n17:41 Khúc quanh\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThienBong #TruBatGioi #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "thiên bồng nguyên soái",
  "secondary_keywords": [
   "trư bát giới",
@@ -48,8 +48,8 @@
   "say một lần",
   "tướng trời hóa lợn"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,59 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1203.08,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Tỉnh dậy ở đâu thế này?"
+  },
+  {
+   "start": 120,
+   "time": "2:00",
+   "title": "Tiệc bàn đào"
+  },
+  {
+   "start": 252,
+   "time": "4:12",
+   "title": "Hồn đi lạc"
+  },
+  {
+   "start": 363,
+   "time": "6:03",
+   "title": "Bồ Tát hỏi đường"
+  },
+  {
+   "start": 474,
+   "time": "7:54",
+   "title": "Người làm khỏe nhất"
+  },
+  {
+   "start": 636,
+   "time": "10:36",
+   "title": "Cái mặt"
+  },
+  {
+   "start": 743,
+   "time": "12:23",
+   "title": "Người đi ngang"
+  },
+  {
+   "start": 863,
+   "time": "14:23",
+   "title": "Đợi ai?"
+  },
+  {
+   "start": 923,
+   "time": "15:23",
+   "title": "Gặp thầy"
+  },
+  {
+   "start": 1061,
+   "time": "17:41",
+   "title": "Khúc quanh"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {

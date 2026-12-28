@@ -3,13 +3,13 @@
  "film": "Con chồn vàng thổi mù mắt Tôn Ngộ Không",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Hoàng Phong Quái: con chồn vàng thổi mù mắt Tôn Ngộ Không",
  "title_alternatives": [
   "Nó sợ cái gì mà phải thổi tắt hết đèn?",
   "Mắt lửa tắt, Bát Giới dắt tay anh xuống núi"
  ],
- "description": "Hoàng Phong Quái quay về đông nam, hít ba hơi, rồi thổi. Trời đang chiều bỗng tối sầm.\nTôn Ngộ Không nhìn xuyên được mây và đá. Hôm ấy anh mở mắt ra, và phải hỏi: trời tối rồi à?\n\nBát Giới mới vào đoàn được ít hôm, anh em còn chưa quen nhau. Thầy bị bắt, chỗ ngồi chỉ còn cái mũ. Bây giờ người nhìn xa nhất lại không thấy đường, và người hay kêu ca nhất phải đi trước. Trong động, con chồn không để cho ngọn đèn nào được cháy.\n\nSách cổ và dân gian ghi gì: Tây Du Ký kể Hoàng Phong Quái có Tam Muội Thần Phong thổi hỏng mắt Ngộ Không, ông lão cho thuốc, tấm da hổ và Linh Cát Bồ Tát.\n\nPhần kênh sáng tác: Chuyện con chồn sợ tối và quãng đường Bát Giới dắt tay anh do kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoangPhongQuai #TayDuKy #ChuyenLinhThu",
+ "description": "Hoàng Phong Quái quay về đông nam, hít ba hơi, rồi thổi. Trời đang chiều bỗng tối sầm.\nTôn Ngộ Không nhìn xuyên được mây và đá. Hôm ấy anh mở mắt ra, và phải hỏi: trời tối rồi à?\n\nBát Giới mới vào đoàn được ít hôm, anh em còn chưa quen nhau. Thầy bị bắt, chỗ ngồi chỉ còn cái mũ. Bây giờ người nhìn xa nhất lại không thấy đường, và người hay kêu ca nhất phải đi trước. Trong động, con chồn không để cho ngọn đèn nào được cháy.\n\nSách cổ và dân gian ghi gì: Tây Du Ký kể Hoàng Phong Quái có Tam Muội Thần Phong thổi hỏng mắt Ngộ Không, ông lão cho thuốc, tấm da hổ và Linh Cát Bồ Tát.\n\nPhần kênh sáng tác: Chuyện con chồn sợ tối và quãng đường Bát Giới dắt tay anh do kênh kể thêm.\n\nChương:\n0:00 Lần đầu không thấy gì\n1:30 Tấm da hổ\n2:59 Mâm cỗ chưa dọn\n4:21 Ba hơi\n5:36 Đi chậm thôi\n8:52 Đêm nhắm mắt\n12:36 Hỏi đường\n14:16 Dầu đèn\n15:10 Gió không nổi\n16:51 Dắt về\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HoangPhongQuai #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "hoàng phong quái",
  "secondary_keywords": [
   "tam muội thần phong",
@@ -47,8 +47,8 @@
   "mù mắt lửa",
   "ai dắt ai đi"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,59 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1183.17,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Lần đầu không thấy gì"
+  },
+  {
+   "start": 90,
+   "time": "1:30",
+   "title": "Tấm da hổ"
+  },
+  {
+   "start": 179,
+   "time": "2:59",
+   "title": "Mâm cỗ chưa dọn"
+  },
+  {
+   "start": 261,
+   "time": "4:21",
+   "title": "Ba hơi"
+  },
+  {
+   "start": 336,
+   "time": "5:36",
+   "title": "Đi chậm thôi"
+  },
+  {
+   "start": 532,
+   "time": "8:52",
+   "title": "Đêm nhắm mắt"
+  },
+  {
+   "start": 756,
+   "time": "12:36",
+   "title": "Hỏi đường"
+  },
+  {
+   "start": 856,
+   "time": "14:16",
+   "title": "Dầu đèn"
+  },
+  {
+   "start": 910,
+   "time": "15:10",
+   "title": "Gió không nổi"
+  },
+  {
+   "start": 1011,
+   "time": "16:51",
+   "title": "Dắt về"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
