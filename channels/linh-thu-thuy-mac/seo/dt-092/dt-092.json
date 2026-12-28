@@ -3,13 +3,13 @@
  "film": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Đầu Trâu Mặt Ngựa: hai kẻ gác cổng địa ngục từng là ai?",
  "title_alternatives": [
   "Ông lão mù nghe tiếng móng, hỏi trâu nhà ai đau chân",
   "Hai người lính và bản án của Diêm Vương"
  ],
- "description": "Đầu Trâu Mặt Ngựa tới cửa nhà nào, nhà ấy sợ. Đêm nay có ông lão mù lại mời họ vào.\nSợi xích đã bò qua khe cửa. Ông lão nghiêng tai: trâu nhà ai đi chân thấp chân cao thế kia?\n\nÔng lão biết họ tới đón mình. Ông chỉ xin đợi một canh, vì con trâu trong chuồng đang đẻ lứa đầu. Trễ một khắc là phải khai với Diêm Vương. Hai kẻ gác cổng đứng ngoài sân nhìn nhau, rồi một người xắn tay áo.\n\nSách cổ và dân gian ghi gì: Đầu Trâu có gốc từ kinh sách nhà Phật, Mặt Ngựa được thêm vào sau ở Trung Hoa cho có đôi. Dân gian dặn nhau ở ác với trâu ngựa thì xuống dưới sẽ gặp họ.\n\nPhần kênh sáng tác: Hai người lính tải lương và ông lão mù do kênh viết thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DauTrauMatNgua #AmPhu #CoiAm #ChuyenLinhThu",
+ "description": "Đầu Trâu Mặt Ngựa tới cửa nhà nào, nhà ấy sợ. Đêm nay có ông lão mù lại mời họ vào.\nSợi xích đã bò qua khe cửa. Ông lão nghiêng tai: trâu nhà ai đi chân thấp chân cao thế kia?\n\nÔng lão biết họ tới đón mình. Ông chỉ xin đợi một canh, vì con trâu trong chuồng đang đẻ lứa đầu. Trễ một khắc là phải khai với Diêm Vương. Hai kẻ gác cổng đứng ngoài sân nhìn nhau, rồi một người xắn tay áo.\n\nSách cổ và dân gian ghi gì: Đầu Trâu có gốc từ kinh sách nhà Phật, Mặt Ngựa được thêm vào sau ở Trung Hoa cho có đôi. Dân gian dặn nhau ở ác với trâu ngựa thì xuống dưới sẽ gặp họ.\n\nPhần kênh sáng tác: Hai người lính tải lương và ông lão mù do kênh viết thêm.\n\nChương:\n0:00 Trước cửa một ngôi nhà\n1:41 Rửa chân\n3:29 Hai người lính\n5:17 Bản án\n6:24 Trong chuồng\n8:32 Đi thôi\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#DauTrauMatNgua #AmPhu #CoiAm #ChuyenLinhThu",
  "primary_keyword": "đầu trâu mặt ngựa",
  "secondary_keywords": [
   "ngưu đầu mã diện",
@@ -48,8 +48,8 @@
   "đợi một canh",
   "ai cũng sợ họ"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,39 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 12,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 693.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Trước cửa một ngôi nhà"
+  },
+  {
+   "start": 101,
+   "time": "1:41",
+   "title": "Rửa chân"
+  },
+  {
+   "start": 209,
+   "time": "3:29",
+   "title": "Hai người lính"
+  },
+  {
+   "start": 317,
+   "time": "5:17",
+   "title": "Bản án"
+  },
+  {
+   "start": 384,
+   "time": "6:24",
+   "title": "Trong chuồng"
+  },
+  {
+   "start": 512,
+   "time": "8:32",
+   "title": "Đi thôi"
+  }
+ ],
  "playlist": "Cõi Âm",
  "end_screen": [
   {

@@ -3,13 +3,13 @@
  "film": "Đường tới cầu Nại Hà phải qua núi chó dữ",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Cầu Nại Hà: muốn tới nơi phải qua núi chó dữ",
  "title_alternatives": [
   "Anh sợ chó và con chó to nhất núi",
   "Càng sợ nó càng lớn, chuyện núi chó dữ"
  ],
- "description": "Đường tới cầu Nại Hà có một ngọn núi toàn chó. Ai đi qua cũng cầm sẵn nắm cơm.\nLính quỷ dặn: đừng chạy, càng sợ nó càng to. Anh Mộc vừa đem nắm cơm của mình cho người khác.\n\nNgười ta ném cơm, đàn chó tản ra, cả đoàn qua hết. Còn lại một mình anh Mộc, tay không. Sương trên đỉnh núi cuộn lại thành con chó lớn chưa từng có. Anh sợ chó từ năm mười tuổi, dù chưa con nào cắn anh cả.\n\nSách cổ và dân gian ghi gì: Núi chó dữ và núi gà vàng là chuyện dân gian Trung Hoa. Có nơi đặt bánh nắm vào tay người đã khuất để đi qua đàn chó.\n\nPhần kênh sáng tác: Anh Mộc và con chó già là phần kênh viết ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CauNaiHa #AmPhu #CoiAm #ChuyenLinhThu",
+ "description": "Đường tới cầu Nại Hà có một ngọn núi toàn chó. Ai đi qua cũng cầm sẵn nắm cơm.\nLính quỷ dặn: đừng chạy, càng sợ nó càng to. Anh Mộc vừa đem nắm cơm của mình cho người khác.\n\nNgười ta ném cơm, đàn chó tản ra, cả đoàn qua hết. Còn lại một mình anh Mộc, tay không. Sương trên đỉnh núi cuộn lại thành con chó lớn chưa từng có. Anh sợ chó từ năm mười tuổi, dù chưa con nào cắn anh cả.\n\nSách cổ và dân gian ghi gì: Núi chó dữ và núi gà vàng là chuyện dân gian Trung Hoa. Có nơi đặt bánh nắm vào tay người đã khuất để đi qua đàn chó.\n\nPhần kênh sáng tác: Anh Mộc và con chó già là phần kênh viết ra.\n\nChương:\n0:00 Cơm nắm\n2:37 Lên núi\n4:15 Không còn cơm\n6:05 Trận lụt\n7:46 Bước ra\n9:28 Núi gà vàng\n10:08 Cây cầu\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#CauNaiHa #AmPhu #CoiAm #ChuyenLinhThu",
  "primary_keyword": "cầu nại hà",
  "secondary_keywords": [
   "núi chó dữ",
@@ -48,8 +48,8 @@
   "càng sợ càng to",
   "hết cơm rồi"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 13,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 730.88,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cơm nắm"
+  },
+  {
+   "start": 157,
+   "time": "2:37",
+   "title": "Lên núi"
+  },
+  {
+   "start": 255,
+   "time": "4:15",
+   "title": "Không còn cơm"
+  },
+  {
+   "start": 365,
+   "time": "6:05",
+   "title": "Trận lụt"
+  },
+  {
+   "start": 466,
+   "time": "7:46",
+   "title": "Bước ra"
+  },
+  {
+   "start": 568,
+   "time": "9:28",
+   "title": "Núi gà vàng"
+  },
+  {
+   "start": 608,
+   "time": "10:08",
+   "title": "Cây cầu"
+  }
+ ],
  "playlist": "Cõi Âm",
  "end_screen": [
   {

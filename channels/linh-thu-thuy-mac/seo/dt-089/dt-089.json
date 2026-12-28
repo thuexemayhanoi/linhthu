@@ -3,13 +3,13 @@
  "film": "Vì sao có tới mười Diêm Vương?",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Thập Điện Diêm Vương: vì sao dưới âm phủ cần tới mười vua?",
  "title_alternatives": [
   "Mười cánh cửa cùng mở, chỉ để xét một tên trộm",
   "Ngày xưa chỉ có một Diêm Vương, và ông xử nhầm"
  ],
- "description": "Thập Điện Diêm Vương là mười vị vua, mỗi vị một điện. Vì sao một người không làm hết?\nDưới sân chỉ có anh Vẹt, trộm chuông chùa. Trên mười cái ngai, mười ông vua cùng nhìn xuống.\n\nAnh lính quỷ kể rằng ngày xưa chỉ có một ông vua, người chết xếp hàng tới tận bờ sông, và ông hay nói một chữ: tiếp. Rồi có một chị bán củi không trả lời câu hỏi nào. Con dấu đóng xuống xong, người ta mới bảo ông vì sao.\n\nSách cổ và dân gian ghi gì: Kinh sách nhà Phật ở Trung Hoa từ thời Đường đã có mười vị vua xét người chết. Dân gian còn kể vua điện năm vốn ở điện một, vì quá thương người chết oan mà bị chuyển xuống.\n\nPhần kênh sáng tác: Chị bán củi và anh Vẹt do kênh viết thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThapDien #DiemVuong #CoiAm #ChuyenLinhThu",
+ "description": "Thập Điện Diêm Vương là mười vị vua, mỗi vị một điện. Vì sao một người không làm hết?\nDưới sân chỉ có anh Vẹt, trộm chuông chùa. Trên mười cái ngai, mười ông vua cùng nhìn xuống.\n\nAnh lính quỷ kể rằng ngày xưa chỉ có một ông vua, người chết xếp hàng tới tận bờ sông, và ông hay nói một chữ: tiếp. Rồi có một chị bán củi không trả lời câu hỏi nào. Con dấu đóng xuống xong, người ta mới bảo ông vì sao.\n\nSách cổ và dân gian ghi gì: Kinh sách nhà Phật ở Trung Hoa từ thời Đường đã có mười vị vua xét người chết. Dân gian còn kể vua điện năm vốn ở điện một, vì quá thương người chết oan mà bị chuyển xuống.\n\nPhần kênh sáng tác: Chị bán củi và anh Vẹt do kênh viết thêm.\n\nChương:\n0:00 Một tên trộm\n1:20 Ngày xưa chỉ có một\n3:25 Tấm gương\n4:39 Tìm người giúp\n7:01 Đi hết mười điện\n9:10 Bà mẹ\n11:41 Điện thứ mười\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ThapDien #DiemVuong #CoiAm #ChuyenLinhThu",
  "primary_keyword": "thập điện diêm vương",
  "secondary_keywords": [
   "mười vị diêm vương",
@@ -48,8 +48,8 @@
   "xử nhầm một lần",
   "tiếp!"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 864.46,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Một tên trộm"
+  },
+  {
+   "start": 80,
+   "time": "1:20",
+   "title": "Ngày xưa chỉ có một"
+  },
+  {
+   "start": 205,
+   "time": "3:25",
+   "title": "Tấm gương"
+  },
+  {
+   "start": 279,
+   "time": "4:39",
+   "title": "Tìm người giúp"
+  },
+  {
+   "start": 421,
+   "time": "7:01",
+   "title": "Đi hết mười điện"
+  },
+  {
+   "start": 550,
+   "time": "9:10",
+   "title": "Bà mẹ"
+  },
+  {
+   "start": 701,
+   "time": "11:41",
+   "title": "Điện thứ mười"
+  }
+ ],
  "playlist": "Cõi Âm",
  "end_screen": [
   {
