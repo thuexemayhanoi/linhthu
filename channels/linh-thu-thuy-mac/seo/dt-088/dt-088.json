@@ -3,13 +3,13 @@
  "film": "Tất cả cấp bậc dưới âm phủ: ai mới là trùm cuối?",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Cấp bậc âm phủ: ai mới là trùm cuối dưới địa ngục?",
  "title_alternatives": [
   "Bà cụ bán chè đi lên từng bậc để xin về tắt bếp",
   "Từ Thổ Địa tới Phong Đô Đại Đế, ai to nhất?"
  ],
- "description": "Cấp bậc âm phủ xếp từ quỷ sai lên tới người ngồi cao nhất, và bà Tám phải đi qua hết.\nBà chết trong giấc ngủ, nhẹ lắm. Có mỗi một chuyện làm bà không yên: nồi chè đậu còn trên bếp.\n\nThổ Địa bảo hỏi người đứng trên. Quỷ sai bảo hỏi người gác cổng. Hắc Bạch Vô Thường, Phán Quan, Diêm Vương, ai cũng có việc của mình, không ai coi chuyện bếp núc. Người cao nhất lại bảo bà đi xuống, xuống tới lúc hết bậc.\n\nSách cổ và dân gian ghi gì: Bảng cấp bậc này gom từ chuyện dân gian và tôn giáo, mỗi nơi xếp một khác. Đạo giáo có Phong Đô Đại Đế, nhà Phật có Địa Tạng Bồ Tát và mười vị vua âm phủ.\n\nPhần kênh sáng tác: Bà Tám với nồi chè là nhân vật kênh nghĩ ra.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AmPhu #DiemVuong #CoiAm #ChuyenLinhThu",
+ "description": "Cấp bậc âm phủ xếp từ quỷ sai lên tới người ngồi cao nhất, và bà Tám phải đi qua hết.\nBà chết trong giấc ngủ, nhẹ lắm. Có mỗi một chuyện làm bà không yên: nồi chè đậu còn trên bếp.\n\nThổ Địa bảo hỏi người đứng trên. Quỷ sai bảo hỏi người gác cổng. Hắc Bạch Vô Thường, Phán Quan, Diêm Vương, ai cũng có việc của mình, không ai coi chuyện bếp núc. Người cao nhất lại bảo bà đi xuống, xuống tới lúc hết bậc.\n\nSách cổ và dân gian ghi gì: Bảng cấp bậc này gom từ chuyện dân gian và tôn giáo, mỗi nơi xếp một khác. Đạo giáo có Phong Đô Đại Đế, nhà Phật có Địa Tạng Bồ Tát và mười vị vua âm phủ.\n\nPhần kênh sáng tác: Bà Tám với nồi chè là nhân vật kênh nghĩ ra.\n\nChương:\n0:00 Cái bếp\n1:02 Đi lên\n4:46 Quyển sổ\n7:32 Phong Đô\n8:58 Hết bậc\n10:37 Con thú áp tai\n12:39 Ai to nhất?\n\nNguồn: Tín ngưỡng dân gian Trung Hoa và Việt Nam về cõi âm.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#AmPhu #DiemVuong #CoiAm #ChuyenLinhThu",
  "primary_keyword": "cấp bậc âm phủ",
  "secondary_keywords": [
   "phong đô đại đế",
@@ -49,8 +49,8 @@
   "chưa tắt bếp!",
   "còn bậc nữa à?"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -58,8 +58,44 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 14,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 853.5,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Cái bếp"
+  },
+  {
+   "start": 62,
+   "time": "1:02",
+   "title": "Đi lên"
+  },
+  {
+   "start": 286,
+   "time": "4:46",
+   "title": "Quyển sổ"
+  },
+  {
+   "start": 452,
+   "time": "7:32",
+   "title": "Phong Đô"
+  },
+  {
+   "start": 538,
+   "time": "8:58",
+   "title": "Hết bậc"
+  },
+  {
+   "start": 637,
+   "time": "10:37",
+   "title": "Con thú áp tai"
+  },
+  {
+   "start": 759,
+   "time": "12:39",
+   "title": "Ai to nhất?"
+  }
+ ],
  "playlist": "Cõi Âm",
  "end_screen": [
   {
