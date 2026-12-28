@@ -3,13 +3,13 @@
  "film": "Chuột tinh ở động Không Đáy",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Chuột tinh động Không Đáy: vì sao thờ Lý Thiên Vương làm cha?",
  "title_alternatives": [
   "Hai tấm bài vị sâu dưới lòng đất",
   "Tôn Ngộ Không vác đơn lên trời đi kiện"
  ],
- "description": "Chuột tinh động Không Đáy thắp hương mỗi ngày hai lần trước tên một vị tướng nhà trời.\nTôn Ngộ Không cúi xuống đọc hai tấm bài vị. Đọc xong, anh dụi mắt rồi đọc lại.\n\nCô gái bị trói trong rừng thông vừa khóc vừa dựng tai lên nghe. Tới chùa Trấn Hải, sáng ra thấy thừa mấy đôi dép trước cửa. Cái hang ăn sâu ba trăm dặm, thầy thì mất tích. Dưới đáy, có một thứ đủ để kiện lên tận cổng trời.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép con chuột tinh dùng giày thêu làm thân giả, trong động có bài vị Lý Thiên Vương và Na Tra, Ngộ Không đem lên trời kiện.\n\nPhần kênh sáng tác: Ý nghĩa của nén hương hai lần mỗi ngày là cách kể của kênh.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuotTinh #TayDuKy #ChuyenLinhThu",
+ "description": "Chuột tinh động Không Đáy thắp hương mỗi ngày hai lần trước tên một vị tướng nhà trời.\nTôn Ngộ Không cúi xuống đọc hai tấm bài vị. Đọc xong, anh dụi mắt rồi đọc lại.\n\nCô gái bị trói trong rừng thông vừa khóc vừa dựng tai lên nghe. Tới chùa Trấn Hải, sáng ra thấy thừa mấy đôi dép trước cửa. Cái hang ăn sâu ba trăm dặm, thầy thì mất tích. Dưới đáy, có một thứ đủ để kiện lên tận cổng trời.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép con chuột tinh dùng giày thêu làm thân giả, trong động có bài vị Lý Thiên Vương và Na Tra, Ngộ Không đem lên trời kiện.\n\nPhần kênh sáng tác: Ý nghĩa của nén hương hai lần mỗi ngày là cách kể của kênh.\n\nChương:\n0:00 Hương vẫn cháy\n1:49 Chùa Trấn Hải\n3:37 Chú tiểu đánh chuông\n4:45 Lỗ trong núi\n6:03 Khách quý\n10:51 Hai tấm bài vị\n13:09 Ba trăm năm trước\n15:30 Góc nhà tối nhất\n17:52 Nén hương cuối\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#ChuotTinh #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "chuột tinh động không đáy",
  "secondary_keywords": [
   "lý thiên vương",
@@ -48,8 +48,8 @@
   "ai thắp hương?",
   "kiện lên trời"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-phai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -57,8 +57,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1186.42,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Hương vẫn cháy"
+  },
+  {
+   "start": 109,
+   "time": "1:49",
+   "title": "Chùa Trấn Hải"
+  },
+  {
+   "start": 217,
+   "time": "3:37",
+   "title": "Chú tiểu đánh chuông"
+  },
+  {
+   "start": 285,
+   "time": "4:45",
+   "title": "Lỗ trong núi"
+  },
+  {
+   "start": 363,
+   "time": "6:03",
+   "title": "Khách quý"
+  },
+  {
+   "start": 651,
+   "time": "10:51",
+   "title": "Hai tấm bài vị"
+  },
+  {
+   "start": 789,
+   "time": "13:09",
+   "title": "Ba trăm năm trước"
+  },
+  {
+   "start": 930,
+   "time": "15:30",
+   "title": "Góc nhà tối nhất"
+  },
+  {
+   "start": 1072,
+   "time": "17:52",
+   "title": "Nén hương cuối"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {

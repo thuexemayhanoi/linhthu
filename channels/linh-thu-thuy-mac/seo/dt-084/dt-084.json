@@ -3,13 +3,13 @@
  "film": "Kim Mao Hống, thú cưỡi của Quan Âm bỏ trốn",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Kim Mao Hống: thú cưỡi của Quan Âm và ba quả chuông",
  "title_alternatives": [
   "Chuông thứ nhất là lửa, chuông thứ hai là khói",
   "Ông vua ốm ba năm và sợi tơ bắt mạch"
  ],
- "description": "Kim Mao Hống lắc ba quả chuông: một quả ra lửa, một quả ra khói, một quả ra cát.\nCát bay ba trăm dặm, tới cửa sổ một ông vua đang ốm. Ba năm rồi chưa ai biết ông bệnh gì.\n\nNgộ Không giật bảng vàng, nhận làm thầy thuốc. Vua sợ mặt khỉ, thế là anh ngồi ngoài rèm, bắt mạch bằng ba sợi tơ. Bệnh ấy có tên người. Hoàng hậu đã đi ba năm, sống trong một căn phòng, mặc chiếc áo mọc đầy gai.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép nước Chu Tử có bắt mạch bằng sợi tơ, chiếc áo mọc gai và ba chuông lửa, khói, cát.\n\nPhần kênh sáng tác: Căn phòng mười bước và con thú hay hỏi thời tiết do kênh vẽ thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KimMaoHong #TayDuKy #ChuyenLinhThu",
+ "description": "Kim Mao Hống lắc ba quả chuông: một quả ra lửa, một quả ra khói, một quả ra cát.\nCát bay ba trăm dặm, tới cửa sổ một ông vua đang ốm. Ba năm rồi chưa ai biết ông bệnh gì.\n\nNgộ Không giật bảng vàng, nhận làm thầy thuốc. Vua sợ mặt khỉ, thế là anh ngồi ngoài rèm, bắt mạch bằng ba sợi tơ. Bệnh ấy có tên người. Hoàng hậu đã đi ba năm, sống trong một căn phòng, mặc chiếc áo mọc đầy gai.\n\nSách cổ và dân gian ghi gì: Tây Du Ký chép nước Chu Tử có bắt mạch bằng sợi tơ, chiếc áo mọc gai và ba chuông lửa, khói, cát.\n\nPhần kênh sáng tác: Căn phòng mười bước và con thú hay hỏi thời tiết do kênh vẽ thêm.\n\nChương:\n0:00 Lửa, khói, cát\n1:20 Bắt mạch bằng sợi tơ\n2:17 Bánh chưa bóc\n7:56 Có Đi Có Về\n9:06 Mười bước\n11:06 Đeo ở cổ\n13:04 Chuông nào thật\n14:36 Nhà ở Nam Hải\n17:28 Mười bước cuối\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#KimMaoHong #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "kim mao hống",
  "secondary_keywords": [
   "chu tử quốc",
@@ -47,8 +47,8 @@
   "áo mọc gai",
   "vua ốm vì ai?"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1206.62,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Lửa, khói, cát"
+  },
+  {
+   "start": 80,
+   "time": "1:20",
+   "title": "Bắt mạch bằng sợi tơ"
+  },
+  {
+   "start": 137,
+   "time": "2:17",
+   "title": "Bánh chưa bóc"
+  },
+  {
+   "start": 476,
+   "time": "7:56",
+   "title": "Có Đi Có Về"
+  },
+  {
+   "start": 546,
+   "time": "9:06",
+   "title": "Mười bước"
+  },
+  {
+   "start": 666,
+   "time": "11:06",
+   "title": "Đeo ở cổ"
+  },
+  {
+   "start": 784,
+   "time": "13:04",
+   "title": "Chuông nào thật"
+  },
+  {
+   "start": 876,
+   "time": "14:36",
+   "title": "Nhà ở Nam Hải"
+  },
+  {
+   "start": 1048,
+   "time": "17:28",
+   "title": "Mười bước cuối"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
