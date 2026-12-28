@@ -3,17 +3,17 @@
  "film": "Hồng Hài Nhi và ngọn lửa không dập được",
  "channel": "Chuyện Linh Thú",
  "owner": "Thu Hà",
- "status": "cho-phim",
+ "status": "hoan-tat",
  "title": "Hồng Hài Nhi: đứa bé ba trăm tuổi và ngọn lửa không dập được",
  "title_alternatives": [
   "Mưa càng to, lửa của nó càng cháy",
   "Mâm cơm nguội trong động Hỏa Vân"
  ],
- "description": "Hồng Hài Nhi phun ra ngọn lửa mà mưa của bốn ông rồng đổ xuống lại càng cháy to.\nTrên cây thông có đứa bé bị trói, khóc khản cổ. Ngộ Không nhìn xuống đất, không thấy một dấu chân nào.\n\nNó bảy tuổi, nhưng là bảy tuổi được ba trăm năm rồi. Bắt được Đường Tăng, nó không vội ăn. Nó bày mâm, xếp đũa, sai người đi mời cha. Cha nó nổi tiếng khắp nơi, và lâu lắm rồi chưa ghé về nhà.\n\nSách cổ và dân gian ghi gì: Tây Du Ký kể Hồng Hài Nhi sai người mời cha về ăn thịt Đường Tăng cùng, và mưa làm lửa Tam Muội cháy to hơn.\n\nPhần kênh sáng tác: Lúc nó ngồi đợi cha bên mâm cơm là đoạn kênh kể thêm.\n\nChương:\n(Mốc chương được điền khi phim hoàn tất)\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HongHaiNhi #TayDuKy #ChuyenLinhThu",
+ "description": "Hồng Hài Nhi phun ra ngọn lửa mà mưa của bốn ông rồng đổ xuống lại càng cháy to.\nTrên cây thông có đứa bé bị trói, khóc khản cổ. Ngộ Không nhìn xuống đất, không thấy một dấu chân nào.\n\nNó bảy tuổi, nhưng là bảy tuổi được ba trăm năm rồi. Bắt được Đường Tăng, nó không vội ăn. Nó bày mâm, xếp đũa, sai người đi mời cha. Cha nó nổi tiếng khắp nơi, và lâu lắm rồi chưa ghé về nhà.\n\nSách cổ và dân gian ghi gì: Tây Du Ký kể Hồng Hài Nhi sai người mời cha về ăn thịt Đường Tăng cùng, và mưa làm lửa Tam Muội cháy to hơn.\n\nPhần kênh sáng tác: Lúc nó ngồi đợi cha bên mâm cơm là đoạn kênh kể thêm.\n\nChương:\n0:00 Không có dấu chân\n1:07 Cõng\n3:54 Năm cái xe\n5:02 Mưa\n6:55 Quan Âm giả\n9:35 Bữa cơm mời cha\n13:34 Bồ Tát nổi giận\n15:19 Năm chiếc vòng\n17:56 Ai ngồi ghế đá\n\nNguồn: Tây Du Ký, Ngô Thừa Ân.\nKênh Chuyện Linh Thú, Thu Hà thực hiện. Hoạt hình 3D dựng bằng máy tính.\nGiọng đọc được tạo bằng AI.\n\n#HongHaiNhi #TayDuKy #ChuyenLinhThu",
  "primary_keyword": "hồng hài nhi",
  "secondary_keywords": [
   "tam muội chân hỏa",
-  "ngưu ma vương",
+  "con trai ngưu ma vương",
   "động hỏa vân",
   "thiện tài đồng tử",
   "tây du ký"
@@ -47,8 +47,8 @@
   "đợi cha về ăn",
   "bé mà có lửa"
  ],
- "thumb_nguon": null,
- "thumb_bo_cuc": null,
+ "thumb_nguon": "phim",
+ "thumb_bo_cuc": "phim-trai",
  "category": {
   "id": 1,
   "name": "Phim và hoạt hình"
@@ -56,8 +56,54 @@
  "language": "vi",
  "caption_language": "vi",
  "target_minutes": 20,
- "duration_seconds": null,
- "chapters": [],
+ "duration_seconds": 1177.04,
+ "chapters": [
+  {
+   "start": 0,
+   "time": "0:00",
+   "title": "Không có dấu chân"
+  },
+  {
+   "start": 67,
+   "time": "1:07",
+   "title": "Cõng"
+  },
+  {
+   "start": 234,
+   "time": "3:54",
+   "title": "Năm cái xe"
+  },
+  {
+   "start": 302,
+   "time": "5:02",
+   "title": "Mưa"
+  },
+  {
+   "start": 415,
+   "time": "6:55",
+   "title": "Quan Âm giả"
+  },
+  {
+   "start": 575,
+   "time": "9:35",
+   "title": "Bữa cơm mời cha"
+  },
+  {
+   "start": 814,
+   "time": "13:34",
+   "title": "Bồ Tát nổi giận"
+  },
+  {
+   "start": 919,
+   "time": "15:19",
+   "title": "Năm chiếc vòng"
+  },
+  {
+   "start": 1076,
+   "time": "17:56",
+   "title": "Ai ngồi ghế đá"
+  }
+ ],
  "playlist": "Tây Du Ký",
  "end_screen": [
   {
