@@ -12,7 +12,9 @@ Repo này dựng 55 phim dài và 55 short trailer 3D của chúng. 30 short 2D 
 - Đợt này chưa dùng Claude API; kịch bản và SEO viết trong phiên.
 
 ## 37 trailer dọc của đợt 37 phim, chủ kênh giao 28/12/2026
-- **Xong 37/37** (ST-056 … ST-092): 1080×1920, 24 fps, 32–35 giây, khoảng −14 LUFS. Chưa đăng YouTube.
+- **Xong 37/37** (ST-056 … ST-092): 1080×1920, 24 fps, 32–35 giây, khoảng −14 LUFS.
+- **YouTube (30/12/2026):** đã tải và hẹn giờ cả 37 trailer, 18:30 mỗi ngày từ 31/12/2026 tới 05/02/2027; đủ tiêu đề, mô tả, thẻ, phụ đề, hai playlist. 7 phim dài DT-086 … DT-092 hẹn 21:00 mỗi ngày từ 31/12/2026 tới 06/01/2027, có thêm chương, thumbnail và màn hình kết thúc. DT-056 … DT-085 đã hẹn từ trước, 20/02 tới 21/03/2027. ID từng video: `LICH_YOUTUBE_37_PHIM.csv`.
+- **Còn thiếu:** "Video có liên quan" của trailer chỉ gắn được khi phim dài đã công khai; bình luận ghim cũng vậy. Bản nháp trùng của ST-073 (`6mZ2Vzx5CoE`) chờ chủ kênh cho xoá.
 - Drive: Linh Thú / **4. Trailer dọc 37 phim mới**, có hai thư mục `Video` (37 MP4, nén dưới 7 MB vì giới hạn của kết nối) và `SEO và phụ đề` (bảng tính, 37 SRT, một zip JSON). Số thứ tự trên Drive = mã phim trừ 55.
 - Repo: `seo-short/st-056…092.{json,srt}`; lời đọc và nhãn cảnh ở `seo-short/loi_trailer_056_092.txt`. Không dùng Claude API.
 - Làm thêm trailer (trong `cine3d/opus3d/short/`, thư mục làm việc đặt bằng `LT_SHORT`, mặc định `~/.cine3d/trailer`): viết `kb.txt` → `soan.py` (tự chọn cảnh, kiểm lời) → `giong.sh` → `dung.py ke` → `goi.py` (đóng lô, đẩy lên GitHub dựng bằng `linhthu-short.yml`) → `lam.sh <lô>` (tải khúc, ghép) → `xem.sh` (soát) → `seo.py` → `chuan_drive.py`. Lô đã dựng: s1a, s1b.
